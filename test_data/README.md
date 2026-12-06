@@ -25,6 +25,7 @@ The `190516` one has poses only every 130 ms, against 33–50 ms in the others a
 Standing, bouncing and moving around in the guard, resting, wiping the face, pointing as at the buttons, looking around, talking with the hands and stretching.
 It shows what the classifier takes for a punch when there is none (mostly an uppercut, whenever a hand goes up).
 `nopunch-p1-20261206-192605.zip` is the same plan twice (`--rounds 2`; 29 frames a second, 9,366 frames, 331 s).
+`nopunch-p1-20261206-203910.zip` is the plan twice again, later that evening (`--rounds 2`; 29 frames a second, 9,570 frames, 330 s).
 
 The tools of `dev/moves/ml/` read the zips as they are, without unzipping them, e.g.:
 
