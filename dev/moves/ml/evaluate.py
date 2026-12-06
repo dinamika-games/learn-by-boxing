@@ -2,7 +2,10 @@
 new one (export.py), on a recording which neither was trained on.
 
     venv-ml/bin/python dev/moves/ml/evaluate.py --model public/models/moves [--model <dir> ...] \
-        <recording.jsonl> <poses.jsonl> [<recording.jsonl> <poses.jsonl> ...]
+        <recording> [<recording> ...]
+
+Each recording a .zip (e.g., test_data/punches-p1-20261206-excerpt.zip), or a pair of
+<recording.jsonl> <poses.jsonl>.
 
 For every called move, over 0.2 s before to 0.3 s after its peak:
 
@@ -40,9 +43,9 @@ def load_model(directory):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", action="append", required=True, help="a folder with moves.json and its model")
-    parser.add_argument("files", nargs="+", help="pairs of <recording.jsonl> <poses.jsonl>")
+    parser.add_argument("files", nargs="+", help="the recordings: each a .zip, or a pair <recording.jsonl> <poses.jsonl>")
     args = parser.parse_args()
-    pairs = list(zip(args.files[::2], args.files[1::2]))
+    pairs = M.sources(args.files)
     sessions = []
     for recording, poses in pairs:
         t, k, marks, steps = M.load(recording, poses)

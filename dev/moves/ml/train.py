@@ -1,6 +1,8 @@
 """Cross-validate move classifiers on one labelled recording (5 folds by repetition).
 
-python train.py <recording.jsonl> <poses.jsonl> [models] [windows]
+python train.py <recording> [models] [windows]
+
+The recording a .zip, or a pair of <recording.jsonl> <poses.jsonl>.
 
 The models: xgb, and the time-series networks conv, tcn and gru (which need PyTorch); by default
 all of them if PyTorch is installed, else only xgb. The windows: e.g., "0.1 s" for 4 poses 0.1 s
@@ -22,8 +24,11 @@ except ImportError:  # NOTE: Only for the networks.
     torch = None
 RNG = np.random.default_rng(1)
 
-t, k, marks, steps = M.load(sys.argv[1], sys.argv[2])
-y, event, fold, events = M.label_frames(t, k, marks, steps, M.load_skips(sys.argv[1]))
+# NOTE: The recording takes one argument (a .zip) or two; the options follow it.
+ARGS = sys.argv[2:] if sys.argv[1].endswith(".zip") else sys.argv[3:]
+RECORDING, POSES = M.sources(sys.argv[1 : len(sys.argv) - len(ARGS)])[0]
+t, k, marks, steps = M.load(RECORDING, POSES)
+y, event, fold, events = M.label_frames(t, k, marks, steps, M.load_skips(RECORDING))
 C = len(M.CLASSES)
 # the features of one pose: x and y of each point
 WIDTH = 2 * len(M.POINTS)
@@ -276,11 +281,11 @@ if __name__ == "__main__":
         "4 poses x 0.1 s (0.3 s)": np.arange(4) * 0.1,
         "9 poses x 0.05 s (0.4 s)": np.arange(9) * 0.05,
     }
-    which = sys.argv[3].split(",") if len(sys.argv) > 3 else ["xgb", "conv", "tcn", "gru"] if torch else ["xgb"]
+    which = ARGS[0].split(",") if len(ARGS) > 0 else ["xgb", "conv", "tcn", "gru"] if torch else ["xgb"]
     if torch is None and set(which) - {"xgb"}:
         sys.exit("The networks need PyTorch: pip install torch")
-    if len(sys.argv) > 4:
-        windows = {n: o for n, o in windows.items() if any(w in n for w in sys.argv[4].split(","))}
+    if len(ARGS) > 1:
+        windows = {n: o for n, o in windows.items() if any(w in n for w in ARGS[1].split(","))}
     for wname, offsets in windows.items():
         data = build(offsets)
         SCALED.clear()

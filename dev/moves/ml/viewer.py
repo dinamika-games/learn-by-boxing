@@ -4,6 +4,7 @@ that you see whether the moves were followed and labelled right, and at what tim
 something out (<recording>.skip.csv, see moves_ml.load_skips).
 
     venv-ml/bin/python dev/moves/ml/viewer.py <recording.jsonl> [<poses.jsonl>]
+    venv-ml/bin/python dev/moves/ml/viewer.py <recording.zip>
 
 Space pauses; while paused, the left and right arrows (or a and d) step a frame; q or Escape
 quits. The time shown is the time of the recording, as the .skip.csv wants it.
@@ -35,9 +36,9 @@ def text(image, s, org, scale=0.7, color=WHITE, thickness=2):
 
 def main():
     recording = pathlib.Path(sys.argv[1])
-    poses_path = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else recording.with_suffix(".poses.jsonl")
+    poses_path = sys.argv[2] if len(sys.argv) > 2 else None
     frames_dir = recording.with_suffix(".frames")
-    rows = [json.loads(line) for line in recording.open()]
+    rows = M.rows_of(recording)
     frames = [r for r in rows if r["kind"] == "frame"]
     calls = [(r["t"], r["name"][5:]) for r in rows if r["kind"] == "mark"]
     info = next((r for r in rows if r["kind"] == "info"), {})
@@ -46,7 +47,7 @@ def main():
     t, k, marks, steps = M.load(recording, poses_path)
     skips = M.load_skips(recording)
     y, _, _, _ = M.label_frames(t, k, marks, steps, skips)
-    by_index = {p["index"]: i for i, p in enumerate(map(json.loads, poses_path.open()))}
+    by_index = {p["index"]: i for i, p in enumerate(M.rows_of(recording, "poses", poses_path))}
 
     cv2.namedWindow("Recording", cv2.WINDOW_NORMAL)
     cv2.resizeWindow("Recording", 1280, 960)

@@ -1,6 +1,6 @@
 """Does the frame rate of the camera matter? Train with or without the slow sessions, test at both rates.
 
-python frame_rates.py <recording.jsonl> <poses.jsonl> [...]
+python frame_rates.py <recording> [<recording> ...]   (each a .zip, or <recording.jsonl> <poses.jsonl>)
 
 The sessions whose camera ran at about 15 frames a second (e.g., a webcam in dim light) are the
 slow ones; the others are fast (30). For each session as the test, trained on the other sessions only:
@@ -69,7 +69,7 @@ def load(recording, poses):
 
 
 def main():
-    pairs = list(zip(sys.argv[1::2], sys.argv[2::2]))
+    pairs = M.sources(sys.argv[1:])
     sessions = [load(r, p) for r, p in pairs]
     rng = np.random.default_rng(1)
     rows = {s.name: s.rows(rng) for s in sessions}

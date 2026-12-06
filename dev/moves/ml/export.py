@@ -1,6 +1,8 @@
 """Train the move classifier on whole recordings and export it for the game.
 
-python export.py <out dir> <recording.jsonl> <poses.jsonl> [<recording.jsonl> <poses.jsonl> ...]
+python export.py <out dir> <recording> [<recording> ...]
+
+Each recording a .zip, or a pair of <recording.jsonl> <poses.jsonl>.
 
 Writes <out dir>/moves.json (the description: classes, offsets, format, model)
 and <out dir>/moves_xgboost.json (the XGBoost model), which the game loads
@@ -42,7 +44,7 @@ def dataset(recording, poses, rng):
 
 def main():
     out = pathlib.Path(sys.argv[1])
-    pairs = list(zip(sys.argv[2::2], sys.argv[3::2]))
+    pairs = M.sources(sys.argv[2:])
     rng = np.random.default_rng(1)
     parts = [dataset(r, p, rng) for r, p in pairs]
     X = np.concatenate([p[0] for p in parts])

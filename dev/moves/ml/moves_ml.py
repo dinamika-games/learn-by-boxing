@@ -13,6 +13,7 @@ Kept deliberately simple, so that the features are computed the same in the game
 import json
 import pathlib
 import sys
+import zipfile
 
 import numpy as np
 
@@ -61,31 +62,89 @@ def mirror_class(name):
     return name
 
 
-def load(recording, poses_path):
-    rows = [json.loads(l) for l in open(recording)]
+# ---------------------------------------------------------------- the recordings
+#
+# A recording is two files, <name>.jsonl and <name>.poses.jsonl (see dev/moves/record.py), and
+# optionally <name>.skip.csv; or a zip of them (e.g., test_data/), read without unzipping it.
+
+
+def sources(args):
+    """The recordings of the command line, as (recording, poses): each a .zip, or a pair of
+    <recording.jsonl> <poses.jsonl>. The poses of a zip are None (they are in it)."""
+    out, i = [], 0
+    while i < len(args):
+        if args[i].endswith(".zip"):
+            out.append((args[i], None))
+            i += 1
+        elif i + 1 < len(args) and not args[i + 1].endswith(".zip"):
+            out.append((args[i], args[i + 1]))
+            i += 2
+        else:
+            raise SystemExit(f"Give each recording as a .zip, or as a pair <recording.jsonl> <poses.jsonl>: {args[i]}")
+    return out
+
+
+def _member(names, kind):
+    if kind == "poses":
+        found = [n for n in names if n.endswith(".poses.jsonl")]
+    elif kind == "skip":
+        found = [n for n in names if n.endswith(".skip.csv")]
+    else:
+        found = [n for n in names if n.endswith(".jsonl") and not n.endswith(".poses.jsonl")]
+    return found[0] if len(found) == 1 else None
+
+
+def read_text(recording, kind, poses_path=None):
+    """The text of the recording ("recording"), of its poses ("poses") or of its skips ("skip",
+    None if there are none), from the files or from inside the zip."""
+    recording = pathlib.Path(recording)
+    if recording.suffix == ".zip":
+        with zipfile.ZipFile(recording) as z:
+            name = _member(z.namelist(), kind)
+            if name is not None:
+                return z.read(name).decode("utf-8")
+        if kind != "skip":
+            raise SystemExit(f"{recording} holds no single {'<name>.poses.jsonl' if kind == 'poses' else '<name>.jsonl'}.")
+        path = recording.with_suffix(".skip.csv")
+    elif kind == "recording":
+        return recording.read_text()
+    elif kind == "poses":
+        return pathlib.Path(poses_path or recording.with_suffix(".poses.jsonl")).read_text()
+    else:
+        path = recording.with_suffix(".skip.csv")
+    return path.read_text() if path.exists() else None
+
+
+def rows_of(recording, kind="recording", poses_path=None):
+    return [json.loads(line) for line in read_text(recording, kind, poses_path).splitlines() if line.strip()]
+
+
+def load(recording, poses_path=None):
+    rows = rows_of(recording)
     marks = [(r["t"], r["name"][5:], r["label"]) for r in rows if r["kind"] == "mark"]
     steps = {}
     for r in rows:
         if r.get("label"):
             a = steps.setdefault(r["label"], [r["t"], r["t"]])
             a[1] = r["t"]
-    ps = [json.loads(l) for l in open(poses_path)]
+    ps = rows_of(recording, "poses", poses_path)
     t = np.array([p["t"] for p in ps])
     k = np.array([p["pose"] for p in ps], dtype=np.float64).reshape(-1, 17, 3)
     return t, k, marks, steps
 
 
 def load_skips(recording):
-    """The time ranges to leave out of the training, from <recording>.skip.csv if it exists.
+    """The time ranges to leave out of the training, from <recording>.skip.csv if it exists (in
+    the zip, or next to it).
 
     Each line is "start,end,reason" in the time of the recording (seconds), e.g.
     "180.0,199.5,someone else in the picture"; lines starting with # are comments.
     """
-    path = pathlib.Path(recording).with_suffix(".skip.csv")
-    if not path.exists():
+    text = read_text(recording, "skip")
+    if text is None:
         return []
     skips = []
-    for line in path.read_text().splitlines():
+    for line in text.splitlines():
         line = line.strip()
         if not line or line.startswith("#"):
             continue
@@ -305,8 +364,9 @@ LOOK_BACK = 0.35
 
 
 if __name__ == "__main__":
-    t, k, marks, steps = load(sys.argv[1], sys.argv[2])
-    y, event, fold, events = label_frames(t, k, marks, steps, load_skips(sys.argv[1]))
+    ((recording, poses),) = sources(sys.argv[1:])
+    t, k, marks, steps = load(recording, poses)
+    y, event, fold, events = label_frames(t, k, marks, steps, load_skips(recording))
     import collections
 
     print(collections.Counter(CLASSES[c] for c in y if c >= 0))

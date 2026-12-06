@@ -1,6 +1,8 @@
 """Evaluate the XGBoost move classifier across the recorded sessions.
 
-python cross_session.py <recording.jsonl> <poses.jsonl> [<recording.jsonl> <poses.jsonl> ...]
+python cross_session.py <recording> [<recording> ...]
+
+Each recording a .zip, or a pair of <recording.jsonl> <poses.jsonl>.
 
 For each session as the test, it trains:
 
@@ -132,7 +134,7 @@ def line(name, results):
 
 
 def main():
-    pairs = list(zip(sys.argv[1::2], sys.argv[2::2]))
+    pairs = M.sources(sys.argv[1:])
     sessions = [Session(r, p, seed) for seed, (r, p) in enumerate(pairs, 1)]
     for test in sessions:
         others = [s for s in sessions if s is not test]

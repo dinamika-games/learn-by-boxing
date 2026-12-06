@@ -11,8 +11,8 @@ training knows when each move was asked for (see label_frames in ml/moves_ml.py)
 of the calls (straight_left, hook_right, uppercut_left, ...): the training reads them.
 
 It waits until the camera sees the player, counts down, and walks them through the plan. Escape
-or q stops early; what was recorded so far is kept. --quick makes every step ten times shorter,
-to try the tool. --camera takes the number of a camera or a video file (to try the tool, too).
+or q stops early; what was recorded so far is kept. --quick keeps only two calls of every step
+(at the same pace) and shortens the rests, to try the tool in about a minute. --camera takes the number of a camera or a video file (to try the tool, too).
 
 It runs the pose of the game (vision.py: RTMO, then RTMPose-t following the player, the same as
 src/vision/) on every frame, live, and writes into DIR (by default
@@ -57,14 +57,18 @@ RED = (90, 60, 230)
 
 
 def read_plan(path, quick):
+    """The steps of the plan; quick, only the first two calls of each step, at their own pace, and short rests."""
     steps = []
     with open(path, newline="") as f:
         for row in csv.DictReader(f):
-            seconds = float(row["seconds"]) / (10 if quick else 1)
+            seconds = float(row["seconds"])
             calls = []
             for call in (row.get("calls") or "").split():
                 at, name = call.split(":", 1)
-                calls.append((float(at) / (10 if quick else 1), name))
+                calls.append((float(at), name))
+            if quick:
+                calls = calls[:2]
+                seconds = calls[-1][0] + 1.5 if calls else min(seconds, 3.0)
             steps.append({"label": row["label"], "seconds": seconds, "title": row["title"], "instruction": row["instruction"], "calls": calls})
     return steps
 
@@ -99,7 +103,7 @@ def main():
     parser.add_argument("--player", default="player", help="a name for the files (no real names needed)")
     parser.add_argument("--camera", default="0", help="the number of the camera, or a video file")
     parser.add_argument("--frames", action="store_true", help="also save every camera picture")
-    parser.add_argument("--quick", action="store_true", help="every step ten times shorter, to try the tool")
+    parser.add_argument("--quick", action="store_true", help="two calls a step and short rests, to try the tool")
     parser.add_argument("--out", help="the folder of the recording")
     args = parser.parse_args()
 
