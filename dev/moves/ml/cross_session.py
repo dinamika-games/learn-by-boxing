@@ -86,7 +86,7 @@ def fit(X, Y):
         subsample=0.8,
         colsample_bytree=0.5,
         tree_method="hist",
-        n_jobs=4,
+        n_jobs=-1,
         num_class=C,
         objective="multi:softprob",
         random_state=1,

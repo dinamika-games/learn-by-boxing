@@ -59,7 +59,7 @@ def main():
         subsample=0.8,
         colsample_bytree=0.5,
         tree_method="hist",
-        n_jobs=2,
+        n_jobs=-1,
         num_class=len(M.CLASSES),
         objective="multi:softprob",
         random_state=1,

@@ -11,6 +11,7 @@ Kept deliberately simple, so that the features are computed the same in the game
 """
 
 import json
+import os
 import pathlib
 import sys
 import zipfile
@@ -130,7 +131,33 @@ def load(recording, poses_path=None):
     ps = rows_of(recording, "poses", poses_path)
     t = np.array([p["t"] for p in ps])
     k = np.array([p["pose"] for p in ps], dtype=np.float64).reshape(-1, 17, 3)
+    if UPSAMPLE_BELOW and len(t) > 1 and len(t) / (t[-1] - t[0]) < UPSAMPLE_BELOW:
+        t, k = upsample(t, k)
     return t, k, marks, steps
+
+
+# NOTE: A recording of fewer frames a second than this (e.g., made while the computer was busy)
+# is resampled to UPSAMPLE_RATE, so that its moves get as many labelled frames as those of the
+# others, and look as the game sees them. 0 turns it off.
+UPSAMPLE_BELOW = 20.0
+UPSAMPLE_RATE = 30.0
+# Across longer gaps (the player not seen), nothing is made up.
+UPSAMPLE_MAX_GAP = 0.3
+
+
+def upsample(t, k, rate=None, max_gap=UPSAMPLE_MAX_GAP):
+    """The poses at `rate` frames a second, interpolated linearly between the recorded ones
+    (which are kept), but not across gaps longer than max_gap."""
+    rate = rate or UPSAMPLE_RATE
+    times = []
+    for a, b in zip(t[:-1], t[1:]):
+        times.append(a)
+        if b - a <= max_gap:
+            n = int((b - a) * rate)
+            times.extend(a + (b - a) * np.arange(1, n) / n)
+    times.append(t[-1])
+    times = np.array(times)
+    return times, interpolate(t, k, times)
 
 
 def load_skips(recording):
@@ -165,13 +192,16 @@ def torso(k):
 def body_scales(t, k):
     """The median torso length over the last SCALE_HISTORY seconds, per frame."""
     _, length = torso(k)
-    out = np.empty(len(t))
-    start = 0
-    for i in range(len(t)):
-        while t[start] < t[i] - SCALE_HISTORY:
-            start += 1
-        out[i] = np.median(length[start : i + 1])
-    return out
+    # NOTE: All the windows at once (as a loop, this took most of the time of the features): each
+    # frame's window is the frames from the first within SCALE_HISTORY up to it, padded with NaN
+    # to the longest window, so that one nanmedian does them all.
+    start = np.searchsorted(t, t - SCALE_HISTORY, side="left")
+    width = int((np.arange(len(t)) - start).max()) + 1
+    padded = np.concatenate([np.full(width - 1, np.nan), length])
+    windows = np.lib.stride_tricks.sliding_window_view(padded, width)  # windows[i] ends at frame i
+    columns = np.arange(width)[None, :]
+    inside = columns >= (width - 1 - (np.arange(len(t)) - start))[:, None]
+    return np.nanmedian(np.where(inside, windows, np.nan), axis=1)
 
 
 def interpolate(t, k, at):
@@ -261,7 +291,9 @@ class Classifier:
         if "learning_rate" in self.params:
             self.params["eta"] = self.params.pop("learning_rate")
         if "n_jobs" in self.params:
-            self.params["nthread"] = self.params.pop("n_jobs")
+            # NOTE: As in scikit-learn, -1 is all the cores.
+            n = self.params.pop("n_jobs")
+            self.params["nthread"] = n if n and n > 0 else os.cpu_count()
         self.booster = None
 
     def fit(self, X, y, sample_weight=None):
