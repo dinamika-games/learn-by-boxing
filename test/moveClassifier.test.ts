@@ -1,6 +1,8 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
+import { GradientBoostedTrees } from "../src/vision/gbt";
 import { MoveClassifier } from "../src/vision/moveClassifier";
+import { MoveFeatures } from "../src/vision/moveFeatures";
 import { modelPath } from "./helpers";
 
 function load(): MoveClassifier {
@@ -33,7 +35,11 @@ describe("MoveClassifier", () => {
   });
 
   it("narrowed to the punches of a level, decides among them, and counts a punch held half for a kick", () => {
-    const classifier = load();
+    // NOTE: A model which also knows kicks and ducks (as the first one did), whatever the model of the game is now.
+    const classes = ["none", "straight_left", "straight_right", "hook_left", "hook_right", "uppercut_left", "uppercut_right", "kick_left", "kick_right", "duck"];
+    const offsets = [0, 0.1, 0.2, 0.3];
+    const featureCount = new MoveFeatures(offsets).count;
+    const classifier = new MoveClassifier(classes, offsets, { classCount: classes.length, featureCount, predict: () => {} } as unknown as GradientBoostedTrees);
     const c = (name: string) => classifier.classes.indexOf(name);
     const probs = (values: Record<string, number>) => {
       const p = new Float32Array(classifier.classes.length);

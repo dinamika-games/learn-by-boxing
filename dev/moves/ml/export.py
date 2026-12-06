@@ -74,7 +74,7 @@ def main():
         "model": "moves_xgboost.json",
         "trained_on": [pathlib.Path(r).name for r, _ in pairs],
         "samples": int(len(Y)),
-        "note": "Made with dev/moves/ml/export.py; see dev/moves/ml/README.md.",
+        "note": "Made with dev/moves/ml/export.py; see dev/moves/README.md.",
     }
     (out / "moves.json").write_text(json.dumps(description, indent=2) + "\n")
     print(f"Trained on {len(Y)} samples; wrote {out}/moves.json and moves_xgboost.json")

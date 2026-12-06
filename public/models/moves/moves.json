@@ -6,14 +6,7 @@
     "hook_left",
     "hook_right",
     "uppercut_left",
-    "uppercut_right",
-    "kick_left",
-    "kick_right",
-    "duck",
-    "jump",
-    "slip_left",
-    "slip_right",
-    "cover"
+    "uppercut_right"
   ],
   "offsets": [
     0.0,
@@ -24,13 +17,13 @@
   "format": "xgboost",
   "model": "moves_xgboost.json",
   "trained_on": [
-    "fight-floor-20261114-094437.jsonl",
-    "fight-floor-20261114-161309.jsonl",
-    "fight-floor-20261114-164156.jsonl",
-    "fight-floor-20261114-200552.jsonl",
-    "fight-floor-20261114-204458.jsonl",
-    "fight-floor-20261114-201645.jsonl",
-    "fight-floor-20261114-203041.jsonl"
+    "nopunch-p1-20261206-191941.zip",
+    "nopunch-p1-20261206-192605.zip",
+    "punches-p1-20261206-180245-excerpt.zip",
+    "punches-p1-20261206-181904-excerpt.zip",
+    "punches-p1-20261206-183107-excerpt.zip",
+    "punches-p1-20261206-190516-excerpt.zip"
   ],
-  "samples": 315702
+  "samples": 368190,
+  "note": "Made with dev/moves/ml/export.py; see dev/moves/README.md."
 }
