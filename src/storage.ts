@@ -6,7 +6,7 @@
 import type { Deck } from "./content/model";
 import { readDeck, readSession } from "./content/interchange";
 import type { CardStat } from "./quiz/quiz";
-import type { ReviewState } from "./quiz/review";
+import type { ReviewDay, ReviewState } from "./quiz/review";
 import { initialTiming, type InputMode, type Timing } from "./quiz/timing";
 
 export interface DeckProgress {
@@ -19,6 +19,8 @@ export interface DeckProgress {
   timing: Record<InputMode, Timing>;
   /** The flashcards: what the player knows of each card, by card id (see quiz/review.ts). */
   review: Record<string, ReviewState>;
+  /** The flashcards answered today, for the limits of a day. */
+  reviewDay: ReviewDay;
 }
 
 export interface Session {
@@ -56,7 +58,7 @@ export function emptyStore(): Store {
 }
 
 export function newProgress(): DeckProgress {
-  return { opened: 1, stars: {}, stats: {}, timing: { camera: initialTiming("camera"), keys: initialTiming("keys") }, review: {} };
+  return { opened: 1, stars: {}, stats: {}, timing: { camera: initialTiming("camera"), keys: initialTiming("keys") }, review: {}, reviewDay: { day: 0, fresh: 0, reviews: 0 } };
 }
 
 /** Read a whole store (from the localStorage or from an export), checking and sanitizing everything in it. */

@@ -1,26 +1,26 @@
 // The flashcards of a deck, as in Anki, played with the punches: the prompt of
-// a card shows, the player recalls its answer and says how well they knew it.
-// An uppercut: "I knew it well"; a hook: "I knew it, roughly"; a jab: "show me
-// the answer" (they did not know it; any punch then goes on). The wrong answers
-// of the cards play no part. What the player knows is kept per card (see
-// quiz/review.ts), so the cards they do not know come back the most.
+// a card shows, the player recalls its answer and grades how well they knew it,
+// with Anki's buttons. An uppercut: Good ("I knew it"); a hook: Hard ("I knew it,
+// roughly"); a jab: Again ("show me the answer": they did not know it; the
+// answer stays until the next punch). The wrong answers of the cards play no
+// part. The cards are scheduled as Anki schedules them (see quiz/review.ts).
 
 import type { Deck } from "../content/model";
 import { escapeHtml, plainText, renderInto } from "../content/sanitize";
 import type { Punch } from "../quiz/punches";
-import { grade, nextCard, reviewCards, reviewCounts, type Grade } from "../quiz/review";
+import { OPTIONS, countAnswer, doneFor, grade, nextCard, reviewCards, reviewCounts, type Grade } from "../quiz/review";
 import type { DeckProgress, Session } from "../storage";
 import { now, type Move } from "../vision/client";
 import type { Arena } from "./arena";
 import type { Sound } from "./audio";
 import { HIT_REACTION } from "./fight";
 
-type Phase = "intro" | "ask" | "shown" | "graded" | "paused" | "empty";
+type Phase = "intro" | "ask" | "shown" | "graded" | "paused" | "empty" | "done";
 
-/** The grade of a punch: an uppercut is "good", a hook "ok", a jab "show the answer" (again). */
+/** The grade of a punch: an uppercut is Good, a hook Hard, a jab Again (show the answer). */
 export function gradeOf(punch: string): Grade | null {
   if (punch.startsWith("uppercut")) return "good";
-  if (punch.startsWith("hook")) return "ok";
+  if (punch.startsWith("hook")) return "hard";
   if (punch.startsWith("straight")) return "again";
   return null;
 }
@@ -43,8 +43,8 @@ const KEYS: Record<string, Punch> = {
 };
 
 const GRADED: Record<Exclude<Grade, "again">, { text: string; kind: string }> = {
-  good: { text: "KNEW IT!", kind: "good" },
-  ok: { text: "ROUGHLY", kind: "ok" },
+  good: { text: "GOOD!", kind: "good" },
+  hard: { text: "HARD", kind: "ok" },
 };
 
 export class Flashcards {
@@ -77,7 +77,7 @@ export class Flashcards {
 
   /** Whether the pause dialog is open (then the player points at its buttons). */
   get paused(): boolean {
-    return this.phase === "paused" || this.phase === "empty";
+    return this.phase === "paused" || this.phase === "empty" || this.phase === "done";
   }
 
   start(): void {
@@ -134,6 +134,10 @@ export class Flashcards {
   private key(e: KeyboardEvent): void {
     if (e.code === "Escape") {
       e.preventDefault();
+      if (this.phase === "done") {
+        this.onLeave(this.answered, this.known);
+        return;
+      }
       this.togglePause();
       return;
     }
@@ -163,10 +167,13 @@ export class Flashcards {
 
   private ask(): void {
     const at = Date.now();
-    this.card = nextCard(this.cards, this.progress.review, at, this.card?.id ?? null);
+    this.card = nextCard(this.cards, this.progress.review, this.progress.reviewDay, at, this.answered);
+    const flash = this.hud.querySelector<HTMLElement>(".flash")!;
     if (this.card === null) {
+      this.done();
       return;
     }
+    flash.classList.remove("done");
     this.phase = "ask";
     this.shownAt = now();
     const prompt = this.hud.querySelector<HTMLElement>(".prompt")!;
@@ -179,17 +186,43 @@ export class Flashcards {
     prompt.classList.remove("pop");
     void prompt.offsetWidth;
     prompt.classList.add("pop");
-    const flash = this.hud.querySelector<HTMLElement>(".flash")!;
-    flash.classList.remove("shown", "graded", "good", "ok", "again");
+    flash.classList.remove("shown", "graded", "good", "hard", "again");
     this.hud.querySelector(".flash-answer .answer")!.replaceChildren();
     const state = this.progress.review[this.card.id];
-    this.hud.querySelector(".flash-status")!.textContent = state === undefined ? "NEW CARD" : state.lapses > 0 && state.interval <= 60_000 ? "AGAIN" : "REVIEW";
+    this.hud.querySelector(".flash-status")!.textContent = state === undefined ? "NEW CARD" : state.queue === "review" ? "REVIEW" : state.queue === "relearning" ? "RELEARNING" : "LEARNING";
+    this.updateCounts();
+  }
+
+  /** Nothing left for now: as Anki, "congratulations"; a learning card due later comes when it is due. */
+  private done(): void {
+    this.phase = "done";
+    const flash = this.hud.querySelector<HTMLElement>(".flash")!;
+    flash.classList.remove("shown", "graded", "good", "hard", "again");
+    flash.classList.add("done");
+    const now = Date.now();
+    const why = doneFor(this.cards, this.progress.review, this.progress.reviewDay, now);
+    const lines = ["You have finished the deck for now."];
+    if (why.nextLearning !== null) {
+      const minutes = Math.max(1, Math.ceil((why.nextLearning - now) / 60_000));
+      lines.push(`A card in learning is due in ${minutes} minute${minutes === 1 ? "" : "s"}: it comes up by itself.`);
+      this.later(Math.min(Math.max(1000, why.nextLearning - now - 20 * 60_000 + 500), 60_000), () => {
+        if (this.phase === "done") this.ask();
+      });
+    }
+    if (why.freshLater > 0) {
+      lines.push(`You saw the ${OPTIONS.newPerDay} new cards of today: ${why.freshLater} more come in the next days.`);
+    }
+    const box = this.hud.querySelector(".flash-done p")!;
+    box.replaceChildren(...lines.map((l) => Object.assign(document.createElement("span"), { textContent: l })));
     this.updateCounts();
   }
 
   private answer(g: Grade, punch: Punch): void {
     const card = this.card!;
-    this.progress.review[card.id] = grade(this.progress.review[card.id], g, Date.now());
+    const at = Date.now();
+    const before = this.progress.review[card.id];
+    this.progress.review[card.id] = grade(before, g, at, card.id);
+    this.progress.reviewDay = countAnswer(this.progress.reviewDay, before, at);
     this.answered++;
     this.known += g === "again" ? 0 : 1;
     this.session.totals.punches++;
@@ -201,7 +234,7 @@ export class Flashcards {
     flash.classList.add(g);
     this.sound.whoosh();
     this.arena.player.play(punch, () => {
-      this.arena.impact(this.arena.opponent.headWorld(), g === "good" ? 0xffd23f : g === "ok" ? 0xff9800 : 0x9fb3ff, g === "good" ? 1.2 : 0.8);
+      this.arena.impact(this.arena.opponent.headWorld(), g === "good" ? 0xffd23f : g === "hard" ? 0xff9800 : 0x9fb3ff, g === "good" ? 1.2 : 0.8);
       this.arena.opponent.hitFlash();
       this.sound.punch(g === "good");
       this.arena.opponent.play(HIT_REACTION[punch]);
@@ -221,9 +254,9 @@ export class Flashcards {
   }
 
   private updateCounts(): void {
-    const c = reviewCounts(this.cards, this.progress.review, Date.now());
+    const c = reviewCounts(this.cards, this.progress.review, this.progress.reviewDay, Date.now());
     this.hud.querySelector(".flash-counts")!.innerHTML =
-      `<span class="due">${c.due} due</span><span class="fresh">${c.fresh} new</span><span class="later">${c.later} learned</span>` +
+      `<span class="fresh">${c.fresh} new</span><span class="due">${c.learning} learning</span><span class="later">${c.review} to review</span>` +
       (this.answered > 0 ? `<span class="round">${this.known}/${this.answered} known now</span>` : "");
   }
 
@@ -239,9 +272,9 @@ export class Flashcards {
   private buildHud(): void {
     const keys = this.session.input === "keys";
     const grades: [Grade, string, string, string, string][] = [
-      ["again", "jab", "JAB", "Show me the answer", keys ? "A / D · 1" : "left or right"],
-      ["ok", "hook", "HOOK", "I knew it, roughly", keys ? "Q / E · 2" : "left or right"],
-      ["good", "upper", "UPPERCUT", "I knew it well", keys ? "Z / C · 3" : "left or right"],
+      ["again", "jab", "JAB · AGAIN", "Show me the answer", keys ? "A / D · 1" : "left or right"],
+      ["hard", "hook", "HOOK · HARD", "I knew it, roughly", keys ? "Q / E · 2" : "left or right"],
+      ["good", "upper", "UPPERCUT · GOOD", "I knew it", keys ? "Z / C · 3" : "left or right"],
     ];
     const buttons = grades
       .map(
@@ -267,11 +300,12 @@ export class Flashcards {
         <div class="prompt"${this.deck.lang ? ` lang="${escapeHtml(this.deck.lang)}"` : ""}></div>
         <div class="flash-answer"><div class="answer"></div></div>
         <div class="flash-grades">${buttons}</div>
+        <div class="flash-done panel"><h2>CONGRATULATIONS!</h2><p></p><button class="leave">Back to the levels</button></div>
         <div class="flash-next">${keys ? "Any key of a punch (or Space): the next card" : "Any punch: the next card"}</div>
       </div>
       <div class="pause"><div class="panel"><h2>PAUSED</h2><button class="resume">Resume</button><button class="leave">Leave the flashcards</button></div></div>
     `;
-    const punchOf: Record<Grade, Punch> = { again: "straight_right", ok: "hook_left", good: "uppercut_right" };
+    const punchOf: Record<Grade, Punch> = { again: "straight_right", hard: "hook_left", good: "uppercut_right" };
     this.hud.querySelectorAll<HTMLButtonElement>(".grade").forEach((button) => {
       button.addEventListener("pointerdown", (e) => {
         e.preventDefault();
@@ -286,6 +320,6 @@ export class Flashcards {
       }
     });
     this.hud.querySelector(".resume")!.addEventListener("click", () => this.togglePause());
-    this.hud.querySelector(".leave")!.addEventListener("click", () => this.onLeave(this.answered, this.known));
+    this.hud.querySelectorAll(".leave").forEach((b) => b.addEventListener("click", () => this.onLeave(this.answered, this.known)));
   }
 }

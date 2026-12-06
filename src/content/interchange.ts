@@ -8,7 +8,7 @@
 
 import type { Session } from "../storage";
 import type { CardStat } from "../quiz/quiz";
-import type { ReviewState } from "../quiz/review";
+import type { ReviewDay, ReviewState } from "../quiz/review";
 import { initialTiming, type InputMode, type Timing } from "../quiz/timing";
 import { CHOICES, newId, type Card, type Choices, type Deck, type Level } from "./model";
 import { escapeHtml, sanitize, sanitizeToFragment } from "./sanitize";
@@ -104,13 +104,18 @@ function readStats(value: unknown): Record<string, CardStat> {
 
 function readReview(value: unknown): Record<string, ReviewState> {
   const review: Record<string, ReviewState> = {};
-  const year = 365 * 24 * 3600 * 1000;
+  const day = 24 * 3600 * 1000;
   for (const [key, state] of Object.entries(object(value)).slice(0, 100_000)) {
     if (/^[A-Za-z0-9_-]{1,64}$/.test(key)) {
       const s = object(state);
+      const queue = s.queue === "learning" || s.queue === "review" || s.queue === "relearning" ? s.queue : null;
+      // NOTE: The first flashcards (before the scheduling of Anki) kept the interval in milliseconds, and no queue.
+      const interval = queue === null ? finite(s.interval, 0, 0) / day : finite(s.interval, 0, 0, 36500);
       review[key] = {
+        queue: queue ?? (interval >= 1 ? "review" : "learning"),
+        step: Math.round(finite(s.step, 0, 0, 10)),
         due: finite(s.due, 0, 0),
-        interval: finite(s.interval, 0, 0, year),
+        interval: queue === null ? Math.min(36500, Math.round(interval)) : interval,
         ease: finite(s.ease, 2.5, 1.3, 5),
         reps: Math.round(finite(s.reps, 0, 0)),
         lapses: Math.round(finite(s.lapses, 0, 0)),
@@ -119,6 +124,11 @@ function readReview(value: unknown): Record<string, ReviewState> {
     }
   }
   return review;
+}
+
+function readReviewDay(value: unknown): ReviewDay {
+  const d = object(value);
+  return { day: Math.round(finite(d.day, 0, 0)), fresh: Math.round(finite(d.fresh, 0, 0)), reviews: Math.round(finite(d.reviews, 0, 0)) };
 }
 
 export function readSession(value: unknown): Session {
@@ -143,6 +153,7 @@ export function readSession(value: unknown): Session {
       stats: readStats(r.stats),
       timing: { camera: readTiming(timing.camera, "camera"), keys: readTiming(timing.keys, "keys") },
       review: readReview(r.review),
+      reviewDay: readReviewDay(r.reviewDay),
     };
   }
   const totals = object(raw.totals);
