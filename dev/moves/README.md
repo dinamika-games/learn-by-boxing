@@ -49,6 +49,19 @@ venv-ml/bin/python dev/moves/excerpt.py <recording.jsonl> test_data/<name>-excer
 A recording is the pair of files, or a zip of them (and of its `.skip.csv`, if any): every tool of `ml/` takes either, without unzipping, e.g., the excerpt in `test_data/`.
 Where the examples below give `<rec1.jsonl> <rec1.poses.jsonl>`, a `<rec1.zip>` does as well.
 
+### Active learning
+
+```
+venv-ml/bin/python dev/moves/active.py --player p1 --minutes 5
+```
+
+Instead of a fixed plan, it asks for one short action after the other (a punch, 2.2 s; or an action without a punch, 4 s: arms up, wipe the face, point to the left, wave, ...), drawn from what the model gets wrong: the punches it misses most, and the actions in which it sees punches that were not thrown.
+Every 10 s it measures the model of the start and the model of now on what was just recorded (neither has seen it), trains a new model on `test_data/` and the session so far, and shows both curves.
+The training runs in a process of its own, so that the camera keeps its frame rate.
+It saves the session as `record.py` does; to keep it in `test_data/`, cut it with `excerpt.py --steps all`.
+
+`ml/quick.py <recordings> --new <new recordings>` tells in half a minute what new recordings bring: every other recording is tested on a model trained on the rest, without and with the new ones.
+
 ## 2. Check the labels
 
 ```

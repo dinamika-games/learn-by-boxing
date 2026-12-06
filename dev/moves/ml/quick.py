@@ -17,6 +17,10 @@ It is quick because it is rough: no resized copies of the recordings (only the m
 every second frame for the training, and a smaller model (60 rounds) than export.py. So its
 scores are a little lower than those of the model of the game; compare them among themselves.
 
+--new <recording> ... answers only "what do the new recordings bring?", in well under a minute:
+every other recording in turn is the test, and the model is trained on the rest of them,
+once without the new recordings and once with them.
+
 --features compares other features than those of the game (the positions of the last 4 poses):
 "arms" adds the speeds of the elbows and the wrists between the poses, "all" the speeds of all
 the points, "arms+speed" also the upward speed of each wrist and its rise over the window.
@@ -114,12 +118,48 @@ def score(test, probs):
     return np.array([classified, up_ok, ups, len(test.events), false, none.sum() / test.fps / 60.0])
 
 
+def compare_new(pairs, new_pairs, kind):
+    start = time.time()
+    old = [Recording(r, p, kind) for r, p in pairs]
+    new = [Recording(r, p, kind) for r, p in new_pairs]
+    print(f"\n{kind}: {len(old)} recordings, without and with {len(new)} new ones")
+    print(f"  {'test':<40s}  {'classified':>17s}  {'uppercuts':>17s}  {'false/min':>17s}")
+    totals = np.zeros((2, 6))
+    for test in old:
+        others = [r for r in old if r is not test]
+        rows = [score(test, fit(others).predict_proba(test.X)), score(test, fit(others + new).predict_proba(test.X))]
+        totals += rows
+        print(f"  {test.name:<40s}  " + "  ".join(_cells(rows)), flush=True)
+    print(f"  {'all':<40s}  " + "  ".join(_cells(totals)))
+    print(f"  ({time.time() - start:.0f} s)")
+
+
+def _cells(rows):
+    a, b = rows
+    def pct(r, i, n):
+        return f"{r[i] / r[n]:4.0%}" if r[n] else "   -"
+    def rate(r):
+        return f"{r[4] / max(r[5], 1e-6):5.1f}"
+    return [
+        f"{pct(a, 0, 3)} -> {pct(b, 0, 3)}".rjust(17),
+        f"{pct(a, 1, 2)} -> {pct(b, 1, 2)}".rjust(17),
+        f"{rate(a)} -> {rate(b)}".rjust(17),
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--features", default="current", help="the features to compare, separated by commas")
     parser.add_argument("files", nargs="+", help="the recordings: each a .zip, or a pair <recording.jsonl> <poses.jsonl>")
+    parser.add_argument("--new", nargs="+", default=[], help="the new recordings, to compare training without and with them")
     args = parser.parse_args()
     pairs = M.sources(args.files)
+    if args.new:
+        new = M.sources(args.new)
+        pairs = [p for p in pairs if p not in new]
+        for kind in args.features.split(","):
+            compare_new(pairs, new, kind)
+        return
     if len(pairs) < 2:
         raise SystemExit("Give at least two recordings.")
     rng = np.random.default_rng(1)
