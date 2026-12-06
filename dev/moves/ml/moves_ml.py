@@ -310,10 +310,10 @@ def label_frames(t, k, marks, steps, skips=()):
         return t[idx[np.argmax(d)]]
 
     # static steps: none, split into 5 time chunks for the folds
-    for name in ("stand 1", "guard", "look around", "bounce", "bounce 2", "stand 2"):
-        if name not in steps:
+    # NOTE: A plan recorded in several rounds labels the steps of the later ones "<label> #<round>".
+    for name, (a, b) in steps.items():
+        if name.split(" #")[0] not in ("stand 1", "guard", "look around", "bounce", "bounce 2", "stand 2"):
             continue
-        a, b = steps[name]
         idx = window(a + 0.5, b - 0.2)
         y[idx] = 0
         fold[idx] = np.arange(len(idx)) * 5 // len(idx)

@@ -12,7 +12,8 @@ of the calls (straight_left, hook_right, uppercut_left, ...): the training reads
 
 It waits until the camera sees the player, counts down, and walks them through the plan. Escape
 or q stops early; what was recorded so far is kept. --quick keeps only two calls of every step
-(at the same pace) and shortens the rests, to try the tool in about a minute. --camera takes the number of a camera or a video file (to try the tool, too).
+(at the same pace) and shortens the rests, to try the tool in about a minute. --rounds 2 goes
+through the plan twice (about 6 minutes), --rounds 3 three times, and so on. --camera takes the number of a camera or a video file (to try the tool, too).
 
 It runs the pose of the game (vision.py: RTMO, then RTMPose-t following the player, the same as
 src/vision/) on every frame, live, and writes into DIR (by default
@@ -104,10 +105,13 @@ def main():
     parser.add_argument("--camera", default="0", help="the number of the camera, or a video file")
     parser.add_argument("--frames", action="store_true", help="also save every camera picture")
     parser.add_argument("--quick", action="store_true", help="two calls a step and short rests, to try the tool")
+    parser.add_argument("--rounds", type=int, default=1, help="go through the plan this many times (2: twice as long)")
     parser.add_argument("--out", help="the folder of the recording")
     args = parser.parse_args()
 
     plan = read_plan(args.plan, args.quick)
+    # NOTE: The steps of the later rounds get labels of their own ("hook left #2"): the training finds a step by its label.
+    plan = [{**step, "label": step["label"] + (f" #{r}" if r > 1 else "")} for r in range(1, args.rounds + 1) for step in plan]
     stamp = datetime.datetime.now().strftime("%Y%m%d-%H%M%S")
     name = f"{pathlib.Path(args.plan).stem}-{args.player}-{stamp}"
     out = pathlib.Path(args.out) if args.out else pathlib.Path.home() / "learn-by-boxing-recordings" / name

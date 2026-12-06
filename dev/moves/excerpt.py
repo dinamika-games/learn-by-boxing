@@ -28,7 +28,8 @@ def main():
     recording = pathlib.Path(args.recording)
     keep = {s.strip() for s in args.steps.split(",")}
     rows = [json.loads(line) for line in recording.open()]
-    kept = [r for r in rows if r["kind"] == "info" or r.get("label") in keep]
+    # NOTE: The steps of every round ("hook left #2" is "hook left").
+    kept = [r for r in rows if r["kind"] == "info" or (r.get("label") or "").split(" #")[0] in keep]
     indices = {r["index"] for r in kept if r["kind"] == "frame"}
     poses = [line for line in recording.with_suffix(".poses.jsonl").open() if json.loads(line)["index"] in indices]
     out = pathlib.Path(args.out)
