@@ -25,7 +25,7 @@ export interface FightResult {
 
 type Phase = "intro" | "question" | "resolving" | "over" | "paused";
 
-const HIT_REACTION: Record<Punch, "hit_hook_left" | "hit_hook_right" | "hit_uppercut" | "hit_straight"> = {
+export const HIT_REACTION: Record<Punch, "hit_hook_left" | "hit_hook_right" | "hit_uppercut" | "hit_straight"> = {
   // NOTE: A left hook lands on the right side of the face of the other.
   hook_left: "hit_hook_right",
   hook_right: "hit_hook_left",

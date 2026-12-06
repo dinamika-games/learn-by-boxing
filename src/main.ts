@@ -9,12 +9,14 @@ import { contactLink } from "./contact";
 import { Editor } from "./editor/editor";
 import { download, pickFile } from "./editor/files";
 import { installMissing, loadLibrary, type LibraryEntry } from "./library";
-import { PUNCH_LABELS, keyHelp, punchesOf, type Punch } from "./quiz/punches";
+import { PUNCHES, PUNCH_LABELS, keyHelp, punchesOf, type Punch } from "./quiz/punches";
 import { Arena } from "./game/arena";
 import { Sound } from "./game/audio";
 import { OPPONENTS, PLAYER_LOOKS, opponentOf } from "./game/characters";
 import { Fight, type FightResult } from "./game/fight";
-import { Storage, progressOf, recordWin, type Session } from "./storage";
+import { Flashcards } from "./game/flashcards";
+import { reviewCards, reviewCounts } from "./quiz/review";
+import { Storage, progressOf, recordWin, type DeckProgress, type Session } from "./storage";
 import { VisionClient, now, type Move } from "./vision/client";
 import { HandPointer, StickyTargets, type Point, type Reach } from "./vision/pointer";
 
@@ -29,7 +31,8 @@ const editor = new Editor(document.getElementById("editor")!, storage, () => tit
 storage.onSaveError = (message) => alert(message);
 
 let session: Session | null = null;
-let fight: Fight | null = null;
+/** What is played: a fight (multiple choice) or the flashcards. */
+let fight: Fight | Flashcards | null = null;
 let lastMove: { move: Move; at: number } | null = null;
 
 vision.onMove = (move) => {
@@ -307,6 +310,7 @@ function levelsScreen(deck: Deck): void {
           ? `Stand 2.5–3 m from the camera, whole body in the picture. Throw a <b>hook</b>, an <b>uppercut</b> or a <b>jab</b> with your <b>left</b> or <b>right</b> hand: each punch picks one answer. <span class="vision-status">${escapeHtml(visionText())}</span>`
           : `${escapeHtml(keys)} (or 1–6, or tap the answer).`
       } Time to answer now: <b>${progress.timing[s.input].limit.toFixed(1)} s</b> (it adapts to you).</p>
+      ${flashcardsButton(deck, progress)}
       <div class="levels">${cards}</div>
       <div class="menu row">
         <button class="back">Decks</button>
@@ -321,7 +325,40 @@ function levelsScreen(deck: Deck): void {
     levelsScreen(deck);
   });
   on(".level.open", "click", (el) => startFight(deck, Number(el.dataset.index)));
+  on(".flashcards-bar", "click", () => startFlashcards(deck));
   on(".back", "click", () => decksScreen());
+}
+
+// ---------------------------------------------------------------- the flashcards
+
+function flashcardsButton(deck: Deck, progress: DeckProgress): string {
+  const cards = reviewCards(deck);
+  const c = reviewCounts(cards, progress.review, Date.now());
+  // NOTE: Beside the fights (multiple choice), the same cards as flashcards: no answers to choose from, the player grades themselves.
+  return `
+      <button class="flashcards-bar ${c.due > 0 ? "due" : ""}" ${cards.length > 0 ? "" : "disabled"}>
+        <span class="icon">🃏</span>
+        <span class="what"><span><b>Flashcards</b> · all ${cards.length} cards of the deck, as in Anki</span><small>Recall the answer, then: <b>uppercut</b> = I knew it well · <b>hook</b> = roughly · <b>jab</b> = show me</small></span>
+        <span class="counts">${cards.length === 0 ? "No cards yet" : `<span class="due">${c.due} due</span><span class="fresh">${c.fresh} new</span><span class="later">${c.later} learned</span>`}</span>
+      </button>`;
+}
+
+function startFlashcards(deck: Deck): void {
+  const s = session!;
+  hide();
+  arena.setOpponent(opponentOf(0, deck.levels.length).looks);
+  // NOTE: All the punches count: the uppercuts, the hooks and the jabs grade the cards.
+  vision.setMoves(PUNCHES);
+  vision.reset();
+  fight = new Flashcards(arena, sound, s, progressOf(s, deck.id), deck, () => storage.touch(s), () => {
+    fight?.dispose();
+    fight = null;
+    storage.touch(s);
+    arena.player.resetPose();
+    arena.opponent.resetPose();
+    levelsScreen(deck);
+  });
+  fight.start();
 }
 
 // ---------------------------------------------------------------- the fight
@@ -698,7 +735,8 @@ async function boot(): Promise<void> {
   if (screen.querySelector(".decks-screen") !== null) {
     decksScreen();
   }
-  // NOTE: For the screenshots of the development: ?demo=fight starts a fight at once (&deck=<index>&level=<index>).
+  // NOTE: For the screenshots of the development: ?demo=fight starts a fight at once (&deck=<index>&level=<index>);
+  // ?demo=flashcards the flashcards (&deck=<index>).
   const params = new URLSearchParams(location.search);
   const demo = params.get("demo");
   if (demo === "pose") {
@@ -712,6 +750,12 @@ async function boot(): Promise<void> {
     s.input = "keys";
     session = s;
     startFight(storage.decks[Number(params.get("deck") ?? 0)] ?? storage.decks[0], Number(params.get("level") ?? 0));
+  } else if (demo === "flashcards" && storage.decks.length > 0) {
+    (window as any).lb = { arena, get fight() { return fight; } };
+    const s = storage.lastSession() ?? storage.createSession("Demo");
+    s.input = "keys";
+    session = s;
+    startFlashcards(storage.decks[Number(params.get("deck") ?? 0)] ?? storage.decks[0]);
   } else if (demo === "editor") {
     openEditor();
   }

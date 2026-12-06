@@ -8,6 +8,7 @@
 
 import type { Session } from "../storage";
 import type { CardStat } from "../quiz/quiz";
+import type { ReviewState } from "../quiz/review";
 import { initialTiming, type InputMode, type Timing } from "../quiz/timing";
 import { CHOICES, newId, type Card, type Choices, type Deck, type Level } from "./model";
 import { escapeHtml, sanitize, sanitizeToFragment } from "./sanitize";
@@ -101,6 +102,25 @@ function readStats(value: unknown): Record<string, CardStat> {
   return stats;
 }
 
+function readReview(value: unknown): Record<string, ReviewState> {
+  const review: Record<string, ReviewState> = {};
+  const year = 365 * 24 * 3600 * 1000;
+  for (const [key, state] of Object.entries(object(value)).slice(0, 100_000)) {
+    if (/^[A-Za-z0-9_-]{1,64}$/.test(key)) {
+      const s = object(state);
+      review[key] = {
+        due: finite(s.due, 0, 0),
+        interval: finite(s.interval, 0, 0, year),
+        ease: finite(s.ease, 2.5, 1.3, 5),
+        reps: Math.round(finite(s.reps, 0, 0)),
+        lapses: Math.round(finite(s.lapses, 0, 0)),
+        last: finite(s.last, 0, 0),
+      };
+    }
+  }
+  return review;
+}
+
 export function readSession(value: unknown): Session {
   const raw = object(value);
   const now = Date.now();
@@ -122,6 +142,7 @@ export function readSession(value: unknown): Session {
       stars,
       stats: readStats(r.stats),
       timing: { camera: readTiming(timing.camera, "camera"), keys: readTiming(timing.keys, "keys") },
+      review: readReview(r.review),
     };
   }
   const totals = object(raw.totals);

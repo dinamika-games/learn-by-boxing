@@ -1057,6 +1057,303 @@ body.backdrop.camera-behind .levels-screen {
   background-clip: text;
 }
 
+.banner.good,
+.banner.ok {
+  font-size: clamp(2rem, 6vw, 4.5rem);
+  margin-top: -40vh;
+}
+
+.banner.ok {
+  background: linear-gradient(180deg, #fff3d6, #ffb300 55%, #b35c00);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* ---------------------------------------------------------------- the flashcards */
+
+/* NOTE: The card in the middle, its answer under it once shown, and the three punches which grade it at the bottom. */
+.flash-top {
+  position: absolute;
+  top: 0.8rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  text-align: center;
+}
+
+.flash-counts {
+  display: flex;
+  gap: 0.5rem;
+  font-family: var(--display);
+  font-size: clamp(0.8rem, 1.8vh, 1.1rem);
+}
+
+.flash-counts span {
+  padding: 0.15rem 0.7rem;
+  border-radius: 1rem;
+  background: rgba(8, 10, 24, 0.75);
+  border: 2px solid rgba(255, 255, 255, 0.25);
+}
+
+.flash-counts .due {
+  border-color: var(--red);
+}
+
+.flash-counts .fresh {
+  border-color: #6fa8ff;
+}
+
+.flash-counts .later {
+  border-color: var(--green);
+}
+
+.flash-counts .round {
+  border-color: var(--gold);
+}
+
+.flash {
+  position: absolute;
+  inset: 5.5rem 1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2vh;
+  pointer-events: auto;
+}
+
+.flash-status {
+  font-family: var(--display);
+  letter-spacing: 0.2em;
+  font-size: 0.85rem;
+  opacity: 0.85;
+  text-shadow: 0 1px 4px #000;
+}
+
+.flash .prompt {
+  max-width: 70vw;
+  max-height: 38vh;
+}
+
+.flash .prompt.long {
+  font-size: min(10vh, calc(60vw / (var(--chars, 2) + 0.7)), 7rem);
+}
+
+/* NOTE: The answer, a card of its own: hidden while the player recalls it. */
+.flash-answer {
+  visibility: hidden;
+  min-height: 12vh;
+  display: grid;
+  place-items: center;
+}
+
+.flash.shown .flash-answer,
+.flash.graded .flash-answer {
+  visibility: visible;
+  animation: pop 0.3s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.flash-answer .answer {
+  font-family: var(--content);
+  font-weight: 800;
+  font-size: clamp(1.6rem, 7vh, 4.5rem);
+  line-height: 1.15;
+  padding: 0.15em 0.5em;
+  border-radius: 0.3em;
+  background: rgba(8, 10, 24, 0.85);
+  color: #fff;
+  border: 0.06em solid #9fb3ff;
+  max-width: 70vw;
+  max-height: 24vh;
+  overflow: hidden;
+  contain: paint;
+  overflow-wrap: anywhere;
+}
+
+.flash-answer .answer img {
+  max-height: 20vh;
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+.flash.good .flash-answer .answer {
+  border-color: var(--green);
+}
+
+.flash.ok .flash-answer .answer {
+  border-color: #ffb300;
+}
+
+.flash-grades {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1vh;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto auto;
+  column-gap: 0.8rem;
+  align-items: center;
+  text-align: left;
+  min-width: 14rem;
+  padding: 0.6rem 1.1rem;
+  border-radius: 1rem;
+  border: 3px solid rgba(255, 255, 255, 0.35);
+  background: rgba(8, 10, 24, 0.8);
+  color: #fff;
+  transition: opacity 0.3s, transform 0.15s, border-color 0.2s;
+  backdrop-filter: blur(3px);
+}
+
+.grade .glove {
+  grid-row: 1 / span 3;
+  width: clamp(3rem, 7vh, 4.6rem);
+  aspect-ratio: 1;
+  border-radius: 50% 50% 45% 45%;
+  background: radial-gradient(circle at 35% 30%, #ff8a9c, var(--red) 55%, #7a0018);
+  box-shadow: inset -4px -6px 0 rgba(0, 0, 0, 0.25), 0 2px 6px rgba(0, 0, 0, 0.6);
+  display: grid;
+  place-items: center;
+  font-size: 1.4rem;
+  font-weight: 900;
+  text-shadow: 0 1px 2px #000;
+}
+
+.grade .glove.jab::after {
+  content: "➜";
+}
+
+.grade .glove.hook::after {
+  content: "↷";
+}
+
+.grade .glove.upper::after {
+  content: "⤒";
+}
+
+.grade .punch {
+  font-family: var(--display);
+  font-size: clamp(1rem, 2.4vh, 1.5rem);
+}
+
+.grade .meaning {
+  font-size: clamp(0.9rem, 2vh, 1.15rem);
+}
+
+.grade .keyhint {
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+
+.grade.again {
+  border-color: #9fb3ff;
+}
+
+.grade.ok {
+  border-color: #ffb300;
+}
+
+.grade.good {
+  border-color: var(--green);
+}
+
+/* NOTE: Once the card is graded (or shown), the punches step back: the answer is what to look at. */
+.flash.shown .grade,
+.flash.graded .grade {
+  opacity: 0.25;
+}
+
+.flash.good .grade.good,
+.flash.ok .grade.ok,
+.flash.again .grade.again {
+  opacity: 1;
+  transform: scale(1.06);
+}
+
+.flash-next {
+  visibility: hidden;
+  font-family: var(--display);
+  font-size: clamp(0.9rem, 2vh, 1.2rem);
+  color: var(--gold);
+  text-shadow: 0 1px 4px #000;
+}
+
+.flash.shown .flash-next {
+  visibility: visible;
+  animation: blink 0.6s ease-in-out infinite alternate;
+}
+
+/* NOTE: The flashcards on the levels screen: a bar of their own above the fights. */
+.flashcards-bar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  margin: 0 0 0.8rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 0.8rem;
+  border: 2px solid rgba(111, 168, 255, 0.6);
+  background: rgba(8, 10, 24, 0.82);
+  color: #fff;
+  text-align: left;
+  font: inherit;
+}
+
+.flashcards-bar.due {
+  border-color: var(--gold);
+  box-shadow: 0 0 1rem rgba(255, 210, 63, 0.35);
+}
+
+.flashcards-bar:hover:not(:disabled) {
+  border-color: var(--gold);
+}
+
+.flashcards-bar .icon {
+  font-size: 2rem;
+}
+
+.flashcards-bar .what {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.flashcards-bar .what small {
+  opacity: 0.75;
+  font-size: 0.85em;
+}
+
+.flashcards-bar .counts {
+  display: flex;
+  gap: 0.4rem;
+  font-family: var(--display);
+  font-size: 0.85rem;
+}
+
+.flashcards-bar .counts span {
+  padding: 0.15rem 0.6rem;
+  border-radius: 1rem;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+}
+
+.flashcards-bar .counts .due {
+  border-color: var(--red);
+}
+
+.flashcards-bar .counts .fresh {
+  border-color: #6fa8ff;
+}
+
+.flashcards-bar .counts .later {
+  border-color: var(--green);
+}
+
 @keyframes banner {
   0% {
     transform: scale(3);
