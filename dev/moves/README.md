@@ -40,6 +40,12 @@ Record the pictures only with the consent of the player (for a child, of the par
 
 Record several sessions: other players (children above all), days, clothes, light and places of the camera.
 
+To keep an excerpt of a recording in the repository (`test_data/`), only its poses and only the steps of the punches:
+
+```
+venv-ml/bin/python dev/moves/excerpt.py <recording.jsonl> test_data/<name>-excerpt.zip
+```
+
 A recording is the pair of files, or a zip of them (and of its `.skip.csv`, if any): every tool of `ml/` takes either, without unzipping, e.g., the excerpt in `test_data/`.
 Where the examples below give `<rec1.jsonl> <rec1.poses.jsonl>`, a `<rec1.zip>` does as well.
 
