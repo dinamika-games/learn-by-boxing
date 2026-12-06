@@ -28,6 +28,8 @@ It shows what the classifier takes for a punch when there is none (mostly an upp
 `nopunch-p1-20261206-192605.zip` is the same plan twice (`--rounds 2`; 29 frames a second, 9,366 frames, 331 s).
 `nopunch-p1-20261206-203910.zip` is the plan twice again, later that evening (`--rounds 2`; 29 frames a second, 9,570 frames, 330 s).
 
+`active-p1-20261206-210553.zip` is a whole session of `dev/moves/active.py` (its first version, in blocks of about 12 s; 16 frames a second while it trained, 4,876 frames, 5 minutes): 9 blocks of punches with 53 calls and 16 blocks without punches (rest, look around, stretch, wipe, talk, move around, bounce, point), chosen from what the model got wrong.
+
 The tools of `dev/moves/ml/` read the zips as they are, without unzipping them, e.g.:
 
 ```
