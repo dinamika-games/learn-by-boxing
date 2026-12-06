@@ -7,7 +7,8 @@ import { poolCards, type Deck } from "./content/model";
 import { escapeHtml, plainText } from "./content/sanitize";
 import { contactLink } from "./contact";
 import { Editor } from "./editor/editor";
-import { download, pickFile } from "./editor/files";
+import { download, pickBytes, pickFile } from "./editor/files";
+import { AnkiRefused, loadSql, readAnkiPackage, type AnkiImport } from "./content/anki";
 import { installMissing, loadLibrary, type LibraryEntry } from "./library";
 import { PUNCHES, PUNCH_LABELS, keyHelp, punchesOf, type Punch } from "./quiz/punches";
 import { Arena } from "./game/arena";
@@ -197,6 +198,7 @@ function decksScreen(): void {
       <div class="decks">${cards || '<p class="small">No decks yet: load some from the library, or make your own in the editor.</p>'}</div>
       <div class="menu row">
         <button class="library">Load decks from the library</button>
+        <button class="anki">Import from Anki</button>
         <button class="edit">Edit the decks</button>
         <button class="back">Sessions</button>
       </div>
@@ -208,8 +210,68 @@ function decksScreen(): void {
     levelsScreen(deck);
   });
   on(".library", "click", () => libraryScreen(() => decksScreen()));
+  on(".anki", "click", () => void ankiScreen());
   on(".edit", "click", () => openEditor());
   on(".back", "click", () => sessionsScreen());
+}
+
+// ---------------------------------------------------------------- the import from Anki
+
+async function ankiScreen(): Promise<void> {
+  const s = session!;
+  const back = () => decksScreen();
+  let file: { name: string; bytes: Uint8Array } | null;
+  try {
+    file = await pickBytes(".apkg,.colpkg");
+  } catch (error) {
+    alert(String(error instanceof Error ? error.message : error));
+    return;
+  }
+  if (file === null) {
+    return;
+  }
+  show(`<div class="panel-screen"><h2>Import from Anki</h2><p>Reading ${escapeHtml(file.name)}…</p></div>`);
+  let imported: AnkiImport;
+  try {
+    imported = await readAnkiPackage(file.bytes, await loadSql());
+  } catch (error) {
+    const refused = error instanceof AnkiRefused;
+    show(`
+      <div class="panel-screen anki-screen">
+        <h2>Not imported</h2>
+        ${
+          refused
+            ? `<p>${escapeHtml(file.name)} uses features of Anki which Learn by Boxing does not have. So that nothing is lost on the way, it is not imported at all:</p>
+               <ul class="problems">${(error as AnkiRefused).problems.map((p) => `<li>${escapeHtml(p)}</li>`).join("")}</ul>`
+            : `<p>${escapeHtml(error instanceof Error ? error.message : String(error))}</p>`
+        }
+        <p class="small">Covered: notes whose cards show a field on the front and a field on the back (Basic, Basic and reversed), with text and pictures, and the progress of Anki's default scheduler (SM-2).</p>
+        <button class="back">Back</button>
+      </div>`);
+    on(".back", "click", back);
+    return;
+  }
+  const there = imported.decks.filter((d) => storage.deck(d.id) !== undefined);
+  if (there.length > 0 && !confirm(`Import ${there.map((d) => `"${d.title}"`).join(", ")} again? Its cards, and the progress of their flashcards, are replaced by those from Anki.`)) {
+    back();
+    return;
+  }
+  let saved = true;
+  for (const deck of imported.decks) {
+    saved = storage.putDeck(deck) && saved;
+    Object.assign(progressOf(s, deck.id).review, imported.review[deck.id]);
+  }
+  s.deckId = imported.decks[0].id;
+  storage.touch(s);
+  show(`
+    <div class="panel-screen anki-screen">
+      <h2>Imported from Anki</h2>
+      <p>${imported.decks.map((d) => `<b>${escapeHtml(d.title)}</b>`).join(", ")}: ${imported.fresh + imported.started} cards, ${imported.started} of them with their progress, ${imported.fresh} new.</p>
+      ${saved ? "" : `<p class="unlocked">The storage of the browser is full: the decks may be lost when the page closes. Delete some decks, or export a backup.</p>`}
+      <p class="small">Learn them in the flashcards of each deck, or box them in its levels.</p>
+      <button class="primary back">Decks</button>
+    </div>`);
+  on(".back", "click", back);
 }
 
 async function libraryScreen(back: () => void): Promise<void> {
@@ -333,13 +395,13 @@ function levelsScreen(deck: Deck): void {
 
 function flashcardsButton(deck: Deck, progress: DeckProgress): string {
   const cards = reviewCards(deck);
-  const c = reviewCounts(cards, progress.review, Date.now());
+  const c = reviewCounts(cards, progress.review, progress.reviewDay, Date.now());
   // NOTE: Beside the fights (multiple choice), the same cards as flashcards: no answers to choose from, the player grades themselves.
   return `
-      <button class="flashcards-bar ${c.due > 0 ? "due" : ""}" ${cards.length > 0 ? "" : "disabled"}>
+      <button class="flashcards-bar ${c.fresh + c.learning + c.review > 0 ? "due" : ""}" ${cards.length > 0 ? "" : "disabled"}>
         <span class="icon">🃏</span>
-        <span class="what"><span><b>Flashcards</b> · all ${cards.length} cards of the deck, as in Anki</span><small>Recall the answer, then: <b>uppercut</b> = I knew it well · <b>hook</b> = roughly · <b>jab</b> = show me</small></span>
-        <span class="counts">${cards.length === 0 ? "No cards yet" : `<span class="due">${c.due} due</span><span class="fresh">${c.fresh} new</span><span class="later">${c.later} learned</span>`}</span>
+        <span class="what"><span><b>Flashcards</b> · all ${cards.length} cards of the deck, as in Anki</span><small>Recall the answer, then: <b>uppercut</b> = Good · <b>hook</b> = Hard · <b>jab</b> = Again, show me</small></span>
+        <span class="counts">${cards.length === 0 ? "No cards yet" : `<span class="fresh">${c.fresh} new</span><span class="due">${c.learning} learning</span><span class="later">${c.review} to review</span>`}</span>
       </button>`;
 }
 

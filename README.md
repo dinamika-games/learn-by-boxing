@@ -31,6 +31,23 @@ A card has a **prompt**, its right **answer**, and optionally **wrong answers** 
 The library comes with a few decks: hiragana and katakana (row by row, then the dakuten, the combinations and whole words), the times tables (2, then 4, then 6 answers), the capitals of Europe, and the flags of the world (the flag is shown, the country is the answer; the flags are small SVG pictures inside the deck, drawn for it, so it works offline).
 They are loaded on the first start; load them again from the library to reset them.
 
+### Flashcards
+
+Beside the fights (multiple choice), every deck has **flashcards**, as in Anki: the prompt shows, you recall the answer, and grade how well you knew it with a punch: an **uppercut** is *Good*, a **hook** *Hard*, a **jab** *Again* (it shows the answer, which stays until the next punch).
+The wrong answers of the cards play no part.
+The cards are scheduled as Anki's default scheduler (SM-2) with its default options: the learning steps of 1 and 10 minutes, a day to graduate, the ease of 250% (Hard: 120% and −15% of the ease; Again: −20% and relearning for 10 minutes), the fuzz of the intervals, 20 new cards and 200 reviews a day, a day starting at 4 am, and its order (the learning cards due, then the reviews with the new cards among them, then learning ahead by 20 minutes).
+The progress is kept per player and deck (`src/quiz/review.ts`).
+
+### Import from Anki
+
+"Import from Anki" (on the screen of the decks) reads a package of Anki (`.apkg`, as shared on AnkiWeb or exported from Anki or AnkiDroid, or a whole collection, `.colpkg`), in the old and in the new format: each deck with cards becomes a deck (in levels of 20 cards), and the progress of its cards becomes the progress of its flashcards.
+Only the basic features are covered, and a package which uses any other is **refused as a whole**, with the list of what it uses, so that nothing is lost on the way:
+
+* covered: the note types whose cards show a field on the front and the front and a field on the back ("Basic", "Basic (and reversed card)"), text and pictures (kept in the deck, at most 250 KB each and 3 MB in all), and the new, learning, review, relearning and buried cards of the default scheduler;
+* refused: cloze deletions, type-in answers, conditional or styled templates, fields which no card shows, sounds and videos, LaTeX and MathJax, pictures from the web, suspended cards, filtered decks, and the memory states of FSRS.
+
+`test/data/anki/` holds packages made with Anki's own library (`make.py`) for the tests: one of each refused feature, in both formats.
+
 **The editor** (mouse and keyboard; "Edit the decks" on the title screen) makes and changes the decks:
 
 * the decks, their levels (2, 4 or 6 answers; whether they mix in the levels before them) and their cards, each with a live preview;
@@ -81,14 +98,14 @@ npm run dev        # http://localhost:5173
 * `npm run decks` makes the decks of the library (`public/decks/`) anew, from `scripts/make-decks.ts` (the kana come from `scripts/kana-source/`).
 * Pushing a tag `v*` tests and builds the game, attaches it as a zip to the GitHub Release and deploys it to GitHub Pages.
 * `dev/moves/`: the tools to record the punches and to train the move classifier, in Python (see [dev/moves/README.md](dev/moves/README.md)).
-* `?demo=fight&deck=0&level=0` starts a fight at once; `?demo=editor` opens the editor; `?demo=pose` lets you step the boxers from the console (`lb.arena.player.play("straight_left"); lb.step(0.05)`).
+* `?demo=fight&deck=0&level=0` starts a fight at once; `?demo=flashcards&deck=0` the flashcards; `?demo=editor` opens the editor; `?demo=pose` lets you step the boxers from the console (`lb.arena.player.play("straight_left"); lb.step(0.05)`).
 
 The code:
 
-* `src/content/`: the decks (`model.ts`), the sanitizer, and the import and export (`interchange.ts`).
-* `src/quiz/`: the punches of the answers, the questions and the adaptive timing.
+* `src/content/`: the decks (`model.ts`), the sanitizer, the import and export (`interchange.ts`), and the import from Anki (`anki.ts`; SQLite by [sql.js](https://github.com/sql-js/sql.js), zstd by [fzstd](https://github.com/101arrowz/fzstd), zip by [fflate](https://github.com/101arrowz/fflate), loaded only to import).
+* `src/quiz/`: the punches of the answers, the questions, the adaptive timing, and the scheduling of the flashcards (`review.ts`).
 * `src/editor/`: the editor.
-* `src/game/`: the arena, the boxers (faceted polygons, posed by inverse kinematics), the sounds and the fight.
+* `src/game/`: the arena, the boxers (faceted polygons, posed by inverse kinematics), the sounds, the fight and the flashcards.
 * `src/vision/`: the pose estimation and the move classifier; they run in a web worker.
 * `src/storage.ts`: the decks and the sessions in the browser; `src/library.ts`: the decks which come with the game.
 * `public/models/`: the models, with their licenses (RTMO, RTMPose and YOLOX: Apache-2.0).

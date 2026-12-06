@@ -37,6 +37,18 @@ export async function pickFile(accept: string): Promise<{ name: string; text: st
   return { name: file.name, text: await file.text() };
 }
 
+/** Let the user pick a file, as bytes; null if they cancel. */
+export async function pickBytes(accept: string): Promise<{ name: string; bytes: Uint8Array } | null> {
+  const file = await choose(accept);
+  if (file === null) {
+    return null;
+  }
+  if (file.size > MAX_FILE) {
+    throw new Error(`${file.name} is too large (${(file.size / 1024 / 1024).toFixed(0)} MB).`);
+  }
+  return { name: file.name, bytes: new Uint8Array(await file.arrayBuffer()) };
+}
+
 /** Let the user pick a picture, and shrink it to at most `size` pixels a side, as a data URL; null if they cancel. */
 export async function pickImage(size = 480): Promise<string | null> {
   const file = await choose("image/*");

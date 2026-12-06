@@ -23,13 +23,17 @@
   },
   "homepage": "https://github.com/dinamika-games/learn-by-boxing#readme",
   "dependencies": {
+    "fflate": "^0.8.3",
+    "fzstd": "^0.1.1",
     "onnxruntime-web": "^1.31.1",
+    "sql.js": "^1.17.0",
     "three": "^0.187.0"
   },
   "devDependencies": {
     "@types/jsdom": "^30.0.0",
     "@types/node": "^26.6.11",
     "@types/pngjs": "^6.0.5",
+    "@types/sql.js": "^1.16.1",
     "@types/three": "^0.187.0",
     "jsdom": "^29.1.1",
     "pngjs": "^7.0.0",

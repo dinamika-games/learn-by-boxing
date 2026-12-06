@@ -1183,7 +1183,7 @@ body.backdrop.camera-behind .levels-screen {
   border-color: var(--green);
 }
 
-.flash.ok .flash-answer .answer {
+.flash.hard .flash-answer .answer {
   border-color: #ffb300;
 }
 
@@ -1254,7 +1254,7 @@ body.backdrop.camera-behind .levels-screen {
   border-color: #9fb3ff;
 }
 
-.grade.ok {
+.grade.hard {
   border-color: #ffb300;
 }
 
@@ -1269,7 +1269,7 @@ body.backdrop.camera-behind .levels-screen {
 }
 
 .flash.good .grade.good,
-.flash.ok .grade.ok,
+.flash.hard .grade.hard,
 .flash.again .grade.again {
   opacity: 1;
   transform: scale(1.06);
@@ -1286,6 +1286,34 @@ body.backdrop.camera-behind .levels-screen {
 .flash.shown .flash-next {
   visibility: visible;
   animation: blink 0.6s ease-in-out infinite alternate;
+}
+
+/* NOTE: Done for now: the card and the punches make room for the message. */
+.flash-done {
+  display: none;
+  max-width: 34rem;
+  text-align: center;
+  padding: 1.2rem 1.6rem;
+  border-radius: 1rem;
+  border: 2px solid var(--gold);
+  background: rgba(8, 10, 24, 0.88);
+}
+
+.flash-done p span {
+  display: block;
+  margin: 0.4rem 0;
+}
+
+.flash.done .flash-done {
+  display: block;
+}
+
+.flash.done .prompt,
+.flash.done .flash-answer,
+.flash.done .flash-grades,
+.flash.done .flash-status,
+.flash.done .flash-next {
+  display: none;
 }
 
 /* NOTE: The flashcards on the levels screen: a bar of their own above the fights. */
@@ -1959,4 +1987,15 @@ body.editing #camera-panel {
 
 a.contact {
   color: var(--gold);
+}
+
+/* NOTE: What an Anki package uses which is not covered. */
+.anki-screen .problems {
+  text-align: left;
+  margin: 0.6rem 0 1rem;
+  padding-left: 1.4rem;
+}
+
+.anki-screen .problems li {
+  margin: 0.35rem 0;
 }
