@@ -9,6 +9,7 @@ Only the body poses, no pictures.
 | `punches-p1-20261206-181904-excerpt.zip` | p1, an adult | 24 | 2,488 | 50 |
 | `punches-p1-20261206-183107-excerpt.zip` | p1, an adult | 27 | 2,874 | 50 |
 | `punches-p1-20261206-190516-excerpt.zip` | p1, an adult, the plan twice (`--rounds 2`) | 7.7 (the computer was busy) | 1,671 | 100 |
+| `punches-p1-20261206-202607-excerpt.zip` | p1, an adult | 28 | 3,092 | 50 |
 
 The punch sessions (`punches-*-excerpt.zip`) keep the steps of the punches (in every round) and one step without them:
 
