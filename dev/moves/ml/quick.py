@@ -23,7 +23,9 @@ once without the new recordings and once with them.
 
 --features compares other features than those of the game (the positions of the last 4 poses):
 "arms" adds the speeds of the elbows and the wrists between the poses, "all" the speeds of all
-the points, "arms+speed" also the upward speed of each wrist and its rise over the window.
+the points, "arms+speed" also the upward speed of each wrist and its rise over the window (all
+these on the positions of the first models, moves_ml.POSITIONS_SPEC). ml/features_lab.py compares
+more.
 """
 
 import argparse
@@ -50,9 +52,11 @@ PARAMS = {
 
 
 def features(t, k, kind):
+    if kind == "current":
+        return M.move_features(t, k, M.FEATURE_SPEC)
     seq, score = M.sequences(t, k, OFFSETS)
     parts = [seq.reshape(len(seq), -1), score]
-    if kind != "current":
+    if kind not in ("positions",):
         pts = seq.reshape(len(seq), len(OFFSETS), len(M.POINTS), 2)
         v = np.diff(pts, axis=1)  # per 0.1 s, oldest first
         if kind in ("arms", "arms+speed"):

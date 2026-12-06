@@ -36,8 +36,7 @@ def dataset(recording, poses, rng):
     streams += [(M.mirror(s), mirror_labels(l)) for s, l in streams]
     X, Y = [], []
     for s, l in streams:
-        seq, score = M.sequences(t, s, OFFSETS)
-        X.append(np.hstack([seq.reshape(len(seq), -1), score])[l >= 0])
+        X.append(M.move_features(t, s, M.FEATURE_SPEC)[l >= 0])
         Y.append(l[l >= 0])
     return np.concatenate(X), np.concatenate(Y)
 
@@ -69,7 +68,8 @@ def main():
     model.get_booster().save_model(str(out / "moves_xgboost.json"))
     description = {
         "classes": M.CLASSES,
-        "offsets": OFFSETS.tolist(),
+        "offsets": M.FEATURE_SPEC["positions"],
+        "features": M.FEATURE_SPEC,
         "format": "xgboost",
         "model": "moves_xgboost.json",
         "trained_on": [pathlib.Path(r).name for r, _ in pairs],

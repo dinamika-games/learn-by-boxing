@@ -56,15 +56,14 @@ def main():
         description, booster = load_model(directory)
         classes = description["classes"]
         index = {c: i for i, c in enumerate(classes)}
-        offsets = np.array(description["offsets"])
+        spec = description.get("features") or {"kind": "positions", "positions": description["offsets"]}
         print(f"\n{directory} ({booster.num_boosted_rounds()} rounds)")
         print(f"  {'move':16s} {'called':>6s} {'detected':>9s} {'any class':>10s} {'punches':>8s} {'4 answers':>10s}")
         rows = {}
         false_moves, minutes = 0, 0.0
         confusions = {}
         for name, t, k, y, events in sessions:
-            seq, score = M.sequences(t, k, offsets)
-            probs = booster.predict(xgb.DMatrix(np.hstack([seq.reshape(len(seq), -1), score])))
+            probs = booster.predict(xgb.DMatrix(M.move_features(t, k, spec)))
             for e in events:
                 c = e["class"]
                 if c not in index:

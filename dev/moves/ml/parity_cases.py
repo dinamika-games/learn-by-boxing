@@ -3,10 +3,10 @@
 python parity_cases.py [<cases.json>]
 
 The cases (by default test/data/move_features_cases.json) hold a synthetic
-pose stream at an uneven frame rate ("t", "poses", the "offsets") and its
+pose stream at an uneven frame rate ("t", "poses", the "spec" of the features) and its
 "features" frame by frame; test/moveFeatures.test.ts checks that the game
 (src/vision/moveFeatures.ts) computes the same. Run this after changing the features
-(moves_ml.sequences) to rewrite the "features" of the stream.
+(moves_ml.move_features, FEATURE_SPEC) to rewrite the "features" of the stream.
 """
 
 import json
@@ -25,9 +25,10 @@ def main():
     cases = json.loads(path.read_text())
     t = np.array(cases["t"])
     k = np.array(cases["poses"], dtype=np.float64).reshape(-1, 17, 3)
-    seq, score = M.sequences(t, k, np.array(cases["offsets"]))
-    features = np.hstack([seq.reshape(len(seq), -1), score])
-    cases["features"] = features.astype(np.float32).tolist()
+    cases["spec"] = M.FEATURE_SPEC
+    cases["offsets"] = M.FEATURE_SPEC["positions"]
+    features = M.move_features(t, k, cases["spec"])
+    cases["features"] = features.tolist()
     path.write_text(json.dumps(cases))
     print(f"Wrote {len(features)} frames of {features.shape[1]} features into {path}")
 

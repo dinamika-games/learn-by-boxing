@@ -17,11 +17,13 @@
 // counts), and decides only among the allowed; the other groups stay silent.
 
 import { GradientBoostedTrees } from "./gbt";
-import { MoveFeatures } from "./moveFeatures";
+import { type FeatureSpec, MoveFeatures } from "./moveFeatures";
 
 export interface MoveDescription {
   classes: string[];
   offsets: number[];
+  /** The features (see moveFeatures.ts); without, the positions at the offsets, as the first models. */
+  features?: FeatureSpec;
   format: string;
   model: string;
 }
@@ -71,13 +73,13 @@ export class MoveClassifier {
 
   constructor(
     readonly classes: readonly string[],
-    offsets: readonly number[],
+    features: FeatureSpec | readonly number[],
     private readonly model: GradientBoostedTrees,
   ) {
     if (model.classCount !== classes.length) {
       throw new Error(`The model gives ${model.classCount} classes, but the description lists ${classes.length}.`);
     }
-    this.features = new MoveFeatures(offsets);
+    this.features = new MoveFeatures(features);
     if (model.featureCount !== this.features.count) {
       throw new Error(`The model reads ${model.featureCount} features, but the game computes ${this.features.count}.`);
     }
@@ -118,7 +120,7 @@ export class MoveClassifier {
     if (description.format !== "xgboost") {
       throw new Error(`Only the XGBoost move models run in the browser, but got: ${description.format}`);
     }
-    return new MoveClassifier(description.classes, description.offsets, GradientBoostedTrees.fromJson(modelJson as string));
+    return new MoveClassifier(description.classes, description.features ?? description.offsets, GradientBoostedTrees.fromJson(modelJson as string));
   }
 
   /** Let only these moves fire (e.g., the punches of the level), or all of them again with null. */

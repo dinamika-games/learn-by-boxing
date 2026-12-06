@@ -103,5 +103,13 @@ Compare models, punch by punch, on a recording neither was trained on:
 
 The game reads the model from `public/models/moves/` (`moves.json` and `moves_xgboost.json`) and evaluates it in TypeScript (`src/vision/gbt.ts`).
 It decides only among the punches of the level: in a level of four answers, a punch of the left arm is a left hook or a left uppercut.
-The features (`moves_ml.sequences`, `src/vision/moveFeatures.ts`) are the last four poses, 0.1 s apart, relative to the shoulders, in units of the torso.
-After changing them, run `ml/parity_cases.py` to rewrite the cases which `test/moveFeatures.test.ts` checks.
+The features (`moves_ml.move_features`, `src/vision/moveFeatures.ts`; `moves.json` carries their spec) are 368 numbers:
+
+* the last four poses, 0.1 s apart, relative to the shoulders, in units of the torso;
+* per arm, over the last 0.3 s at 0.05 s steps: where the wrist is relative to its shoulder and how far it reaches, the angle of the elbow, the directions of the forearm and of the upper arm, the velocity of the wrist, its peak speed and when it was;
+* per wrist, over the last second: its mean and peak speed, how low, high, far left and right it went;
+* extras: the acceleration of the wrists, the length of the arms in the picture (a jab towards the camera shortens it), how far each wrist is from the nose, the other wrist and the other shoulder, the turn of the trunk.
+
+`ml/features_lab.py` compares feature sets in a few seconds each (`--last`: trained on all but the last recording, tested on the last).
+The trees need the velocities, the angles and the reach spelled out: with them, 96% of the punches of a session were classified rather than 64%, the uppercuts 95% rather than 55%.
+After changing the features, run `ml/parity_cases.py` to rewrite the cases which `test/moveFeatures.test.ts` checks.

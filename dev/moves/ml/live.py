@@ -19,7 +19,7 @@ class LiveClassifier:
     def __init__(self, model_dir=MODEL):
         description = json.loads((pathlib.Path(model_dir) / "moves.json").read_text())
         self.classes = description["classes"]
-        self.offsets = np.array(description["offsets"])
+        self.spec = description.get("features") or {"kind": "positions", "positions": description["offsets"]}
         self.booster = xgb.Booster()
         self.booster.load_model(str(pathlib.Path(model_dir) / description["model"]))
         # NOTE: One thread, without a DMatrix: a single row is then about a millisecond, not 30.
@@ -39,10 +39,9 @@ class LiveClassifier:
         while self.times[0] < t - HISTORY:
             self.times.pop(0)
             self.poses.pop(0)
-        if len(self.times) < 2 or t - self.times[0] < self.offsets[-1]:
+        if len(self.times) < 2 or t - self.times[0] < self.spec["positions"][-1]:
             return None
-        seq, score = M.sequences(np.array(self.times), np.array(self.poses), self.offsets)
-        x = np.hstack([seq[-1].ravel(), score[-1]])[None]
+        x = M.move_features(np.array(self.times), np.array(self.poses), self.spec, rows=[len(self.times) - 1])
         p = self.booster.inplace_predict(x)[0]
         best = int(np.argmax(p))
         high = best != 0 and p[best] >= 0.5

@@ -36,8 +36,7 @@ def mirror_labels(y):
 
 
 def features(t, k):
-    seq, score = M.sequences(t, k, OFFSETS)
-    return np.hstack([seq.reshape(len(seq), -1), score])
+    return M.move_features(t, k, M.FEATURE_SPEC)
 
 
 class Session:

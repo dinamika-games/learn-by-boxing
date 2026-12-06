@@ -308,7 +308,7 @@ def main():
 
     class Live(LiveClassifier):
         def __init__(self):
-            self.classes, self.offsets, self.booster = M.CLASSES, quick.OFFSETS, None
+            self.classes, self.spec, self.booster = M.CLASSES, M.FEATURE_SPEC, None
             self.reset()
 
         def use(self, raw):

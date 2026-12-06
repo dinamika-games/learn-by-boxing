@@ -399,8 +399,8 @@ NONE_STEPS = {
 }
 
 
-# The span of the features into the past, see sequences(); a little more than the oldest offset.
-LOOK_BACK = 0.35
+# The span of the features into the past (see FEATURE_SPEC), a little more: the frames after a skip are left out so long.
+LOOK_BACK = 1.05
 
 
 if __name__ == "__main__":
@@ -427,3 +427,123 @@ def sequences(t, k, offsets):
     seq = rel.reshape(len(t), len(offsets), -1)[:, ::-1].astype(np.float32)
     score = w[:, :, [9, 10], 2].min(axis=1).astype(np.float32)
     return seq, score
+
+
+# ---------------------------------------------------------------- the features of the game
+#
+# The reference of src/vision/moveFeatures.ts (the parity test checks it, see parity_cases.py).
+# A spec describes them; the model's moves.json carries it ("features"):
+#
+# * {"kind": "positions", "positions": offsets}: the poses at the offsets (seconds back), relative
+#   to the shoulders now, in body scales, oldest first; then the lowest score of each wrist over
+#   them (the first models; see sequences());
+# * {"kind": "kinematics", "positions": ..., "kinematics": ..., "stats": ...}: the same positions,
+#   then per arm the kinematics over the "kinematics" offsets, the statistics of the wrists over the
+#   longer "stats" offsets, and the extras (see kinematics(), wrist_stats(), extras()). Compared in
+#   ml/features_lab.py ("kin+long+extras"): the trees need the velocities, the angles and the reach
+#   spelled out, they hardly find them in a list of positions.
+
+POSITIONS_SPEC = {"kind": "positions", "positions": [0.0, 0.1, 0.2, 0.3]}
+FEATURE_SPEC = {
+    "kind": "kinematics",
+    "positions": [0.0, 0.1, 0.2, 0.3],
+    "kinematics": [round(0.05 * i, 2) for i in range(7)],
+    "stats": [round(0.1 * i, 1) for i in range(11)],
+}
+ARMS = ((5, 7, 9), (6, 8, 10))  # left, right: shoulder, elbow, wrist
+
+
+def _window(t, k, offsets, rows, scale):
+    """[R, T, 17, 3]: the poses of the rows at t - offsets, oldest first; and the offsets so."""
+    offsets = np.sort(np.asarray(offsets, dtype=np.float64))[::-1]
+    w = interpolate(t, k, (t[rows, None] - offsets[None, :]).ravel()).reshape(len(rows), len(offsets), 17, 3)
+    return w, offsets
+
+
+def _unit(v):
+    return v / np.maximum(np.linalg.norm(v, axis=-1, keepdims=True), 1e-6)
+
+
+def _wrists(w, scale):
+    """Per arm, [R, T, 2]: the wrist relative to the middle of the shoulders at its time, in body scales."""
+    centre = (w[:, :, 5, :2] + w[:, :, 6, :2]) / 2
+    return [(w[:, :, wr, :2] - centre) / scale[:, None, None] for _, _, wr in ARMS]
+
+
+def kinematics(w, offsets, scale):
+    """Per arm, at each pose: the wrist relative to its own shoulder, its reach (the length of
+    that), the cosine of the elbow, the directions of the forearm and of the upper arm; between the
+    poses: the velocity of the wrist (relative to the shoulders, a second) and its speed; over the
+    window: the peak speed, which step it was in, the net displacement and the range of the reach."""
+    n = len(w)
+    dt = -np.diff(offsets)
+    parts = []
+    for (s, e, wr), wrist in zip(ARMS, _wrists(w, scale)):
+        S, E, W = w[:, :, s, :2], w[:, :, e, :2], w[:, :, wr, :2]
+        rel = (W - S) / scale[:, None, None]
+        reach = np.linalg.norm(rel, axis=-1)
+        a, b = S - E, W - E
+        cos = (a * b).sum(-1) / np.maximum(np.linalg.norm(a, axis=-1) * np.linalg.norm(b, axis=-1), 1e-6)
+        v = np.diff(wrist, axis=1) / dt[None, :, None]
+        speed = np.linalg.norm(v, axis=-1)
+        parts += [rel.reshape(n, -1), reach, cos, _unit(b).reshape(n, -1), _unit(E - S).reshape(n, -1),
+                  v.reshape(n, -1), speed, speed.max(1, keepdims=True), speed.argmax(1)[:, None].astype(np.float64),
+                  wrist[:, -1] - wrist[:, 0], reach.max(1, keepdims=True) - reach.min(1, keepdims=True)]
+    return parts
+
+
+def wrist_stats(w, offsets, scale):
+    """Per arm, over a longer window: the mean and the peak speed of the wrist, its lowest and
+    highest x and y, and their standard deviations."""
+    dt = -np.diff(offsets)
+    parts = []
+    for wrist in _wrists(w, scale):
+        speed = np.linalg.norm(np.diff(wrist, axis=1), axis=-1) / dt[None]
+        parts += [speed.mean(1, keepdims=True), speed.max(1, keepdims=True), wrist.min(1), wrist.max(1), wrist.std(1)]
+    return parts
+
+
+def extras(w, offsets, scale):
+    """The width of the shoulders (in body scales, and over that of the hips: the turn of the
+    trunk); per arm: the acceleration of the wrist and its peak, the length of the arm in the
+    picture over the width of the shoulders (a jab towards the camera shortens it) and its change,
+    and how far the wrist is from the nose, from the other wrist and from the other shoulder."""
+    n = len(w)
+    dt = -np.diff(offsets)
+    width = np.maximum(np.linalg.norm(w[:, :, 5, :2] - w[:, :, 6, :2], axis=-1), 1e-6)
+    hips = np.maximum(np.linalg.norm(w[:, :, 11, :2] - w[:, :, 12, :2], axis=-1), 1e-6)
+    parts = [width / scale[:, None], width / hips]
+    for (s, e, wr), (os_, _, owr), wrist in zip(ARMS, ARMS[::-1], _wrists(w, scale)):
+        W = w[:, :, wr, :2]
+        v = np.diff(wrist, axis=1) / dt[None, :, None]
+        acc = np.diff(v, axis=1) / dt[None, 1:, None]
+        arm = (np.linalg.norm(w[:, :, e, :2] - w[:, :, s, :2], axis=-1) + np.linalg.norm(W - w[:, :, e, :2], axis=-1)) / width
+        parts += [acc.reshape(n, -1), np.linalg.norm(acc, axis=-1).max(1, keepdims=True), arm, np.diff(arm, axis=1),
+                  np.linalg.norm(W - w[:, :, 0, :2], axis=-1) / scale[:, None],
+                  np.linalg.norm(W - w[:, :, owr, :2], axis=-1) / scale[:, None],
+                  np.linalg.norm(W - w[:, :, os_, :2], axis=-1) / scale[:, None]]
+    return parts
+
+
+def move_features(t, k, spec=None, rows=None):
+    """[R, F] float32: the features of the frames `rows` (all by default) of the stream t, k."""
+    spec = spec or FEATURE_SPEC
+    rows = np.arange(len(t)) if rows is None else np.asarray(rows)
+    scale = body_scales(t, k)[rows]
+    w, _ = _window(t, k, spec["positions"], rows, scale)
+    sh = (k[rows, 5, :2] + k[rows, 6, :2]) / 2
+    rel = (w[:, :, POINTS, :2] - sh[:, None, None]) / scale[:, None, None, None]
+    parts = [rel.reshape(len(rows), -1), w[:, :, [9, 10], 2].min(axis=1)]
+    if spec["kind"] == "kinematics":
+        kw, koffs = _window(t, k, spec["kinematics"], rows, scale)
+        sw, soffs = _window(t, k, spec["stats"], rows, scale)
+        parts += kinematics(kw, koffs, scale) + wrist_stats(sw, soffs, scale) + extras(kw, koffs, scale)
+    elif spec["kind"] != "positions":
+        raise ValueError(f"Unknown kind of features: {spec['kind']}")
+    return np.hstack(parts).astype(np.float32)
+
+
+def feature_span(spec=None):
+    """How far back the features look, in seconds."""
+    spec = spec or FEATURE_SPEC
+    return max(max(spec.get(key, [0.0])) for key in ("positions", "kinematics", "stats"))
