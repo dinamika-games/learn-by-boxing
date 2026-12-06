@@ -19,11 +19,14 @@
   "trained_on": [
     "nopunch-p1-20261206-191941.zip",
     "nopunch-p1-20261206-192605.zip",
+    "nopunch-p1-20261206-203910.zip",
     "punches-p1-20261206-180245-excerpt.zip",
     "punches-p1-20261206-181904-excerpt.zip",
     "punches-p1-20261206-183107-excerpt.zip",
-    "punches-p1-20261206-190516-excerpt.zip"
+    "punches-p1-20261206-190516-excerpt.zip",
+    "punches-p1-20261206-202607-excerpt.zip",
+    "punches-p1-20261206-205418-excerpt.zip"
   ],
-  "samples": 368190,
+  "samples": 583236,
   "note": "Made with dev/moves/ml/export.py; see dev/moves/README.md."
 }
