@@ -1,0 +1,32 @@
+// The messages between the game and the vision worker.
+
+export type ToWorker =
+  | { type: "init"; base: string; origin: number }
+  /** The camera itself, frame by frame, where the browser can hand it to a worker. */
+  | { type: "stream"; frames: ReadableStream<VideoFrame> }
+  | { type: "frame"; image: VideoFrame | ImageBitmap; timestamp: number }
+  | { type: "reset" }
+  /** Whether the player points at the buttons (the menus): then YOLOX finds the head and the hands instead of the pose. */
+  | { type: "pointing"; on: boolean };
+
+export interface PoseMessage {
+  type: "pose";
+  timestamp: number;
+  width: number;
+  height: number;
+  /** 17 key points as x, y, score in pixels of the frame (not mirrored), or null if nobody is seen (and while pointing). */
+  keypoints: number[] | null;
+  moves: { time: number; name: string; probability: number }[];
+  /** While pointing: the heads and the hands of YOLOX, each as x0, y0, x1, y1, score in pixels of the frame; else null. */
+  heads: number[] | null;
+  hands: number[] | null;
+  milliseconds: number;
+  tracking: boolean;
+}
+
+export type FromWorker =
+  | { type: "status"; text: string }
+  | { type: "ready"; threads: number; backend: "webgpu" | "wasm" }
+  | { type: "want" }
+  | PoseMessage
+  | { type: "error"; text: string };

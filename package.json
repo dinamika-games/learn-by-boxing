@@ -1,0 +1,41 @@
+{
+  "name": "learn-by-boxing",
+  "version": "1.0.0",
+  "description": "Learn anything by boxing: punch the right answer of a multiple choice.",
+  "scripts": {
+    "prepare": "node scripts/copy-ort.mjs",
+    "dev": "node scripts/copy-ort.mjs && vite",
+    "build": "node scripts/copy-ort.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "decks": "node scripts/make-decks.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dinamika-games/learn-by-boxing.git"
+  },
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/dinamika-games/learn-by-boxing/issues"
+  },
+  "homepage": "https://github.com/dinamika-games/learn-by-boxing#readme",
+  "dependencies": {
+    "onnxruntime-web": "^1.31.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^26.6.11",
+    "@types/pngjs": "^6.0.5",
+    "@types/three": "^0.187.0",
+    "jsdom": "^29.1.1",
+    "pngjs": "^7.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "private": true
+}

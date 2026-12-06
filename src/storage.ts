@@ -1,0 +1,240 @@
+// Everything is kept in the localStorage of the browser, under one key: the
+// decks, and the sessions of the players (so that several players can share a
+// computer, each with their own progress). A session opens the levels of a
+// deck one after another: a level opens when the player wins the one before it.
+
+import type { Deck } from "./content/model";
+import { readDeck, readSession } from "./content/interchange";
+import type { CardStat } from "./quiz/quiz";
+import { initialTiming, type InputMode, type Timing } from "./quiz/timing";
+
+export interface DeckProgress {
+  /** How many levels are open (at least the first). */
+  opened: number;
+  /** The best stars (1 to 3) per won level, by level id. */
+  stars: Record<string, number>;
+  /** How well the player knows the cards, by card id. */
+  stats: Record<string, CardStat>;
+  timing: Record<InputMode, Timing>;
+}
+
+export interface Session {
+  id: string;
+  name: string;
+  created: number;
+  updated: number;
+  /** The deck played last. */
+  deckId: string | null;
+  input: InputMode;
+  progress: Record<string, DeckProgress>;
+  totals: { fights: number; wins: number; punches: number; hits: number };
+}
+
+export interface Store {
+  app: "learn-by-boxing";
+  version: 1;
+  lastSessionId: string | null;
+  sessions: Session[];
+  decks: Deck[];
+  /** The files of the library which were installed once (so that a deck deleted stays deleted). */
+  installed: string[];
+}
+
+export const STORAGE_KEY = "learn-by-boxing";
+
+/** The storage, injectable for the tests. */
+export interface KeyValue {
+  getItem(key: string): string | null;
+  setItem(key: string, value: string): void;
+}
+
+export function emptyStore(): Store {
+  return { app: "learn-by-boxing", version: 1, lastSessionId: null, sessions: [], decks: [], installed: [] };
+}
+
+export function newProgress(): DeckProgress {
+  return { opened: 1, stars: {}, stats: {}, timing: { camera: initialTiming("camera"), keys: initialTiming("keys") } };
+}
+
+/** Read a whole store (from the localStorage or from an export), checking and sanitizing everything in it. */
+export function readStore(data: unknown): Store {
+  const store = emptyStore();
+  if (typeof data !== "object" || data === null) {
+    throw new Error("This is no Learn by Boxing data.");
+  }
+  const raw = data as Record<string, unknown>;
+  if (raw.app !== "learn-by-boxing") {
+    throw new Error("This is no Learn by Boxing data (an export of everything).");
+  }
+  if (Array.isArray(raw.decks)) {
+    for (const d of raw.decks) {
+      store.decks.push(readDeck(d));
+    }
+  }
+  if (Array.isArray(raw.sessions)) {
+    for (const s of raw.sessions) {
+      store.sessions.push(readSession(s));
+    }
+  }
+  if (Array.isArray(raw.installed)) {
+    store.installed = raw.installed.filter((x): x is string => typeof x === "string").slice(0, 1000);
+  }
+  store.lastSessionId = typeof raw.lastSessionId === "string" ? raw.lastSessionId : null;
+  return store;
+}
+
+export class Storage {
+  store: Store;
+  /** Called when saving failed (the storage is full, say), with the reason. */
+  onSaveError: (message: string) => void = () => {};
+
+  constructor(private readonly backend: KeyValue = window.localStorage) {
+    this.store = Storage.load(backend);
+  }
+
+  private static load(backend: KeyValue): Store {
+    try {
+      const text = backend.getItem(STORAGE_KEY);
+      if (text !== null) {
+        return readStore(JSON.parse(text));
+      }
+    } catch (error) {
+      console.warn("Could not read the saved data; starting afresh.", error);
+      // NOTE: Keep the unreadable data, so that nothing is lost for good.
+      try {
+        const text = backend.getItem(STORAGE_KEY);
+        if (text !== null) {
+          backend.setItem(`${STORAGE_KEY}-unreadable-${Date.now()}`, text);
+        }
+      } catch {
+        // NOTE: Nothing more to do.
+      }
+    }
+    return emptyStore();
+  }
+
+  /** Save everything; false (and onSaveError) if the browser refused. */
+  save(): boolean {
+    try {
+      this.backend.setItem(STORAGE_KEY, JSON.stringify(this.store));
+      return true;
+    } catch (error) {
+      const full = error instanceof DOMException && (error.name === "QuotaExceededError" || error.code === 22);
+      this.onSaveError(
+        full
+          ? "The storage of the browser is full: the last change is not saved. Make the images smaller, or link them by URL instead of embedding them, or delete decks you no longer need."
+          : `Could not save: ${String(error)}`,
+      );
+      return false;
+    }
+  }
+
+  // ------------------------------------------------------------ the decks
+
+  get decks(): Deck[] {
+    return this.store.decks;
+  }
+
+  deck(id: string | null): Deck | null {
+    return this.store.decks.find((d) => d.id === id) ?? null;
+  }
+
+  /** Add a deck, or replace the one of the same id. */
+  putDeck(deck: Deck): boolean {
+    deck.updated = Date.now();
+    const i = this.store.decks.findIndex((d) => d.id === deck.id);
+    if (i >= 0) {
+      this.store.decks[i] = deck;
+    } else {
+      this.store.decks.push(deck);
+    }
+    return this.save();
+  }
+
+  deleteDeck(id: string): void {
+    this.store.decks = this.store.decks.filter((d) => d.id !== id);
+    for (const s of this.store.sessions) {
+      delete s.progress[id];
+      if (s.deckId === id) {
+        s.deckId = null;
+      }
+    }
+    this.save();
+  }
+
+  // ------------------------------------------------------------ the sessions
+
+  /** The sessions, the most recently played first. */
+  sessions(): Session[] {
+    return [...this.store.sessions].sort((a, b) => b.updated - a.updated);
+  }
+
+  lastSession(): Session | null {
+    return this.store.sessions.find((s) => s.id === this.store.lastSessionId) ?? this.sessions()[0] ?? null;
+  }
+
+  session(id: string): Session | null {
+    return this.store.sessions.find((s) => s.id === id) ?? null;
+  }
+
+  createSession(name: string): Session {
+    const session = readSession({ name });
+    this.store.sessions.push(session);
+    this.store.lastSessionId = session.id;
+    this.save();
+    return session;
+  }
+
+  deleteSession(id: string): void {
+    this.store.sessions = this.store.sessions.filter((s) => s.id !== id);
+    if (this.store.lastSessionId === id) {
+      this.store.lastSessionId = null;
+    }
+    this.save();
+  }
+
+  /** Save the session (after it changed) and remember it as the last one. */
+  touch(session: Session): void {
+    session.updated = Date.now();
+    this.store.lastSessionId = session.id;
+    this.save();
+  }
+
+  // ------------------------------------------------------------ everything
+
+  exportAll(): string {
+    return JSON.stringify(this.store, null, 1);
+  }
+
+  /** Take over an export of everything: replace all, or merge it in (what has the same id is replaced). */
+  importAll(data: unknown, mode: "replace" | "merge"): boolean {
+    const incoming = readStore(data);
+    if (mode === "replace") {
+      this.store = incoming;
+    } else {
+      for (const deck of incoming.decks) {
+        const i = this.store.decks.findIndex((d) => d.id === deck.id);
+        i >= 0 ? (this.store.decks[i] = deck) : this.store.decks.push(deck);
+      }
+      for (const session of incoming.sessions) {
+        const i = this.store.sessions.findIndex((s) => s.id === session.id);
+        i >= 0 ? (this.store.sessions[i] = session) : this.store.sessions.push(session);
+      }
+      this.store.installed = [...new Set([...this.store.installed, ...incoming.installed])];
+    }
+    return this.save();
+  }
+}
+
+/** The progress of a session in a deck (created on first use). */
+export function progressOf(session: Session, deckId: string): DeckProgress {
+  return (session.progress[deckId] ??= newProgress());
+}
+
+/** Record a won level: its stars, and open the next one. */
+export function recordWin(progress: DeckProgress, levelIndex: number, levelId: string, stars: number, levelCount: number): boolean {
+  progress.stars[levelId] = Math.max(progress.stars[levelId] ?? 0, stars);
+  const before = progress.opened;
+  progress.opened = Math.min(levelCount, Math.max(progress.opened, levelIndex + 2));
+  return progress.opened > before;
+}

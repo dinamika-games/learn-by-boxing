@@ -1,2 +1,93 @@
-# learn-by-boxing
-Learn through boxing multiple choices.
+# Learn by Boxing
+
+Learn anything by boxing: a question shows up with its answers, each on a punch; throw the right punch in front of the webcam.
+
+A card shows up — a word, a letter, a sum, a picture — with 2, 4 or 6 answers, one on each punch:
+
+| Answers | Punches |
+|---|---|
+| 2 | left hook, right hook |
+| 4 | the hooks, and the left and right uppercut |
+| 6 | the hooks, the uppercuts, and the left and right jab |
+
+Throw the right punch in time, and your boxer lands it on the opponent; pick wrong or too late, and you take one on the chin, and see the right answer.
+Beat the opponent to win the level and open the next one.
+
+* **Motion controls:** stand 2.5–3 m in front of the webcam, with your whole body in the picture, and really throw the punches.
+  RTMO finds you, RTMPose-t follows you on every frame, and a trained move classifier (XGBoost) recognizes the hooks, the uppercuts and the jabs.
+  The networks run on the graphics card where the browser offers WebGPU, else on the CPU.
+  WebGPU is off by default in Chrome on Linux: enable `chrome://flags/#enable-unsafe-webgpu` and `chrome://flags/#enable-vulkan`.
+* In the menus, you point with a raised hand instead: the glove cursor sticks to the nearest button; hold it there for a second to press it.
+  Without a camera, use the keys (Q/E for the hooks, A/D for the uppercuts, and in a level of 6 answers A/D for the jabs and Z/C for the uppercuts; or 1–6), or tap the answers.
+* **The time to answer adapts to you**, per deck: it shrinks as you answer quickly and grows when the clock beats you.
+* **The cards you miss come back more often**, and a level can mix in the cards of the levels before it.
+* **Sessions:** every player has their own session with their own progress, so a class can share one computer.
+
+## Decks, levels and cards
+
+The content is organized in **decks** (a subject, e.g. "Capitals of Europe"), each of **levels** (the sub-decks, played one after another), each of **cards**.
+A card has a **prompt**, its right **answer**, and optionally **wrong answers** of its own (the look-alikes and the typical mistakes); the game shows those first and fills the other punches with the answers of the other cards of the level.
+
+The library comes with a few decks: hiragana and katakana (row by row, then the dakuten, the combinations and whole words), the times tables (2, then 4, then 6 answers), the capitals of Europe, and the flags of the world (the flag is shown, the country is the answer; the flags are small SVG pictures inside the deck, drawn for it, so it works offline).
+They are loaded on the first start; load them again from the library to reset them.
+
+**The editor** (mouse and keyboard; "Edit the decks" on the title screen) makes and changes the decks:
+
+* the decks, their levels (2, 4 or 6 answers; whether they mix in the levels before them) and their cards, each with a live preview;
+* the prompts and the answers are HTML: plain text, formatting (`<b>`, `<sub>`, `<ruby>`, …), tables, and images by URL, as an inline data URL (`data:image/svg+xml;base64,…` keeps a drawing tiny), or from a file (shrunk and kept in the deck);
+* "Add many cards…" takes lines of `prompt; answer; wrong; wrong…`, or rows pasted from a spreadsheet;
+* every deck **exports and imports as JSON or as HTML**: the HTML is a page of its own with a table per level (one card a row: the prompt, the answer, then the wrong answers), which opens in any browser, prints, and imports back; a page with tables written in any other editor imports too (`<h1>` for the title, `<h2>` before each table for the level, `data-choices="6"` on a table for 6 answers).
+
+### Safety of the content
+
+Decks come from anyone, so their HTML is never trusted.
+It is sanitized with an allowlist (`src/content/sanitize.ts`) when it is imported, typed, loaded from the storage, and again whenever it is shown:
+it is parsed in an inert document, and a new tree is built of the allowed elements and attributes only — no `<script>`, no event handlers, no links, frames, forms, SVG or MathML, no `javascript:` or other URLs but `http(s)` and inline images (raster, or SVG: an SVG only as the source of an `<img>`, where the browser runs none of its scripts and loads nothing it links), and only harmless CSS properties (no positioning, no `url()`).
+The screen gets the built nodes themselves, never a string to parse again (no mutation XSS).
+Behind it, the built page has a Content Security Policy which runs only its own scripts, and every card is clipped to its own box.
+
+Images by URL load from their site while you play (without a referrer); images from a file work offline.
+
+## Storage
+
+Everything — the decks and the sessions — is kept in the browser (localStorage), on this computer only.
+"Back up & restore" saves all of it to one file, and loads such a file on another computer (adding to what is there, or replacing it).
+The storage of a browser holds about 5 MB: link large images by URL rather than embedding them.
+
+**No other network access.**
+The models, ONNX Runtime and the sounds are served with the game, and the webcam images are processed in memory and never leave your computer.
+
+## Hosting
+
+To host Learn by Boxing for your school, contact marko at ristin dot ch.
+
+It is a static site: serve `dist/` from any web server.
+Send the headers `Cross-Origin-Opener-Policy: same-origin` and `Cross-Origin-Embedder-Policy: credentialless` for the vision to run on several threads (without them it runs on one, slower).
+The webcam needs `localhost` or HTTPS.
+
+## Running
+
+```
+npm install
+npm run dev        # http://localhost:5173
+```
+
+`npm run build` puts the game in `dist/`; `npm run preview` serves it.
+
+## Development
+
+* `npm test` runs the tests: the sanitizer against the known XSS tricks, the import and export, the storage, the questions, and the parity tests of the vision.
+* `npm run typecheck` checks the types.
+* `npm run decks` makes the decks of the library (`public/decks/`) anew, from `scripts/make-decks.ts` (the kana come from `scripts/kana-source/`).
+* Pushing a tag `v*` tests and builds the game, attaches it as a zip to the GitHub Release and deploys it to GitHub Pages.
+* `?demo=fight&deck=0&level=0` starts a fight at once; `?demo=editor` opens the editor; `?demo=pose` lets you step the boxers from the console (`lb.arena.player.play("straight_left"); lb.step(0.05)`).
+
+The code:
+
+* `src/content/`: the decks (`model.ts`), the sanitizer, and the import and export (`interchange.ts`).
+* `src/quiz/`: the punches of the answers, the questions and the adaptive timing.
+* `src/editor/`: the editor.
+* `src/game/`: the arena, the boxers (faceted polygons, posed by inverse kinematics), the sounds (synthesized) and the fight.
+* `src/vision/`: the pose estimation and the move classifier; they run in a web worker.
+* `src/storage.ts`: the decks and the sessions in the browser; `src/library.ts`: the decks which come with the game.
+* `public/models/`: the models, with their licenses (RTMO, RTMPose and YOLOX: Apache-2.0).

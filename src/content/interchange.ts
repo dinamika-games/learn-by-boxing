@@ -1,0 +1,289 @@
+// Reading and writing the decks: as JSON, and as a plain HTML page with a
+// table per level (one card a row: the prompt, the answer, then the wrong
+// answers), which opens in any browser, prints, and can be written in any
+// editor which saves tables as HTML.
+//
+// Nothing read is trusted: every field is checked, every text is cut to a
+// length, every id is checked (or made anew), and all the HTML is sanitized.
+
+import type { Session } from "../storage";
+import type { CardStat } from "../quiz/quiz";
+import { initialTiming, type InputMode, type Timing } from "../quiz/timing";
+import { CHOICES, newId, type Card, type Choices, type Deck, type Level } from "./model";
+import { escapeHtml, sanitize, sanitizeToFragment } from "./sanitize";
+
+const LIMITS = { title: 200, description: 4000, levels: 500, cards: 2000, wrong: 20, name: 40, sessions: 1000 };
+
+type Raw = Record<string, unknown>;
+
+function object(value: unknown): Raw {
+  return typeof value === "object" && value !== null && !Array.isArray(value) ? (value as Raw) : {};
+}
+
+function text(value: unknown, max: number, fallback = ""): string {
+  return typeof value === "string" ? value.replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, "").slice(0, max) : fallback;
+}
+
+function id(value: unknown): string {
+  return typeof value === "string" && /^[A-Za-z0-9_-]{1,64}$/.test(value) ? value : newId();
+}
+
+function finite(value: unknown, fallback: number, min = -Infinity, max = Infinity): number {
+  return typeof value === "number" && Number.isFinite(value) ? Math.min(max, Math.max(min, value)) : fallback;
+}
+
+function html(value: unknown): string {
+  return typeof value === "string" ? sanitize(value) : "";
+}
+
+function choices(value: unknown): Choices {
+  const n = typeof value === "string" ? Number(value) : value;
+  return (CHOICES as readonly unknown[]).includes(n) ? (n as Choices) : 4;
+}
+
+function lang(value: unknown): string {
+  const l = text(value, 35).trim();
+  return /^[a-z]{1,8}(-[a-z0-9]{1,8})*$/i.test(l) ? l : "";
+}
+
+export function readCard(value: unknown): Card {
+  const raw = object(value);
+  const wrong = Array.isArray(raw.wrong) ? raw.wrong.slice(0, LIMITS.wrong).map(html).filter((w) => w.trim() !== "") : [];
+  return { id: id(raw.id), prompt: html(raw.prompt), answer: html(raw.answer), wrong };
+}
+
+export function readLevel(value: unknown, index = 0): Level {
+  const raw = object(value);
+  return {
+    id: id(raw.id),
+    title: text(raw.title, LIMITS.title).trim() || `Level ${index + 1}`,
+    choices: choices(raw.choices),
+    review: raw.review === true || raw.review === "true",
+    cards: Array.isArray(raw.cards) ? raw.cards.slice(0, LIMITS.cards).map(readCard) : [],
+  };
+}
+
+/** Read a deck: a bare one, or one wrapped as an export ({ kind: "deck", deck }). */
+export function readDeck(value: unknown): Deck {
+  let raw = object(value);
+  if (raw.kind === "deck" && typeof raw.deck === "object") {
+    raw = object(raw.deck);
+  }
+  if (!Array.isArray(raw.levels)) {
+    throw new Error("This is no deck: it has no levels.");
+  }
+  const now = Date.now();
+  return {
+    id: id(raw.id),
+    title: text(raw.title, LIMITS.title).trim() || "Untitled deck",
+    description: text(raw.description, LIMITS.description),
+    lang: lang(raw.lang),
+    levels: raw.levels.slice(0, LIMITS.levels).map(readLevel),
+    created: finite(raw.created, now, 0),
+    updated: finite(raw.updated, now, 0),
+  };
+}
+
+function readTiming(value: unknown, mode: InputMode): Timing {
+  const raw = object(value);
+  const start = initialTiming(mode);
+  return { reaction: finite(raw.reaction, start.reaction, 0.1, 60), limit: finite(raw.limit, start.limit, 0.5, 60) };
+}
+
+function readStats(value: unknown): Record<string, CardStat> {
+  const stats: Record<string, CardStat> = {};
+  for (const [key, stat] of Object.entries(object(value)).slice(0, 100_000)) {
+    if (/^[A-Za-z0-9_-]{1,64}$/.test(key)) {
+      const s = object(stat);
+      stats[key] = { seen: finite(s.seen, 0, 0), correct: finite(s.correct, 0, 0), trouble: finite(s.trouble, 0, 0, 3) };
+    }
+  }
+  return stats;
+}
+
+export function readSession(value: unknown): Session {
+  const raw = object(value);
+  const now = Date.now();
+  const progress: Session["progress"] = {};
+  for (const [deckId, p] of Object.entries(object(raw.progress)).slice(0, 10_000)) {
+    if (!/^[A-Za-z0-9_-]{1,64}$/.test(deckId)) {
+      continue;
+    }
+    const r = object(p);
+    const stars: Record<string, number> = {};
+    for (const [levelId, n] of Object.entries(object(r.stars))) {
+      if (/^[A-Za-z0-9_-]{1,64}$/.test(levelId)) {
+        stars[levelId] = Math.round(finite(n, 0, 0, 3));
+      }
+    }
+    const timing = object(r.timing);
+    progress[deckId] = {
+      opened: Math.round(finite(r.opened, 1, 1, LIMITS.levels)),
+      stars,
+      stats: readStats(r.stats),
+      timing: { camera: readTiming(timing.camera, "camera"), keys: readTiming(timing.keys, "keys") },
+    };
+  }
+  const totals = object(raw.totals);
+  return {
+    id: id(raw.id),
+    name: text(raw.name, LIMITS.name).trim() || "Boxer",
+    created: finite(raw.created, now, 0),
+    updated: finite(raw.updated, now, 0),
+    deckId: typeof raw.deckId === "string" && /^[A-Za-z0-9_-]{1,64}$/.test(raw.deckId) ? raw.deckId : null,
+    input: raw.input === "keys" ? "keys" : "camera",
+    progress,
+    totals: {
+      fights: finite(totals.fights, 0, 0),
+      wins: finite(totals.wins, 0, 0),
+      punches: finite(totals.punches, 0, 0),
+      hits: finite(totals.hits, 0, 0),
+    },
+  };
+}
+
+// ---------------------------------------------------------------- JSON
+
+export function deckToJson(deck: Deck): string {
+  return JSON.stringify({ app: "learn-by-boxing", kind: "deck", version: 1, deck }, null, 1);
+}
+
+export function deckFromJson(json: string): Deck {
+  return readDeck(JSON.parse(json));
+}
+
+// ---------------------------------------------------------------- HTML
+
+/** The sanitized HTML of a prompt or an answer, for the exported page. */
+function cell(htmlText: string): string {
+  return sanitize(htmlText);
+}
+
+/** The deck as a page of its own: the levels as tables, which import back. */
+export function deckToHtml(deck: Deck): string {
+  const maxWrong = Math.max(1, ...deck.levels.flatMap((l) => l.cards.map((c) => c.wrong.length)));
+  const levels = deck.levels
+    .map((level) => {
+      const rows = level.cards
+        .map((card) => {
+          const wrong = Array.from({ length: maxWrong }, (_, i) => `<td>${card.wrong[i] === undefined ? "" : cell(card.wrong[i])}</td>`).join("");
+          return `      <tr data-card-id="${escapeHtml(card.id)}"><td>${cell(card.prompt)}</td><td>${cell(card.answer)}</td>${wrong}</tr>`;
+        })
+        .join("\n");
+      return `
+  <section data-level-id="${escapeHtml(level.id)}" data-choices="${level.choices}" data-review="${level.review}">
+    <h2>${escapeHtml(level.title)}</h2>
+    <p class="settings">${level.choices} choices${level.review ? " · reviews the levels before it" : ""}</p>
+    <table>
+      <thead><tr><th>Prompt</th><th>Answer</th><th colspan="${maxWrong}">Wrong answers (optional)</th></tr></thead>
+      <tbody>
+${rows}
+      </tbody>
+    </table>
+  </section>`;
+    })
+    .join("\n");
+  return `<!DOCTYPE html>
+<html${deck.lang ? ` lang="${escapeHtml(deck.lang)}"` : ""}>
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https: http: data:; style-src 'unsafe-inline'" />
+  <meta name="generator" content="Learn by Boxing" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>${escapeHtml(deck.title)}</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 70rem; padding: 0 1rem; }
+    table { border-collapse: collapse; width: 100%; margin-bottom: 2rem; }
+    th, td { border: 1px solid #bbb; padding: 0.3rem 0.5rem; text-align: left; vertical-align: top; }
+    th { background: #eee; }
+    td img { max-width: 12rem; max-height: 8rem; }
+    .settings { color: #666; margin-top: -0.5rem; }
+  </style>
+</head>
+<body>
+<article data-learn-by-boxing="deck" data-deck-id="${escapeHtml(deck.id)}">
+  <h1>${escapeHtml(deck.title)}</h1>
+  <p class="description">${escapeHtml(deck.description)}</p>
+${levels}
+</article>
+</body>
+</html>
+`;
+}
+
+/** The inner HTML of a parsed (inert) element, sanitized. */
+function inner(element: Element): string {
+  const holder = document.implementation.createHTMLDocument("").createElement("div");
+  holder.appendChild(sanitizeToFragment(element.innerHTML));
+  return holder.innerHTML.trim();
+}
+
+/**
+ * Read a deck from an HTML page: the first <h1> is the title, the text of an
+ * element of class "description" (or the first paragraph before the levels)
+ * its description; every table is a level, titled by the heading before it,
+ * one card a row (the prompt, the answer, then any wrong answers); the rows of
+ * header cells only are skipped. The number of choices and the review come
+ * from data-choices and data-review of the table or of its section.
+ */
+export function deckFromHtml(page: string): Deck {
+  const doc = new DOMParser().parseFromString(page, "text/html");
+  const tables = Array.from(doc.querySelectorAll("table"));
+  if (tables.length === 0) {
+    throw new Error("The page has no tables: every level is a table, one card a row (the prompt, the answer, the wrong answers).");
+  }
+  const article = doc.querySelector("[data-learn-by-boxing=deck]");
+  const h1 = doc.querySelector("h1");
+  const description = doc.querySelector(".description") ?? doc.querySelector("h1 ~ p");
+  const headings = Array.from(doc.querySelectorAll("h2, h3"));
+  const levels = tables
+    // NOTE: A table inside a card is content, not a level.
+    .filter((table) => table.parentElement?.closest("table") == null)
+    .map((table, index) => {
+      const section = table.closest("[data-choices], [data-review], section");
+      const attribute = (name: string) => table.getAttribute(name) ?? section?.getAttribute(name) ?? null;
+      // NOTE: The level's title: the last heading before its table.
+      const heading = headings.filter((h) => h.compareDocumentPosition(table) & Node.DOCUMENT_POSITION_FOLLOWING).pop();
+      const cards: unknown[] = [];
+      for (const row of Array.from(table.rows)) {
+        const cells = Array.from(row.cells);
+        if (cells.length < 2 || cells.every((c) => c.tagName === "TH")) {
+          continue;
+        }
+        const [prompt, answer, ...wrong] = cells.map(inner);
+        if (prompt === "" && answer === "") {
+          continue;
+        }
+        cards.push({ id: row.getAttribute("data-card-id"), prompt, answer, wrong: wrong.filter((w) => w !== "") });
+      }
+      return readLevel(
+        {
+          id: section?.getAttribute("data-level-id"),
+          title: heading?.textContent?.trim(),
+          choices: attribute("data-choices") ?? 4,
+          review: attribute("data-review") === "true",
+          cards,
+        },
+        index,
+      );
+    });
+  return readDeck({
+    id: article?.getAttribute("data-deck-id"),
+    title: h1?.textContent?.trim() ?? doc.title,
+    description: description?.textContent?.trim() ?? "",
+    lang: doc.documentElement.getAttribute("lang") ?? "",
+    levels,
+  });
+}
+
+/** Read a deck from a file: JSON or HTML, by its content. */
+export function deckFromFile(content: string): Deck {
+  const start = content.trimStart();
+  if (start.startsWith("{")) {
+    return deckFromJson(content);
+  }
+  if (start.startsWith("<")) {
+    return deckFromHtml(content);
+  }
+  throw new Error("The file is neither JSON nor HTML.");
+}

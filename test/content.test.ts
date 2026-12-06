@@ -1,0 +1,303 @@
+// @vitest-environment jsdom
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import { describe, expect, it } from "vitest";
+import { deckFromFile, deckFromHtml, deckFromJson, deckToHtml, deckToJson, readDeck } from "../src/content/interchange";
+import { levelProblems, newCard, newDeck, poolCards, withFreshIds, type Deck } from "../src/content/model";
+import { plainText } from "../src/content/sanitize";
+import { parseBulk } from "../src/editor/editor";
+import { keyMap, punchesOf, rowsOf } from "../src/quiz/punches";
+import { Quiz, makeQuestion, recordAnswer } from "../src/quiz/quiz";
+import { adaptTiming, initialTiming } from "../src/quiz/timing";
+import { STORAGE_KEY, Storage, progressOf, recordWin, type KeyValue } from "../src/storage";
+
+function memory(): KeyValue & { data: Map<string, string> } {
+  const data = new Map<string, string>();
+  return { data, getItem: (k) => data.get(k) ?? null, setItem: (k, v) => void data.set(k, v) };
+}
+
+function sampleDeck(): Deck {
+  const deck = newDeck("Capitals");
+  deck.levels[0].choices = 4;
+  deck.levels[0].cards = [
+    { id: "ch", prompt: "Switzerland", answer: "Bern", wrong: ["Zürich", "Geneva"] },
+    { id: "de", prompt: "Germany", answer: "Berlin", wrong: ["Munich"] },
+    { id: "fr", prompt: "France", answer: "Paris", wrong: [] },
+    { id: "it", prompt: "<b>Italy</b>", answer: '<img src="https://example.org/rome.png" alt="Rome">', wrong: [] },
+  ];
+  return deck;
+}
+
+const LIBRARY = join(__dirname, "..", "public", "decks");
+
+describe("punches", () => {
+  it("maps 2, 4 and 6 choices onto the hooks, the uppercuts and the jabs", () => {
+    expect(punchesOf(2)).toEqual(["hook_left", "hook_right"]);
+    expect(punchesOf(4)).toEqual(["hook_left", "hook_right", "uppercut_left", "uppercut_right"]);
+    expect(punchesOf(6)).toEqual(["hook_left", "hook_right", "uppercut_left", "uppercut_right", "straight_left", "straight_right"]);
+    // NOTE: The jabs sit between the hooks and the uppercuts.
+    expect(rowsOf(6)).toEqual([[0, 1], [4, 5], [2, 3]]);
+  });
+
+  it("puts the keys where the answers are", () => {
+    expect(keyMap(4)).toMatchObject({ KeyQ: 0, KeyE: 1, KeyA: 2, KeyD: 3, Digit4: 3 });
+    expect(keyMap(4).KeyZ).toBeUndefined();
+    expect(keyMap(6)).toMatchObject({ KeyQ: 0, KeyE: 1, KeyA: 4, KeyD: 5, KeyZ: 2, KeyC: 3, Digit6: 5 });
+    expect(keyMap(2)).toEqual({ KeyQ: 0, KeyE: 1, Numpad7: 0, Numpad9: 1, Digit1: 0, Digit2: 1 });
+  });
+});
+
+describe("quiz", () => {
+  it("asks the right answer, the card's own wrong answers first, then those of the other cards", () => {
+    const deck = sampleDeck();
+    const others = deck.levels[0].cards.map((c) => c.answer);
+    for (let i = 0; i < 50; i++) {
+      const q = makeQuestion(deck.levels[0].cards[0], others, 4);
+      expect(q.options).toHaveLength(4);
+      expect(q.options[q.answer]).toBe("Bern");
+      expect(new Set(q.options).size).toBe(4);
+      expect(q.options).toEqual(expect.arrayContaining(["Zürich", "Geneva"]));
+    }
+    for (let i = 0; i < 20; i++) {
+      const q = makeQuestion(deck.levels[0].cards[0], others, 2);
+      expect(q.options).toHaveLength(2);
+      expect(["Zürich", "Geneva"]).toContain(q.options[1 - q.answer]);
+    }
+  });
+
+  it("leaves slots empty when there are too few answers", () => {
+    const deck = sampleDeck();
+    const q = makeQuestion(deck.levels[0].cards[2], ["Paris", "Bern", "Paris "], 6);
+    expect(q.options).toHaveLength(6);
+    expect(q.options.filter((o) => o === null)).toHaveLength(4);
+    expect(q.options[q.answer]).toBe("Paris");
+  });
+
+  it("asks the troublesome cards more often", () => {
+    const deck = sampleDeck();
+    // NOTE: Enough cards, since the last three asked are not asked again at once.
+    for (let i = 0; i < 8; i++) deck.levels[0].cards.push({ id: `n${i}`, prompt: `Country ${i}`, answer: `City ${i}`, wrong: [] });
+    const stats = {};
+    for (let i = 0; i < 3; i++) recordAnswer(stats, "fr", false);
+    const quiz = new Quiz(poolCards(deck, 0), stats, 4);
+    const counts: Record<string, number> = {};
+    for (let i = 0; i < 2000; i++) {
+      const id = quiz.next().card.id;
+      counts[id] = (counts[id] ?? 0) + 1;
+    }
+    expect(counts.fr).toBeGreaterThan(counts.de);
+  });
+
+  it("reviews the levels before, when the level says so", () => {
+    const deck = sampleDeck();
+    deck.levels.push({ id: "l2", title: "More", choices: 2, review: false, cards: [{ id: "es", prompt: "Spain", answer: "Madrid", wrong: ["Barcelona"] }] });
+    expect(poolCards(deck, 1).map((p) => p.card.id)).toEqual(["es"]);
+    deck.levels[1].review = true;
+    expect(poolCards(deck, 1).map((p) => [p.card.id, p.own])).toEqual([["es", true], ["ch", false], ["de", false], ["fr", false], ["it", false]]);
+  });
+
+  it("tells the author what is missing", () => {
+    const deck = sampleDeck();
+    expect(levelProblems(deck, 0, plainText)).toEqual([]);
+    deck.levels[0].choices = 6;
+    expect(levelProblems(deck, 0, plainText)[0]).toMatch(/Too few different answers for 6 choices/);
+    deck.levels[0].cards.push({ ...newCard(), prompt: "Spain" });
+    expect(levelProblems(deck, 0, plainText)[0]).toMatch(/1 card\(s\) lack/);
+  });
+});
+
+describe("timing", () => {
+  it("shrinks for a quick player and grows on timeouts, within bounds", () => {
+    let t = initialTiming("keys");
+    for (let i = 0; i < 50; i++) t = adaptTiming(t, "keys", true, 0.5);
+    expect(t.limit).toBeLessThan(2);
+    expect(t.limit).toBeGreaterThanOrEqual(1.2);
+    const before = t.limit;
+    t = adaptTiming(t, "keys", false, null);
+    expect(t.limit).toBeGreaterThan(before);
+  });
+});
+
+describe("interchange", () => {
+  it("round-trips a deck through JSON", () => {
+    const deck = sampleDeck();
+    const back = deckFromJson(deckToJson(deck));
+    expect(back).toEqual({ ...deck, levels: deck.levels.map((l) => ({ ...l })) });
+  });
+
+  it("round-trips a deck through HTML", () => {
+    const deck = sampleDeck();
+    deck.levels.push({ id: "l2", title: "Two & <more>", choices: 6, review: true, cards: [{ id: "es", prompt: "Spain", answer: "Madrid", wrong: ["Barcelona", "H<sub>2</sub>O"] }] });
+    deck.description = 'The "capitals" <of> Europe';
+    const html = deckToHtml(deck);
+    expect(html).not.toMatch(/<script/i);
+    expect(html).toContain("Content-Security-Policy");
+    const back = deckFromHtml(html);
+    expect(back.title).toBe(deck.title);
+    expect(back.id).toBe(deck.id);
+    expect(back.description).toBe(deck.description);
+    expect(back.levels.map((l) => [l.id, l.title, l.choices, l.review])).toEqual(deck.levels.map((l) => [l.id, l.title, l.choices, l.review]));
+    expect(back.levels.flatMap((l) => l.cards)).toEqual(deck.levels.flatMap((l) => l.cards));
+  });
+
+  it("reads a table written by hand, and sanitizes it", () => {
+    const deck = deckFromFile(`
+      <html><head><title>Hand made</title><script>alert(1)</script></head><body>
+      <h1>Animals <img src=x onerror=alert(1)></h1>
+      <p>Say it in German.</p>
+      <h2>Pets</h2>
+      <table data-choices="2">
+        <tr><th>English</th><th>German</th></tr>
+        <tr><td>dog</td><td>der Hund</td><td>die Katze</td></tr>
+        <tr><td onclick="alert(1)">cat</td><td>die Katze<script>alert(2)</script></td></tr>
+        <tr><td>bird <table><tr><td>nested</td></tr></table></td><td>der Vogel</td></tr>
+      </table>
+      </body></html>`);
+    expect(deck.title).toBe("Animals");
+    expect(deck.description).toBe("Say it in German.");
+    expect(deck.levels).toHaveLength(1);
+    expect(deck.levels[0].title).toBe("Pets");
+    expect(deck.levels[0].choices).toBe(2);
+    expect(deck.levels[0].cards.map((c) => [c.prompt, c.answer, c.wrong])).toEqual([
+      ["dog", "der Hund", ["die Katze"]],
+      ["cat", "die Katze", []],
+      ["bird <table><tbody><tr><td>nested</td></tr></tbody></table>", "der Vogel", []],
+    ]);
+  });
+
+  it("rejects what is no deck, and repairs what is damaged", () => {
+    expect(() => deckFromFile("hello")).toThrow();
+    expect(() => deckFromJson('{"title": "x"}')).toThrow(/no levels/);
+    const deck = readDeck({
+      id: "../../etc",
+      title: 42,
+      levels: [{ choices: 5, cards: [{ prompt: "<script>x</script>?", answer: ["no"], wrong: "no" }, null] }],
+      created: "yesterday",
+    });
+    expect(deck.id).toMatch(/^[\w-]+$/);
+    expect(deck.id).not.toBe("../../etc");
+    expect(deck.title).toBe("Untitled deck");
+    expect(deck.levels[0].choices).toBe(4);
+    expect(deck.levels[0].title).toBe("Level 1");
+    expect(deck.levels[0].cards[0]).toMatchObject({ prompt: "?", answer: "", wrong: [] });
+    expect(deck.levels[0].cards[1]).toMatchObject({ prompt: "", answer: "", wrong: [] });
+    expect(typeof deck.created).toBe("number");
+  });
+
+  it("makes fresh ids for a copy", () => {
+    const deck = sampleDeck();
+    const copy = withFreshIds(deck);
+    expect(copy.id).not.toBe(deck.id);
+    expect(copy.levels[0].cards[0].id).not.toBe("ch");
+    expect(copy.levels[0].cards[0].wrong).not.toBe(deck.levels[0].cards[0].wrong);
+  });
+
+  it("reads cards in bulk, from a spreadsheet or typed", () => {
+    const cards = parseBulk("7 × 8\t56\t54\t48\n\nSwitzerland; Bern; Zürich\nlonely");
+    expect(cards.map((c) => [c.prompt, c.answer, c.wrong])).toEqual([
+      ["7 × 8", "56", ["54", "48"]],
+      ["Switzerland", "Bern", ["Zürich"]],
+      ["lonely", "", []],
+    ]);
+  });
+
+  it("reads every deck of the library, and every level can be played", () => {
+    const index = JSON.parse(readFileSync(join(LIBRARY, "index.json"), "utf8")) as { file: string; id: string }[];
+    expect(index.length).toBeGreaterThanOrEqual(4);
+    for (const entry of index) {
+      const deck = deckFromFile(readFileSync(join(LIBRARY, entry.file), "utf8"));
+      expect(deck.id).toBe(entry.id);
+      deck.levels.forEach((level, i) => {
+        expect(levelProblems(deck, i, plainText), `${deck.title}: ${level.title}`).toEqual([]);
+        const quiz = new Quiz(poolCards(deck, i), {}, level.choices);
+        for (let n = 0; n < 30; n++) {
+          const q = quiz.next();
+          expect(q.options.every((o) => o !== null), `${deck.title}: ${level.title}`).toBe(true);
+          expect(new Set(q.options).size).toBe(level.choices);
+        }
+      });
+    }
+  });
+});
+
+describe("storage", () => {
+  it("keeps the decks and the sessions, and the progress per deck", () => {
+    const backend = memory();
+    const storage = new Storage(backend);
+    const deck = sampleDeck();
+    storage.putDeck(deck);
+    const session = storage.createSession("  Ana  ");
+    expect(session.name).toBe("Ana");
+    const progress = progressOf(session, deck.id);
+    expect(recordWin(progress, 0, deck.levels[0].id, 2, 3)).toBe(true);
+    expect(recordWin(progress, 0, deck.levels[0].id, 1, 3)).toBe(false);
+    storage.touch(session);
+
+    const again = new Storage(backend);
+    expect(again.decks).toHaveLength(1);
+    expect(again.deck(deck.id)?.levels[0].cards[3].answer).toBe(deck.levels[0].cards[3].answer);
+    expect(again.lastSession()?.name).toBe("Ana");
+    expect(again.lastSession()?.progress[deck.id].stars[deck.levels[0].id]).toBe(2);
+    expect(again.lastSession()?.progress[deck.id].opened).toBe(2);
+
+    again.deleteDeck(deck.id);
+    expect(again.lastSession()?.progress[deck.id]).toBeUndefined();
+  });
+
+  it("sanitizes what it loads, as anything could have written to the storage", () => {
+    const backend = memory();
+    backend.setItem(
+      STORAGE_KEY,
+      JSON.stringify({
+        app: "learn-by-boxing",
+        decks: [{ id: "d", title: "T", levels: [{ cards: [{ prompt: '<img src=x onerror="alert(1)">x', answer: "<svg onload=alert(1)>" }] }] }],
+        sessions: [{ id: "s", name: "<b>Bo</b>", input: "evil", progress: { d: { opened: 1e9, stats: { c: { seen: "x" } } } } }],
+      }),
+    );
+    const storage = new Storage(backend);
+    expect(storage.decks[0].levels[0].cards[0]).toMatchObject({ prompt: "x", answer: "" });
+    const s = storage.session("s")!;
+    expect(s.name).toBe("<b>Bo</b>");
+    expect(s.input).toBe("camera");
+    expect(s.progress.d.opened).toBe(500);
+    expect(s.progress.d.stats.c.seen).toBe(0);
+  });
+
+  it("starts afresh on broken data, but keeps a copy of it", () => {
+    const backend = memory();
+    backend.setItem(STORAGE_KEY, "{broken");
+    const storage = new Storage(backend);
+    expect(storage.decks).toEqual([]);
+    expect([...backend.data.keys()].some((k) => k.startsWith(`${STORAGE_KEY}-unreadable-`))).toBe(true);
+  });
+
+  it("exports everything and imports it, replacing or merging", () => {
+    const a = new Storage(memory());
+    a.putDeck(sampleDeck());
+    a.createSession("Ana");
+    const exported = JSON.parse(a.exportAll());
+
+    const b = new Storage(memory());
+    const own = newDeck("Mine");
+    b.putDeck(own);
+    b.importAll(exported, "merge");
+    expect(b.decks.map((d) => d.title).sort()).toEqual(["Capitals", "Mine"]);
+    expect(b.sessions().map((s) => s.name)).toEqual(["Ana"]);
+
+    b.importAll(exported, "replace");
+    expect(b.decks.map((d) => d.title)).toEqual(["Capitals"]);
+    expect(() => b.importAll({ hello: 1 }, "replace")).toThrow(/no Learn by Boxing data/);
+  });
+
+  it("says when the storage is full", () => {
+    const backend = memory();
+    const storage = new Storage(backend);
+    let message = "";
+    storage.onSaveError = (m) => (message = m);
+    backend.setItem = () => {
+      throw new DOMException("full", "QuotaExceededError");
+    };
+    expect(storage.putDeck(sampleDeck())).toBe(false);
+    expect(message).toMatch(/full/);
+  });
+});

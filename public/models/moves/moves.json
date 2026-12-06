@@ -1,0 +1,36 @@
+{
+  "classes": [
+    "none",
+    "straight_left",
+    "straight_right",
+    "hook_left",
+    "hook_right",
+    "uppercut_left",
+    "uppercut_right",
+    "kick_left",
+    "kick_right",
+    "duck",
+    "jump",
+    "slip_left",
+    "slip_right",
+    "cover"
+  ],
+  "offsets": [
+    0.0,
+    0.1,
+    0.2,
+    0.30000000000000004
+  ],
+  "format": "xgboost",
+  "model": "moves_xgboost.json",
+  "trained_on": [
+    "fight-floor-20261114-094437.jsonl",
+    "fight-floor-20261114-161309.jsonl",
+    "fight-floor-20261114-164156.jsonl",
+    "fight-floor-20261114-200552.jsonl",
+    "fight-floor-20261114-204458.jsonl",
+    "fight-floor-20261114-201645.jsonl",
+    "fight-floor-20261114-203041.jsonl"
+  ],
+  "samples": 315702
+}

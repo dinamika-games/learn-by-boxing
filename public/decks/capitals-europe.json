@@ -1,0 +1,661 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "capitals-europe",
+  "title": "Capitals of Europe",
+  "description": "Which city is the capital? The big cities which are not are the traps.",
+  "lang": "",
+  "levels": [
+   {
+    "id": "capitals-west",
+    "title": "West",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "bEd7K3gl1p_f",
+      "prompt": "Switzerland",
+      "answer": "Bern",
+      "wrong": [
+       "Zürich",
+       "Geneva",
+       "Basel"
+      ]
+     },
+     {
+      "id": "cCwNwwFXUhQT",
+      "prompt": "Germany",
+      "answer": "Berlin",
+      "wrong": [
+       "Munich",
+       "Frankfurt",
+       "Bonn"
+      ]
+     },
+     {
+      "id": "lG3p04zd082D",
+      "prompt": "Austria",
+      "answer": "Vienna",
+      "wrong": [
+       "Salzburg",
+       "Innsbruck"
+      ]
+     },
+     {
+      "id": "xeO0c3ptqvTP",
+      "prompt": "France",
+      "answer": "Paris",
+      "wrong": [
+       "Lyon",
+       "Marseille"
+      ]
+     },
+     {
+      "id": "FhTtcWzW7b-j",
+      "prompt": "Italy",
+      "answer": "Rome",
+      "wrong": [
+       "Milan",
+       "Venice"
+      ]
+     },
+     {
+      "id": "71JtcRs3aq-p",
+      "prompt": "Spain",
+      "answer": "Madrid",
+      "wrong": [
+       "Barcelona",
+       "Seville"
+      ]
+     },
+     {
+      "id": "c_JphMtUpaik",
+      "prompt": "Portugal",
+      "answer": "Lisbon",
+      "wrong": [
+       "Porto"
+      ]
+     },
+     {
+      "id": "ojitQ4DSOvD7",
+      "prompt": "United Kingdom",
+      "answer": "London",
+      "wrong": [
+       "Manchester",
+       "Edinburgh"
+      ]
+     },
+     {
+      "id": "mEnb8Uw2Tdn5",
+      "prompt": "Ireland",
+      "answer": "Dublin",
+      "wrong": [
+       "Cork",
+       "Belfast"
+      ]
+     },
+     {
+      "id": "vj-VCBFbpme3",
+      "prompt": "Netherlands",
+      "answer": "Amsterdam",
+      "wrong": [
+       "Rotterdam",
+       "The Hague"
+      ]
+     },
+     {
+      "id": "qzgb7WqC2lmt",
+      "prompt": "Belgium",
+      "answer": "Brussels",
+      "wrong": [
+       "Antwerp",
+       "Bruges"
+      ]
+     },
+     {
+      "id": "cByi4fpLb9yj",
+      "prompt": "Luxembourg",
+      "answer": "Luxembourg",
+      "wrong": [
+       "Esch-sur-Alzette"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "capitals-centre",
+    "title": "Centre and south-east",
+    "choices": 6,
+    "review": true,
+    "cards": [
+     {
+      "id": "uVs39rL4AR33",
+      "prompt": "Poland",
+      "answer": "Warsaw",
+      "wrong": [
+       "Kraków",
+       "Gdańsk"
+      ]
+     },
+     {
+      "id": "uJkHNi1zg4jE",
+      "prompt": "Czechia",
+      "answer": "Prague",
+      "wrong": [
+       "Brno"
+      ]
+     },
+     {
+      "id": "wgZl61I0IgUL",
+      "prompt": "Slovakia",
+      "answer": "Bratislava",
+      "wrong": [
+       "Košice"
+      ]
+     },
+     {
+      "id": "tL7xlkg22A73",
+      "prompt": "Hungary",
+      "answer": "Budapest",
+      "wrong": [
+       "Debrecen"
+      ]
+     },
+     {
+      "id": "2VxLGLUNKvQU",
+      "prompt": "Slovenia",
+      "answer": "Ljubljana",
+      "wrong": [
+       "Maribor"
+      ]
+     },
+     {
+      "id": "wsC8Dlx12uPV",
+      "prompt": "Croatia",
+      "answer": "Zagreb",
+      "wrong": [
+       "Split",
+       "Dubrovnik"
+      ]
+     },
+     {
+      "id": "3DH7sa83mfbZ",
+      "prompt": "Serbia",
+      "answer": "Belgrade",
+      "wrong": [
+       "Novi Sad"
+      ]
+     },
+     {
+      "id": "kEsoiyTk8PuM",
+      "prompt": "Romania",
+      "answer": "Bucharest",
+      "wrong": [
+       "Cluj-Napoca"
+      ]
+     },
+     {
+      "id": "RJ480OgcRC3V",
+      "prompt": "Bulgaria",
+      "answer": "Sofia",
+      "wrong": [
+       "Plovdiv",
+       "Varna"
+      ]
+     },
+     {
+      "id": "lqvQIdGiA_Lp",
+      "prompt": "Greece",
+      "answer": "Athens",
+      "wrong": [
+       "Thessaloniki"
+      ]
+     },
+     {
+      "id": "_e_b_-36Feeo",
+      "prompt": "Bosnia and Herzegovina",
+      "answer": "Sarajevo",
+      "wrong": [
+       "Banja Luka",
+       "Mostar"
+      ]
+     },
+     {
+      "id": "eevwIX1D2rv2",
+      "prompt": "North Macedonia",
+      "answer": "Skopje",
+      "wrong": [
+       "Ohrid"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "capitals-north",
+    "title": "North and east",
+    "choices": 6,
+    "review": true,
+    "cards": [
+     {
+      "id": "QJjF2OBxY8aT",
+      "prompt": "Sweden",
+      "answer": "Stockholm",
+      "wrong": [
+       "Gothenburg",
+       "Malmö"
+      ]
+     },
+     {
+      "id": "RRWn_PBKFEkD",
+      "prompt": "Norway",
+      "answer": "Oslo",
+      "wrong": [
+       "Bergen"
+      ]
+     },
+     {
+      "id": "Krgbxshpiirs",
+      "prompt": "Denmark",
+      "answer": "Copenhagen",
+      "wrong": [
+       "Aarhus"
+      ]
+     },
+     {
+      "id": "ABJ_rzren5hl",
+      "prompt": "Finland",
+      "answer": "Helsinki",
+      "wrong": [
+       "Tampere",
+       "Turku"
+      ]
+     },
+     {
+      "id": "KKUG1YmPx7Hd",
+      "prompt": "Iceland",
+      "answer": "Reykjavík",
+      "wrong": [
+       "Akureyri"
+      ]
+     },
+     {
+      "id": "PR_tY_nhESWk",
+      "prompt": "Estonia",
+      "answer": "Tallinn",
+      "wrong": [
+       "Tartu"
+      ]
+     },
+     {
+      "id": "HTK8jEXkFU3l",
+      "prompt": "Latvia",
+      "answer": "Riga",
+      "wrong": [
+       "Daugavpils"
+      ]
+     },
+     {
+      "id": "j0zO0xIH-vPx",
+      "prompt": "Lithuania",
+      "answer": "Vilnius",
+      "wrong": [
+       "Kaunas"
+      ]
+     },
+     {
+      "id": "wsHt7SLMfVYb",
+      "prompt": "Ukraine",
+      "answer": "Kyiv",
+      "wrong": [
+       "Lviv",
+       "Odesa"
+      ]
+     },
+     {
+      "id": "xiN4Aazd1Nx1",
+      "prompt": "Moldova",
+      "answer": "Chișinău",
+      "wrong": [
+       "Tiraspol"
+      ]
+     },
+     {
+      "id": "J32cy7g6RqPO",
+      "prompt": "Albania",
+      "answer": "Tirana",
+      "wrong": [
+       "Durrës"
+      ]
+     },
+     {
+      "id": "RrhQo-eokxyg",
+      "prompt": "Malta",
+      "answer": "Valletta",
+      "wrong": [
+       "Mdina"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "capitals-all",
+    "title": "Title fight · All of Europe",
+    "choices": 6,
+    "review": false,
+    "cards": [
+     {
+      "id": "m3Y9qkcAwqX4",
+      "prompt": "Switzerland",
+      "answer": "Bern",
+      "wrong": [
+       "Zürich",
+       "Geneva",
+       "Basel"
+      ]
+     },
+     {
+      "id": "4g-VxwzFgOsj",
+      "prompt": "Germany",
+      "answer": "Berlin",
+      "wrong": [
+       "Munich",
+       "Frankfurt",
+       "Bonn"
+      ]
+     },
+     {
+      "id": "-79OJ22JT6k8",
+      "prompt": "Austria",
+      "answer": "Vienna",
+      "wrong": [
+       "Salzburg",
+       "Innsbruck"
+      ]
+     },
+     {
+      "id": "GwrqE06gmXjk",
+      "prompt": "France",
+      "answer": "Paris",
+      "wrong": [
+       "Lyon",
+       "Marseille"
+      ]
+     },
+     {
+      "id": "I9UGhPeMF2FV",
+      "prompt": "Italy",
+      "answer": "Rome",
+      "wrong": [
+       "Milan",
+       "Venice"
+      ]
+     },
+     {
+      "id": "e18MTdnquK4O",
+      "prompt": "Spain",
+      "answer": "Madrid",
+      "wrong": [
+       "Barcelona",
+       "Seville"
+      ]
+     },
+     {
+      "id": "jxQcovGUc52L",
+      "prompt": "Portugal",
+      "answer": "Lisbon",
+      "wrong": [
+       "Porto"
+      ]
+     },
+     {
+      "id": "XB_1vVQPz98Y",
+      "prompt": "United Kingdom",
+      "answer": "London",
+      "wrong": [
+       "Manchester",
+       "Edinburgh"
+      ]
+     },
+     {
+      "id": "ofKwdkqgaoCD",
+      "prompt": "Ireland",
+      "answer": "Dublin",
+      "wrong": [
+       "Cork",
+       "Belfast"
+      ]
+     },
+     {
+      "id": "sgjeO5Oyv8cm",
+      "prompt": "Netherlands",
+      "answer": "Amsterdam",
+      "wrong": [
+       "Rotterdam",
+       "The Hague"
+      ]
+     },
+     {
+      "id": "qWCDDEsOXDq3",
+      "prompt": "Belgium",
+      "answer": "Brussels",
+      "wrong": [
+       "Antwerp",
+       "Bruges"
+      ]
+     },
+     {
+      "id": "JzkdaMCdGSfj",
+      "prompt": "Luxembourg",
+      "answer": "Luxembourg",
+      "wrong": [
+       "Esch-sur-Alzette"
+      ]
+     },
+     {
+      "id": "YDW9Hc-WQ5RZ",
+      "prompt": "Poland",
+      "answer": "Warsaw",
+      "wrong": [
+       "Kraków",
+       "Gdańsk"
+      ]
+     },
+     {
+      "id": "uYNkRaSch7zU",
+      "prompt": "Czechia",
+      "answer": "Prague",
+      "wrong": [
+       "Brno"
+      ]
+     },
+     {
+      "id": "ZeYKFYIaPdrE",
+      "prompt": "Slovakia",
+      "answer": "Bratislava",
+      "wrong": [
+       "Košice"
+      ]
+     },
+     {
+      "id": "cxO_6i4BaUmU",
+      "prompt": "Hungary",
+      "answer": "Budapest",
+      "wrong": [
+       "Debrecen"
+      ]
+     },
+     {
+      "id": "hM5EiuVaThPe",
+      "prompt": "Slovenia",
+      "answer": "Ljubljana",
+      "wrong": [
+       "Maribor"
+      ]
+     },
+     {
+      "id": "F1tzHGQTxLx4",
+      "prompt": "Croatia",
+      "answer": "Zagreb",
+      "wrong": [
+       "Split",
+       "Dubrovnik"
+      ]
+     },
+     {
+      "id": "Pz1vEguFOFQO",
+      "prompt": "Serbia",
+      "answer": "Belgrade",
+      "wrong": [
+       "Novi Sad"
+      ]
+     },
+     {
+      "id": "oizVhi6aZ2Q5",
+      "prompt": "Romania",
+      "answer": "Bucharest",
+      "wrong": [
+       "Cluj-Napoca"
+      ]
+     },
+     {
+      "id": "inOEnfVluB25",
+      "prompt": "Bulgaria",
+      "answer": "Sofia",
+      "wrong": [
+       "Plovdiv",
+       "Varna"
+      ]
+     },
+     {
+      "id": "y8L4m9vG_9gL",
+      "prompt": "Greece",
+      "answer": "Athens",
+      "wrong": [
+       "Thessaloniki"
+      ]
+     },
+     {
+      "id": "fP-Y5njA-l1P",
+      "prompt": "Bosnia and Herzegovina",
+      "answer": "Sarajevo",
+      "wrong": [
+       "Banja Luka",
+       "Mostar"
+      ]
+     },
+     {
+      "id": "_IlJe1jbXSmH",
+      "prompt": "North Macedonia",
+      "answer": "Skopje",
+      "wrong": [
+       "Ohrid"
+      ]
+     },
+     {
+      "id": "g3uovaHRnHqr",
+      "prompt": "Sweden",
+      "answer": "Stockholm",
+      "wrong": [
+       "Gothenburg",
+       "Malmö"
+      ]
+     },
+     {
+      "id": "_kVS-cbNb7Qb",
+      "prompt": "Norway",
+      "answer": "Oslo",
+      "wrong": [
+       "Bergen"
+      ]
+     },
+     {
+      "id": "FPy28GfXzSXf",
+      "prompt": "Denmark",
+      "answer": "Copenhagen",
+      "wrong": [
+       "Aarhus"
+      ]
+     },
+     {
+      "id": "I_VML37rJnDv",
+      "prompt": "Finland",
+      "answer": "Helsinki",
+      "wrong": [
+       "Tampere",
+       "Turku"
+      ]
+     },
+     {
+      "id": "ATOo14uORMQw",
+      "prompt": "Iceland",
+      "answer": "Reykjavík",
+      "wrong": [
+       "Akureyri"
+      ]
+     },
+     {
+      "id": "OmD3HiajRFS9",
+      "prompt": "Estonia",
+      "answer": "Tallinn",
+      "wrong": [
+       "Tartu"
+      ]
+     },
+     {
+      "id": "us5kCrvzkcy_",
+      "prompt": "Latvia",
+      "answer": "Riga",
+      "wrong": [
+       "Daugavpils"
+      ]
+     },
+     {
+      "id": "gfhby3ZaaDuD",
+      "prompt": "Lithuania",
+      "answer": "Vilnius",
+      "wrong": [
+       "Kaunas"
+      ]
+     },
+     {
+      "id": "iMVB__3pbi_e",
+      "prompt": "Ukraine",
+      "answer": "Kyiv",
+      "wrong": [
+       "Lviv",
+       "Odesa"
+      ]
+     },
+     {
+      "id": "tBHoF7ULPciC",
+      "prompt": "Moldova",
+      "answer": "Chișinău",
+      "wrong": [
+       "Tiraspol"
+      ]
+     },
+     {
+      "id": "e5DE4D-7soah",
+      "prompt": "Albania",
+      "answer": "Tirana",
+      "wrong": [
+       "Durrës"
+      ]
+     },
+     {
+      "id": "6Lo-aP-ANZcA",
+      "prompt": "Malta",
+      "answer": "Valletta",
+      "wrong": [
+       "Mdina"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000
+ }
+}
