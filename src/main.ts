@@ -5,6 +5,7 @@
 import "./style.css";
 import { poolCards, type Deck } from "./content/model";
 import { escapeHtml, plainText } from "./content/sanitize";
+import { contactLink } from "./contact";
 import { Editor } from "./editor/editor";
 import { download, pickFile } from "./editor/files";
 import { installMissing, loadLibrary, type LibraryEntry } from "./library";
@@ -97,8 +98,9 @@ function titleScreen(): void {
         <button class="data">Back up &amp; restore</button>
       </div>
       <p class="small">Works offline. The camera picture stays on this computer; everything is saved in this browser.</p>
-      <p class="small">To host Learn by Boxing for your school, contact marko at ristin dot ch.</p>
+      <p class="small host">To host Learn by Boxing for your school, write to <span class="contact-slot"></span>.</p>
     </div>`);
+  screen.querySelector(".contact-slot")?.replaceWith(contactLink());
   on(".continue", "click", () => openSession(last!));
   on(".sessions", "click", () => sessionsScreen());
   on(".edit", "click", () => openEditor());
@@ -667,6 +669,12 @@ function frame(time: number): void {
 requestAnimationFrame(frame);
 
 window.addEventListener("keydown", (e) => {
+  if (e.code === "Escape" && editor.isOpen) {
+    // NOTE: Nothing of the editor has the focus (else the editor handles the key itself).
+    editor.close();
+    titleScreen();
+    return;
+  }
   if (e.code !== "Escape" || fight !== null || !screen.classList.contains("visible")) {
     return;
   }

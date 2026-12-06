@@ -1,22 +1,23 @@
-// The editor of the decks, for the mouse and the keyboard: the decks on the
-// left; the deck, its levels and the cards of a level on the right. Every
-// change is saved at once (sanitized); the text fields keep what was typed,
-// and a preview under each shows what the game will show.
+// The editor of the decks, for the mouse and the keyboard. On the left, the
+// decks, the levels of the open deck and the cards of the open level, only to
+// pick one; on the right, the form of the one thing picked: a deck, a level or
+// a single card. Every change is saved at once (sanitized); the fields keep
+// what was typed, and the preview shows what the game will show.
 
 import { deckFromFile, deckToHtml, deckToJson } from "../content/interchange";
-import { CHOICES, levelProblems, newCard, newDeck, newLevel, withFreshIds, type Card, type Choices, type Deck } from "../content/model";
+import { CHOICES, levelProblems, newCard, newDeck, newLevel, withFreshIds, type Choices, type Deck } from "../content/model";
 import { escapeHtml, plainText, renderInto, safeImageUrl, sanitize, sanitizeChecked } from "../content/sanitize";
-import { loadLibrary } from "../library";
 import type { Storage } from "../storage";
 import { download, pickFile, pickImage } from "./files";
 
 const CHOICE_LABELS: Record<Choices, string> = {
-  2: "2 choices: left and right hook",
-  4: "4 choices: hooks and uppercuts",
-  6: "6 choices: hooks, jabs and uppercuts",
+  2: "2 (the hooks)",
+  4: "4 (the hooks and the uppercuts)",
+  6: "6 (the hooks, the uppercuts and the jabs)",
 };
 
-type CardField = "prompt" | "answer" | "wrong";
+/** What the form on the right edits. */
+type View = { kind: "deck" } | { kind: "level"; level: number } | { kind: "card"; level: number; card: number };
 
 function fileName(title: string, extension: string): string {
   const base = title
@@ -28,12 +29,18 @@ function fileName(title: string, extension: string): string {
   return `${base || "deck"}.${extension}`;
 }
 
+/** The text of a card for the list on the left. */
+function cardLabel(prompt: string, answer: string): string {
+  const p = plainText(prompt) || "(no prompt)";
+  const a = plainText(answer) || "?";
+  return `${p.slice(0, 40)} → ${a.slice(0, 30)}`;
+}
+
 export class Editor {
   isOpen = false;
   private deckId: string | null = null;
-  private levelIndex = 0;
+  private view: View = { kind: "deck" };
   private saveTimer = 0;
-  private focused: HTMLTextAreaElement | HTMLInputElement | null = null;
 
   constructor(
     private readonly root: HTMLElement,
@@ -41,15 +48,9 @@ export class Editor {
     private readonly onBack: () => void,
   ) {
     root.addEventListener("input", (e) => this.input(e));
-    root.addEventListener("click", (e) => void this.click(e));
     root.addEventListener("change", (e) => this.change(e));
+    root.addEventListener("click", (e) => void this.click(e));
     root.addEventListener("keydown", (e) => this.key(e));
-    root.addEventListener("focusin", (e) => {
-      const t = e.target as HTMLElement;
-      if (t instanceof HTMLTextAreaElement || (t instanceof HTMLInputElement && t.type === "text")) {
-        this.focused = t;
-      }
-    });
   }
 
   open(): void {
@@ -58,7 +59,7 @@ export class Editor {
     document.body.classList.add("editing");
     if (this.deck === null) {
       this.deckId = this.storage.decks[0]?.id ?? null;
-      this.levelIndex = 0;
+      this.view = { kind: "deck" };
     }
     this.render();
   }
@@ -80,7 +81,6 @@ export class Editor {
 
   // ------------------------------------------------------------ saving
 
-  /** Save soon (typing); every structural change saves at once. */
   private saveSoon(): void {
     clearTimeout(this.saveTimer);
     this.saveTimer = window.setTimeout(() => this.flush(), 400);
@@ -94,198 +94,197 @@ export class Editor {
     }
   }
 
-  private saveNow(): void {
+  /** Save, and show what is picked anew (after a change of the structure). */
+  private go(view: View): void {
     this.flush();
+    this.view = view;
     this.render();
   }
 
   // ------------------------------------------------------------ rendering
 
   private render(): void {
-    const decks = this.storage.decks;
     const deck = this.deck;
-    if (deck !== null) {
-      this.levelIndex = Math.min(Math.max(0, this.levelIndex), deck.levels.length - 1);
+    if (deck !== null && this.view.kind !== "deck") {
+      // NOTE: What was picked may be gone (deleted, moved): fall back to what holds it.
+      const level = deck.levels[this.view.level];
+      if (level === undefined) {
+        this.view = { kind: "deck" };
+      } else if (this.view.kind === "card" && level.cards[this.view.card] === undefined) {
+        this.view = { kind: "level", level: this.view.level };
+      }
     }
-    const list = decks
-      .map(
-        (d) => `<button class="ed-deck-item ${d.id === this.deckId ? "selected" : ""}" data-action="select-deck" data-id="${escapeHtml(d.id)}">
-          <b>${escapeHtml(d.title)}</b><small>${d.levels.length} level${d.levels.length === 1 ? "" : "s"} · ${d.levels.reduce((n, l) => n + l.cards.length, 0)} cards</small></button>`,
-      )
-      .join("");
-    const scroll = this.root.querySelector(".ed-main")?.scrollTop ?? 0;
-    // NOTE: Only our own markup and escaped names go through innerHTML; the HTML of the cards goes into the text fields as
-    // their value, and into the previews as sanitized nodes (see fillCards).
+    const scroll = this.root.querySelector(".ed-nav")?.scrollTop ?? 0;
+    // NOTE: Only our own markup and escaped text go through innerHTML; the HTML of the cards goes into the fields as their
+    // value, and into the preview as sanitized nodes.
     this.root.innerHTML = `
       <header class="ed-header">
-        <h1>🥊 Deck editor</h1>
-        <span class="ed-saved" aria-live="polite"></span>
-        <button data-action="back">Back to the game</button>
+        <button class="ed-home" data-action="back" title="Back to the game (Esc)">⌂ Back to the game</button>
+        <h1>Deck editor</h1>
+        <span class="ed-saved"></span>
       </header>
       <div class="ed-body">
-        <aside class="ed-decks">
-          <h2>Decks</h2>
-          <div class="ed-deck-list">${list || "<p>No decks yet.</p>"}</div>
-          <button data-action="new-deck">＋ New deck</button>
-          <button data-action="import-deck">Import a deck (JSON or HTML)…</button>
-          <button data-action="library">Load from the library…</button>
-          <div class="ed-library"></div>
-        </aside>
-        <main class="ed-main">${deck === null ? '<p class="ed-empty">Pick a deck on the left, or make a new one.</p>' : this.deckHtml(deck)}</main>
+        <nav class="ed-nav">${this.navHtml()}</nav>
+        <main class="ed-form">${deck === null ? '<p class="ed-empty">Make a new deck, or import one, on the left.</p>' : this.formHtml(deck)}</main>
       </div>`;
+    this.root.querySelector(".ed-nav")!.scrollTop = scroll;
     if (deck !== null) {
-      this.fillDeck(deck);
+      this.fill(deck);
     }
-    this.root.querySelector(".ed-main")!.scrollTop = scroll;
   }
 
-  private deckHtml(deck: Deck): string {
-    const level = deck.levels[this.levelIndex];
-    const tabs = deck.levels
-      .map(
-        (l, i) =>
-          `<button class="ed-level-tab ${i === this.levelIndex ? "selected" : ""}" data-action="select-level" data-index="${i}">${i + 1}. ${escapeHtml(l.title)} <small>(${l.cards.length})</small></button>`,
-      )
+  private navHtml(): string {
+    const v = this.view;
+    const openLevel = v.kind === "deck" ? -1 : v.level;
+    const decks = this.storage.decks
+      .map((deck) => {
+        const current = deck.id === this.deckId;
+        let tree = "";
+        if (current) {
+          const levels = deck.levels
+            .map((level, i) => {
+              const cards =
+                i !== openLevel
+                  ? ""
+                  : level.cards
+                      .map(
+                        (card, j) =>
+                          `<button class="ed-item ed-card ${v.kind === "card" && v.card === j ? "selected" : ""}" data-go="card" data-level="${i}" data-card="${j}">${escapeHtml(cardLabel(card.prompt, card.answer))}</button>`,
+                      )
+                      .join("") + `<button class="ed-add ed-card" data-action="new-card" data-level="${i}">＋ New card</button>`;
+              return `<button class="ed-item ed-level ${v.kind === "level" && v.level === i ? "selected" : ""}" data-go="level" data-level="${i}">${i + 1}. ${escapeHtml(level.title)} <small>${level.cards.length}</small></button>${cards}`;
+            })
+            .join("");
+          tree = `${levels}<button class="ed-add ed-level" data-action="new-level">＋ New level</button>`;
+        }
+        return `<button class="ed-item ed-deck ${current && v.kind === "deck" ? "selected" : ""}" data-go="deck" data-deck="${escapeHtml(deck.id)}">${escapeHtml(deck.title)}</button>${tree}`;
+      })
       .join("");
-    const choiceOptions = CHOICES.map((c) => `<option value="${c}" ${level?.choices === c ? "selected" : ""}>${CHOICE_LABELS[c]}</option>`).join("");
-    return `
-      <section class="ed-deck">
-        <div class="ed-row">
-          <label class="grow">Title <input type="text" data-deck="title" maxlength="200" /></label>
-          <label>Language of the prompts <input type="text" data-deck="lang" maxlength="35" size="6" placeholder="e.g. ja" title="A language code (BCP 47), such as ja, de or fr: it picks the right fonts. Leave it empty if unsure." /></label>
-        </div>
-        <label>Description <textarea data-deck="description" rows="2" maxlength="4000"></textarea></label>
-        <div class="ed-row ed-actions">
+    return `${decks}
+      <div class="ed-nav-actions">
+        <button data-action="new-deck">＋ New deck</button>
+        <button data-action="import-deck">Import a deck…</button>
+      </div>`;
+  }
+
+  private formHtml(deck: Deck): string {
+    const v = this.view;
+    if (v.kind === "deck") {
+      return `
+        <h2>Deck</h2>
+        <label>Title <input type="text" data-deck="title" maxlength="200" /></label>
+        <label>Description <textarea data-deck="description" rows="3" maxlength="4000"></textarea></label>
+        <label class="short">Language of the prompts <small>(optional)</small> <input type="text" data-deck="lang" maxlength="35" placeholder="e.g. ja" /></label>
+        <p class="ed-note">A language code such as <code>ja</code>, <code>zh</code> or <code>ko</code>. Needed only for Chinese, Japanese and Korean: they share many characters but write some of them differently, and the code makes the browser draw them the right way. For any other language, leave it empty; it only helps screen readers pronounce the prompts.</p>
+        <div class="ed-buttons">
           <button data-action="export-json">Export as JSON</button>
           <button data-action="export-html">Export as HTML</button>
-          <button data-action="duplicate-deck">Duplicate the deck</button>
           <button class="danger" data-action="delete-deck">Delete the deck</button>
-        </div>
-      </section>
-      <nav class="ed-levels">${tabs}<button data-action="new-level">＋ Level</button></nav>
-      ${
-        level === undefined
-          ? '<p class="ed-empty">The deck has no levels: add one.</p>'
-          : `
-      <section class="ed-level">
-        <div class="ed-row">
-          <label class="grow">Level title <input type="text" data-level="title" maxlength="200" /></label>
-          <label>Answers <select data-level="choices">${choiceOptions}</select></label>
-          <label class="check"><input type="checkbox" data-level="review" /> Mix in the cards of the levels before it</label>
-        </div>
-        <div class="ed-row ed-actions">
-          <button data-action="level-up" ${this.levelIndex === 0 ? "disabled" : ""}>Move the level left</button>
-          <button data-action="level-down" ${this.levelIndex === deck.levels.length - 1 ? "disabled" : ""}>Move the level right</button>
-          <button data-action="duplicate-level">Duplicate the level</button>
-          <button class="danger" data-action="delete-level">Delete the level</button>
-        </div>
+        </div>`;
+    }
+    const level = deck.levels[v.level];
+    if (v.kind === "level") {
+      const options = CHOICES.map((c) => `<option value="${c}" ${level.choices === c ? "selected" : ""}>${CHOICE_LABELS[c]}</option>`).join("");
+      return `
+        <h2>Level ${v.level + 1}</h2>
+        <label>Title <input type="text" data-level="title" maxlength="200" /></label>
+        <label class="short">Answers to choose from <select data-level="choices">${options}</select></label>
+        <label class="check"><input type="checkbox" data-level="review" /> Also ask the cards of the levels before it</label>
         <ul class="ed-problems"></ul>
-        <div class="ed-toolbar">
-          <span>Insert into the field you edit:</span>
-          <button data-action="insert-image-url">Image by URL…</button>
-          <button data-action="insert-image-file">Image from a file…</button>
-          <button data-action="wrap" data-tag="b"><b>Bold</b></button>
-          <button data-action="wrap" data-tag="i"><i>Italic</i></button>
-          <button data-action="insert" data-text="<br>">Line break</button>
-          <span class="spacer"></span>
-          <button data-action="bulk">Add many cards…</button>
-        </div>
-        <details class="ed-help">
-          <summary>How to write the cards</summary>
-          <p>A card has a <b>prompt</b> (what is asked) and its right <b>answer</b>. The <b>wrong answers</b> are optional, one a line:
-          the game shows them first (they are the best for look-alikes and typical mistakes), and fills the rest of the punches with the answers of the other cards of the level.</p>
-          <p>Write plain text, or HTML: <code>&lt;b&gt;</code>, <code>&lt;i&gt;</code>, <code>&lt;br&gt;</code>, <code>&lt;sub&gt;</code>, <code>&lt;sup&gt;</code>, <code>&lt;ruby&gt;</code>, lists, tables,
-          <code>&lt;span style="color: red"&gt;</code> and images by URL (<code>&lt;img src="https://…" alt="…"&gt;</code>) or from a file.
-          Anything active (scripts, event handlers, frames, forms, links, SVG) is removed. Images by URL need the network while playing; images from a file are kept in the deck (they take room in the storage of the browser).</p>
-          <p>Keys: <kbd>Ctrl</kbd>+<kbd>Enter</kbd> adds a card after the one you edit; <kbd>Tab</kbd> goes to the next field.</p>
-        </details>
-        <div class="ed-bulk" hidden>
-          <p>One card a line: the prompt, then the answer, then any wrong answers, separated by tabs (paste from a spreadsheet) or by <code>;</code>.</p>
-          <textarea rows="8" class="ed-bulk-text" placeholder="7 × 8; 56; 54; 48&#10;Capital of Switzerland; Bern; Zürich; Geneva"></textarea>
-          <div class="ed-row"><button data-action="bulk-add">Add the cards</button><button data-action="bulk-cancel">Cancel</button></div>
-        </div>
-        <table class="ed-cards">
-          <thead><tr><th>#</th><th>Prompt</th><th>Answer</th><th>Wrong answers <small>(optional, one a line)</small></th><th></th></tr></thead>
-          <tbody></tbody>
-        </table>
-        <button class="primary" data-action="new-card">＋ Add a card</button>
-      </section>`
-      }`;
+        <div class="ed-buttons">
+          <button data-action="new-card" data-level="${v.level}">＋ New card</button>
+          <button data-action="level-up" ${v.level === 0 ? "disabled" : ""}>Move up</button>
+          <button data-action="level-down" ${v.level === deck.levels.length - 1 ? "disabled" : ""}>Move down</button>
+          <button class="danger" data-action="delete-level">Delete the level</button>
+        </div>`;
+    }
+    const card = level.cards[v.card];
+    return `
+      <h2>Card ${v.card + 1} of ${level.cards.length} <small>· ${escapeHtml(level.title)}</small></h2>
+      <label>Prompt <small>(what is asked)</small> <textarea data-card="prompt" rows="2"></textarea></label>
+      <div class="ed-picture">Add a picture to the prompt: <button data-action="image-file">From a file…</button> <button data-action="image-url">By its address…</button></div>
+      <label>Answer <small>(the right one)</small> <input type="text" data-card="answer" /></label>
+      <div class="ed-wrong">
+        <div class="ed-label">Wrong answers <small>(optional; the game asks these first, and takes the rest from the other cards)</small></div>
+        ${card.wrong.map((_, i) => this.wrongHtml(i)).join("")}
+        <button data-action="add-wrong">＋ Add a wrong answer</button>
+      </div>
+      <div class="ed-label">Preview</div>
+      <div class="ed-preview"><div class="ed-preview-prompt"></div><div class="ed-preview-answers"></div></div>
+      <p class="ed-note">Plain text, or HTML such as &lt;b&gt;bold&lt;/b&gt;, H&lt;sub&gt;2&lt;/sub&gt;O or &lt;img src="https://…"&gt;. Scripts and the like are removed.</p>
+      <div class="ed-buttons">
+        <button data-action="previous-card" ${v.card === 0 ? "disabled" : ""}>← Previous</button>
+        <button data-action="next-card">${v.card === level.cards.length - 1 ? "＋ New card" : "Next →"}</button>
+        <button class="danger" data-action="delete-card">Delete the card</button>
+      </div>`;
   }
 
-  /** Put the values in: as values of the fields and as sanitized nodes of the previews, never as markup. */
-  private fillDeck(deck: Deck): void {
-    const field = <T extends HTMLElement>(selector: string) => this.root.querySelector<T>(selector)!;
-    field<HTMLInputElement>('[data-deck="title"]').value = deck.title;
-    field<HTMLInputElement>('[data-deck="lang"]').value = deck.lang;
-    field<HTMLTextAreaElement>('[data-deck="description"]').value = deck.description;
-    const level = deck.levels[this.levelIndex];
-    if (level === undefined) {
+  private wrongHtml(i: number): string {
+    return `<div class="ed-wrong-row"><input type="text" data-wrong="${i}" /><button data-action="remove-wrong" data-index="${i}" title="Remove">✕</button></div>`;
+  }
+
+  /** Put the values in: as values of the fields and as sanitized nodes of the preview, never as markup. */
+  private fill(deck: Deck): void {
+    const set = (selector: string, value: string) => {
+      const field = this.root.querySelector<HTMLInputElement | HTMLTextAreaElement>(selector);
+      if (field !== null) field.value = value;
+    };
+    const v = this.view;
+    if (v.kind === "deck") {
+      set('[data-deck="title"]', deck.title);
+      set('[data-deck="description"]', deck.description);
+      set('[data-deck="lang"]', deck.lang);
       return;
     }
-    field<HTMLInputElement>('[data-level="title"]').value = level.title;
-    field<HTMLInputElement>('[data-level="review"]').checked = level.review;
-    const body = this.root.querySelector(".ed-cards tbody")!;
-    body.replaceChildren(...level.cards.map((card, i) => this.cardRow(card, i, level.cards.length, deck.lang)));
-    this.updateProblems();
+    const level = deck.levels[v.level];
+    if (v.kind === "level") {
+      set('[data-level="title"]', level.title);
+      this.root.querySelector<HTMLInputElement>('[data-level="review"]')!.checked = level.review;
+      this.updateProblems();
+      return;
+    }
+    const card = level.cards[v.card];
+    set('[data-card="prompt"]', card.prompt);
+    set('[data-card="answer"]', card.answer);
+    card.wrong.forEach((w, i) => set(`[data-wrong="${i}"]`, w));
+    this.updatePreview();
   }
 
-  private cardRow(card: Card, index: number, count: number, lang: string): HTMLTableRowElement {
-    const row = document.createElement("tr");
-    row.dataset.card = String(index);
-    row.innerHTML = `
-      <td class="num">${index + 1}</td>
-      <td><textarea data-field="prompt" rows="2" placeholder="What is asked"></textarea><div class="ed-preview" data-preview="prompt"></div></td>
-      <td><textarea data-field="answer" rows="2" placeholder="The right answer"></textarea><div class="ed-preview" data-preview="answer"></div></td>
-      <td><textarea data-field="wrong" rows="2" placeholder="One a line"></textarea><div class="ed-preview" data-preview="wrong"></div></td>
-      <td class="ed-card-actions">
-        <button data-action="card-up" title="Move up" ${index === 0 ? "disabled" : ""}>↑</button>
-        <button data-action="card-down" title="Move down" ${index === count - 1 ? "disabled" : ""}>↓</button>
-        <button data-action="card-delete" title="Delete the card" class="danger">✕</button>
-      </td>`;
-    row.querySelector<HTMLTextAreaElement>('[data-field="prompt"]')!.value = card.prompt;
-    row.querySelector<HTMLTextAreaElement>('[data-field="answer"]')!.value = card.answer;
-    row.querySelector<HTMLTextAreaElement>('[data-field="wrong"]')!.value = card.wrong.join("\n");
-    if (lang) {
-      row.querySelector('[data-preview="prompt"]')!.setAttribute("lang", lang);
+  private updatePreview(): void {
+    const box = this.root.querySelector(".ed-preview");
+    if (box === null) {
+      return;
     }
-    for (const f of ["prompt", "answer", "wrong"] as const) {
-      this.preview(row, f, row.querySelector<HTMLTextAreaElement>(`[data-field="${f}"]`)!.value);
-    }
-    return row;
-  }
-
-  /** Show what the game will show, and say when something was taken out. */
-  private preview(row: HTMLElement, field: CardField, value: string): void {
-    const box = row.querySelector<HTMLElement>(`[data-preview="${field}"]`)!;
-    const parts = field === "wrong" ? value.split("\n").filter((line) => line.trim() !== "") : [value];
-    const nodes: Node[] = [];
-    let removed = false;
-    for (const part of parts) {
-      const item = document.createElement("span");
-      item.className = "ed-preview-item";
-      renderInto(item, part);
-      nodes.push(item);
-      removed ||= sanitizeChecked(part).removed;
-    }
-    if (removed) {
+    const fields = [...this.root.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>("[data-card], [data-wrong]")];
+    const prompt = box.querySelector(".ed-preview-prompt")!;
+    renderInto(prompt, this.root.querySelector<HTMLTextAreaElement>('[data-card="prompt"]')!.value);
+    if (this.deck?.lang) prompt.setAttribute("lang", this.deck.lang);
+    const answers = [...this.root.querySelectorAll<HTMLInputElement>('[data-card="answer"], [data-wrong]')]
+      .filter((f) => f.value.trim() !== "")
+      .map((f) => {
+        const item = document.createElement("span");
+        item.className = f.dataset.card === "answer" ? "right" : "wrong";
+        renderInto(item, f.value);
+        return item;
+      });
+    const nodes: Node[] = [...answers];
+    if (fields.some((f) => sanitizeChecked(f.value).removed)) {
       const warning = document.createElement("span");
       warning.className = "ed-removed";
       warning.textContent = "⚠ Some markup is not allowed and is left out.";
       nodes.push(warning);
     }
-    box.replaceChildren(...nodes);
+    box.querySelector(".ed-preview-answers")!.replaceChildren(...nodes);
   }
 
   private updateProblems(): void {
     const deck = this.deck;
     const list = this.root.querySelector(".ed-problems");
-    if (deck === null || list === null || deck.levels[this.levelIndex] === undefined) {
+    if (deck === null || list === null || this.view.kind === "deck") {
       return;
     }
-    const problems = levelProblems(deck, this.levelIndex, plainText);
     list.replaceChildren(
-      ...problems.map((p) => {
+      ...levelProblems(deck, this.view.level, plainText).map((p) => {
         const li = document.createElement("li");
         li.textContent = p;
         return li;
@@ -293,10 +292,16 @@ export class Editor {
     );
   }
 
-  private showSaved(): void {
-    const label = this.root.querySelector(".ed-saved");
-    if (label !== null) {
-      label.textContent = "Saved";
+  /** Change the text of the picked item on the left as its title or card changes. */
+  private updateNav(text: string): void {
+    const item = this.root.querySelector(".ed-nav .selected");
+    if (item === null) {
+      return;
+    }
+    if (this.view.kind === "level") {
+      item.childNodes[0].textContent = `${this.view.level + 1}. ${text} `;
+    } else {
+      item.textContent = text;
     }
   }
 
@@ -305,158 +310,168 @@ export class Editor {
   private input(e: Event): void {
     const deck = this.deck;
     const target = e.target as HTMLInputElement | HTMLTextAreaElement;
+    const v = this.view;
     if (deck === null) {
       return;
     }
-    const level = deck.levels[this.levelIndex];
     if (target.dataset.deck !== undefined) {
       const key = target.dataset.deck as "title" | "description" | "lang";
       deck[key] = key === "lang" ? target.value.trim() : target.value;
-      if (key === "title") {
-        const item = this.root.querySelector(".ed-deck-item.selected b");
-        if (item !== null) item.textContent = target.value;
-      }
-    } else if (target.dataset.level === "title" && level !== undefined) {
-      level.title = target.value;
-    } else if (target.dataset.field !== undefined && level !== undefined) {
-      const row = target.closest<HTMLElement>("tr")!;
-      const card = level.cards[Number(row.dataset.card)];
-      const field = target.dataset.field as CardField;
-      if (field === "wrong") {
-        card.wrong = target.value
-          .split("\n")
-          .map(sanitize)
-          .filter((w) => w.trim() !== "");
-      } else {
-        card[field] = sanitize(target.value);
-      }
-      this.preview(row, field, target.value);
-      this.updateProblems();
+      if (key === "title") this.updateNav(target.value);
+    } else if (target.dataset.level === "title" && v.kind === "level") {
+      deck.levels[v.level].title = target.value;
+      this.updateNav(target.value);
+    } else if (v.kind === "card" && (target.dataset.card !== undefined || target.dataset.wrong !== undefined)) {
+      const card = deck.levels[v.level].cards[v.card];
+      if (target.dataset.card === "prompt") card.prompt = sanitize(target.value);
+      if (target.dataset.card === "answer") card.answer = sanitize(target.value);
+      card.wrong = [...this.root.querySelectorAll<HTMLInputElement>("[data-wrong]")].map((f) => sanitize(f.value)).filter((w) => w.trim() !== "");
+      this.updatePreview();
+      this.updateNav(cardLabel(card.prompt, card.answer));
     } else {
       return;
     }
-    const saved = this.root.querySelector(".ed-saved");
-    if (saved !== null) saved.textContent = "…";
+    this.root.querySelector(".ed-saved")!.textContent = "Saving…";
     this.saveSoon();
-    window.setTimeout(() => this.showSaved(), 450);
+    window.setTimeout(() => {
+      const saved = this.root.querySelector(".ed-saved");
+      if (saved !== null) saved.textContent = "Saved";
+    }, 500);
   }
 
   private change(e: Event): void {
     const deck = this.deck;
     const target = e.target as HTMLInputElement | HTMLSelectElement;
-    const level = deck?.levels[this.levelIndex];
-    if (deck === null || level === undefined) {
+    const v = this.view;
+    if (deck === null || v.kind !== "level") {
       return;
     }
     if (target.dataset.level === "choices") {
-      level.choices = Number(target.value) as Choices;
-      this.saveNow();
+      deck.levels[v.level].choices = Number(target.value) as Choices;
     } else if (target.dataset.level === "review") {
-      level.review = (target as HTMLInputElement).checked;
-      this.saveNow();
-    } else if (target.dataset.level === "title") {
-      this.saveNow();
+      deck.levels[v.level].review = (target as HTMLInputElement).checked;
+    } else {
+      return;
     }
+    this.flush();
+    this.updateProblems();
   }
 
   private key(e: KeyboardEvent): void {
     const target = e.target as HTMLElement;
-    if (e.key === "Enter" && (e.ctrlKey || e.metaKey) && target.dataset.field !== undefined) {
-      e.preventDefault();
-      const row = target.closest<HTMLElement>("tr")!;
-      this.addCard(Number(row.dataset.card) + 1);
-    }
     if (e.key === "Escape") {
-      // NOTE: Escape belongs to the editor here, not to the game behind it.
+      // NOTE: Escape leaves the editor (from anywhere in it but a field being typed in, where it would come by mistake).
       e.stopPropagation();
+      if (!(target instanceof HTMLInputElement || target instanceof HTMLTextAreaElement || target instanceof HTMLSelectElement)) {
+        this.close();
+        this.onBack();
+      }
+      return;
+    }
+    if (this.view.kind !== "card" || e.key !== "Enter") {
+      return;
+    }
+    if (e.ctrlKey || e.metaKey) {
+      // NOTE: Ctrl+Enter: on to the next card (a new one after the last).
+      e.preventDefault();
+      this.nextCard();
+    } else if (target.dataset.card === "answer" || target.dataset.wrong !== undefined) {
+      // NOTE: Enter in an answer: on to the next wrong answer, or a new one.
+      e.preventDefault();
+      const fields = [...this.root.querySelectorAll<HTMLInputElement>("[data-wrong]")];
+      const next = target.dataset.card === "answer" ? fields[0] : fields[Number(target.dataset.wrong) + 1];
+      if (next !== undefined) {
+        next.focus();
+      } else if (target instanceof HTMLInputElement && target.value.trim() !== "") {
+        this.addWrong();
+      }
     }
   }
 
-  private addCard(at: number): void {
-    const level = this.deck?.levels[this.levelIndex];
-    if (level === undefined) {
+  private addWrong(): void {
+    const v = this.view;
+    const deck = this.deck;
+    if (deck === null || v.kind !== "card") {
       return;
     }
-    level.cards.splice(at, 0, newCard());
-    this.saveNow();
-    this.root.querySelector<HTMLTextAreaElement>(`tr[data-card="${at}"] [data-field="prompt"]`)?.focus();
+    // NOTE: A field of its own, empty until typed into (an empty one is not saved).
+    const rows = this.root.querySelectorAll("[data-wrong]").length;
+    const holder = document.createElement("div");
+    holder.innerHTML = this.wrongHtml(rows);
+    const row = holder.firstElementChild!;
+    this.root.querySelector('[data-action="add-wrong"]')!.before(row);
+    row.querySelector("input")!.focus();
   }
 
-  /** Put text at the caret of the field being edited (or around its selection). */
-  private insert(before: string, after = ""): void {
-    const field = this.focused;
-    if (field === null || !field.isConnected) {
-      alert("Click into a field of a card first.");
+  private nextCard(): void {
+    const deck = this.deck;
+    const v = this.view;
+    if (deck === null || v.kind !== "card") {
       return;
     }
-    const start = field.selectionStart ?? field.value.length;
-    const end = field.selectionEnd ?? start;
-    field.setRangeText(before + field.value.slice(start, end) + after, start, end, "end");
+    const cards = deck.levels[v.level].cards;
+    if (v.card === cards.length - 1) {
+      cards.push(newCard());
+    }
+    this.go({ kind: "card", level: v.level, card: v.card + 1 });
+    this.root.querySelector<HTMLTextAreaElement>('[data-card="prompt"]')?.focus();
+  }
+
+  /** Put text at the caret of the prompt. */
+  private insertIntoPrompt(text: string): void {
+    const field = this.root.querySelector<HTMLTextAreaElement>('[data-card="prompt"]');
+    if (field === null) {
+      return;
+    }
+    const at = field.selectionEnd ?? field.value.length;
+    field.setRangeText(text, at, at, "end");
     field.focus();
     field.dispatchEvent(new Event("input", { bubbles: true }));
   }
 
   private async click(e: Event): Promise<void> {
-    const button = (e.target as HTMLElement).closest<HTMLButtonElement>("button[data-action]");
+    const button = (e.target as HTMLElement).closest<HTMLButtonElement>("button");
     if (button === null || button.disabled) {
       return;
     }
-    const action = button.dataset.action!;
     const deck = this.deck;
-    const level = deck?.levels[this.levelIndex];
-    const row = button.closest<HTMLElement>("tr[data-card]");
-    const cardIndex = row === null ? -1 : Number(row.dataset.card);
-    const move = <T>(list: T[], from: number, to: number) => {
-      const [item] = list.splice(from, 1);
-      list.splice(to, 0, item);
-    };
+    const v = this.view;
     try {
-      switch (action) {
+      if (button.dataset.go !== undefined) {
+        if (button.dataset.go === "deck") {
+          this.flush();
+          this.deckId = button.dataset.deck!;
+          this.go({ kind: "deck" });
+        } else if (button.dataset.go === "level") {
+          this.go({ kind: "level", level: Number(button.dataset.level) });
+        } else {
+          this.go({ kind: "card", level: Number(button.dataset.level), card: Number(button.dataset.card) });
+        }
+        return;
+      }
+      const move = <T>(list: T[], from: number, to: number) => list.splice(to, 0, ...list.splice(from, 1));
+      switch (button.dataset.action) {
         case "back":
           this.close();
           this.onBack();
-          return;
-        case "select-deck":
-          this.flush();
-          this.deckId = button.dataset.id!;
-          this.levelIndex = 0;
-          this.render();
           return;
         case "new-deck": {
           this.flush();
           const fresh = newDeck();
           this.storage.putDeck(fresh);
           this.deckId = fresh.id;
-          this.levelIndex = 0;
-          this.render();
+          this.go({ kind: "deck" });
           this.root.querySelector<HTMLInputElement>('[data-deck="title"]')?.select();
           return;
         }
         case "import-deck":
           await this.importDeck();
           return;
-        case "library":
-          await this.showLibrary();
-          return;
-        case "load-library": {
-          const entries = await loadLibrary();
-          const entry = entries.find((x) => x.file === button.dataset.file);
-          if (entry === undefined) return;
-          if (this.storage.deck(entry.id) !== null && !confirm(`"${entry.title}" is here already. Load it again, and lose your changes to it?`)) {
-            return;
-          }
-          const loaded = await entry.load();
-          this.storage.putDeck(loaded);
-          this.deckId = loaded.id;
-          this.levelIndex = 0;
-          this.render();
-          return;
-        }
       }
       if (deck === null) {
         return;
       }
-      switch (action) {
+      switch (button.dataset.action) {
         case "export-json":
           this.flush();
           download(fileName(deck.title, "json"), deckToJson(deck), "application/json");
@@ -465,120 +480,84 @@ export class Editor {
           this.flush();
           download(fileName(deck.title, "html"), deckToHtml(deck), "text/html");
           break;
-        case "duplicate-deck": {
-          this.flush();
-          const copy = withFreshIds(deck);
-          copy.title = `${deck.title} (copy)`;
-          this.storage.putDeck(copy);
-          this.deckId = copy.id;
-          this.render();
-          break;
-        }
         case "delete-deck":
           if (confirm(`Delete the deck "${deck.title}", and the progress of all the players in it? Export it first, to keep a copy.`)) {
             this.storage.deleteDeck(deck.id);
             this.deckId = this.storage.decks[0]?.id ?? null;
-            this.levelIndex = 0;
-            this.render();
+            this.go({ kind: "deck" });
           }
           break;
-        case "select-level":
-          this.flush();
-          this.levelIndex = Number(button.dataset.index);
-          this.render();
-          break;
         case "new-level": {
-          const previous = deck.levels[deck.levels.length - 1];
-          deck.levels.push(newLevel(`Level ${deck.levels.length + 1}`, previous?.choices ?? 4));
-          this.levelIndex = deck.levels.length - 1;
-          this.saveNow();
+          deck.levels.push(newLevel(`Level ${deck.levels.length + 1}`, deck.levels[deck.levels.length - 1]?.choices ?? 4));
+          this.go({ kind: "level", level: deck.levels.length - 1 });
+          this.root.querySelector<HTMLInputElement>('[data-level="title"]')?.select();
           break;
         }
         case "level-up":
-          move(deck.levels, this.levelIndex, this.levelIndex - 1);
-          this.levelIndex--;
-          this.saveNow();
-          break;
         case "level-down":
-          move(deck.levels, this.levelIndex, this.levelIndex + 1);
-          this.levelIndex++;
-          this.saveNow();
+          if (v.kind === "level") {
+            const to = v.level + (button.dataset.action === "level-up" ? -1 : 1);
+            move(deck.levels, v.level, to);
+            this.go({ kind: "level", level: to });
+          }
           break;
-        case "duplicate-level": {
-          const copy = withFreshIds({ ...deck, levels: [level!] }).levels[0];
-          copy.title = `${level!.title} (copy)`;
-          deck.levels.splice(this.levelIndex + 1, 0, copy);
-          this.levelIndex++;
-          this.saveNow();
-          break;
-        }
         case "delete-level":
-          if (confirm(`Delete the level "${level!.title}" with its ${level!.cards.length} cards?`)) {
-            deck.levels.splice(this.levelIndex, 1);
-            this.levelIndex = Math.max(0, this.levelIndex - 1);
-            this.saveNow();
+          if (v.kind === "level" && confirm(`Delete the level "${deck.levels[v.level].title}" with its ${deck.levels[v.level].cards.length} cards?`)) {
+            deck.levels.splice(v.level, 1);
+            this.go(deck.levels.length === 0 ? { kind: "deck" } : { kind: "level", level: Math.max(0, v.level - 1) });
           }
           break;
-        case "new-card":
-          this.addCard(level!.cards.length);
-          break;
-        case "card-up":
-          move(level!.cards, cardIndex, cardIndex - 1);
-          this.saveNow();
-          break;
-        case "card-down":
-          move(level!.cards, cardIndex, cardIndex + 1);
-          this.saveNow();
-          break;
-        case "card-delete": {
-          const card = level!.cards[cardIndex];
-          const empty = card.prompt === "" && card.answer === "" && card.wrong.length === 0;
-          if (empty || confirm(`Delete the card "${plainText(card.prompt).slice(0, 40)}"?`)) {
-            level!.cards.splice(cardIndex, 1);
-            this.saveNow();
-          }
+        case "new-card": {
+          const level = Number(button.dataset.level);
+          deck.levels[level].cards.push(newCard());
+          this.go({ kind: "card", level, card: deck.levels[level].cards.length - 1 });
+          this.root.querySelector<HTMLTextAreaElement>('[data-card="prompt"]')?.focus();
           break;
         }
-        case "insert":
-          this.insert(button.dataset.text ?? "");
+        case "previous-card":
+          if (v.kind === "card") this.go({ kind: "card", level: v.level, card: v.card - 1 });
           break;
-        case "wrap":
-          this.insert(`<${button.dataset.tag}>`, `</${button.dataset.tag}>`);
+        case "next-card":
+          this.nextCard();
           break;
-        case "insert-image-url": {
-          const field = this.focused;
-          const url = prompt("The URL of the image (https://…):");
+        case "delete-card":
+          if (v.kind === "card") {
+            const cards = deck.levels[v.level].cards;
+            const card = cards[v.card];
+            const empty = card.prompt === "" && card.answer === "" && card.wrong.length === 0;
+            if (empty || confirm(`Delete the card "${plainText(card.prompt).slice(0, 40)}"?`)) {
+              cards.splice(v.card, 1);
+              this.go(cards.length === 0 ? { kind: "level", level: v.level } : { kind: "card", level: v.level, card: Math.min(v.card, cards.length - 1) });
+            }
+          }
+          break;
+        case "add-wrong":
+          this.addWrong();
+          break;
+        case "remove-wrong": {
+          const row = button.closest(".ed-wrong-row")!;
+          const input = row.querySelector("input")!;
+          row.remove();
+          // NOTE: Number the fields anew, and save what is left.
+          this.root.querySelectorAll<HTMLInputElement>("[data-wrong]").forEach((f, i) => (f.dataset.wrong = String(i)));
+          input.value = "";
+          this.root.querySelector<HTMLTextAreaElement>('[data-card="prompt"]')!.dispatchEvent(new Event("input", { bubbles: true }));
+          break;
+        }
+        case "image-file": {
+          const url = await pickImage();
+          if (url !== null) this.insertIntoPrompt(`<img src="${url}" alt="">`);
+          break;
+        }
+        case "image-url": {
+          const url = prompt("The address of the picture (https://…):");
           if (url === null) break;
           const safe = safeImageUrl(url);
           if (safe === null) {
-            alert("That is no URL of an image: it must start with https:// (or http://).");
+            alert("That is no address of a picture: it must start with https:// (or http://).");
             break;
           }
-          const alt = prompt("A short description of the image (for those who cannot see it), or leave it empty:") ?? "";
-          this.focused = field;
-          this.insert(`<img src="${escapeHtml(safe)}" alt="${escapeHtml(alt)}">`);
-          break;
-        }
-        case "insert-image-file": {
-          const field = this.focused;
-          const url = await pickImage();
-          if (url === null) break;
-          this.focused = field;
-          this.insert(`<img src="${url}" alt="">`);
-          break;
-        }
-        case "bulk":
-          this.root.querySelector<HTMLElement>(".ed-bulk")!.hidden = false;
-          this.root.querySelector<HTMLTextAreaElement>(".ed-bulk-text")!.focus();
-          break;
-        case "bulk-cancel":
-          this.root.querySelector<HTMLElement>(".ed-bulk")!.hidden = true;
-          break;
-        case "bulk-add": {
-          const text = this.root.querySelector<HTMLTextAreaElement>(".ed-bulk-text")!.value;
-          const cards = parseBulk(text);
-          level!.cards.push(...cards);
-          this.saveNow();
+          this.insertIntoPrompt(`<img src="${escapeHtml(safe)}" alt="">`);
           break;
         }
       }
@@ -606,30 +585,6 @@ export class Editor {
     }
     this.storage.putDeck(deck);
     this.deckId = deck.id;
-    this.levelIndex = 0;
-    this.render();
+    this.go({ kind: "deck" });
   }
-
-  private async showLibrary(): Promise<void> {
-    const box = this.root.querySelector(".ed-library")!;
-    box.textContent = "Loading…";
-    const entries = await loadLibrary();
-    box.innerHTML = entries
-      .map((e) => `<button data-action="load-library" data-file="${escapeHtml(e.file)}"><b>${escapeHtml(e.title)}</b><small>${escapeHtml(e.description)}</small></button>`)
-      .join("");
-  }
-}
-
-/** Cards from lines of text: prompt, answer, wrong answers, separated by tabs (or, without tabs, by semicolons). */
-export function parseBulk(text: string): Card[] {
-  const cards: Card[] = [];
-  for (const line of text.split(/\r?\n/)) {
-    if (line.trim() === "") {
-      continue;
-    }
-    const parts = (line.includes("\t") ? line.split("\t") : line.split(";")).map((p) => p.trim());
-    const [prompt, answer = "", ...wrong] = parts;
-    cards.push({ ...newCard(), prompt: sanitize(prompt), answer: sanitize(answer), wrong: wrong.filter((w) => w !== "").map(sanitize) });
-  }
-  return cards;
 }

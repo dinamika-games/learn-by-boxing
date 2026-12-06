@@ -87,7 +87,8 @@ The code:
 * `src/content/`: the decks (`model.ts`), the sanitizer, and the import and export (`interchange.ts`).
 * `src/quiz/`: the punches of the answers, the questions and the adaptive timing.
 * `src/editor/`: the editor.
-* `src/game/`: the arena, the boxers (faceted polygons, posed by inverse kinematics), the sounds (synthesized) and the fight.
+* `src/game/`: the arena, the boxers (faceted polygons, posed by inverse kinematics), the sounds and the fight.
 * `src/vision/`: the pose estimation and the move classifier; they run in a web worker.
 * `src/storage.ts`: the decks and the sessions in the browser; `src/library.ts`: the decks which come with the game.
 * `public/models/`: the models, with their licenses (RTMO, RTMPose and YOLOX: Apache-2.0).
+* `public/sounds/punches/`: the hits, recorded by Kenney ("Impact Sounds", [kenney.nl](https://kenney.nl/assets/impact-sounds), CC0); a blow plays one of five, at random and pitched a little each time, heavier for a critical one. The bell, the crowd and the rest are synthesized.

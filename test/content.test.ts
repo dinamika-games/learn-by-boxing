@@ -5,7 +5,6 @@ import { describe, expect, it } from "vitest";
 import { deckFromFile, deckFromHtml, deckFromJson, deckToHtml, deckToJson, readDeck } from "../src/content/interchange";
 import { levelProblems, newCard, newDeck, poolCards, withFreshIds, type Deck } from "../src/content/model";
 import { plainText } from "../src/content/sanitize";
-import { parseBulk } from "../src/editor/editor";
 import { keyMap, punchesOf, rowsOf } from "../src/quiz/punches";
 import { Quiz, makeQuestion, recordAnswer } from "../src/quiz/quiz";
 import { adaptTiming, initialTiming } from "../src/quiz/timing";
@@ -192,15 +191,6 @@ describe("interchange", () => {
     expect(copy.levels[0].cards[0].wrong).not.toBe(deck.levels[0].cards[0].wrong);
   });
 
-  it("reads cards in bulk, from a spreadsheet or typed", () => {
-    const cards = parseBulk("7 × 8\t56\t54\t48\n\nSwitzerland; Bern; Zürich\nlonely");
-    expect(cards.map((c) => [c.prompt, c.answer, c.wrong])).toEqual([
-      ["7 × 8", "56", ["54", "48"]],
-      ["Switzerland", "Bern", ["Zürich"]],
-      ["lonely", "", []],
-    ]);
-  });
-
   it("reads every deck of the library, and every level can be played", () => {
     const index = JSON.parse(readFileSync(join(LIBRARY, "index.json"), "utf8")) as { file: string; id: string }[];
     expect(index.length).toBeGreaterThanOrEqual(4);
@@ -299,5 +289,14 @@ describe("storage", () => {
     };
     expect(storage.putDeck(sampleDeck())).toBe(false);
     expect(message).toMatch(/full/);
+  });
+});
+
+describe("contact", () => {
+  it("puts the address together only at run time", async () => {
+    const { contactAddress } = await import("../src/contact");
+    const address = contactAddress();
+    expect(address).toMatch(/^[a-z]+@[a-z]+\.ch$/);
+    expect(readFileSync(join(__dirname, "..", "src", "contact.ts"), "utf8")).not.toContain(address);
   });
 });

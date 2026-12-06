@@ -33,7 +33,11 @@ export interface Deck {
   title: string;
   /** Plain text. */
   description: string;
-  /** The language of the content (BCP 47, e.g., "ja"), or empty. */
+  /**
+   * The language of the prompts (BCP 47, e.g., "ja"), or empty. It matters for Chinese, Japanese and Korean, which share
+   * characters but write some differently: it makes the browser draw them the way of the language. Else it only helps
+   * the screen readers.
+   */
   lang: string;
   levels: Level[];
   created: number;
