@@ -7,7 +7,9 @@ export type ToWorker =
   | { type: "frame"; image: VideoFrame | ImageBitmap; timestamp: number }
   | { type: "reset" }
   /** Whether the player points at the buttons (the menus): then YOLOX finds the head and the hands instead of the pose. */
-  | { type: "pointing"; on: boolean };
+  | { type: "pointing"; on: boolean }
+  /** The moves which may fire (the punches of the level), or null for all. */
+  | { type: "moves"; names: string[] | null };
 
 export interface PoseMessage {
   type: "pose";

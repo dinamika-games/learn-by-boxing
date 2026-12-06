@@ -2,3 +2,5 @@ node_modules/
 dist/
 *.tsbuildinfo
 public/ort/
+venv-ml/
+__pycache__/

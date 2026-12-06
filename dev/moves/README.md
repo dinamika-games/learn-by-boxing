@@ -1,0 +1,85 @@
+# Recording the moves and training the move classifier
+
+The game finds the punches with a classifier trained on recordings of players who throw the punches they are called to throw.
+It knows seven classes: `none` and the six punches (`straight_left` and `straight_right`, the jabs; `hook_left`, `hook_right`, `uppercut_left` and `uppercut_right`).
+No guard, no block, no kicks: everything else is `none`.
+
+The tools are in Python and need no browser:
+
+* `record.py` records a player who follows a plan of calls (`plans/punches.csv`, about 3 minutes);
+* `vision.py` is the pose pipeline of the game (RTMO finds the player, RTMPose-t follows them; the same as `src/vision/`, to within a thousandth of a pixel);
+* `ml/` labels the recordings, trains the classifier and measures it.
+
+## Setting up
+
+```
+python3 -m venv venv-ml
+venv-ml/bin/pip install -r dev/moves/requirements.txt
+```
+
+## 1. Record
+
+```
+venv-ml/bin/python dev/moves/record.py --player p1
+```
+
+Stand 2.5–3 m in front of the camera, with the whole body in the picture.
+The recorder waits until it sees you, counts down, and walks you through the plan: standing, looking around, bouncing in the guard (the "none" the model has to learn), then six jabs, six hooks and eight uppercuts with each hand, hooks and uppercuts mixed, and more uppercuts.
+Each call shows big on the screen; throw that one punch.
+The window also shows what the current model of the game makes of your moves.
+Escape stops early and keeps what was recorded.
+
+It saves only the poses, not the pictures, into `~/learn-by-boxing-recordings/<plan>-<player>-<time>/`:
+
+* `<name>.jsonl`: every frame (its time and the step of the plan) and every call;
+* `<name>.poses.jsonl`: the 17 key points of the player on every frame (x, y and score).
+
+With `--frames`, it also saves every camera picture (`<name>.frames/`).
+Then you can compute the poses again (`poses.py`, e.g., after the pose pipeline changed) and find other people in the picture (`ml/people.py`).
+Record the pictures only with the consent of the player (for a child, of the parents), and never commit nor upload them.
+
+Record several sessions: other players (children above all), days, clothes, light and places of the camera.
+
+## 2. Check the labels
+
+```
+venv-ml/bin/python dev/moves/ml/viewer.py <recording.jsonl>
+```
+
+It plays the recording with the skeleton (on the pictures, if there are any), the calls, and the label the training gives every frame.
+Each punch is labelled where the wrist is farthest from where it started, within 1.5 s after the call.
+Space pauses; the arrows step a frame.
+Where the player missed a call, threw the wrong punch, or someone else came into the picture, list the times in `<recording>.skip.csv` next to the recording, one span a line: `start,end,reason` (`#` starts a comment).
+The training leaves those spans out.
+
+## 3. Train and measure
+
+Measure across the sessions, each tested on a model trained on the others:
+
+```
+cd dev/moves/ml
+../../../venv-ml/bin/python cross_session.py <rec1.jsonl> <rec1.poses.jsonl> <rec2.jsonl> <rec2.poses.jsonl> ...
+```
+
+`train.py` cross-validates within one recording (5 folds); `frame_rates.py` checks the model at 15 and at 30 frames a second.
+
+Train on all the recordings, and write the model into the game:
+
+```
+../../../venv-ml/bin/python export.py ../../../public/models/moves <rec1.jsonl> <rec1.poses.jsonl> ...
+```
+
+It augments every recording (shrunk and enlarged copies, half of them with the proportions of a child, a jitter of the key points, and all of them mirrored, left for right) and trains XGBoost from scratch.
+
+Compare models, punch by punch, on a recording neither was trained on:
+
+```
+../../../venv-ml/bin/python evaluate.py --model ../../../public/models/moves --model <other dir> <rec.jsonl> <rec.poses.jsonl>
+```
+
+## In the game
+
+The game reads the model from `public/models/moves/` (`moves.json` and `moves_xgboost.json`) and evaluates it in TypeScript (`src/vision/gbt.ts`).
+It decides only among the punches of the level: in a level of four answers, a punch of the left arm is a left hook or a left uppercut.
+The features (`moves_ml.sequences`, `src/vision/moveFeatures.ts`) are the last four poses, 0.1 s apart, relative to the shoulders, in units of the torso.
+After changing them, run `ml/parity_cases.py` to rewrite the cases which `test/moveFeatures.test.ts` checks.

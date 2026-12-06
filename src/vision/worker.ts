@@ -27,6 +27,8 @@ let yolox: ort.InferenceSession | null = null;
 const rtmoInput = new Float32Array(3 * RTMO_INPUT_SIZE * RTMO_INPUT_SIZE);
 const yoloxInput = new Float32Array(3 * YOLOX_WIDTH * YOLOX_HEIGHT);
 let pointing = false;
+/** The moves which may fire (see MoveClassifier.setAllowed). */
+let allowed: string[] | null = null;
 const numbers = new Float32Array(51);
 
 function post(message: FromWorker): void {
@@ -85,6 +87,7 @@ async function init(base: string): Promise<void> {
   const description = (await (await fetch(model("moves/moves.json"))).json()) as MoveDescription;
   const trees = await (await fetch(model(`moves/${description.model}`))).text();
   classifier = MoveClassifier.fromDescription(description, trees);
+  classifier.setAllowed(allowed);
 
   post({ type: "status", text: "Loading the pose tracker…" });
   const rtmpose = await createSession(await fetchBytes(model("rtmpose/rtmpose_t_body7_256x192.onnx")));
@@ -267,6 +270,10 @@ self.onmessage = async (event: MessageEvent<ToWorker>) => {
       await processFrame(message.image, message.timestamp);
       post({ type: "want" });
     } else if (message.type === "reset") {
+      classifier?.reset();
+    } else if (message.type === "moves") {
+      allowed = message.names;
+      classifier?.setAllowed(allowed);
       classifier?.reset();
     } else if (message.type === "pointing") {
       pointing = message.on;

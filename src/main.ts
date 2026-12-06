@@ -9,7 +9,7 @@ import { contactLink } from "./contact";
 import { Editor } from "./editor/editor";
 import { download, pickFile } from "./editor/files";
 import { installMissing, loadLibrary, type LibraryEntry } from "./library";
-import { PUNCH_LABELS, keyHelp, type Punch } from "./quiz/punches";
+import { PUNCH_LABELS, keyHelp, punchesOf, type Punch } from "./quiz/punches";
 import { Arena } from "./game/arena";
 import { Sound } from "./game/audio";
 import { OPPONENTS, PLAYER_LOOKS, opponentOf } from "./game/characters";
@@ -335,6 +335,8 @@ function startFight(deck: Deck, index: number): void {
   }
   hide();
   arena.setOpponent(opponent.looks);
+  // NOTE: Only the punches of the level: a move of the arm decides among them (not a kick, say, which the game ignores).
+  vision.setMoves(punchesOf(deck.levels[index].choices));
   vision.reset();
   fight = new Fight(
     arena,

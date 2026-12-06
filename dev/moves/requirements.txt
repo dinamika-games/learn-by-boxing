@@ -1,0 +1,8 @@
+# The tools to record the moves and to train the move classifier (dev/moves/README.md). Not
+# needed for the game. Python 3.10 or newer.
+numpy==2.2.6
+xgboost==3.2.0
+onnxruntime==1.23.2
+opencv-python==5.1.0.95
+# Only to compare the time-series networks (ml/train.py conv,tcn,gru):
+# torch==2.14.1

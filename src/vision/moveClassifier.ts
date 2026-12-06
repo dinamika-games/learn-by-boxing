@@ -9,6 +9,12 @@
 // the movement: a hook starts like a straight, so the straight would else fire
 // first. A group triggers again only after it fell quiet and the refractory
 // time passed.
+//
+// The game uses only the punches, not the kicks, the ducks, the jumps and the
+// cover which the model also knows: setAllowed narrows the moves to those of
+// the level. A strike of a side then triggers on the sum of the probabilities
+// of all its classes (a punch which the model holds half for a kick still
+// counts), and decides only among the allowed; the other groups stay silent.
 
 import { GradientBoostedTrees } from "./gbt";
 import { MoveFeatures } from "./moveFeatures";
@@ -45,6 +51,8 @@ interface Group {
   firedAt: number;
   sums: Float64Array;
   peaks: Float64Array;
+  /** Whether each member may fire (see setAllowed). */
+  allowed: boolean[];
 }
 
 export class MoveClassifier {
@@ -102,6 +110,7 @@ export class MoveClassifier {
       firedAt: Number.NEGATIVE_INFINITY,
       sums: new Float64Array(members.length),
       peaks: new Float64Array(members.length),
+      allowed: members.map(() => true),
     }));
   }
 
@@ -111,6 +120,16 @@ export class MoveClassifier {
     }
     return new MoveClassifier(description.classes, description.offsets, GradientBoostedTrees.fromJson(modelJson as string));
   }
+
+  /** Let only these moves fire (e.g., the punches of the level), or all of them again with null. */
+  setAllowed(names: readonly string[] | null): void {
+    this.narrowed = names !== null;
+    for (const group of this.groups) {
+      group.allowed = group.members.map((c) => names === null || names.includes(this.classes[c]));
+    }
+  }
+
+  private narrowed = false;
 
   reset(): void {
     this.features.reset();
@@ -136,9 +155,13 @@ export class MoveClassifier {
 
   decide(t: number, probabilities: ArrayLike<number>, fired: ClassifiedMove[]): void {
     for (const group of this.groups) {
+      if (this.narrowed && !group.allowed.includes(true)) {
+        continue;
+      }
       let highest = 0;
       for (const c of group.members) {
-        highest = Math.max(highest, probabilities[c]);
+        // NOTE: Narrowed, a strike triggers on the probability of all the strikes of its side together.
+        highest = this.narrowed && group.decides ? highest + probabilities[c] : Math.max(highest, probabilities[c]);
       }
       const quiet = highest < this.offThreshold;
       switch (group.phase) {
@@ -176,9 +199,9 @@ export class MoveClassifier {
   }
 
   private fire(group: Group, t: number, fired: ClassifiedMove[]): void {
-    let best = 0;
-    for (let i = 1; i < group.members.length; i++) {
-      if (group.sums[i] > group.sums[best]) {
+    let best = -1;
+    for (let i = 0; i < group.members.length; i++) {
+      if (group.allowed[i] && (best < 0 || group.sums[i] > group.sums[best])) {
         best = i;
       }
     }

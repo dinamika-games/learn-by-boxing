@@ -35,6 +35,7 @@ export class VisionClient {
   private streamed: MediaStreamTrack | null = null;
   private wanted = false;
   private pointingOn = false;
+  private allowed: string[] | null = null;
   private lastPoseAt = 0;
   private pump = 0;
 
@@ -63,6 +64,7 @@ export class VisionClient {
       if (this.pointingOn) {
         this.send({ type: "pointing", on: true });
       }
+      this.send({ type: "moves", names: this.allowed });
       // NOTE: Hand the camera itself to the worker where we can: it then takes the frames as they come, not when the game loop gets round to it.
       const Processor = (window as unknown as { MediaStreamTrackProcessor?: new (init: { track: MediaStreamTrack }) => { readable: ReadableStream<VideoFrame> } })
         .MediaStreamTrackProcessor;
@@ -107,6 +109,12 @@ export class VisionClient {
   /** Whether the player points at the buttons (the hands) or boxes (the pose). */
   get pointing(): boolean {
     return this.pointingOn;
+  }
+
+  /** Let only these moves fire (the punches of the level), or all with null. */
+  setMoves(names: readonly string[] | null): void {
+    this.allowed = names === null ? null : [...names];
+    this.send({ type: "moves", names: this.allowed });
   }
 
   setPointing(on: boolean): void {
