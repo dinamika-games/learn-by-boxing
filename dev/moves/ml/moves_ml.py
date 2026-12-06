@@ -344,7 +344,7 @@ def label_frames(t, k, marks, steps, skips=()):
     # static steps: none, split into 5 time chunks for the folds
     # NOTE: A plan recorded in several rounds labels the steps of the later ones "<label> #<round>".
     for name, (a, b) in steps.items():
-        if name.split(" #")[0] not in ("stand 1", "guard", "look around", "bounce", "bounce 2", "stand 2"):
+        if name.split(" #")[0] not in NONE_STEPS:
             continue
         idx = window(a + 0.5, b - 0.2)
         y[idx] = 0
@@ -389,6 +389,14 @@ def label_frames(t, k, marks, steps, skips=()):
     event = np.array([renumber.get(id(events[e]), -1) if e >= 0 else -1 for e in event])
     event[y < 0] = -1
     return y, event, fold, kept
+
+
+# The steps of the plans (plans/*.csv) without moves: all of them is "none".
+NONE_STEPS = {
+    "stand 1", "guard", "look around", "bounce", "bounce 2", "stand 2",
+    # plans/nopunch.csv:
+    "move around", "rest", "wipe", "point", "talk", "stretch",
+}
 
 
 # The span of the features into the past, see sequences(); a little more than the oldest offset.

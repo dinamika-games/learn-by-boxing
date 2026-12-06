@@ -10,7 +10,7 @@ Only the body poses, no pictures.
 | `punches-p1-20261206-183107-excerpt.zip` | p1, an adult | 27 | 2,874 | 50 |
 | `punches-p1-20261206-190516-excerpt.zip` | p1, an adult, the plan twice (`--rounds 2`) | 7.7 (the computer was busy) | 1,671 | 100 |
 
-Each keeps the steps of the punches (in every round) and one step without them:
+The punch sessions (`punches-*-excerpt.zip`) keep the steps of the punches (in every round) and one step without them:
 
 * bouncing in the guard (none);
 * 6 jabs, 6 hooks and 8 uppercuts with each hand;
@@ -18,7 +18,11 @@ Each keeps the steps of the punches (in every round) and one step without them:
 
 So 50 called punches a round, 11 uppercuts with each hand.
 
-The last one has poses only every 130 ms, against 33–50 ms in the others and in the game: mind it before training on it.
+The `190516` one has poses only every 130 ms, against 33–50 ms in the others and in the game: mind it before training on it.
+
+`nopunch-p1-20261206-191941.zip` is a whole session of the plan `dev/moves/plans/nopunch.csv` (29 frames a second, 4,743 frames, 167 s): no punch at all, all of it "none".
+Standing, bouncing and moving around in the guard, resting, wiping the face, pointing as at the buttons, looking around, talking with the hands and stretching.
+It shows what the classifier takes for a punch when there is none (mostly an uppercut, whenever a hand goes up).
 
 The tools of `dev/moves/ml/` read the zips as they are, without unzipping them, e.g.:
 

@@ -1,0 +1,12 @@
+label,seconds,title,instruction,calls
+stand 1,8,Stand on your spot,"Stand still on your spot in your guard, facing the camera, the whole body in the picture.",
+bounce,20,Bounce in your guard,"Bounce lightly on your feet in your guard, shift your weight, move your hands a little. Do not punch.",
+move around,20,Move around,"Step forward, back and to the sides in your guard, as in a fight, but do not punch. Stay in the picture.",
+rest,15,Rest,"Drop your hands, shake out your arms, roll your shoulders, breathe.",
+wipe,12,Wipe your face,"Wipe your face, fix your hair, scratch your head, adjust your clothes.",
+point,20,Point at the buttons,"Raise a hand and point around slowly, as at the buttons of the menus; hold it still now and then. Switch hands.",
+look around,12,Look around,"Turn your head left and right, nod, look down and up.",
+talk,15,Talk with your hands,"Talk to someone beside you, as you would between the rounds, moving your hands as you talk.",
+stretch,15,Stretch,"Stretch your arms over your head and to the sides, slowly; bend a little to each side.",
+bounce 2,20,Bounce in your guard,"Bounce in your guard again, as between the questions. Do not punch.",
+stand 2,6,Stand on your spot,"Back on your spot, stand still in your guard.",
