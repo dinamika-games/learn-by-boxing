@@ -69,6 +69,35 @@ It records as `record.py` does (the plan "ball-game"; each ball a step "ball #n"
 For `test_data/`, cut it with `excerpt.py --steps all`.
 `--punches hook,uppercut` leaves out the jabs; `--debug` shows the hands found and the speeds of the gloves.
 
+### The fight of the signs
+
+```
+venv-ml/bin/python dev/moves/fight_game.py --player p1 [--fullscreen] [--debug]
+```
+
+The punches of the game of the balls are reaches for a ball, not what the kids throw in the quiz, where they read a card and punch into the air; the reaches also look like stretching and pointing.
+So here, as in the quiz, there is nothing to reach for: a sign shows which punch to throw (the arrow of a hook or of an uppercut, or a glove coming at you; red for the left hand, blue for the right, on the side of that hand), the kid throws it, and their boxer lands it on the opponent; a knock-out opens the next round, with less time for each sign.
+Between the signs there is none, and the kid waits in the guard.
+The camera picture is small, in a corner.
+
+A round has one kind of punch: hooks, then uppercuts, then jabs, and round again (`--punches` sets the order); its start shows it, the boxer throwing it left and right.
+Only the hand changes from sign to sign, so the kind is never wrong, and which hand threw it is easy to tell from the wrists.
+
+The recording knows which punch was meant and roughly when, so it only has to find the punch:
+
+* the probability the move classifier of the game gives a punch of the hand of the sign (any kind) is raised by a prior (`BOOST`, 4: taken from p ≥ 0.2), if the wrist of that hand moved, at least as far as the other one;
+* where the classifier misses it, that wrist moving far (`MOTION_ONLY`), more than the other one, takes it;
+* the other hand moving so is wrong: the sign stays, to try again, and it gets no call.
+
+Each sign is a step `cue #<n>`, with a call 1.2 s before the punch was taken; a sign which runs out gets none, and its frames stay unlabelled.
+The `hit` rows tell how each was taken (`"by": "model"` or `"motion"`); the frame rows carry the probabilities of the classifier (`p`).
+Each pause is a step `rest #<n>`, all of it `none`; a pause in which the classifier saw a punch (the kid did not wait for the sign) goes into `<name>.skip.csv`.
+For `test_data/`, cut it with `excerpt.py --steps all`.
+
+Replayed on the two kids' sessions of the game of the balls, with the model from before they were trained on, this found 168 of their 179 hits (42 confirmed by the classifier, the others by the motion alone), where the classifier alone (p ≥ 0.5 of the punch) found 6.
+
+The fighters are drawn by the game; to use sprites (CC0 or CC-BY, with their licence beside them), put PNGs into `dev/moves/sprites/player/` and `dev/moves/sprites/opponent/`: `idle`, `straight`, `hook`, `uppercut`, `hurt`, `ko` and `win`, facing right, the feet at the bottom.
+
 ### Active learning
 
 ```
