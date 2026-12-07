@@ -6,7 +6,7 @@
 The player sees themselves (mirrored) with their skeleton and a boxing glove on each hand. A ball
 flies at them, slowly, in the colour of the glove that should hit it (left: red, right: blue):
 
-* from the side (left or right): a hook with that hand;
+* from the side: a hook, swinging across to meet it (a ball from the right: a left hook);
 * from above, falling to the chin: an uppercut;
 * from far away, growing as it comes closer: a straight punch (a jab).
 
@@ -33,12 +33,14 @@ to commit nor to upload.
 
 import argparse
 import collections
+import concurrent.futures
 import datetime
 import json
 import math
 import pathlib
 import random
 import sys
+import threading
 import time
 
 import cv2
@@ -49,6 +51,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 sys.path.insert(0, str(pathlib.Path(__file__).parent / "ml"))
 
 import vision  # noqa: E402
+from camera import open_camera  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 YOLOX_MODEL = ROOT / "public/models/yolox/yolox_n_body_head_hand_Nx3xHxW.onnx"
@@ -56,6 +59,12 @@ SOUNDS = ROOT / "public/sounds/punches"
 
 NOSE, L_SHOULDER, R_SHOULDER, L_ELBOW, R_ELBOW, L_WRIST, R_WRIST = 0, 5, 6, 7, 8, 9, 10
 SURE = 0.3  # the score of a key point to trust it
+WRIST_SURE = 0.1  # NOTE: A fist blurs in a fast punch, and the score of its wrist drops: trust it more.
+GLOVE_HOLD = 0.25  # seconds a glove stays where it was when its wrist is lost
+# The One Euro filter of the drawn gloves (Casiez et al., 2012): steady when still, little lag when fast.
+EURO_MIN_CUTOFF = 1.5  # Hz
+EURO_BETA = 0.01  # per pixel a second
+EURO_D_CUTOFF = 1.0  # Hz
 
 # ---------------------------------------------------------------- the game's tuning
 
@@ -64,7 +73,7 @@ LEVEL_PASS = 6  # hits of a level to go on to the next one
 FIRST_FLIGHT = 4.0  # seconds a ball flies to the player on level 1
 FASTER = 0.85  # each level, the flight takes this much of the one before
 FASTEST_FLIGHT = 1.0
-LINGER = 0.7  # seconds a ball waits at its spot for the punch before it bonks the player
+LINGER = 1.0  # seconds a ball waits at its spot for the punch before it bonks the player
 PAUSE = 1.2  # seconds between the balls on level 1 (shrinks with the flight)
 BALL_RADIUS = 0.42  # in shoulder widths
 GLOVE_RADIUS = 0.36
@@ -143,6 +152,59 @@ def iou(a, b):
 # ---------------------------------------------------------------- the player on the screen
 
 
+class Camera:
+    """Reads the camera in a thread of its own, so that the next picture is ready when the game
+    has worked through the last one (else the game waits for it and misses every other one).
+
+    A video file is read in step instead, picture by picture.
+    """
+
+    def __init__(self, source, origin):
+        self.capture = open_camera(source)
+        self.live = source.isdigit()
+        self.origin = origin
+        self.latest = None  # (the picture, its time, its number)
+        self.taken = 0
+        self.stopped = False
+        self.ready = threading.Condition()
+        if self.live and self.capture.isOpened():
+            self.thread = threading.Thread(target=self._run, daemon=True)
+            self.thread.start()
+
+    def opened(self):
+        return self.capture.isOpened()
+
+    def _run(self):
+        number = 0
+        while not self.stopped:
+            ok, bgr = self.capture.read()
+            t = time.monotonic() - self.origin
+            with self.ready:
+                number += 1
+                self.latest = (bgr, t, number) if ok else None
+                if not ok:
+                    self.stopped = True
+                self.ready.notify_all()
+
+    def read(self):
+        """The newest picture not given yet, and the time it was taken; None when the camera stops."""
+        if not self.live:
+            ok, bgr = self.capture.read()
+            return (bgr, time.monotonic() - self.origin) if ok else None
+        with self.ready:
+            self.ready.wait_for(lambda: self.stopped or (self.latest is not None and self.latest[2] > self.taken), timeout=2.0)
+            if self.latest is None or self.latest[2] <= self.taken:
+                return None
+            bgr, t, self.taken = self.latest
+            return bgr, t
+
+    def release(self):
+        self.stopped = True
+        if self.live:
+            self.thread.join(timeout=1.0)
+        self.capture.release()
+
+
 class View:
     """From the camera frame to the screen: mirrored, fitted and centred."""
 
@@ -163,42 +225,101 @@ class View:
         return pygame.image.frombuffer(rgb.tobytes(), size, "RGB")
 
 
+class OneEuro:
+    """The One Euro filter of a vector: its cutoff rises with the speed, so that it smooths the
+    jitter of a glove held still, and follows a punch with little lag."""
+
+    def __init__(self, min_cutoff=EURO_MIN_CUTOFF, beta=EURO_BETA, d_cutoff=EURO_D_CUTOFF):
+        self.min_cutoff, self.beta, self.d_cutoff = min_cutoff, beta, d_cutoff
+        self.reset()
+
+    def reset(self):
+        self.t = self.x = None
+        self.dx = None
+
+    @staticmethod
+    def alpha(cutoff, dt):
+        tau = 1.0 / (2 * math.pi * cutoff)
+        return 1.0 / (1.0 + tau / dt)
+
+    def __call__(self, t, x):
+        x = np.asarray(x, dtype=np.float64)
+        if self.t is None or t <= self.t:
+            self.t, self.x, self.dx = t, x, np.zeros_like(x)
+            return x
+        dt = t - self.t
+        dx = (x - self.x) / dt
+        a_d = self.alpha(self.d_cutoff, dt)
+        self.dx = self.dx + a_d * (dx - self.dx)
+        cutoff = self.min_cutoff + self.beta * float(np.linalg.norm(self.dx))
+        self.x = self.x + self.alpha(cutoff, dt) * (x - self.x)
+        self.t = t
+        return self.x
+
+
 class Glove:
-    """A glove on one hand: where it is (screen), which way the forearm points, how fast it moves."""
+    """A glove on one hand.
+
+    The game checks the hits on the raw positions (no lag; the path swept between two frames, so a
+    fast fist does not jump over a ball); it draws the glove where the One Euro filter puts it.
+    """
 
     def __init__(self, side):
         self.side = side
         self.color = LEFT_COLOR if side == "left" else RIGHT_COLOR
-        self.position = None
-        self.angle = 0.0  # degrees, 0: the fingers up
+        self.position = None  # drawn, filtered (screen)
+        self.angle = 0.0  # drawn, degrees, 0: the fingers up
         self.size = 1.0  # the radius in pixels
+        self.raw = None  # the last raw position (screen)
+        self.previous = None  # the raw position before it
+        self.seen = -1e9
         self.history = collections.deque()
+        self.position_filter = OneEuro()
+        # NOTE: The direction of the forearm as a vector, which does not wrap around as an angle does.
+        self.direction_filter = OneEuro(beta=0.0)
+        self.size_filter = OneEuro(beta=0.0)
 
     def update(self, t, position, angle, radius):
         if position is None:
-            self.position = None
-            self.history.clear()
+            if t - self.seen > GLOVE_HOLD:
+                self.position = self.raw = self.previous = None
+                self.history.clear()
+                for f in (self.position_filter, self.direction_filter, self.size_filter):
+                    f.reset()
             return
-        if self.position is not None:
-            position = 0.6 * position + 0.4 * self.position  # NOTE: A little smoothing against the jitter.
-        self.position, self.angle, self.size = position, angle, radius
+        self.seen = t
+        self.previous = self.raw if self.raw is not None else position
+        self.raw = position
         self.history.append((t, position))
-        while self.history and self.history[0][0] < t - 0.15:
+        while len(self.history) > 2 and self.history[0][0] < t - 0.15:
             self.history.popleft()
+        self.position = self.position_filter(t, position)
+        a = math.radians(angle)
+        d = self.direction_filter(t, [math.cos(a), math.sin(a)])
+        self.angle = math.degrees(math.atan2(d[1], d[0]))
+        self.size = float(self.size_filter(t, [radius])[0])
 
     def velocity(self):
-        """Pixels a second over the last 0.15 s."""
+        """Raw, pixels a second over the last 0.15 s."""
         if len(self.history) < 2:
             return np.zeros(2)
         (t0, p0), (t1, p1) = self.history[0], self.history[-1]
         return (p1 - p0) / max(t1 - t0, 1e-3)
+
+    def distance_to(self, point):
+        """How close the raw path of the last frame came to the point."""
+        a, b = self.previous, self.raw
+        ab = b - a
+        n = float(ab @ ab)
+        s = 0.0 if n < 1e-9 else min(1.0, max(0.0, float((point - a) @ ab) / n))
+        return float(np.hypot(*(a + s * ab - point)))
 
 
 def place_gloves(t, pose, hands, view, gloves, unit):
     """Match the YOLOX hands to the wrists; the glove of a wrist without a hand sits beyond it, along the forearm."""
     wanted = []
     for glove, elbow, wrist in ((gloves["left"], L_ELBOW, L_WRIST), (gloves["right"], R_ELBOW, R_WRIST)):
-        if pose is None or pose[wrist, 2] < SURE:
+        if pose is None or pose[wrist, 2] < WRIST_SURE:
             glove.update(t, None, 0, 0)
             continue
         w = pose[wrist, :2]
@@ -236,14 +357,14 @@ def glove_image(color, thumb_right, size=120):
     dark = tuple(int(c * 0.65) for c in color)
     light = tuple(min(255, int(c + (255 - c) * 0.45)) for c in color)
     cx = size // 2
+    # the thumb, on the inner side, behind the fist: it points at the player, the fist at the camera
+    shade = tuple(int(c * 0.5) for c in color)
+    tx = cx + 24 if thumb_right else cx - 48
+    pygame.draw.ellipse(surface, shade, (tx, 34, 24, 36))
     # the fist
     pygame.draw.ellipse(surface, dark, (cx - 38, 6, 76, 80))
     pygame.draw.ellipse(surface, color, (cx - 35, 8, 70, 74))
     pygame.draw.ellipse(surface, light, (cx - 22, 16, 26, 20))
-    # the thumb, on the inner side
-    tx = cx + 22 if thumb_right else cx - 42
-    pygame.draw.ellipse(surface, dark, (tx, 38, 22, 38))
-    pygame.draw.ellipse(surface, color, (tx + 2, 40, 18, 34))
     # the cuff
     pygame.draw.rect(surface, dark, (cx - 26, 74, 52, 38), border_radius=8)
     pygame.draw.rect(surface, WHITE, (cx - 24, 76, 48, 34), border_radius=7)
@@ -282,8 +403,10 @@ class Ball:
         nose, unit, sw, sh = body["nose"], body["unit"], body["sw"], body["sh"]
         sign = -1 if self.side == "left" else 1  # NOTE: Mirrored: the left of the player is on the left of the screen.
         if self.punch == "hook":
-            spot = nose + np.array([sign * 1.05 * unit, 0.3 * unit])
-            start = np.array([-0.1 * sw if sign < 0 else 1.1 * sw, spot[1] - 0.4 * unit])
+            # NOTE: A hook swings across, so it meets a ball coming from the other side: a left hook,
+            # one from the right, which waits just right of the face.
+            spot = nose + np.array([-sign * 0.55 * unit, 0.25 * unit])
+            start = np.array([1.1 * sw if sign < 0 else -0.1 * sw, spot[1] - 0.4 * unit])
         elif self.punch == "uppercut":
             spot = nose + np.array([sign * 0.45 * unit, 0.55 * unit])
             start = np.array([spot[0], -0.1 * sh])
@@ -335,9 +458,9 @@ class Ball:
 
     def strike(self, glove, unit):
         """Is it hit by the glove, moving the way of the punch?"""
-        if not self.hittable() or glove.position is None:
+        if not self.hittable() or glove.raw is None:
             return False
-        if np.hypot(*(glove.position - self.position)) > self.radius + 0.8 * glove.size:
+        if glove.distance_to(self.position) > self.radius + 0.8 * glove.size:
             return False
         v = glove.velocity() / unit
         if self.punch == "hook":
@@ -484,16 +607,15 @@ def main():
     if args.frames:
         frames_dir.mkdir(exist_ok=True)
 
-    camera = cv2.VideoCapture(int(args.camera) if args.camera.isdigit() else args.camera)
-    camera.set(cv2.CAP_PROP_FRAME_WIDTH, 640)
-    camera.set(cv2.CAP_PROP_FRAME_HEIGHT, 480)
-    camera.set(cv2.CAP_PROP_FPS, 30)
-    camera.set(cv2.CAP_PROP_BUFFERSIZE, 1)
-    if not camera.isOpened():
+    origin = time.monotonic()
+    camera = Camera(args.camera, origin)
+    if not camera.opened():
         sys.exit(f"Could not open the camera {args.camera}.")
-    ok, bgr = camera.read()
-    if not ok:
+    first = camera.read()
+    if first is None:
+        camera.release()
         sys.exit("The camera gave no picture.")
+    bgr, t = first
 
     pygame.init()
     pygame.display.set_caption("Punch the balls!")
@@ -513,6 +635,7 @@ def main():
     follower = vision.Follower()
     hands_detector = HandDetector()
     deck = Deck(punches)
+    pool = concurrent.futures.ThreadPoolExecutor(max_workers=1)
 
     recording = open(out / f"{name}.jsonl", "w")
     poses_file = open(out / f"{name}.poses.jsonl", "w")
@@ -520,7 +643,6 @@ def main():
     def write(row):
         recording.write(json.dumps(row) + "\n")
 
-    origin = time.monotonic()
     write({"kind": "info", "t": 0.0, "plan": "ball-game", "width": bgr.shape[1], "height": bgr.shape[0], "quick": False})
     index = 0
     phase = "waiting"  # waiting, countdown, play, level
@@ -547,17 +669,19 @@ def main():
             if stopped:
                 break
             if index > 0:
-                ok, bgr = camera.read()
-                if not ok:
+                got = camera.read()
+                if got is None:
                     print("The camera gave no picture.", file=sys.stderr)
                     break
-            t = time.monotonic() - origin
+                bgr, t = got
             dt = min(t - last_t, 0.1)
             last_t = t
             index += 1
             rgb = cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
+            # NOTE: YOLOX runs beside the pose: onnxruntime lets go of the GIL.
+            hands_job = pool.submit(hands_detector.detect, rgb)
             pose = follower.observe(rgb)
-            hands = hands_detector.detect(rgb)
+            hands = hands_job.result()
             body = body_of(pose, view)
             if body is not None:
                 unit_smooth = body["unit"] if unit_smooth is None else 0.8 * unit_smooth + 0.2 * body["unit"]
@@ -683,6 +807,7 @@ def main():
         recording.close()
         poses_file.close()
         camera.release()
+        pool.shutdown()
         pygame.quit()
     print(f"Level {level}; {total_hits} hits of {total_balls} balls in the finished levels; the best streak {best_streak}.")
     print(f"Recorded {index} frames into {out}/ ({name}.jsonl and {name}.poses.jsonl" + (f", the pictures in {name}.frames/)" if args.frames else ")"))

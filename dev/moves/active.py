@@ -49,6 +49,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent / "ml"))
 
 import moves_ml as M  # noqa: E402
 import quick  # noqa: E402
+from camera import open_camera  # noqa: E402
 
 WINDOW = "Active learning of the moves"
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -323,11 +324,7 @@ def main():
     out = pathlib.Path(args.out) if args.out else pathlib.Path.home() / "learn-by-boxing-recordings" / name
     out.mkdir(parents=True, exist_ok=True)
 
-    camera = cv2.VideoCapture(int(args.camera) if args.camera.isdigit() else args.camera)
-    camera.set(cv2.CAP_PROP_FRAME_WIDTH, 640)
-    camera.set(cv2.CAP_PROP_FRAME_HEIGHT, 480)
-    camera.set(cv2.CAP_PROP_FPS, 30)
-    camera.set(cv2.CAP_PROP_BUFFERSIZE, 1)
+    camera = open_camera(args.camera)
     if not camera.isOpened():
         sys.exit(f"Could not open the camera {args.camera}.")
 

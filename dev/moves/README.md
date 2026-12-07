@@ -24,6 +24,7 @@ venv-ml/bin/python dev/moves/record.py --player p1
 ```
 
 Stand 2.5–3 m in front of the camera, with the whole body in the picture.
+On Linux, the tools switch off the *exposure auto priority* of the webcam (`camera.py`): else most webcams drop to 15 frames a second in a dim room, and the fast punches blur.
 The recorder waits until it sees you, counts down, and walks you through the plan: standing, looking around, bouncing in the guard (the "none" the model has to learn), then six jabs, six hooks and eight uppercuts with each hand, hooks and uppercuts mixed, and more uppercuts.
 Each call shows big on the screen; throw that one punch.
 The window also shows what the current model of the game makes of your moves.
@@ -56,7 +57,7 @@ venv-ml/bin/python dev/moves/ball_game.py --player p1 [--fullscreen]
 ```
 
 For the kids, who soon tire of a plan of calls: balls fly at them slowly, and they punch them away with the gloves drawn on their hands (YOLOX finds the hands).
-A ball from the side is a hook, one falling from above to the chin an uppercut, one growing as it comes closer a jab; red for the left glove, blue for the right one.
+A ball from the side is a hook swung across to meet it (from the right: a left hook), one falling from above to the chin an uppercut, one growing as it comes closer a jab; red for the left glove, blue for the right one.
 A level is 10 balls; with 6 hits the next level is faster (a ball flies 4 s on level 1, 15% less each level after).
 It records as `record.py` does (the plan "ball-game"; each ball a step "ball #n"): a ball hit with the right glove, moving the way of its punch, gets a call 1 s before the hit; a ball missed or hit with the wrong glove gets none, and its frames stay unlabelled.
 `--punches hook,uppercut` leaves out the jabs; `--debug` shows the hands found and the speeds of the gloves.
