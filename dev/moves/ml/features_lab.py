@@ -109,7 +109,91 @@ def extras(t, k, offsets):
     return parts
 
 
+def _game_window(t, k, offsets):
+    w, _, scale, offs = window(t, k, offsets)
+    return w, scale, offs
+
+
+def path(t, k, offsets=np.arange(7) * 0.05):
+    """The shape of the path of each wrist (relative to the shoulders): its length over the net
+    displacement (a jab is straight, a hook an arc), the signed turn of the velocity summed over the
+    window (the hooks turn one way, left and right mirrored), the direction of the velocity at the
+    peak speed in the frame of the shoulders (cos, sin), and the same for the elbow."""
+    w, scale, offs = _game_window(t, k, offsets)
+    dt = -np.diff(offs)
+    centre = (w[:, :, 5, :2] + w[:, :, 6, :2]) / 2
+    axis = _unit(w[:, -1, 6, :2] - w[:, -1, 5, :2])  # left shoulder -> right shoulder, now
+    ortho = np.stack([-axis[:, 1], axis[:, 0]], -1)
+    parts = []
+    for joint in (9, 10, 7, 8):
+        p = (w[:, :, joint, :2] - centre) / scale[:, None, None]
+        v = np.diff(p, axis=1) / dt[None, :, None]
+        speed = np.linalg.norm(v, axis=-1)
+        length = (speed * dt[None]).sum(1)
+        net = np.linalg.norm(p[:, -1] - p[:, 0], axis=-1)
+        cross = v[:, :-1, 0] * v[:, 1:, 1] - v[:, :-1, 1] * v[:, 1:, 0]
+        turn = (cross / np.maximum(speed[:, :-1] * speed[:, 1:], 1e-6)).sum(1)
+        peak = v[np.arange(len(v)), speed.argmax(1)]
+        d = _unit(peak)
+        parts += [(length / np.maximum(net, 1e-3))[:, None].clip(0, 20), turn[:, None],
+                  (d * axis).sum(-1, keepdims=True), (d * ortho).sum(-1, keepdims=True)]
+    return parts
+
+
+def _unit(v):
+    return v / np.maximum(np.linalg.norm(v, axis=-1, keepdims=True), 1e-6)
+
+
+def frame(t, k, offsets=np.arange(7) * 0.05):
+    """The arms in the frame of the body, against tilts of the camera: x along the shoulders in
+    units of their width, y along the torso in units of its length (from the floor the torso looks
+    longer and the shoulders narrower). Per arm: the elbow and the wrist relative to the shoulder;
+    the elbow over the wrist (the forearm upright for an uppercut, flat for a hook)."""
+    w, scale, offs = _game_window(t, k, offsets)
+    L, R = w[:, :, 5, :2], w[:, :, 6, :2]
+    hips = (w[:, :, 11, :2] + w[:, :, 12, :2]) / 2
+    centre = (L + R) / 2
+    xa = R - L
+    width = np.maximum(np.linalg.norm(xa, axis=-1, keepdims=True), 1e-6)
+    ya = hips - centre
+    height = np.maximum(np.linalg.norm(ya, axis=-1, keepdims=True), 1e-6)
+    xu, yu = xa / width, ya / height
+    parts = []
+    for s, e, wr in ARMS.values():
+        for a, b in ((s, e), (s, wr), (e, wr)):
+            d = w[:, :, b, :2] - w[:, :, a, :2]
+            parts += [(d * xu).sum(-1) / width[..., 0], (d * yu).sum(-1) / height[..., 0]]
+    return parts
+
+
+def conf(t, k, offsets=np.arange(7) * 0.05):
+    """The scores of the elbows and the wrists at each pose (a fist towards the camera hides)."""
+    w, _, _ = _game_window(t, k, offsets)
+    return [w[:, :, j, 2] for j in (7, 8, 9, 10)]
+
+
+def multi(t, k):
+    """The velocities of the elbows and the wrists over 0.1 s and 0.2 s, at 0, 0.1 and 0.2 s back."""
+    w, scale, offs = _game_window(t, k, np.arange(5) * 0.1)
+    centre = (w[:, :, 5, :2] + w[:, :, 6, :2]) / 2
+    parts = []
+    for joint in (7, 8, 9, 10):
+        p = (w[:, :, joint, :2] - centre) / scale[:, None, None]
+        parts += [(p[:, 2:] - p[:, 1:-1]).reshape(len(t), -1) / 0.1, (p[:, 2:] - p[:, :-2]).reshape(len(t), -1) / 0.2]
+    return parts
+
+
+def game(t, k):
+    return [M.move_features(t, k)]
+
+
 SETS = {
+    "game": game,
+    "game+path": lambda t, k: game(t, k) + path(t, k),
+    "game+frame": lambda t, k: game(t, k) + frame(t, k),
+    "game+conf": lambda t, k: game(t, k) + conf(t, k),
+    "game+multi": lambda t, k: game(t, k) + multi(t, k),
+    "game+new": lambda t, k: game(t, k) + path(t, k) + frame(t, k) + conf(t, k) + multi(t, k),
     "current": lambda t, k: positions(t, k, np.arange(4) * 0.1),
     "dense": lambda t, k: positions(t, k, np.arange(7) * 0.05),
     "long": lambda t, k: positions(t, k, np.arange(7) * 0.1),
