@@ -276,6 +276,9 @@ def mirror(k, width=640.0):
 # ---------------------------------------------------------------- the model
 
 
+MAX_BIN = 64  # the bins of a feature in the histogram method of XGBoost
+
+
 class Classifier:
     """An XGBoost model of all the CLASSES, as XGBClassifier, but it trains also when some class
     has no samples (the recordings of punches only have no kicks): the booster then gives that
@@ -294,10 +297,20 @@ class Classifier:
             # NOTE: As in scikit-learn, -1 is all the cores.
             n = self.params.pop("n_jobs")
             self.params["nthread"] = n if n and n > 0 else os.cpu_count()
+        if self.params.get("tree_method") == "hist":
+            # NOTE: Coarser bins than the default 256 train faster (export.py on all of test_data/: 11 minutes,
+            # where it did not finish in an hour with a DMatrix of 256 bins).
+            self.params.setdefault("max_bin", MAX_BIN)
         self.booster = None
 
     def fit(self, X, y, sample_weight=None):
-        data = self._xgb.DMatrix(X, label=y, weight=sample_weight)
+        if self.params.get("tree_method") == "hist":
+            # NOTE: The histogram method needs only the bins, so keep them instead of a copy of X.
+            data = self._xgb.QuantileDMatrix(
+                X, label=y, weight=sample_weight, max_bin=self.params["max_bin"], nthread=self.params.get("nthread")
+            )
+        else:
+            data = self._xgb.DMatrix(X, label=y, weight=sample_weight)
         self.booster = self._xgb.train(self.params, data, num_boost_round=self.rounds)
         return self
 
