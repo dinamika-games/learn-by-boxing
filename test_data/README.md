@@ -31,6 +31,7 @@ It shows what the classifier takes for a punch when there is none (mostly an upp
 `active-p1-20261206-210553.zip` is a whole session of `dev/moves/active.py` (its first version, in blocks of about 12 s; 16 frames a second while it trained, 4,876 frames, 5 minutes): 9 blocks of punches with 53 calls and 16 blocks without punches (rest, look around, stretch, wipe, talk, move around, bounce, point), chosen from what the model got wrong.
 
 `active-p1-20261207-125620.zip` is a whole session of `dev/moves/active.py` with the laptop on the ground (actions of 2.2 s for a punch and 4 s without; 15 frames a second while it trained, 8,327 frames, 10 minutes): 70 called punches and 101 actions without a punch (wipe 34, rest 23, stretch 15, move around 10, bounce 7, look around 7, wave 5), no pointing and no talking with the hands.
+`active-p1-20261207-130815.zip` is the next one, also with the laptop on the ground (15 frames a second, 5,058 frames, 6 minutes): 39 called punches and 62 actions without a punch (rest 18, wipe 13, stretch 13, move around 8, bounce 4, look around 4, wave 3).
 
 The tools of `dev/moves/ml/` read the zips as they are, without unzipping them, e.g.:
 
