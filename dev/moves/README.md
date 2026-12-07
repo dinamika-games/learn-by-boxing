@@ -131,6 +131,7 @@ The features (`moves_ml.move_features`, `src/vision/moveFeatures.ts`; `moves.jso
 * extras: the acceleration of the wrists, the length of the arms in the picture (a jab towards the camera shortens it), how far each wrist is from the nose, the other wrist and the other shoulder, the turn of the trunk.
 
 `ml/features_lab.py` compares feature sets in a few seconds each (`--last`: trained on all but the last recording, tested on the last).
+`ml/adapt_lab.py` tries to adapt the recordings of the adult to the kids (their proportions, how far and how fast they move): it did not help, the kids' own sessions of the game did (see its docstring).
 `ml/seq_lab.py` compares sequence models (GRU, LSTM, a 1D CNN, on the last second of poses) with the trees of the game, also as the game decides (fires at 0.5, again only below 0.3); it needs torch (`venv-ml/bin/pip install torch --index-url https://download.pytorch.org/whl/cpu`).
 So far the trees win: as many punches classified, half the false moves or fewer.
 `ml/labels_lab.py` checks the labels of the punches: when after its call the labeller puts each peak (`--paths`: the path of the wrist around it), and which punches the trees get wrong (`--errors`).

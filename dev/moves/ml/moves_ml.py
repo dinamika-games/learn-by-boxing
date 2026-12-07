@@ -298,8 +298,8 @@ class Classifier:
             n = self.params.pop("n_jobs")
             self.params["nthread"] = n if n and n > 0 else os.cpu_count()
         if self.params.get("tree_method") == "hist":
-            # NOTE: Coarser bins than the default 256 train faster (export.py on all of test_data/: 11 minutes,
-            # where it did not finish in an hour with a DMatrix of 256 bins).
+            # NOTE: Coarser bins than the default 256 train faster (export.py on 1.05 million rows: 11 minutes, where
+            # it did not finish in an hour with a DMatrix of 256 bins).
             self.params.setdefault("max_bin", MAX_BIN)
         self.booster = None
 
