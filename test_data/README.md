@@ -41,6 +41,10 @@ The hooks swing wide across to meet a ball from the other side, rather than at t
 65 called punches (hook left 11, hook right 10, straight left 11, straight right 10, uppercut left 11, uppercut right 12); the 6 balls missed or hit with the wrong glove are steps without a call, unlabelled.
 The jabs were mostly not seen by the move classifier: of the 24 jab balls hit, 21 counted by the reach of the glove (elbow up at the shoulder, the hand coming at the ball) and only 3 by the classifier, so they are the jabs of a kid which it does not know yet.
 
+`ball-game-girl1-20261207-175601.zip` is a session of the game of the balls with another kid, a girl (29 frames a second, 6.5 minutes, levels 1 to 13; `9ae4bc8`): only the steps of the balls (`--steps all`; 6,853 frames), each ball a step "ball #n".
+114 called punches (hook left 17, hook right 17, straight left 19, straight right 19, uppercut left 20, uppercut right 22); the 17 balls missed or hit with the wrong glove are steps without a call, unlabelled.
+As with the boy, of the 38 jab balls hit, 35 counted by the reach of the glove and only 3 by the move classifier.
+
 The tools of `dev/moves/ml/` read the zips as they are, without unzipping them, e.g.:
 
 ```
