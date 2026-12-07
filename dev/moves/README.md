@@ -113,5 +113,6 @@ The features (`moves_ml.move_features`, `src/vision/moveFeatures.ts`; `moves.jso
 `ml/features_lab.py` compares feature sets in a few seconds each (`--last`: trained on all but the last recording, tested on the last).
 `ml/seq_lab.py` compares sequence models (GRU, LSTM, a 1D CNN, on the last second of poses) with the trees of the game, also as the game decides (fires at 0.5, again only below 0.3); it needs torch (`venv-ml/bin/pip install torch --index-url https://download.pytorch.org/whl/cpu`).
 So far the trees win: as many punches classified, half the false moves or fewer.
+`ml/labels_lab.py` checks the labels of the punches: when after its call the labeller puts each peak (`--paths`: the path of the wrist around it), and which punches the trees get wrong (`--errors`).
 The trees need the velocities, the angles and the reach spelled out: with them, 96% of the punches of a session were classified rather than 64%, the uppercuts 95% rather than 55%.
 After changing the features, run `ml/parity_cases.py` to rewrite the cases which `test/moveFeatures.test.ts` checks.
