@@ -48,6 +48,9 @@
   "format": "xgboost",
   "model": "moves_xgboost.json",
   "trained_on": [
+    "active-p1-20261206-210553.zip",
+    "active-p1-20261207-125620.zip",
+    "active-p1-20261207-130815.zip",
     "nopunch-p1-20261206-191941.zip",
     "nopunch-p1-20261206-192605.zip",
     "nopunch-p1-20261206-203910.zip",
@@ -58,6 +61,6 @@
     "punches-p1-20261206-202607-excerpt.zip",
     "punches-p1-20261206-205418-excerpt.zip"
   ],
-  "samples": 583236,
+  "samples": 967284,
   "note": "Made with dev/moves/ml/export.py; see dev/moves/README.md."
 }
