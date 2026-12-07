@@ -49,6 +49,18 @@ venv-ml/bin/python dev/moves/excerpt.py <recording.jsonl> test_data/<name>-excer
 A recording is the pair of files, or a zip of them (and of its `.skip.csv`, if any): every tool of `ml/` takes either, without unzipping, e.g., the excerpt in `test_data/`.
 Where the examples below give `<rec1.jsonl> <rec1.poses.jsonl>`, a `<rec1.zip>` does as well.
 
+### The game of the balls
+
+```
+venv-ml/bin/python dev/moves/ball_game.py --player p1 [--fullscreen]
+```
+
+For the kids, who soon tire of a plan of calls: balls fly at them slowly, and they punch them away with the gloves drawn on their hands (YOLOX finds the hands).
+A ball from the side is a hook, one falling from above to the chin an uppercut, one growing as it comes closer a jab; red for the left glove, blue for the right one.
+A level is 10 balls; with 6 hits the next level is faster (a ball flies 4 s on level 1, 15% less each level after).
+It records as `record.py` does (the plan "ball-game"; each ball a step "ball #n"): a ball hit with the right glove, moving the way of its punch, gets a call 1 s before the hit; a ball missed or hit with the wrong glove gets none, and its frames stay unlabelled.
+`--punches hook,uppercut` leaves out the jabs; `--debug` shows the hands found and the speeds of the gloves.
+
 ### Active learning
 
 ```
