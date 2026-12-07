@@ -89,6 +89,16 @@ LOST_GRACE = 0.6  # seconds the game goes on with the last pose when the player 
 # least JAB_P in the last JAB_SEEN seconds.
 JAB_P = 0.4
 JAB_SEEN = 0.4
+# NOTE: The classifier was trained on an adult and misses the jabs of the kids, who reach for the
+# ball with the arm up. So a jab also counts when the glove of that hand reaches the ball, its
+# elbow is up at the shoulder (at least JAB_LIFT shoulder widths above it; negative: below), and
+# the hand comes at the ball: the glove moves (JAB_SPEED shoulder widths a second) or the hand
+# which YOLOX finds grows (JAB_GROWTH times its size in the last JAB_GROWTH_SEEN seconds: a fist
+# coming at the camera gets bigger).
+JAB_LIFT = -0.1
+JAB_SPEED = 0.8
+JAB_GROWTH = 1.25
+JAB_GROWTH_SEEN = 0.6
 HIT_TO_CALL = 1.0  # the call is recorded this many seconds before the hit
 STEP_AFTER_HIT = 0.6  # the step of a ball lasts this much after its hit
 
@@ -308,6 +318,8 @@ class Glove:
         self.raw = None  # the last raw position (screen)
         self.previous = None  # the raw position before it
         self.seen = -1e9
+        self.lift = None  # how far the elbow is above the shoulder, in shoulder widths
+        self.boxes = collections.deque()  # (t, the size of the hand YOLOX found, in frame pixels)
         self.history = collections.deque()
         self.position_filter = OneEuro()
         # NOTE: The direction of the forearm as a vector, which does not wrap around as an angle does.
@@ -334,6 +346,18 @@ class Glove:
         self.angle = math.degrees(math.atan2(d[1], d[0]))
         self.size = float(self.size_filter(t, [radius])[0])
 
+    def box(self, t, size):
+        if size is not None:
+            self.boxes.append((t, size))
+        while self.boxes and self.boxes[0][0] < t - JAB_GROWTH_SEEN:
+            self.boxes.popleft()
+
+    def growth(self):
+        """How much bigger the hand is now than at its smallest in the last JAB_GROWTH_SEEN seconds."""
+        if len(self.boxes) < 2:
+            return 1.0
+        return self.boxes[-1][1] / max(1.0, min(s for _, s in self.boxes))
+
     def velocity(self):
         """Raw, pixels a second over the last 0.15 s."""
         if len(self.history) < 2:
@@ -353,9 +377,12 @@ class Glove:
 def place_gloves(t, pose, hands, view, gloves, unit):
     """Match the YOLOX hands to the wrists; the glove of a wrist without a hand sits beyond it, along the forearm."""
     wanted = []
-    for glove, elbow, wrist in ((gloves["left"], L_ELBOW, L_WRIST), (gloves["right"], R_ELBOW, R_WRIST)):
+    for glove, shoulder, elbow, wrist in ((gloves["left"], L_SHOULDER, L_ELBOW, L_WRIST), (gloves["right"], R_SHOULDER, R_ELBOW, R_WRIST)):
+        sure = pose is not None and pose[shoulder, 2] >= SURE and pose[elbow, 2] >= SURE
+        glove.lift = (pose[shoulder, 1] - pose[elbow, 1]) * view.scale / unit if sure else None
         if pose is None or pose[wrist, 2] < WRIST_SURE:
             glove.update(t, None, 0, 0)
+            glove.box(t, None)
             continue
         w = pose[wrist, :2]
         e = pose[elbow, :2] if pose[elbow, 2] >= SURE else w + np.array([0.0, unit / view.scale * 0.6])
@@ -381,8 +408,10 @@ def place_gloves(t, pose, hands, view, gloves, unit):
             box = hands[chosen[g]]
             centre = (box[:2] + box[2:4]) / 2
             radius = max(0.5 * max(box[2] - box[0], box[3] - box[1]) * view.scale, GLOVE_RADIUS * unit)
+            glove.box(t, float(np.sqrt((box[2] - box[0]) * (box[3] - box[1]))))
         else:
             centre, radius = guess, GLOVE_RADIUS * unit
+            glove.box(t, None)
         glove.update(t, view.point(*centre), angle, min(radius, 0.7 * unit))
 
 
@@ -505,7 +534,17 @@ class Ball:
         if not self.hittable():
             return False
         if self.punch == "straight":
-            return watcher.jab(glove.side) >= JAB_P
+            if watcher.jab(glove.side) >= JAB_P:
+                return "model"
+            if glove.raw is None or glove.lift is None or glove.lift < JAB_LIFT:
+                return False
+            if glove.distance_to(self.position) > self.radius + glove.size:
+                return False
+            if np.hypot(*glove.velocity()) / unit >= JAB_SPEED:
+                return "reach"
+            if glove.growth() >= JAB_GROWTH:
+                return "reach, growing"
+            return False
         if glove.raw is None or glove.distance_to(self.position) > self.radius + 0.8 * glove.size:
             return False
         v = glove.velocity() / unit
@@ -785,11 +824,12 @@ def main():
                     ball.end_t = t
                 if ball.state == "flying" and body is not None:
                     for glove in gloves.values():
-                        if ball.strike(glove, unit, watcher):
+                        by = ball.strike(glove, unit, watcher)
+                        if by:
                             right_glove = glove.side == ball.side
                             ball.bounce(glove, unit)
                             ball.end_t = t + STEP_AFTER_HIT
-                            write({"kind": "hit", "t": t, "ball": ball.label, "punch": ball.name, "glove": glove.side, "right_glove": right_glove})
+                            write({"kind": "hit", "t": t, "ball": ball.label, "punch": ball.name, "glove": glove.side, "right_glove": right_glove, "by": by if isinstance(by, str) else "glove"})
                             if right_glove:
                                 write({"kind": "mark", "t": max(ball.start_t, t - HIT_TO_CALL), "name": f"mark:{ball.name}", "label": ball.label})
                                 level_hits += 1
@@ -817,7 +857,8 @@ def main():
                         phase, phase_t = "level", t + 3.0
 
             label = ball.label if ball is not None else ""
-            write({"kind": "frame", "t": t, "index": index, "label": label, "action": ball.name if ball is not None else ""})
+            write({"kind": "frame", "t": t, "index": index, "label": label, "action": ball.name if ball is not None else "",
+                   "hands": [[round(float(v), 1) for v in box[:4]] + [round(float(box[4]), 3)] for box in hands]})
             if args.frames:
                 cv2.imwrite(str(frames_dir / f"{index:05d}.jpg"), bgr, [cv2.IMWRITE_JPEG_QUALITY, 90])
             if pose is not None:
