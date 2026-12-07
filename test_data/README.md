@@ -37,6 +37,10 @@ It shows what the classifier takes for a punch when there is none (mostly an upp
 114 called punches (hook left 20, hook right 17, straight left 18, straight right 19, uppercut left 20, uppercut right 20): the balls hit with the right glove, each called 1 s before its hit; the 6 balls missed or hit with the wrong glove are steps without a call, unlabelled.
 The hooks swing wide across to meet a ball from the other side, rather than at the height of the chin as in the plan; the jabs were confirmed by the move classifier of the game of then (`05e4833`), so they are the jabs it already knew.
 
+`ball-game-boy1-20261207-175032.zip` is a session of the game of the balls with a kid, a boy (29 frames a second, 3.5 minutes, levels 1 to 8; `9ae4bc8`): only the steps of the balls (`--steps all`; 3,269 frames), each ball a step "ball #n".
+65 called punches (hook left 11, hook right 10, straight left 11, straight right 10, uppercut left 11, uppercut right 12); the 6 balls missed or hit with the wrong glove are steps without a call, unlabelled.
+The jabs were mostly not seen by the move classifier: of the 24 jab balls hit, 21 counted by the reach of the glove (elbow up at the shoulder, the hand coming at the ball) and only 3 by the classifier, so they are the jabs of a kid which it does not know yet.
+
 The tools of `dev/moves/ml/` read the zips as they are, without unzipping them, e.g.:
 
 ```
