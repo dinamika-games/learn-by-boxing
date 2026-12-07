@@ -7,7 +7,7 @@ just recorded, and ask for more of what the model gets wrong.
 It starts from a model trained on the base recordings (by default all of test_data/), then asks
 the player for one short action after the other:
 
-* a punch: one call (a left uppercut, a right jab, ...), 2.2 s;
+* a punch: one call (a left uppercut, a right jab, ...), 2.8 s;
 * an action without a punch, 4 s: arms up, wipe the face, wave, bounce in the guard,
   step to the sides, ... (QUIET).
 
@@ -54,10 +54,10 @@ WINDOW = "Active learning of the moves"
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PUNCHES = M.CLASSES[1:7]
 UPDATE = 10.0  # seconds between the updates
-SETTLE = 2.0  # the labels of the last seconds are not final yet (a punch peaks up to 1.5 s after its call)
+SETTLE = 3.0  # the labels of the last seconds are not final yet (a punch peaks up to M.LATEST after its call)
 WINDOW_TICKS = 6  # the curves show the last minute
 CALL_SHOWN = 0.9
-PUNCH_SECONDS, CALL_AT = 2.2, 0.4
+PUNCH_SECONDS, CALL_AT = 2.8, 0.4  # the punch peaks up to M.LATEST after the call: within the step
 QUIET_SECONDS = 4.0
 DECAY = 0.85  # per update, of what the planner remembers: the model changes
 GREY = (170, 170, 170)
@@ -170,8 +170,8 @@ def worker_update(t, k, marks, steps, actions):
     """Measure the models on what was recorded since the last update, then train anew."""
     now = t[-1]
     cutoff = now - SETTLE
-    # NOTE: A call is labelled once the 1.5 s in which its punch peaks are over, and only when the player was seen then.
-    marks = [m for m in marks if m[0] <= now - 1.6 and np.any((t >= m[0] + 0.15) & (t <= m[0] + 1.5))]
+    # NOTE: A call is labelled once the M.LATEST s in which its punch peaks are over, and only when the player was seen then.
+    marks = [m for m in marks if m[0] <= now - M.LATEST - 0.1 and np.any((t >= m[0] + 0.15) & (t <= m[0] + M.LATEST))]
     y, _, _, events = M.label_frames(t, k, marks, steps)
     X = quick.features(t, k, "current")
     lo = _worker["cutoff"]

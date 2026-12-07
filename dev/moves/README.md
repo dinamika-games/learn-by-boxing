@@ -55,7 +55,7 @@ Where the examples below give `<rec1.jsonl> <rec1.poses.jsonl>`, a `<rec1.zip>` 
 venv-ml/bin/python dev/moves/active.py --player p1 --minutes 5
 ```
 
-Instead of a fixed plan, it asks for one short action after the other (a punch, 2.2 s; or an action without a punch, 4 s: arms up, wipe the face, wave, ...), drawn from what the model gets wrong: the punches it misses most, and the actions in which it sees punches that were not thrown.
+Instead of a fixed plan, it asks for one short action after the other (a punch, 2.8 s; or an action without a punch, 4 s: arms up, wipe the face, wave, ...), drawn from what the model gets wrong: the punches it misses most, and the actions in which it sees punches that were not thrown.
 Every 10 s it measures the model of the start and the model of now on what was just recorded (neither has seen it), trains a new model on `test_data/` and the session so far, and shows both curves.
 The training runs in a process of its own, so that the camera keeps its frame rate.
 It saves the session as `record.py` does; to keep it in `test_data/`, cut it with `excerpt.py --steps all`.
@@ -111,5 +111,7 @@ The features (`moves_ml.move_features`, `src/vision/moveFeatures.ts`; `moves.jso
 * extras: the acceleration of the wrists, the length of the arms in the picture (a jab towards the camera shortens it), how far each wrist is from the nose, the other wrist and the other shoulder, the turn of the trunk.
 
 `ml/features_lab.py` compares feature sets in a few seconds each (`--last`: trained on all but the last recording, tested on the last).
+`ml/seq_lab.py` compares sequence models (GRU, LSTM, a 1D CNN, on the last second of poses) with the trees of the game, also as the game decides (fires at 0.5, again only below 0.3); it needs torch (`venv-ml/bin/pip install torch --index-url https://download.pytorch.org/whl/cpu`).
+So far the trees win: as many punches classified, half the false moves or fewer.
 The trees need the velocities, the angles and the reach spelled out: with them, 96% of the punches of a session were classified rather than 64%, the uppercuts 95% rather than 55%.
 After changing the features, run `ml/parity_cases.py` to rewrite the cases which `test/moveFeatures.test.ts` checks.

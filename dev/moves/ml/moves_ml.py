@@ -359,7 +359,9 @@ def label_frames(t, k, marks, steps, skips=()):
         anchors = []
         if n.startswith(("straight_", "hook_", "uppercut_")):
             side = n.rsplit("_", 1)[1]
-            anchors.append((n, peak_wrist(side, tc + 0.15, tc + 1.5)))
+            # NOTE: Up to the next call of the step, else up to LATEST: a call out of the blue (active.py) is answered late.
+            end = calls[ci + 1][0] if ci + 1 < len(calls) and calls[ci + 1][2] == lab else tc + LATEST
+            anchors.append((n, peak_wrist(side, tc + 0.15, min(end, tc + LATEST))))
         elif n == "one_two":
             pl = peak_wrist("left", tc + 0.1, tc + 1.2)
             pr = peak_wrist("right", pl + 0.1, pl + 1.0)
@@ -390,6 +392,10 @@ def label_frames(t, k, marks, steps, skips=()):
     event[y < 0] = -1
     return y, event, fold, kept
 
+
+# How late after its call the peak of a punch is looked for, at most: in the sessions of active.py
+# the player reads a new call each time, and the punches peak 1.2 to 2.2 s after it.
+LATEST = 2.4
 
 # The steps of the plans (plans/*.csv) without moves: all of them is "none".
 NONE_STEPS = {
