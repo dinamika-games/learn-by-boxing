@@ -50,33 +50,15 @@ venv-ml/bin/python dev/moves/excerpt.py <recording.jsonl> test_data/<name>-excer
 A recording is the pair of files, or a zip of them (and of its `.skip.csv`, if any): every tool of `ml/` takes either, without unzipping, e.g., the excerpt in `test_data/`.
 Where the examples below give `<rec1.jsonl> <rec1.poses.jsonl>`, a `<rec1.zip>` does as well.
 
-### The game of the balls
+### The game of the signs
 
 ```
-venv-ml/bin/python dev/moves/ball_game.py --player p1 [--fullscreen]
+venv-ml/bin/python dev/moves/sign_game.py --player p1 [--fullscreen] [--debug]
 ```
 
-For the kids, who soon tire of a plan of calls: balls come at them slowly, and they punch them away with the gloves drawn on their hands (YOLOX finds the hands; a One Euro filter keeps the drawn gloves steady).
-Each ball fades in close to where it is to be hit, red for the left glove, blue for the right one:
-
-* from the side, a hook, swung across to meet it (a ball from the right: a left hook);
-* from above, to the chin, an uppercut;
-* in front of a shoulder, big and see-through, shrinking as it comes at the player from the camera, a jab.
-
-A hook or an uppercut hits when the glove's path crosses the ball, moving the way of the punch; a jab hardly moves the glove in the picture, so the move classifier of the game decides it (a jab of that hand, at least 40%).
-A level is 10 balls; with 6 hits the next level is faster (a ball takes 4 s on level 1, 15% less each level after, at least 1 s).
-It records as `record.py` does (the plan "ball-game"; each ball a step "ball #n"): a ball hit with the right glove gets a call 1 s before the hit; a ball missed or hit with the wrong glove gets none, and its frames stay unlabelled.
-For `test_data/`, cut it with `excerpt.py --steps all`.
-`--punches hook,uppercut` leaves out the jabs; `--debug` shows the hands found and the speeds of the gloves.
-
-### The fight of the signs
-
-```
-venv-ml/bin/python dev/moves/fight_game.py --player p1 [--fullscreen] [--debug]
-```
-
-The punches of the game of the balls are reaches for a ball, not what the kids throw in the quiz, where they read a card and punch into the air; the reaches also look like stretching and pointing.
-So here, as in the quiz, there is nothing to reach for: a sign shows which punch to throw (the arrow of a hook or of an uppercut, or a glove coming at you; red for the left hand, blue for the right, on the side of that hand), the kid throws it, and their boxer lands it on the opponent; a knock-out opens the next round, with less time for each sign.
+For the kids, who soon tire of a plan of calls.
+As in the quiz, there is nothing to reach for: a sign shows which punch to throw (the arrow of a hook or of an uppercut, or a glove coming at you; red for the left hand, blue for the right, on the side of that hand), the kid throws it, and their boxer lands it on the opponent; a knock-out opens the next round.
+The hands come at random (at most 3 of one in a row), and the time for a sign adapts (shorter after a punch in time, longer after a late one), so that about one sign in six comes too late and the opponent hits back.
 Between the signs there is none, and the kid waits in the guard.
 The camera picture is small, in a corner.
 
@@ -94,7 +76,8 @@ The `hit` rows tell how each was taken (`"by": "model"` or `"motion"`); the fram
 Each pause is a step `rest #<n>`, all of it `none`; a pause in which the classifier saw a punch (the kid did not wait for the sign) goes into `<name>.skip.csv`.
 For `test_data/`, cut it with `excerpt.py --steps all`.
 
-Replayed on the two kids' sessions of the game of the balls, with the model from before they were trained on, this found 168 of their 179 hits (42 confirmed by the classifier, the others by the motion alone), where the classifier alone (p ≥ 0.5 of the punch) found 6.
+An earlier game had the kids punch balls coming at them; it was dropped, with its recordings: the kids reached for the balls rather than punching, which taught the classifier that a reach is a punch (on a session without punches, 1.7 false moves a minute instead of 0.4), and its labels, 1 s before the ball was hit, did not match the punches.
+Replayed on its two kids' sessions, with the model from before they were trained on, the judging of this game found 168 of their 179 hits (42 confirmed by the classifier, the others by the motion alone), where the classifier alone (p ≥ 0.5 of the punch) found 6.
 
 The fighters are drawn by the game; to use sprites (CC0 or CC-BY, with their licence beside them), put PNGs into `dev/moves/sprites/player/` and `dev/moves/sprites/opponent/`: `idle`, `straight`, `hook`, `uppercut`, `hurt`, `ko` and `win`, facing right, the feet at the bottom.
 
@@ -160,7 +143,6 @@ The features (`moves_ml.move_features`, `src/vision/moveFeatures.ts`; `moves.jso
 * extras: the acceleration of the wrists, the length of the arms in the picture (a jab towards the camera shortens it), how far each wrist is from the nose, the other wrist and the other shoulder, the turn of the trunk.
 
 `ml/features_lab.py` compares feature sets in a few seconds each (`--last`: trained on all but the last recording, tested on the last).
-`ml/adapt_lab.py` tries to adapt the recordings of the adult to the kids (their proportions, how far and how fast they move): it did not help, the kids' own sessions of the game did (see its docstring).
 `ml/seq_lab.py` compares sequence models (GRU, LSTM, a 1D CNN, on the last second of poses) with the trees of the game, also as the game decides (fires at 0.5, again only below 0.3); it needs torch (`venv-ml/bin/pip install torch --index-url https://download.pytorch.org/whl/cpu`).
 So far the trees win: as many punches classified, half the false moves or fewer.
 `ml/labels_lab.py` checks the labels of the punches: when after its call the labeller puts each peak (`--paths`: the path of the wrist around it), and which punches the trees get wrong (`--errors`).
