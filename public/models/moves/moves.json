@@ -61,6 +61,6 @@
     "punches-p1-20261206-202607-excerpt.zip",
     "punches-p1-20261206-205418-excerpt.zip"
   ],
-  "samples": 967284,
+  "samples": 980208,
   "note": "Made with dev/moves/ml/export.py; see dev/moves/README.md."
 }
