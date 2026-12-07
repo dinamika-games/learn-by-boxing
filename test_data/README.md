@@ -33,6 +33,10 @@ It shows what the classifier takes for a punch when there is none (mostly an upp
 `active-p1-20261207-125620.zip` is a whole session of `dev/moves/active.py` with the laptop on the ground (actions of 2.2 s for a punch and 4 s without; 15 frames a second while it trained, 8,327 frames, 10 minutes): 70 called punches and 101 actions without a punch (wipe 34, rest 23, stretch 15, move around 10, bounce 7, look around 7, wave 5), no pointing and no talking with the hands.
 `active-p1-20261207-130815.zip` is the next one, also with the laptop on the ground (15 frames a second, 5,058 frames, 6 minutes): 39 called punches and 62 actions without a punch (rest 18, wipe 13, stretch 13, move around 8, bounce 4, look around 4, wave 3).
 
+`ball-game-p1-20261207-171350.zip` is a session of the game of the balls (`dev/moves/ball_game.py`; 27 frames a second, 5.5 minutes, levels 1 to 13): only the steps of the balls (`--steps all`; 5,226 frames), each ball a step "ball #n".
+114 called punches (hook left 20, hook right 17, straight left 18, straight right 19, uppercut left 20, uppercut right 20): the balls hit with the right glove, each called 1 s before its hit; the 6 balls missed or hit with the wrong glove are steps without a call, unlabelled.
+The hooks swing wide across to meet a ball from the other side, rather than at the height of the chin as in the plan; the jabs were confirmed by the move classifier of the game of then (`05e4833`), so they are the jabs it already knew.
+
 The tools of `dev/moves/ml/` read the zips as they are, without unzipping them, e.g.:
 
 ```

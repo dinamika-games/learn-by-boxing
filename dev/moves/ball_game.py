@@ -51,6 +51,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 sys.path.insert(0, str(pathlib.Path(__file__).parent / "ml"))
 
 import vision  # noqa: E402
+from live import LiveClassifier  # noqa: E402
 from camera import open_camera  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -78,7 +79,16 @@ PAUSE = 1.2  # seconds between the balls on level 1 (shrinks with the flight)
 BALL_RADIUS = 0.42  # in shoulder widths
 GLOVE_RADIUS = 0.36
 MIN_SPEED = 1.3  # shoulder widths a second the glove has to move in the direction of the punch
-STRAIGHT_NEAR = 0.7  # a ball for a straight punch is hittable from this much of its full size on
+STRAIGHT_NEAR = 0.1  # a ball for a straight punch is hittable from this much of its flight on
+STRAIGHT_FROM = 3.0  # a ball for a straight punch starts this much bigger: near the camera, coming at the player
+APPROACH = 1.5  # shoulder widths from its spot a ball for a hook or an uppercut fades in
+LOST_GRACE = 0.6  # seconds the game goes on with the last pose when the player is lost
+# A jab goes at the camera: the glove hardly moves in the picture, and the arm shortens so that
+# where the glove is jumps about. So the move classifier of the game (public/models/moves/) alone
+# decides: the ball, coming at the player, is hit when the classifier gave a jab of that hand at
+# least JAB_P in the last JAB_SEEN seconds.
+JAB_P = 0.4
+JAB_SEEN = 0.4
 HIT_TO_CALL = 1.0  # the call is recorded this many seconds before the hit
 STEP_AFTER_HIT = 0.6  # the step of a ball lasts this much after its hit
 
@@ -223,6 +233,31 @@ class View:
         size = (round(self.fw * self.scale), round(self.fh * self.scale))
         rgb = cv2.resize(rgb, size, interpolation=cv2.INTER_LINEAR)
         return pygame.image.frombuffer(rgb.tobytes(), size, "RGB")
+
+
+class JabWatcher:
+    """The move classifier of the game on every pose: how sure it was of a jab of each hand lately."""
+
+    def __init__(self):
+        self.classifier = LiveClassifier()
+        self.left = self.classifier.classes.index("straight_left")
+        self.right = self.classifier.classes.index("straight_right")
+        self.history = collections.deque()
+
+    def observe(self, t, pose):
+        p = self.classifier.probabilities(t, pose)
+        if p is not None:
+            self.history.append((t, float(p[self.left]), float(p[self.right])))
+        while self.history and self.history[0][0] < t - JAB_SEEN:
+            self.history.popleft()
+
+    def reset(self):
+        self.classifier.reset()
+        self.history.clear()
+
+    def jab(self, side):
+        """The most probability of a jab of that hand in the last JAB_SEEN seconds."""
+        return max((pl if side == "left" else pr for _, pl, pr in self.history), default=0.0)
 
 
 class OneEuro:
@@ -396,6 +431,8 @@ class Ball:
         self.velocity = np.zeros(2)
         self.spin = 0.0
         self.shrink = 1.0
+        self.alpha = 255
+        self.hit_age = 0.0
         self.start = None
 
     def spot(self, body):
@@ -406,12 +443,13 @@ class Ball:
             # NOTE: A hook swings across, so it meets a ball coming from the other side: a left hook,
             # one from the right, which waits just right of the face.
             spot = nose + np.array([-sign * 0.55 * unit, 0.25 * unit])
-            start = np.array([1.1 * sw if sign < 0 else -0.1 * sw, spot[1] - 0.4 * unit])
+            start = spot + np.array([-sign * APPROACH * unit, -0.3 * unit])
         elif self.punch == "uppercut":
             spot = nose + np.array([sign * 0.45 * unit, 0.55 * unit])
-            start = np.array([spot[0], -0.1 * sh])
+            start = spot + np.array([0.0, -APPROACH * unit])
         else:
             spot = nose + np.array([sign * 0.5 * unit, 0.1 * unit])
+            # NOTE: On the line of the jab: it only comes closer, from the camera, growing smaller.
             start = spot.copy()
         return spot, start
 
@@ -428,17 +466,20 @@ class Ball:
                 return None
             self.age += dt
             spot, start = self.spot(body)
-            if self.start is None:
-                self.start = start
+            # NOTE: Near the player, who may move: where it starts follows them.
+            self.start = start
             p = self.progress()
             ease = 1 - (1 - p) ** 2
             unit = body["unit"]
             if self.punch == "straight":
-                self.position = spot
-                self.radius = BALL_RADIUS * unit * (0.15 + 0.85 * p**1.5)
+                self.position = self.start + (spot - self.start) * ease
+                self.radius = BALL_RADIUS * unit * (1 + (STRAIGHT_FROM - 1) * (1 - ease) ** 2)
+                self.alpha = int(60 + 195 * ease)
             else:
+                # NOTE: Fades in close to where it is hit, and glides to its spot.
                 self.position = self.start + (spot - self.start) * ease
                 self.radius = BALL_RADIUS * unit
+                self.alpha = int(255 * min(1.0, 0.15 + 0.85 * p / 0.5))
             if self.age >= self.flight + LINGER:
                 self.state = "bonk"
                 self.velocity = (body["nose"] - self.position) * 4.0
@@ -452,25 +493,28 @@ class Ball:
             self.position = self.position + self.velocity * dt
             self.velocity = self.velocity + np.array([0.0, 600.0]) * dt
             self.spin += 720 * dt
+            self.hit_age += dt
             if self.punch == "straight":
-                self.shrink *= 0.25**dt
+                # NOTE: Back at the camera: it grows and fades.
+                self.shrink *= 5.0**dt
+                self.alpha = max(0, int(255 * (1 - self.hit_age / 0.5)))
         return None
 
-    def strike(self, glove, unit):
-        """Is it hit by the glove, moving the way of the punch?"""
-        if not self.hittable() or glove.raw is None:
+    def strike(self, glove, unit, watcher):
+        """Is it hit by the glove, moving the way of the punch (a jab: as the move classifier sees it)?"""
+        if not self.hittable():
             return False
-        if glove.distance_to(self.position) > self.radius + 0.8 * glove.size:
+        if self.punch == "straight":
+            return watcher.jab(glove.side) >= JAB_P
+        if glove.raw is None or glove.distance_to(self.position) > self.radius + 0.8 * glove.size:
             return False
         v = glove.velocity() / unit
         if self.punch == "hook":
             # NOTE: A hook swings across: the left glove to the right of the screen, the right one to the left.
             along = v[0] if glove.side == "left" else -v[0]
             return along >= MIN_SPEED
-        if self.punch == "uppercut":
-            return -v[1] >= MIN_SPEED
-        # NOTE: A straight punch goes at the camera: it hardly moves in the picture, any move will do.
-        return np.hypot(*v) >= 0.6 * MIN_SPEED
+        # NOTE: An uppercut drives up.
+        return -v[1] >= MIN_SPEED
 
     def bounce(self, glove, unit):
         self.state = "hit"
@@ -480,12 +524,15 @@ class Ball:
         elif self.punch == "uppercut":
             away = np.array([0.2 if self.side == "right" else -0.2, -1.0])
         else:
-            away = np.array([0.0, -0.3])
+            self.velocity = np.zeros(2)
+            return
         self.velocity = v * 0.8 + away / np.hypot(*away) * 9 * unit
 
     def off_screen(self, sw, sh):
         x, y = self.position
         r = self.radius * self.shrink
+        if self.alpha <= 0:
+            return True
         return x < -2 * r or x > sw + 2 * r or y > sh + 2 * r or y < -6 * r or r < 3
 
 
@@ -493,6 +540,19 @@ def draw_ball(screen, ball):
     if ball.position is None:
         return
     r = max(2, int(ball.radius * ball.shrink))
+    if ball.alpha <= 0:
+        return
+    if ball.alpha < 255:
+        # NOTE: See-through: drawn on a surface of its own, blended in.
+        layer = pygame.Surface((2 * r + 2, 2 * r + 2), pygame.SRCALPHA)
+        position = ball.position
+        ball.position = np.array([r + 1.0, r + 1.0])
+        alpha, ball.alpha = ball.alpha, 255
+        draw_ball(layer, ball)
+        ball.position, ball.alpha = position, alpha
+        layer.set_alpha(alpha)
+        screen.blit(layer, (int(position[0]) - r - 1, int(position[1]) - r - 1))
+        return
     x, y = int(ball.position[0]), int(ball.position[1])
     dark = tuple(int(c * 0.6) for c in ball.color)
     pygame.draw.circle(screen, dark, (x, y), r)
@@ -619,10 +679,10 @@ def main():
 
     pygame.init()
     pygame.display.set_caption("Punch the balls!")
-    if args.fullscreen:
-        screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
-    else:
-        screen = pygame.display.set_mode((1280, 960))
+    # NOTE: Drawn at the size of the camera picture, and scaled up to the window by SDL: a quarter
+    # of the pixels of 1280x960 to draw, and the picture needs no resizing.
+    flags = pygame.SCALED | (pygame.FULLSCREEN if args.fullscreen else 0)
+    screen = pygame.display.set_mode((bgr.shape[1], bgr.shape[0]), flags)
     sw, sh = screen.get_size()
     view = View((bgr.shape[1], bgr.shape[0]), (sw, sh))
     big = pygame.font.Font(None, sh // 6)
@@ -635,6 +695,7 @@ def main():
     follower = vision.Follower()
     hands_detector = HandDetector()
     deck = Deck(punches)
+    watcher = JabWatcher()
     pool = concurrent.futures.ThreadPoolExecutor(max_workers=1)
 
     recording = open(out / f"{name}.jsonl", "w")
@@ -659,6 +720,7 @@ def main():
     message = (None, 0.0)
     last_t = 0.0
     unit_smooth = None
+    last_body, last_body_t = None, -1e9
     stopped = False
 
     try:
@@ -688,6 +750,15 @@ def main():
                 body["unit"] = unit_smooth
             unit = unit_smooth or 100.0
             place_gloves(t, pose, hands, view, gloves, unit)
+            # NOTE: Lost for a frame or two (a blurred punch), the game goes on with the last pose.
+            if body is not None:
+                last_body, last_body_t = body, t
+            elif last_body is not None and t - last_body_t < LOST_GRACE:
+                body = last_body
+            if pose is not None:
+                watcher.observe(t, pose)
+            elif t - last_body_t >= LOST_GRACE:
+                watcher.reset()
 
             # ---- the game
             if phase == "waiting":
@@ -714,7 +785,7 @@ def main():
                     ball.end_t = t
                 if ball.state == "flying" and body is not None:
                     for glove in gloves.values():
-                        if ball.strike(glove, unit):
+                        if ball.strike(glove, unit, watcher):
                             right_glove = glove.side == ball.side
                             ball.bounce(glove, unit)
                             ball.end_t = t + STEP_AFTER_HIT
@@ -770,7 +841,8 @@ def main():
                 for box in hands:
                     a, b = view.point(box[0], box[1]), view.point(box[2], box[3])
                     pygame.draw.rect(screen, (0, 255, 0), (min(a[0], b[0]), a[1], abs(b[0] - a[0]), b[1] - a[1]), 2)
-            if ball is not None and ball.state != "hit":
+            in_front = ball is not None and (ball.state == "hit" or ball.punch == "straight")
+            if ball is not None and not in_front:
                 draw_ball(screen, ball)
             for glove in gloves.values():
                 if glove.position is not None:
@@ -779,7 +851,7 @@ def main():
                     if args.debug:
                         v = glove.velocity() / unit
                         shadowed(screen, small, f"{v[0]:+.1f} {v[1]:+.1f}", (glove.position[0], glove.position[1] - glove.size - 20))
-            if ball is not None and ball.state == "hit":
+            if in_front:
                 draw_ball(screen, ball)
             bursts = [b for b in bursts if b.draw(screen, medium, t)]
 
