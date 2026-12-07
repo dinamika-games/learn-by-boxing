@@ -8,8 +8,8 @@ It starts from a model trained on the base recordings (by default all of test_da
 the player for one short action after the other:
 
 * a punch: one call (a left uppercut, a right jab, ...), 2.2 s;
-* an action without a punch, 4 s: arms up, wipe the face, point to the left, wave, bounce in the
-  guard, step to the sides, ... (QUIET).
+* an action without a punch, 4 s: arms up, wipe the face, wave, bounce in the guard,
+  step to the sides, ... (QUIET).
 
 It draws the next action from what the model of now gets wrong: the punches it misses most and
 the actions in which it sees punches that were not thrown. So if stretching the arms up looks to
@@ -67,13 +67,11 @@ QUIET = [
     ("stretch", "Arms up", "Stretch both arms up over your head, slowly, and down again."),
     ("stretch", "Arms to the sides", "Stretch your arms out to the sides, and back."),
     ("stretch", "Bend to the sides", "Bend slowly to the left, then to the right."),
+    ("stretch", "Arm across the chest", "Pull one arm across your chest with the other, then switch."),
     ("wipe", "Wipe your face", "Wipe your face with a hand, as after a round."),
+    ("wipe", "Wipe your brow", "Wipe the sweat from your brow with a forearm, one, then the other."),
     ("wipe", "Fix your hair", "Fix your hair with both hands."),
     ("wipe", "Scratch your head", "Scratch your head, then your neck."),
-    ("point", "Point to the left", "Point at a button on your left, and hold it there."),
-    ("point", "Point to the right", "Point at a button on your right, and hold it there."),
-    ("point", "Point up", "Point at a button up high, and hold it there."),
-    ("talk", "Talk with your hands", "Talk to someone beside you, moving your hands as you talk."),
     ("talk", "Wave", "Wave at someone, with one hand, then the other."),
     ("rest", "Shake out your arms", "Drop your hands and shake out your arms."),
     ("rest", "Roll your shoulders", "Roll your shoulders back, then forward."),
