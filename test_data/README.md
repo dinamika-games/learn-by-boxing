@@ -36,6 +36,9 @@ It shows what the classifier takes for a punch when there is none (mostly an upp
 `fight-game-adult1-20261207-212314.zip` is a whole session of the game of the signs (`dev/moves/sign_game.py`, then `fight_game.py` of `4053f8e`; 24 frames a second, 12,342 frames, 8.5 minutes, rounds 1 to 16): 120 signs, each a step "cue #n" with its call 1.2 s before the punch was taken (20 of each punch; a round of one kind, the hands taking turns), all of them taken by the classifier, and 120 pauses between them, steps "rest #n", all "none".
 Its `.skip.csv` leaves out the one pause in which a punch started (the game first took the end of the punch before each pause for one, in 21 pauses; rechecked on the probabilities in the frame rows).
 
+`music-game-adult1-20261207-221654.zip` is a whole session of the game of the signs with the theme of the music (`dev/moves/sign_game.py --theme music`; 24 frames a second, 12,525 frames, 8.7 minutes, songs 1 to 7): 99 signs, a song of one kind each (hooks, uppercuts, jabs, and again), the hands at random; 96 taken by the classifier, 3 too late (no call). The labeller keeps 93 of the 96 calls: 3 came right after one of the 3 pauses in which a jab started before the sign, which its `.skip.csv` leaves out.
+It was recorded before the game labelled its breaks: the 8 stretches outside the signs and the pauses (the start, each song played back with the start of the next, the end; 2,482 frames) were made steps "break #n" afterwards, as the game now does, and the one window in which the classifier saw a punch (the tail of the last punch of a song) went into the `.skip.csv`. In all, 7,381 frames of "none".
+
 The tools of `dev/moves/ml/` read the zips as they are, without unzipping them, e.g.:
 
 ```

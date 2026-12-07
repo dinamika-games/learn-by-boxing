@@ -415,6 +415,8 @@ NONE_STEPS = {
     "stand 1", "guard", "look around", "bounce", "bounce 2", "stand 2",
     # plans/nopunch.csv:
     "move around", "rest", "wipe", "point", "talk", "stretch",
+    # sign_game.py: between the levels (the song played back, the next move shown) and before the first
+    "break",
 }
 
 

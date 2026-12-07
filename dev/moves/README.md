@@ -53,16 +53,21 @@ Where the examples below give `<rec1.jsonl> <rec1.poses.jsonl>`, a `<rec1.zip>` 
 ### The game of the signs
 
 ```
-venv-ml/bin/python dev/moves/sign_game.py --player p1 [--fullscreen] [--debug]
+venv-ml/bin/python dev/moves/sign_game.py --player p1 [--theme music|fight] [--fullscreen] [--debug]
 ```
 
 For the kids, who soon tire of a plan of calls.
-As in the quiz, there is nothing to reach for: a sign shows which punch to throw (the arrow of a hook or of an uppercut, or a glove coming at you; red for the left hand, blue for the right, on the side of that hand), the kid throws it, and their boxer lands it on the opponent; a knock-out opens the next round.
-The hands come at random (at most 3 of one in a row), and the time for a sign adapts (shorter after a punch in time, longer after a late one), so that about one sign in six comes too late and the opponent hits back.
+As in the quiz, there is nothing to reach for: a sign shows which punch to throw (the arrow of a hook or of an uppercut, or a hand coming at you; red for the left hand, blue for the right, on the side of that hand), and the kid throws it.
+The hands come at random (at most 3 of one in a row), and the time for a sign adapts (shorter after a punch in time, longer after a late one), so that about one sign in six comes too late.
+
+The story is a theme; the signs, the judging and the recording are the same in both:
+
+* `music` (the default), without a fight: each punch strikes an instrument and plays the next note of a song (a jab a drum, a hook a gong, an uppercut a bell; the signs name the punches as in boxing and in the quiz); the song done, it is played back, and the next round has the next song (old tunes: Twinkle, Twinkle, Ode to Joy, Frère Jacques, Mary Had a Little Lamb, Jingle Bells). A musician facing the kid makes the moves as in a mirror; a late sign only goes "bonk".
+* `fight`: the kid's boxer lands the punch on the opponent, a knock-out opens the next round, and a late sign is a hit back.
 Between the signs there is none, and the kid waits in the guard.
 The camera picture is small, in a corner.
 
-A round has one kind of punch: hooks, then uppercuts, then jabs, and round again (`--punches` sets the order); its start shows it, the boxer throwing it left and right.
+A round has one kind of punch, never mixed: hooks, then uppercuts, then jabs, and round again (`--punches` sets the order); its start shows it, left and right.
 Only the hand changes from sign to sign, so the kind is never wrong, and which hand threw it is easy to tell from the wrists.
 
 The recording knows which punch was meant and roughly when, so it only has to find the punch:
@@ -74,6 +79,7 @@ The recording knows which punch was meant and roughly when, so it only has to fi
 Each sign is a step `cue #<n>`, with a call 1.2 s before the punch was taken; a sign which runs out gets none, and its frames stay unlabelled.
 The `hit` rows tell how each was taken (`"by": "model"` or `"motion"`); the frame rows carry the probabilities of the classifier (`p`).
 Each pause is a step `rest #<n>`, all of it `none`; a pause in which the classifier saw a punch (the kid did not wait for the sign) goes into `<name>.skip.csv`.
+The rest of the session (the start, the end of a round and the start of the next) is a step `break #<n>`, all `none` too; where the classifier sees a punch in a break (the tail of the last punch, a kid copying the move shown, dancing to the song), from where it left calm to where it is calm again, and 1 s more each side, goes into the `.skip.csv`.
 For `test_data/`, cut it with `excerpt.py --steps all`.
 
 An earlier game had the kids punch balls coming at them; it was dropped, with its recordings: the kids reached for the balls rather than punching, which taught the classifier that a reach is a punch (on a session without punches, 1.7 false moves a minute instead of 0.4), and its labels, 1 s before the ball was hit, did not match the punches.

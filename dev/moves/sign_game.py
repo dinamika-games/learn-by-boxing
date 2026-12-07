@@ -1,14 +1,22 @@
 """Throw the punch of the sign: a game for the kids which records the moves for the move classifier.
 
-    venv-ml/bin/python dev/moves/sign_game.py [--player NAME] [--camera 0] [--fullscreen]
+    venv-ml/bin/python dev/moves/sign_game.py [--theme music|fight] [--player NAME] [--camera 0] [--fullscreen]
         [--punches hook,uppercut,straight] [--round 1] [--frames] [--debug] [--out DIR]
 
 There is nothing to reach for: as in the quiz, the player sees a
 sign of the punch to throw (an arrow of a hook, of an uppercut, a jab coming at you; red for the
-left hand, blue for the right one, on the side of that hand) and throws it into the air. Their
-boxer on the screen lands it on the opponent; a knock-out opens the next round. Between the signs
-there is none, and the player waits in the guard. The hands come at random, and the time for a
-sign adapts, so that about one sign in six comes too late and the opponent hits back.
+left hand, blue for the right one, on the side of that hand) and throws it into the air. Between
+the signs there is none, and the player waits in the guard. The hands come at random, and the
+time for a sign adapts, so that about one sign in six comes too late.
+
+The story around the signs is a theme; the signs, the judging and the recording are the same:
+
+* music (the default): each punch strikes an instrument (a jab a drum, a hook a gong, an
+  uppercut a bell) and plays the next note of a song; the song done, it is
+  played back, and the next round has the next song. A musician facing the player makes the
+  moves, as in a mirror. A late sign only goes "bonk". The sounds are made here (Synth).
+* fight: the player's boxer lands the punch on the opponent, a knock-out opens the next round,
+  and a late sign is a hit back.
 
 A round has one kind of punch (hooks, then uppercuts, then jabs, and round again; its start
 shows it), only the hand changes: so the kind is never wrong, and which hand threw it is easy to
@@ -27,7 +35,11 @@ So the recording knows what the player meant, and when:
 * a sign which runs out gets no call: its frames stay unlabelled;
 * the pause between the signs is a step "rest #<n>", all of it "none" (see NONE_STEPS); a pause
   in which the classifier saw a punch start (the player did not wait for the sign) goes into
-  <name>.skip.csv, left out of the training.
+  <name>.skip.csv, left out of the training;
+* the rest (the start, the end of a round and the start of the next) is a step "break #<n>", all
+  "none" too; where the classifier sees a punch in it (the tail of the last punch, a kid copying
+  the move shown, dancing to the song), from where it left calm (every punch below REST_CALM) to
+  where it is calm again, and BREAK_MARGIN more each side, goes into the skip.csv.
 
 The fighters are drawn by the game. To use sprites (e.g., CC0 or CC-BY art; keep its licence
 beside it), put PNGs into dev/moves/sprites/player/ and dev/moves/sprites/opponent/, named
@@ -98,6 +110,7 @@ REST_PUNCH_P = 0.6  # the classifier saw a punch in a pause: the pause is skippe
 # peak, and the classifier looks a second back): only a punch which starts in the pause counts, so
 # the classifier has to see no punch (every one below REST_CALM) before.
 REST_CALM = 0.3
+BREAK_MARGIN = 1.0  # seconds left out around a punch seen in a break
 HIT_TO_CALL = 1.2  # the call is recorded this many seconds before the punch is taken
 EARLIEST = 0.15  # a punch is taken this long after its sign at the earliest
 
@@ -250,7 +263,7 @@ def thick_arrow(screen, points, color, width):
     pygame.draw.polygon(screen, dark, head, 3)
 
 
-def draw_sign(screen, centre, size, punch, side, glove_art, font, t):
+def draw_sign(screen, centre, size, punch, side, art, font, t, names=None):
     """The sign of a punch, as the player sees themselves in a mirror: the left hand on the left."""
     color = LEFT_COLOR if side == "left" else RIGHT_COLOR
     sign = -1 if side == "left" else 1
@@ -280,9 +293,9 @@ def draw_sign(screen, centre, size, punch, side, glove_art, font, t):
             pygame.draw.line(screen, color, (start[0] + u[0] * size * 0.45, start[1] + u[1] * size * 0.45),
                              (start[0] + u[0] * size * 0.62, start[1] + u[1] * size * 0.62), max(3, width // 3))
     scale = (0.75 if punch == "straight" else 0.5) * size / 60
-    image = pygame.transform.rotozoom(glove_art[side], 0, scale)
+    image = pygame.transform.rotozoom(art[side], 0, scale)
     screen.blit(image, image.get_rect(center=(int(start[0]), int(start[1]))))
-    shadowed(screen, font, f"{side.upper()} {NAMES[punch]}", (int(cx), int(cy + size * 1.25)), color)
+    shadowed(screen, font, f"{side.upper()} {(names or NAMES)[punch]}", (int(cx), int(cy + size * 1.25)), color)
 
 
 def health_bar(screen, x, y, w, h, value, color, right_to_left=False):
@@ -386,8 +399,476 @@ class Cue:
         self.done_t = None  # the time it was taken or ran out
 
 
+# ---------------------------------------------------------------- the themes
+#
+# The game (main) shows the signs, judges the punches and records; a theme tells the story around
+# them: what is on the screen, what a punch in time and a late one do, when a round is won or lost.
+
+
+class FightTheme:
+    """A boxing match: the punches land on the opponent; a knock-out wins the round."""
+
+    plan = "fight-game"
+    caption = "Throw the punch of the sign!"
+    names = NAMES
+    rules = "Throw the punch of the sign. No sign: wait in your guard."
+    late_text = "Too slow!"
+    won_text = "K.O.!"
+    lost_text = "Up again, same round!"
+    won_seconds = 2.5
+    lost_seconds = 3.0
+    inset_corner = "bottom-right"
+
+    def __init__(self, sw, sh, sounds):
+        self.sw, self.sh, self.sounds = sw, sh, sounds
+        # NOTE: The player's boxer stands on the left facing right, so its left glove is the front one.
+        self.player = Fighter(1, PLAYER_BODY, (LEFT_COLOR, RIGHT_COLOR), SPRITES / "player")
+        self.opponent = None
+        self.opponent_hits = self.player_hits = 0
+        self.bursts = []
+        self.flash_t = -1e9
+        self.sign_art = {"left": glove_image(LEFT_COLOR, thumb_right=True), "right": glove_image(RIGHT_COLOR, thumb_right=False)}
+
+    def new_round(self, round_, kind, t, after):
+        if after != "lost" or self.opponent is None:
+            n, body, gloves = OPPONENTS[(round_ - 1) % len(OPPONENTS)]
+            self.opponent = Fighter(-1, body, (gloves, gloves), SPRITES / "opponent")
+            self.opponent.name = n
+        self.opponent_hits = self.player_hits = 0
+        self.player.act("idle", t)
+        self.opponent.act("idle", t)
+
+    def intro_lines(self, round_, kind):
+        return f"Round {round_}: {self.names[kind]}S", f"against {self.opponent.name}"
+
+    def demo(self, kind, side, t):
+        self.player.act(kind, t, side)
+
+    def landed(self, cue, t, combo):
+        self.player.act(cue.punch, t, cue.side)
+        self.opponent.act("hurt", t)
+        self.opponent_hits += 1
+        play(self.sounds, "heavy")
+        word = random.choice(("POW!", "BAM!", "WHAM!", "BOOM!")) if combo < 3 else f"{combo} COMBO!"
+        self.bursts.append(Burst(t, np.array([self.sw * 0.6, self.sh * 0.5]), word, GOLD, self.sh * 0.05))
+        if self.opponent_hits >= OPPONENT_HITS:
+            self.opponent.act("ko", t)
+            self.player.act("win", t + PUNCH_SECONDS)
+            return True
+        return False
+
+    def late(self, cue, t):
+        self.player_hits += 1
+        self.player.act("hurt", t)
+        self.opponent.act(random.choice(("straight", "hook", "uppercut")), t, random.choice(("left", "right")))
+        self.flash_t = t
+        play(self.sounds, "medium")
+        if self.player_hits >= PLAYER_HITS:
+            self.player.act("ko", t + 0.2)
+            self.opponent.act("win", t + PUNCH_SECONDS)
+            return True
+        return False
+
+    def wrong(self, cue, t):
+        play(self.sounds, "medium")
+
+    def tick(self, t):
+        pass
+
+    def draw(self, screen, t, round_, combo, phase, fonts):
+        sw, sh = self.sw, self.sh
+        for y in range(0, sh, 4):
+            k = y / sh
+            pygame.draw.rect(screen, (int(30 + 40 * k), int(25 + 20 * k), int(60 - 20 * k)), (0, y, sw, 4))
+        ground = int(sh * 0.9)
+        pygame.draw.rect(screen, (70, 50, 40), (0, ground, sw, sh - ground))
+        for k in range(3):  # the ropes
+            y = int(sh * (0.52 + 0.08 * k))
+            pygame.draw.line(screen, (200, 60, 60), (0, y), (sw, y), 3)
+        s = sh * 0.1
+        self.player.draw(screen, sw * 0.3, ground, s, t)
+        if self.opponent is not None:
+            self.opponent.draw(screen, sw * 0.55, ground, s, t)
+        if t - self.flash_t < 0.35:  # hit: a red flash
+            layer = pygame.Surface((sw, sh), pygame.SRCALPHA)
+            layer.fill((220, 30, 30, int(110 * (1 - (t - self.flash_t) / 0.35))))
+            screen.blit(layer, (0, 0))
+        if phase in ("intro", "play", "won", "lost"):
+            small = fonts["small"]
+            bar_w = int(sw * 0.36)
+            health_bar(screen, 12, 12, bar_w, 16, 1 - self.player_hits / PLAYER_HITS, (90, 200, 90))
+            health_bar(screen, sw - 12 - bar_w, 12, bar_w, 16, 1 - self.opponent_hits / OPPONENT_HITS, (90, 200, 90), right_to_left=True)
+            shadowed(screen, small, "YOU", (12 + 25, 42))
+            if self.opponent is not None:
+                shadowed(screen, small, self.opponent.name, (sw - 12 - 60, 42))
+            shadowed(screen, small, f"ROUND {round_}", (sw // 2, 20), GOLD)
+            if combo >= 2:
+                shadowed(screen, small, f"{combo} in a row", (sw // 2, 44), GOLD)
+        self.bursts = [b for b in self.bursts if b.draw(screen, fonts["medium"], t)]
+
+
+# The tunes of the music, all old enough to be free: (title, MIDI notes, beats).
+SONGS = [
+    ("Twinkle, Twinkle, Little Star", [60, 60, 67, 67, 69, 69, 67, 65, 65, 64, 64, 62, 62, 60], [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 2]),
+    ("Ode to Joy", [64, 64, 65, 67, 67, 65, 64, 62, 60, 60, 62, 64, 64, 62, 62], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1.5, 0.5, 2]),
+    ("Frère Jacques", [60, 62, 64, 60, 60, 62, 64, 60, 64, 65, 67, 64, 65, 67], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 2]),
+    ("Mary Had a Little Lamb", [64, 62, 60, 62, 64, 64, 64, 62, 62, 62, 64, 67, 67], [1, 1, 1, 1, 1, 1, 2, 1, 1, 2, 1, 1, 2]),
+    ("Jingle Bells", [64, 64, 64, 64, 64, 64, 64, 67, 60, 62, 64], [1, 1, 2, 1, 1, 2, 1, 1, 1.5, 0.5, 4]),
+]
+BEAT = 0.36  # seconds a beat, when the finished song is played back
+INSTRUMENTS = {"straight": "drum", "hook": "gong", "uppercut": "bell"}
+MOVE_SECONDS = 0.45  # the musician's move
+
+
+class Synth:
+    """The sounds of the instruments, made here: a few decaying partials per note."""
+
+    TIMBRES = {  # (octave shift, seconds, decay, partials (ratio, amplitude, decay factor), thump)
+        "bell": (12, 1.4, 2.2, [(1, 1, 1), (2.0, 0.6, 1.3), (3.0, 0.35, 1.8), (4.16, 0.25, 2.5), (5.43, 0.12, 3)], 0.0),
+        "gong": (0, 1.8, 1.3, [(1, 1, 1), (1.48, 0.35, 1.1), (2.0, 0.5, 1.2), (2.76, 0.4, 1.5), (3.9, 0.2, 2)], 0.3),
+        "drum": (0, 0.8, 5.0, [(1, 1, 1), (3.93, 0.35, 2.5), (9.2, 0.08, 4)], 0.8),
+    }
+
+    def __init__(self):
+        info = pygame.mixer.get_init()
+        self.rate, self.channels = (info[0], info[2]) if info else (None, None)
+        self.cache = {}
+
+    def _sound(self, w):
+        a = (w * 32767).astype(np.int16)
+        if self.channels == 2:
+            a = np.column_stack([a, a])
+        return pygame.sndarray.make_sound(np.ascontiguousarray(a))
+
+    def _wave(self, freq, seconds, decay, partials, thump, volume=0.45):
+        tt = np.arange(int(self.rate * seconds)) / self.rate
+        w = np.zeros_like(tt)
+        for ratio, amp, k in partials:
+            w += amp * np.sin(2 * np.pi * freq * ratio * tt) * np.exp(-tt * decay * k)
+        if thump:
+            # NOTE: A low thud whose pitch falls: the phase is the integral of the frequency.
+            w += thump * np.sin(2 * np.pi * (55 * tt + 40 * (1 - np.exp(-tt * 30)) / 30)) * np.exp(-tt * 18)
+        w *= np.minimum(1, tt / 0.004) * np.minimum(1, (seconds - tt) / 0.05)
+        return w / max(1e-9, np.max(np.abs(w))) * volume
+
+    def play(self, instrument, midi, volume=1.0):
+        if self.rate is None:
+            return
+        key = (instrument, midi)
+        if key not in self.cache:
+            shift, seconds, decay, partials, thump = self.TIMBRES[instrument]
+            freq = 440.0 * 2 ** ((midi + shift - 69) / 12)
+            self.cache[key] = self._sound(self._wave(freq, seconds, decay, partials, thump))
+        self.cache[key].set_volume(volume)
+        self.cache[key].play()
+
+    def bonk(self, volume=1.0):
+        if self.rate is None:
+            return
+        if "bonk" not in self.cache:
+            tt = np.arange(int(self.rate * 0.35)) / self.rate
+            w = np.sign(np.sin(2 * np.pi * 300 * (1 - np.exp(-tt * 5)) / 5)) * 0.4 + np.sin(2 * np.pi * 300 * (1 - np.exp(-tt * 5)) / 5)
+            w *= np.exp(-tt * 9) * np.minimum(1, tt / 0.004)
+            self.cache["bonk"] = self._sound(w / np.max(np.abs(w)) * 0.35)
+        self.cache["bonk"].set_volume(volume)
+        self.cache["bonk"].play()
+
+
+def smooth(f):
+    return f * f * (3 - 2 * f)
+
+
+def keyframes(points, f):
+    """Where along the keyframes (f from 0 to 1, the keyframes evenly spaced) a point is."""
+    n = len(points) - 1
+    i = min(n - 1, int(f * n))
+    g = smooth(f * n - i)
+    a, b = np.array(points[i]), np.array(points[i + 1])
+    return a + (b - a) * g
+
+
+class Musician:
+    """A musician facing the player, as in a mirror (its left hand on the left), who makes the moves."""
+
+    def __init__(self):
+        self.move, self.side, self.t0 = None, "left", -1e9
+        self.oops_t = -1e9
+
+    def act(self, move, side, t):
+        self.move, self.side, self.t0 = move, side, t
+
+    def oops(self, t):
+        self.oops_t = t
+
+    def hand(self, side, t):
+        """Where the hand is (units: the feet at 0, up negative) and how big (it grows when it comes at you)."""
+        sg = -1 if side == "left" else 1
+        guard = (sg * 0.28, -2.72)
+        f = (t - self.t0) / MOVE_SECONDS
+        if self.move is None or side != self.side or not 0 <= f < 1:
+            return np.array(guard), 1.0
+        if self.move == "straight":
+            g = math.sin(math.pi * f)
+            return np.array(guard) + (np.array((sg * 0.1, -2.7)) - guard) * g, 1.0 + 0.9 * g
+        if self.move == "hook":
+            return keyframes([guard, (sg * 0.95, -2.62), (-sg * 0.18, -2.82), guard], f), 1.0
+        return keyframes([guard, (sg * 0.34, -1.95), (sg * 0.2, -3.18), guard], f), 1.0
+
+    def draw(self, screen, x, ground, s, t):
+        wobble = 0.12 * math.exp(-(t - self.oops_t) * 4) * math.sin((t - self.oops_t) * 25) if t - self.oops_t < 1.5 else 0.0
+        bob = 0.04 * math.sin(t * 4)
+
+        def at(px, py):
+            if py < -1.3:
+                px += wobble * (-py - 1.3)
+                py += bob
+            return int(x + px * s), int(ground + py * s)
+
+        skin, shirt, pants = (245, 205, 170), (90, 170, 120), (60, 70, 110)
+        dark = (40, 40, 50)
+        w = max(3, int(0.2 * s))
+        for sx in (-1, 1):  # the legs
+            pygame.draw.line(screen, pants, at(sx * 0.18, -1.3), at(sx * 0.3, 0.0), w + 2)
+            pygame.draw.ellipse(screen, dark, (*at(sx * 0.3 - 0.16, -0.08), int(0.32 * s), int(0.14 * s)))
+        torso = pygame.Rect(0, 0, int(0.9 * s), int(1.35 * s))
+        torso.center = at(0.0, -1.95)
+        pygame.draw.ellipse(screen, shirt, torso)
+        head = at(0.0, -3.1)
+        r = int(0.42 * s)
+        pygame.draw.circle(screen, skin, head, r)
+        pygame.draw.circle(screen, (120, 80, 50), (head[0], head[1] - r // 3), r, draw_top_left=True, draw_top_right=True)
+        for ex in (-1, 1):
+            pygame.draw.circle(screen, dark, (head[0] + int(ex * 0.15 * s), head[1] - int(0.02 * s)), max(2, int(0.05 * s)))
+        if t - self.oops_t < 1.0:
+            pygame.draw.circle(screen, dark, (head[0], head[1] + int(0.17 * s)), max(2, int(0.07 * s)), 2)
+        else:
+            pygame.draw.arc(screen, dark, (head[0] - int(0.15 * s), head[1], int(0.3 * s), int(0.22 * s)), math.pi * 1.1, math.pi * 1.9, 2)
+        for side in ("left", "right"):
+            sg = -1 if side == "left" else 1
+            shoulder = np.array((sg * 0.42, -2.5))
+            hand, grow = self.hand(side, t)
+            elbow = (shoulder + hand) / 2 + np.array((sg * 0.2, 0.28))
+            pygame.draw.line(screen, shirt, at(*shoulder), at(*elbow), w)
+            pygame.draw.line(screen, skin, at(*elbow), at(*hand), w)
+            color = LEFT_COLOR if side == "left" else RIGHT_COLOR
+            hr = int(0.2 * s * grow)
+            pygame.draw.circle(screen, tuple(int(v * 0.6) for v in color), at(*hand), hr + 2)
+            pygame.draw.circle(screen, color, at(*hand), hr)
+
+
+def mallet_image(color, size=120):
+    """A mallet: a stick with a ball, as the sign of the music."""
+    surface = pygame.Surface((size, size), pygame.SRCALPHA)
+    cx = size // 2
+    pygame.draw.line(surface, (120, 80, 40), (cx, size - 8), (cx, 40), 10)
+    pygame.draw.circle(surface, tuple(int(v * 0.6) for v in color), (cx, 34), 26)
+    pygame.draw.circle(surface, color, (cx, 34), 23)
+    pygame.draw.circle(surface, (255, 255, 255), (cx - 8, 26), 7)
+    return surface
+
+
+def draw_note(screen, x, y, size, color, alpha=255):
+    """A quaver."""
+    layer = pygame.Surface((int(size * 1.6), int(size * 2.4)), pygame.SRCALPHA)
+    c = color + (alpha,)
+    pygame.draw.ellipse(layer, c, (0, int(size * 1.6), int(size * 0.9), int(size * 0.65)))
+    pygame.draw.line(layer, c, (int(size * 0.82), int(size * 1.9)), (int(size * 0.82), int(size * 0.15)), max(2, int(size * 0.14)))
+    pygame.draw.line(layer, c, (int(size * 0.82), int(size * 0.15)), (int(size * 1.4), int(size * 0.75)), max(2, int(size * 0.14)))
+    screen.blit(layer, (int(x - size * 0.5), int(y - size * 1.9)))
+
+
+def draw_instrument(screen, kind, cx, cy, size, trim, age):
+    """A drum, a gong or a bell, shaking for a while after it was struck `age` seconds ago."""
+    ring = math.exp(-age * 5) if age >= 0 else 0.0
+    if kind == "drum":
+        squash = 0.12 * ring * abs(math.sin(age * 30))
+        body = pygame.Rect(int(cx - 0.65 * size), int(cy - 0.2 * size), int(1.3 * size), int(0.95 * size))
+        pygame.draw.rect(screen, (200, 60, 50), body)
+        for k in range(6):  # the cords
+            x0 = body.left + k * body.width / 6
+            pygame.draw.line(screen, (240, 230, 200), (x0, body.top + 6), (x0 + body.width / 12, body.bottom - 6), 2)
+            pygame.draw.line(screen, (240, 230, 200), (x0 + body.width / 12, body.bottom - 6), (x0 + body.width / 6, body.top + 6), 2)
+        pygame.draw.rect(screen, trim, (body.left, body.top, body.width, int(0.12 * size)))
+        pygame.draw.rect(screen, trim, (body.left, body.bottom - int(0.12 * size), body.width, int(0.12 * size)))
+        top = pygame.Rect(0, 0, int(1.3 * size), int(0.38 * size * (1 - squash)))
+        top.center = (int(cx), int(cy - 0.2 * size))
+        pygame.draw.ellipse(screen, (245, 240, 225), top)
+        pygame.draw.ellipse(screen, trim, top, 3)
+        if ring > 0.05:
+            for k in range(2):
+                rr = pygame.Rect(0, 0, int(top.width * (1 + age * 2 + k * 0.3)), int(top.height * (1 + age * 2 + k * 0.3)))
+                rr.center = top.center
+                pygame.draw.ellipse(screen, (255, 255, 255), rr, 2)
+    elif kind == "gong":
+        dx = 0.08 * size * ring * math.sin(age * 30)
+        post = (110, 70, 40)
+        for sx in (-1, 1):
+            pygame.draw.rect(screen, post, (int(cx + sx * 0.9 * size - 0.07 * size), int(cy - 1.0 * size), int(0.14 * size), int(1.95 * size)))
+        pygame.draw.rect(screen, post, (int(cx - 1.0 * size), int(cy - 1.05 * size), int(2.0 * size), int(0.16 * size)))
+        for sx in (-1, 1):
+            pygame.draw.line(screen, trim, (int(cx + sx * 0.3 * size), int(cy - 0.9 * size)), (int(cx + dx + sx * 0.25 * size), int(cy - 0.6 * size)), 3)
+        centre = (int(cx + dx), int(cy))
+        r = int(0.68 * size)
+        pygame.draw.circle(screen, (150, 110, 30), centre, r + 3)
+        pygame.draw.circle(screen, (225, 180, 60), centre, r)
+        for k in (0.75, 0.5, 0.25):
+            pygame.draw.circle(screen, (195, 150, 45), centre, int(r * k), 2)
+        pygame.draw.circle(screen, (250, 220, 120), centre, int(r * 0.18))
+        if ring > 0.05:
+            for k in range(3):
+                pygame.draw.circle(screen, (255, 230, 150), centre, int(r * (1.05 + age * 1.5 + k * 0.15)), 2)
+    else:
+        angle = 18 * ring * math.sin(age * 12)
+        pygame.draw.rect(screen, (110, 70, 40), (int(cx - 0.7 * size), int(cy - 1.05 * size), int(1.4 * size), int(0.14 * size)))
+        bell = pygame.Surface((int(1.6 * size), int(1.6 * size)), pygame.SRCALPHA)
+        b = bell.get_width() / 2
+        profile = [(-0.12, 0.05), (-0.28, 0.2), (-0.32, 0.55), (-0.5, 0.95), (0.5, 0.95), (0.32, 0.55), (0.28, 0.2), (0.12, 0.05)]
+        pts = [(b + x * size, y * size) for x, y in profile]
+        pygame.draw.polygon(bell, (200, 160, 40), pts)
+        pygame.draw.polygon(bell, (150, 110, 30), pts, 3)
+        pygame.draw.circle(bell, (150, 110, 30), (int(b), int(0.98 * size)), int(0.1 * size))
+        pygame.draw.line(bell, trim, (b - 0.3 * size, 0.62 * size), (b + 0.3 * size, 0.62 * size), 5)
+        bell = pygame.transform.rotate(bell, angle)
+        screen.blit(bell, bell.get_rect(center=(int(cx), int(cy - 0.92 * size + 0.8 * size))))
+        if ring > 0.05:
+            for k in range(2):
+                a0 = math.radians(200 + k * 30)
+                for sx in (-1, 1):
+                    rr = int(size * (0.9 + age * 2))
+                    pygame.draw.arc(screen, (255, 235, 160), (int(cx - rr), int(cy - rr), 2 * rr, 2 * rr), a0 if sx < 0 else math.pi - a0 - 0.4, (a0 if sx < 0 else math.pi - a0 - 0.4) + 0.4, 2)
+
+
+class MusicTheme:
+    """A band: each move strikes an instrument and plays the next note of a song; the song done wins the round."""
+
+    plan = "music-game"
+    caption = "Play the music!"
+    names = NAMES  # NOTE: The names of boxing, as in the quiz.
+    rules = "Throw the punch of the sign. No sign: wait, hands up at your chin."
+    late_text = "Oops, too late!"
+    won_text = "Bravo!"
+    lost_text = ""
+    won_seconds = 3.0
+    lost_seconds = 0.0
+    inset_corner = "top-left"
+
+    def __init__(self, sw, sh, sounds):
+        self.sw, self.sh = sw, sh
+        self.synth = Synth()
+        self.musician = Musician()
+        self.sign_art = {"left": mallet_image(LEFT_COLOR), "right": mallet_image(RIGHT_COLOR)}
+        self.kind = "hook"
+        self.title, self.melody, self.beats = SONGS[0]
+        self.played = 0
+        self.struck = {"left": -1e9, "right": -1e9}
+        self.notes = []  # (t, x, y, colour) of the notes flying up
+        self.playback = []  # (t, midi) of the song played back, still to play
+        self.spot = 0.0
+
+    def new_round(self, round_, kind, t, after):
+        self.kind = kind
+        self.title, self.melody, self.beats = SONGS[(round_ - 1) % len(SONGS)]
+        self.played = 0
+        self.playback = []
+
+    def intro_lines(self, round_, kind):
+        return f"Song {round_}: {self.names[kind]}", f"“{self.title}” on the {INSTRUMENTS[kind]}s"
+
+    def where(self, side):
+        return (self.sw * (0.17 if side == "left" else 0.83), self.sh * 0.72)
+
+    def strike(self, side, t, midi, volume=1.0):
+        self.synth.play(INSTRUMENTS[self.kind], midi, volume)
+        self.struck[side] = t
+        x, y = self.where(side)
+        self.notes.append((t, x + random.uniform(-15, 15), y - self.sh * 0.12, LEFT_COLOR if side == "left" else RIGHT_COLOR))
+
+    def demo(self, kind, side, t):
+        self.musician.act(kind, side, t)
+        self.strike(side, t + MOVE_SECONDS * 0.5, self.melody[0], 0.6)
+
+    def landed(self, cue, t, combo):
+        midi = self.melody[self.played]
+        self.played += 1
+        self.musician.act(cue.punch, cue.side, t)
+        self.strike(cue.side, t, midi)
+        if self.played >= len(self.melody):
+            # NOTE: The whole song, played back, while the musician dances.
+            at = t + 0.8
+            for m, b in zip(self.melody, self.beats):
+                self.playback.append((at, m))
+                at += b * BEAT
+            self.won_seconds = at - t + 1.0
+            return True
+        return False
+
+    def late(self, cue, t):
+        self.synth.bonk()
+        self.musician.oops(t)
+        return False
+
+    def wrong(self, cue, t):
+        self.synth.bonk(0.5)
+
+    def tick(self, t):
+        while self.playback and self.playback[0][0] <= t:
+            _, midi = self.playback.pop(0)
+            side = random.choice(("left", "right"))
+            self.musician.act(self.kind, side, t - MOVE_SECONDS * 0.5)
+            self.strike(side, t, midi)
+
+    def draw(self, screen, t, round_, combo, phase, fonts):
+        sw, sh = self.sw, self.sh
+        for y in range(0, sh, 4):  # the hall
+            k = y / sh
+            pygame.draw.rect(screen, (int(35 + 25 * k), int(20 + 15 * k), int(60 + 30 * k)), (0, y, sw, 4))
+        floor = int(sh * 0.88)
+        pygame.draw.rect(screen, (150, 95, 55), (0, floor, sw, sh - floor))
+        for k in range(8):
+            pygame.draw.line(screen, (125, 78, 45), (0, floor + k * (sh - floor) // 8), (sw, floor + k * (sh - floor) // 8), 1)
+        lights = pygame.Surface((sw, sh), pygame.SRCALPHA)  # the spotlights
+        for k, x in enumerate((0.2, 0.5, 0.8)):
+            sway = math.sin(t * 0.7 + k * 2) * sw * 0.05
+            color = ((255, 120, 120, 28), (255, 240, 180, 32), (120, 160, 255, 28))[k]
+            pygame.draw.polygon(lights, color, [(sw * x - 10, 0), (sw * x + 10, 0), (sw * x + sway + sw * 0.13, floor), (sw * x + sway - sw * 0.13, floor)])
+        screen.blit(lights, (0, 0))
+        for side in ("left", "right"):
+            x, y = self.where(side)
+            draw_instrument(screen, INSTRUMENTS[self.kind], x, y, sh * 0.13, LEFT_COLOR if side == "left" else RIGHT_COLOR, t - self.struck[side])
+        self.musician.draw(screen, sw * 0.5, sh * 0.96, sh * 0.115, t)
+        kept = []
+        for t0, x, y, color in self.notes:
+            age = t - t0
+            if age < 0 or age > 1.2:
+                if age < 0:
+                    kept.append((t0, x, y, color))
+                continue
+            kept.append((t0, x, y, color))
+            draw_note(screen, x + 12 * math.sin(age * 8), y - age * sh * 0.2, sh * 0.035, color, int(255 * (1 - age / 1.2)))
+        self.notes = kept
+        if phase in ("intro", "play", "won"):
+            small = fonts["small"]
+            shadowed(screen, small, f"SONG {round_}: {self.title}", (sw // 2, 18), GOLD)
+            n = len(self.melody)
+            gap = min(26, int(sw * 0.5 / n))
+            x0 = sw // 2 - gap * (n - 1) // 2
+            for i in range(n):
+                done = i < self.played
+                pygame.draw.circle(screen, (0, 0, 0), (x0 + i * gap, 42), gap // 3 + 2)
+                pygame.draw.circle(screen, GOLD if done else (90, 80, 110), (x0 + i * gap, 42), gap // 3)
+            if combo >= 2:
+                shadowed(screen, small, f"{combo} in a row", (sw // 2, 64), GOLD)
+
+
+THEMES = {"music": MusicTheme, "fight": FightTheme}
+
+
+# ---------------------------------------------------------------- the game
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--theme", default="music", choices=sorted(THEMES), help="music: play songs on instruments; fight: box an opponent")
     parser.add_argument("--player", default="player", help="a name for the files (no real names needed)")
     parser.add_argument("--camera", default="0", help="the number of the camera, or a video file")
     parser.add_argument("--fullscreen", action="store_true")
@@ -402,7 +883,7 @@ def main():
         sys.exit(f"--punches takes some of {', '.join(NAMES)}.")
 
     stamp = datetime.datetime.now().strftime("%Y%m%d-%H%M%S")
-    name = f"fight-game-{args.player}-{stamp}"
+    name = f"{THEMES[args.theme].plan}-{args.player}-{stamp}"
     out = pathlib.Path(args.out) if args.out else pathlib.Path.home() / "learn-by-boxing-recordings" / name
     out.mkdir(parents=True, exist_ok=True)
     frames_dir = out / f"{name}.frames"
@@ -420,21 +901,18 @@ def main():
     bgr, t = first
 
     pygame.init()
-    pygame.display.set_caption("Throw the punch of the sign!")
     flags = pygame.SCALED | (pygame.FULLSCREEN if args.fullscreen else 0)
     screen = pygame.display.set_mode((bgr.shape[1], bgr.shape[0]), flags)
     sw, sh = screen.get_size()
-    # NOTE: The camera picture is small, in a corner: there is nothing on it to reach for.
-    inset_w = int(sw * 0.27)
-    inset = View((bgr.shape[1], bgr.shape[0]), (inset_w, int(inset_w * bgr.shape[0] / bgr.shape[1])))
-    inset_x, inset_y = sw - inset_w - 8, sh - inset.sh - 8
-    big = pygame.font.Font(None, sh // 6)
-    medium = pygame.font.Font(None, sh // 13)
-    small = pygame.font.Font(None, sh // 26)
     sounds = load_sounds()
-    glove_art = {"left": glove_image(LEFT_COLOR, thumb_right=True), "right": glove_image(RIGHT_COLOR, thumb_right=False)}
-    # NOTE: The player's boxer stands on the left facing right, so its left glove is the front one.
-    player = Fighter(1, PLAYER_BODY, (LEFT_COLOR, RIGHT_COLOR), SPRITES / "player")
+    theme = THEMES[args.theme](sw, sh, sounds)
+    pygame.display.set_caption(theme.caption)
+    # NOTE: The camera picture is small, in a corner: there is nothing on it to reach for.
+    inset_w = int(sw * (0.27 if theme.inset_corner == "bottom-right" else 0.2))
+    inset = View((bgr.shape[1], bgr.shape[0]), (inset_w, int(inset_w * bgr.shape[0] / bgr.shape[1])))
+    inset_x, inset_y = (sw - inset_w - 8, sh - inset.sh - 8) if theme.inset_corner == "bottom-right" else (8, 8)
+    fonts = {"big": pygame.font.Font(None, sh // 6), "medium": pygame.font.Font(None, sh // 13), "small": pygame.font.Font(None, sh // 26)}
+    big, medium, small = fonts["big"], fonts["medium"], fonts["small"]
 
     follower = vision.Follower()
     classifier = LiveClassifier()
@@ -460,19 +938,19 @@ def main():
     def write(row):
         recording.write(json.dumps(row) + "\n")
 
-    write({"kind": "info", "t": 0.0, "plan": "fight-game", "width": bgr.shape[1], "height": bgr.shape[0], "quick": False})
+    write({"kind": "info", "t": 0.0, "plan": theme.plan, "width": bgr.shape[1], "height": bgr.shape[0], "quick": False})
     index = 0
-    phase, phase_t = "waiting", 0.0  # waiting, countdown, intro, play, ko, down
+    phase, phase_t = "waiting", 0.0  # waiting, countdown, intro, play, won, lost
     seen_since = None
     round_ = max(1, args.round)
-    opponent = None
-    opponent_hits = player_hits = 0
     cue = None
+    round_over = None  # "won" or "lost", once the sign which ends the round is done
     lates = 0
-    flash_t = -1e9
     rest_label, rest_start, rest_punch = None, None, None
     rest_calm = False
     rests = 0
+    break_label, breaks = None, 0
+    hot_since, hot_punch = None, None  # in a break: since when the classifier sees a move, and the punch it saw
     next_cue_t = 0.0
     number = 0
     skips = []
@@ -480,18 +958,12 @@ def main():
     signs = 0
     reactions = []
     combo = best_combo = 0
-    bursts = []
     message = (None, 0.0)
     last_t = t
     last_pose_t = -1e9
+    demo_shown = None
     pose = None
     stopped = False
-
-    def new_opponent():
-        n, body, gloves = OPPONENTS[(round_ - 1) % len(OPPONENTS)]
-        f = Fighter(-1, body, (gloves, gloves), SPRITES / "opponent")
-        f.name = n
-        return f
 
     def start_rest(t):
         nonlocal rest_label, rest_start, rest_punch, rest_calm, rests, next_cue_t
@@ -499,17 +971,11 @@ def main():
         rest_label, rest_start, rest_punch, rest_calm = f"rest #{rests}", t, None, False
         next_cue_t = t + random.uniform(*REST)
 
-    def take_hit(t, text):
-        nonlocal combo, player_hits, message, flash_t
-        combo = 0
-        player_hits += 1
-        player.act("hurt", t)
-        opponent.act(random.choice(("straight", "hook", "uppercut")), t, random.choice(("left", "right")))
-        message, flash_t = (text, t), t
-        play(sounds, "medium")
-        if player_hits >= PLAYER_HITS:
-            player.act("ko", t + 0.2)
-            opponent.act("win", t + PUNCH_SECONDS)
+    def end_break(t):
+        nonlocal break_label, hot_since, hot_punch
+        if hot_since is not None and hot_punch is not None:
+            skips.append((hot_since - BREAK_MARGIN, t + BREAK_MARGIN, f"{break_label}: the classifier saw {hot_punch}"))
+        break_label, hot_since, hot_punch = None, None, None
 
     def end_rest(t):
         nonlocal rest_label
@@ -550,25 +1016,22 @@ def main():
                 if seen_since is not None and t - seen_since > 1.0:
                     phase, phase_t = "countdown", t + 3.0
             elif phase == "countdown" and t >= phase_t:
-                opponent = new_opponent()
-                phase, phase_t = "intro", t + INTRO
+                theme.new_round(round_, kind_of(round_), t, None)
+                phase, phase_t, demo_shown = "intro", t + INTRO, None
             elif phase == "intro" and t < phase_t:
-                # NOTE: The boxer shows the punch of the round, left and right, slowly.
+                # NOTE: The move of the round, shown left and right, slowly.
                 shown = int((INTRO - (phase_t - t)) / DEMO_EVERY)
-                if shown != getattr(player, "shown", None):
-                    player.shown = shown
-                    player.act(kind_of(round_), t, ("left", "right")[shown % 2])
+                if shown != demo_shown:
+                    demo_shown = shown
+                    theme.demo(kind_of(round_), ("left", "right")[shown % 2], t)
             elif phase == "intro" and t >= phase_t:
                 phase = "play"
-                opponent_hits = player_hits = 0
                 start_rest(t)
-            elif phase in ("ko", "down") and t >= phase_t:
-                if phase == "ko":
+            elif phase in ("won", "lost") and t >= phase_t:
+                if phase == "won":
                     round_ += 1
-                    opponent = new_opponent()
-                phase, phase_t = "intro", t + INTRO
-                player.act("idle", t)
-                opponent.act("idle", t)
+                theme.new_round(round_, kind_of(round_), t, phase)
+                phase, phase_t, demo_shown = "intro", t + INTRO, None
 
             if phase == "play":
                 if cue is None and rest_label is not None:
@@ -601,45 +1064,61 @@ def main():
                         write({"kind": "hit", "t": t, "cue": cue.label, "punch": cue.name, "by": verdict, "reaction": round(t - cue.onset, 3),
                                "p": round(float(p[classes.index(cue.name)]), 3)})
                         write({"kind": "mark", "t": max(cue.onset, cue.after_wrong + WRONG_GAP, t - HIT_TO_CALL), "name": f"mark:{cue.name}", "label": cue.label})
-                        player.act(cue.punch, t, cue.side)
-                        opponent.act("hurt", t)
-                        opponent_hits += 1
                         combo += 1
                         best_combo = max(best_combo, combo)
-                        play(sounds, "heavy")
-                        word = random.choice(("POW!", "BAM!", "WHAM!", "BOOM!")) if combo < 3 else f"{combo} COMBO!"
-                        bursts.append(Burst(t, np.array([sw * 0.6, sh * 0.5]), word, GOLD, sh * 0.05))
-                        if opponent_hits >= OPPONENT_HITS:
-                            opponent.act("ko", t)
-                            player.act("win", t + PUNCH_SECONDS)
-                            message = ("K.O.!", t)
+                        if theme.landed(cue, t, combo):
+                            round_over = "won"
+                            message = (theme.won_text, t)
                     elif verdict == "wrong" and t - cue.after_wrong > 0.8:
                         cue.after_wrong = t
                         write({"kind": "wrong", "t": t, "cue": cue.label, "punch": cue.name})
                         message = (f"The {cue.side.upper()} hand!", t)
-                        play(sounds, "medium")
+                        theme.wrong(cue, t)
                     elif cue.left <= 0:
                         cue.done_t = t
                         write({"kind": "late", "t": t, "cue": cue.label, "punch": cue.name})
                         lates += 1
+                        combo = 0
                         cue_time = min(LONGEST_CUE, cue_time * LATER)
-                        take_hit(t, "Too slow!")
+                        message = (theme.late_text, t)
+                        if theme.late(cue, t):
+                            round_over = "lost"
                 if cue is not None and cue.done_t is not None and t >= cue.done_t + STEP_AFTER:
                     cue = None
-                    if opponent_hits >= OPPONENT_HITS:
-                        phase, phase_t = "ko", t + 2.5
-                    elif player_hits >= PLAYER_HITS:
-                        phase, phase_t = "down", t + 3.0
-                        message = ("Up again, same round!", t)
+                    if round_over == "won":
+                        phase, phase_t = "won", t + theme.won_seconds
+                    elif round_over == "lost":
+                        phase, phase_t = "lost", t + theme.lost_seconds
+                        message = (theme.lost_text, t)
                     else:
                         start_rest(t)
+                    round_over = None
                 if phase != "play":
                     end_rest(t)
+            theme.tick(t)
+            if phase != "play":
+                if break_label is None:
+                    breaks += 1
+                    break_label = f"break #{breaks}"
+                if p is not None:
+                    top = int(np.argmax(p[1:])) + 1
+                    if p[top] < REST_CALM:
+                        if hot_since is not None and hot_punch is not None:
+                            skips.append((hot_since - BREAK_MARGIN, t + BREAK_MARGIN, f"{break_label}: the classifier saw {hot_punch}"))
+                        hot_since, hot_punch = None, None
+                    else:
+                        hot_since = t if hot_since is None else hot_since
+                        if p[top] >= REST_PUNCH_P and hot_punch is None:
+                            hot_punch = classes[top]
+            elif break_label is not None:
+                end_break(t)
 
             if cue is not None:
                 label, action = cue.label, cue.name
             elif phase == "play" and rest_label is not None:
                 label, action = rest_label, ""
+            elif break_label is not None:
+                label, action = break_label, ""
             else:
                 label, action = "", ""
             row = {"kind": "frame", "t": t, "index": index, "label": label, "action": action}
@@ -652,23 +1131,7 @@ def main():
                 poses_file.write(json.dumps({"t": t, "index": index, "pose": [round(float(v), 3) for v in pose.ravel()]}) + "\n")
 
             # ---- the screen
-            for y in range(0, sh, 4):
-                k = y / sh
-                pygame.draw.rect(screen, (int(30 + 40 * k), int(25 + 20 * k), int(60 - 20 * k)), (0, y, sw, 4))
-            ground = int(sh * 0.9)
-            pygame.draw.rect(screen, (70, 50, 40), (0, ground, sw, sh - ground))
-            for k in range(3):  # the ropes
-                y = int(sh * (0.52 + 0.08 * k))
-                pygame.draw.line(screen, (200, 60, 60), (0, y), (sw, y), 3)
-            s = sh * 0.1
-            player.draw(screen, sw * 0.3, ground, s, t)
-            if opponent is not None:
-                opponent.draw(screen, sw * 0.55, ground, s, t)
-
-            if t - flash_t < 0.35:  # hit: a red flash
-                layer = pygame.Surface((sw, sh), pygame.SRCALPHA)
-                layer.fill((220, 30, 30, int(110 * (1 - (t - flash_t) / 0.35))))
-                screen.blit(layer, (0, 0))
+            theme.draw(screen, t, round_, combo, phase, fonts)
 
             # the camera, small, with the skeleton
             screen.blit(inset.surface(bgr), (inset_x, inset_y))
@@ -683,46 +1146,34 @@ def main():
                     if pose[w, 2] >= WRIST_SURE:
                         pygame.draw.circle(screen, LEFT_COLOR if side == "left" else RIGHT_COLOR, inset.point(*pose[w, :2]) + (inset_x, inset_y), 5)
 
-            if phase in ("intro", "play", "ko", "down"):
-                bar_w = int(sw * 0.36)
-                health_bar(screen, 12, 12, bar_w, 16, 1 - player_hits / PLAYER_HITS, (90, 200, 90))
-                health_bar(screen, sw - 12 - bar_w, 12, bar_w, 16, 1 - opponent_hits / OPPONENT_HITS, (90, 200, 90), right_to_left=True)
-                shadowed(screen, small, "YOU", (12 + 25, 42))
-                if opponent is not None:
-                    shadowed(screen, small, opponent.name, (sw - 12 - 60, 42))
-                shadowed(screen, small, f"ROUND {round_}", (sw // 2, 20), GOLD)
-                if combo >= 2:
-                    shadowed(screen, small, f"{combo} in a row", (sw // 2, 44), GOLD)
-
             if cue is not None and cue.done_t is None:
                 size = sh * 0.13
                 centre = (sw * (0.38 if cue.side == "left" else 0.62), sh * 0.27)
-                draw_sign(screen, centre, size, cue.punch, cue.side, glove_art, medium, t)
+                draw_sign(screen, centre, size, cue.punch, cue.side, theme.sign_art, medium, t, theme.names)
                 left = max(0.0, cue.left / cue.seconds)
                 bw = int(sw * 0.3)
                 pygame.draw.rect(screen, (0, 0, 0), (sw // 2 - bw // 2 - 2, int(sh * 0.47) - 2, bw + 4, 12))
                 pygame.draw.rect(screen, GOLD if left > 0.3 else (230, 80, 60), (sw // 2 - bw // 2, int(sh * 0.47), int(bw * left), 8))
-
-            bursts = [b for b in bursts if b.draw(screen, medium, t)]
 
             if phase == "waiting":
                 shadowed(screen, medium, "Step in front of the camera,", (sw // 2, sh // 6))
                 shadowed(screen, medium, "the whole body in the picture", (sw // 2, sh // 6 + sh // 12))
             elif phase == "countdown":
                 shadowed(screen, big, str(int(math.ceil(phase_t - t))), (sw // 2, sh // 3), GOLD)
-                shadowed(screen, small, "Throw the punch of the sign. No sign: wait in your guard.", (sw // 2, sh // 3 + sh // 9))
+                shadowed(screen, small, theme.rules, (sw // 2, sh // 3 + sh // 9))
             elif phase == "intro":
                 kind = kind_of(round_)
-                shadowed(screen, big, f"Round {round_}: {NAMES[kind]}S", (sw // 2, sh // 6), GOLD)
-                shadowed(screen, small, f"against {opponent.name}", (sw // 2, sh // 6 + sh // 11))
+                title, subtitle = theme.intro_lines(round_, kind)
+                shadowed(screen, medium if len(title) > 14 else big, title, (sw // 2, sh // 6), GOLD)
+                shadowed(screen, small, subtitle, (sw // 2, sh // 6 + sh // 11))
                 for side, x in (("left", 0.38), ("right", 0.62)):
-                    draw_sign(screen, (sw * x, sh * 0.36), sh * 0.09, kind, side, glove_art, small, t)
-            elif phase == "ko":
-                shadowed(screen, big, "K.O.!", (sw // 2, sh // 4), GOLD)
+                    draw_sign(screen, (sw * x, sh * 0.36), sh * 0.09, kind, side, theme.sign_art, small, t, theme.names)
+            elif phase == "won":
+                shadowed(screen, big, theme.won_text, (sw // 2, sh // 4), GOLD)
             if phase == "play" and not seen and t - last_pose_t > LOST_GRACE:
                 shadowed(screen, medium, "Come back into the picture!", (sw // 2, sh // 2))
             text, at = message
-            if text and t - at < 1.5:
+            if text and t - at < 1.5 and phase != "won":
                 shadowed(screen, small if len(text) > 24 else medium, text, (sw // 2, int(sh * 0.56)), GOLD)
             if args.debug:
                 lines = []
@@ -735,15 +1186,16 @@ def main():
                     lines.append(f"top {classes[best]} {p[best]:.2f}")
                 for i, line in enumerate(lines):
                     screen.blit(small.render(line, True, WHITE), (10, sh // 2 + 20 + i * 18))
-            shadowed(screen, small, "Esc: stop", (70, sh - 18))
+            shadowed(screen, small, "Esc: stop", (sw - 70 if theme.inset_corner == "top-left" else 70, sh - 18))
             pygame.display.flip()
     finally:
         end_rest(last_t)
+        end_break(last_t)
         recording.close()
         poses_file.close()
         if skips:
             with open(out / f"{name}.skip.csv", "w") as f:
-                f.write("# start,end,reason: the pauses in which the player punched before the sign (written by sign_game.py)\n")
+                f.write("# start,end,reason: the pauses and breaks in which the classifier saw a punch (written by sign_game.py)\n")
                 for a, b, reason in skips:
                     f.write(f"{a:.3f},{b:.3f},{reason.replace(',', ';')}\n")
         camera.release()
@@ -751,7 +1203,7 @@ def main():
     done = taken["model"] + taken["motion"]
     print(f"Round {round_}; {done} of {signs} signs punched ({taken['model']} by the classifier, {taken['motion']} by the motion alone)"
           + (f", in {np.median(reactions):.2f} s at the median" if reactions else "") + f", {lates} too late; the best combo {best_combo}; "
-          f"{len(skips)} pauses skipped.")
+          f"{len(skips)} spans skipped (pauses and breaks with a punch).")
     print(f"Recorded {index} frames into {out}/ ({name}.jsonl and {name}.poses.jsonl" + (f", the pictures in {name}.frames/)" if args.frames else ")"))
 
 
