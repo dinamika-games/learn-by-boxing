@@ -62,7 +62,7 @@ The hands come at random (at most 3 of one in a row), and the time for a sign ad
 
 The story is a theme; the signs, the judging and the recording are the same in both:
 
-* `music` (the default), without a fight: each punch strikes an instrument and plays the next note of a song (a jab a drum, a hook a gong, an uppercut a bell; the signs name the punches as in boxing and in the quiz); the song done, it is played back, and the next round has the next song (old tunes: Twinkle, Twinkle, Ode to Joy, Frère Jacques, Mary Had a Little Lamb, Jingle Bells). A musician facing the kid makes the moves as in a mirror; a late sign only goes "bonk".
+* `music` (the default), without a fight: each punch strikes an instrument and plays the next note of a song (a jab a drum, a hook a gong, an uppercut a bell; the signs name the punches as in boxing and in the quiz); the song done, it is played back, and the next round has the next song (25 old tunes, all in the public domain: traditional songs and nursery rhymes, and Beethoven, Mozart and Brahms; from Twinkle, Twinkle, Ode to Joy, Frère Jacques, Mary Had a Little Lamb and Jingle Bells to La Cucaracha, `SONGS` in `sign_game.py`). A musician facing the kid makes the moves as in a mirror; a late sign only goes "bonk".
 * `fight`: the kid's boxer lands the punch on the opponent, a knock-out opens the next round, and a late sign is a hit back.
 Between the signs there is none, and the kid waits in the guard.
 The camera picture is small, in a corner.
