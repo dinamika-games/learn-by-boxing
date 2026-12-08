@@ -54,6 +54,7 @@
     "fight-game-adult1-20261207-212314.zip",
     "music-game-adult1-20261207-221654.zip",
     "music-game-adult2-20261207-224015.zip",
+    "music-game-child1-20261208-165141.zip",
     "music-game-kid1-20261208-130210.zip",
     "music-game-kid1-20261208-130934.zip",
     "nopunch-p1-20261206-191941.zip",
@@ -66,6 +67,6 @@
     "punches-p1-20261206-202607-excerpt.zip",
     "punches-p1-20261206-205418-excerpt.zip"
   ],
-  "samples": 1419120,
+  "samples": 1467378,
   "note": "Made with dev/moves/ml/export.py; see dev/moves/README.md."
 }
