@@ -312,6 +312,36 @@ export class Arena {
     this.winTarget.copy(winner.root.localToWorld(new THREE.Vector3(0, 1.45, 0)));
   }
 
+  /**
+   * Where the two boxers are on the screen, in CSS pixels: the box around both, from the feet to over the head and a
+   * step around them (so that it holds while they move a little).
+   */
+  figuresOnScreen(): { left: number; top: number; right: number; bottom: number } {
+    const w = window.innerWidth;
+    const h = window.innerHeight;
+    let left = Infinity;
+    let top = Infinity;
+    let right = -Infinity;
+    let bottom = -Infinity;
+    const corner = new THREE.Vector3();
+    for (const boxer of [this.player, this.opponent]) {
+      boxer.root.updateMatrixWorld();
+      for (const x of [-0.55, 0.55]) {
+        for (const y of [0, 2.0]) {
+          for (const z of [-0.55, 0.55]) {
+            corner.set(x, y, z);
+            boxer.root.localToWorld(corner).project(this.camera);
+            left = Math.min(left, ((corner.x + 1) / 2) * w);
+            right = Math.max(right, ((corner.x + 1) / 2) * w);
+            top = Math.min(top, ((1 - corner.y) / 2) * h);
+            bottom = Math.max(bottom, ((1 - corner.y) / 2) * h);
+          }
+        }
+      }
+    }
+    return { left, top, right, bottom };
+  }
+
   setCamera(mode: "fight" | "intro" | "menu" | "coach"): void {
     this.cameraMode = mode;
     this.cameraTime = 0;

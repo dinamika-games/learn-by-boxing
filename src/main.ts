@@ -10,7 +10,7 @@ import { Editor } from "./editor/editor";
 import { download, pickBytes, pickFile } from "./editor/files";
 import { AnkiRefused, loadSql, readAnkiPackage, type AnkiImport } from "./content/anki";
 import { installMissing, loadLibrary, type LibraryEntry } from "./library";
-import { PUNCHES, keyHelp, punchLabel, punchesOf, type Punch } from "./quiz/punches";
+import { PUNCHES, keyHelp, punchLabel, punchesOf, touchScreen, type Punch } from "./quiz/punches";
 import { LANGUAGES, formatNumber, initLanguage, language, languageName, setLanguage, t, th, tn } from "./i18n";
 import { Coach } from "./game/coach";
 import { FramingTracker, type Framing } from "./vision/framing";
@@ -24,6 +24,7 @@ import { reviewCards, reviewCounts } from "./quiz/review";
 import { Storage, progressOf, recordWin, type DeckProgress, type Session } from "./storage";
 import { VisionClient, now, type Move } from "./vision/client";
 import { HandPointer, StickyTargets, type Point, type Reach } from "./vision/pointer";
+import { placeInset, type Place, type Rect } from "./inset";
 
 initLanguage();
 
@@ -421,7 +422,9 @@ function playHead(deck: Deck): string {
         </div>
       </div>
       <p class="how">${
-        s.input === "camera" ? `<span class="vision-status">${escapeHtml(visionText())}</span>` : escapeHtml(t("levels.how_keys", { keys }))
+        s.input === "camera"
+          ? `<span class="vision-status">${escapeHtml(visionText())}</span>`
+          : escapeHtml(touchScreen() ? t("levels.how_touch") : t("levels.how_keys", { keys }))
       }</p>`;
 }
 
@@ -708,6 +711,65 @@ const BONES = [
   [5, 7], [7, 9], [6, 8], [8, 10], [5, 6], [5, 11], [6, 12], [11, 12], [11, 13], [13, 15], [12, 14], [14, 16], [0, 5], [0, 6],
 ];
 
+/** A phone: the same screens as in style.css. */
+const PHONE = matchMedia("(max-width: 640px), (max-height: 500px)");
+/** What the miniature of the camera must not cover: what the player reads or taps. */
+const READ_OR_TAPPED = [
+  ".top", ".pause-button", ".prompt-wrap", ".option",
+  ".flash-top", ".flash-status", ".flash .prompt", ".flash-answer .answer", ".flash-grades", ".flash-next", ".flash-done",
+  ".coach-card", ".coach-skip", ".coach-tip",
+].join(", ");
+let panelPlace: Place | null = null;
+let panelPlacedAt = 0;
+
+/**
+ * On a phone, the miniature of the camera goes where it is biggest without covering what the player reads or taps,
+ * and covers the least of the boxers (see inset.ts); a few times a second, as the card, the answers and the boxers
+ * move. Elsewhere, and when the camera covers the screen, style.css places it.
+ */
+function placePanel(big: boolean): void {
+  if (big || !PHONE.matches || !panel.classList.contains("visible")) {
+    if (panelPlace !== null) {
+      panelPlace = null;
+      for (const property of ["left", "top", "right", "bottom", "width"]) {
+        panel.style.removeProperty(property);
+      }
+    }
+    return;
+  }
+  const at = performance.now();
+  if (at - panelPlacedAt < 250) {
+    return;
+  }
+  panelPlacedAt = at;
+  const obstacles: Rect[] = [];
+  document.querySelectorAll<HTMLElement>(`#hud :is(${READ_OR_TAPPED})`).forEach((el) => {
+    const r = el.getBoundingClientRect();
+    if (r.width > 0 && r.height > 0) {
+      obstacles.push({ left: r.left, top: r.top, right: r.right, bottom: r.bottom });
+    }
+  });
+  const width = window.innerWidth;
+  const height = window.innerHeight;
+  const rem = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+  const widths: number[] = [];
+  for (let w = Math.min(14 * rem, 0.46 * width, 0.46 * height / 0.75); w >= 5 * rem; w -= rem / 2) {
+    widths.push(Math.round(w));
+  }
+  const place = placeInset(
+    { width, height, obstacles, figures: arena.figuresOnScreen(), widths, aspect: 240 / 320, margin: 8 },
+    panelPlace,
+  );
+  if (place !== null && place !== panelPlace) {
+    panelPlace = place;
+    panel.style.left = `${place.x}px`;
+    panel.style.top = `${place.y}px`;
+    panel.style.right = "auto";
+    panel.style.bottom = "auto";
+    panel.style.width = `${place.w}px`;
+  }
+}
+
 function drawPanel(): void {
   const active = vision.state !== "off";
   const dialog = fight === null || fight.paused;
@@ -718,6 +780,7 @@ function drawPanel(): void {
   panel.classList.toggle("full", big);
   panel.classList.toggle("placing", big && !dialog);
   document.body.classList.toggle("camera-behind", active && dialog && panel.classList.contains("visible"));
+  placePanel(big);
   if (!active) {
     return;
   }

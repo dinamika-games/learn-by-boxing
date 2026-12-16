@@ -28,6 +28,7 @@ Beat the opponent to win the level and open the next one.
   WebGPU is off by default in Chrome on Linux: enable `chrome://flags/#enable-unsafe-webgpu` and `chrome://flags/#enable-vulkan`.
 * In the menus, you point with a raised hand instead: the glove cursor sticks to the nearest button; hold it there for a second to press it.
   Without a camera, use the keys (Q/E for the hooks, A/D for the uppercuts, and in a level of 6 answers A/D for the jabs and Z/C for the uppercuts; or 1–6), or tap the answers.
+* **On a phone**, the screens have a layout of their own, upright or sideways: the menus fill the screen, the levels are a list, and in a fight the card is at the top and the answers are at the bottom, where your thumbs are. Without a keyboard, the ❚❚ button in the corner pauses.
 * **The time to answer adapts to you**, per deck: it shrinks as you answer quickly and grows when the clock beats you.
 * **The cards you miss come back more often**, and a level can mix in the cards of the levels before it.
 * **Sessions:** every player has their own session with their own progress, so a class can share one computer.

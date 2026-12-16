@@ -65,6 +65,11 @@ export function keyLabelOf(choices: Choices, slot: number): string {
   return "";
 }
 
+/** Whether the screen is touched rather than pointed at with a mouse (a phone, a tablet): then "keys" means taps. */
+export function touchScreen(): boolean {
+  return typeof matchMedia === "function" && matchMedia("(pointer: coarse)").matches;
+}
+
 /** How to answer with the keys, for the levels screen. */
 export function keyHelp(choices: Choices): string {
   return rowsOf(choices)

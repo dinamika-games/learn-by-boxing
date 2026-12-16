@@ -428,6 +428,7 @@ export class Fight {
         <div class="prompt-wrap"><div class="prompt"${this.deck.lang ? ` lang="${escapeHtml(this.deck.lang)}"` : ""}></div><div class="where">${escapeHtml(this.deck.title)} · ${th("fight.level", { n: this.levelIndex + 1 })}</div></div>
         ${options}
       </div>
+      <button class="pause-button" title="${th("fight.pause")}" aria-label="${th("fight.pause")}">❚❚</button>
       <div class="pause"><div class="panel"><h2>${th("fight.paused")}</h2><button class="resume">${th("fight.resume")}</button><button class="leave">${th("fight.leave")}</button></div></div>
     `;
     this.hud.querySelectorAll<HTMLButtonElement>(".option").forEach((button) => {
@@ -438,6 +439,8 @@ export class Fight {
       });
     });
     this.hud.querySelector(".resume")!.addEventListener("click", () => this.togglePause());
+    // NOTE: Without a keyboard (a phone, a tablet), there is no Escape: the button pauses.
+    this.hud.querySelector(".pause-button")!.addEventListener("click", () => this.togglePause());
     this.hud.querySelector(".leave")!.addEventListener("click", () => this.onLeave());
   }
 }

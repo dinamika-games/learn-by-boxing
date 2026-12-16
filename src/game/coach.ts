@@ -7,7 +7,7 @@
 // be skipped. With the keys instead of the camera, the keys throw the punches.
 
 import { escapeHtml } from "../content/sanitize";
-import { t } from "../i18n";
+import { t, th } from "../i18n";
 import { PUNCHES, punchLabel, type Punch } from "../quiz/punches";
 import { now, type Move } from "../vision/client";
 import type { Framing } from "../vision/framing";
@@ -355,10 +355,13 @@ export class Coach {
         ${body}
         <div class="coach-tip"></div>
         ${step.kind === "done" ? "" : `<button class="coach-skip">${escapeHtml(t("coach.skip"))} ⏭</button>`}
+        ${step.kind === "done" ? "" : `<button class="pause-button" title="${th("fight.pause")}" aria-label="${th("fight.pause")}">❚❚</button>`}
       </div>
       ${step.kind === "done" ? done : pause}`;
     this.hud.querySelector(".coach-skip")?.addEventListener("click", () => this.skip());
     this.hud.querySelector(".resume")?.addEventListener("click", () => this.resume());
+    // NOTE: Without a keyboard (a phone, a tablet), there is no Escape: the button pauses.
+    this.hud.querySelector(".pause-button")?.addEventListener("click", () => this.pause());
     this.hud.querySelector(".pause .skip")?.addEventListener("click", () => this.skip());
     this.hud.querySelector(".leave")?.addEventListener("click", () => this.c.onLeave());
     this.hud.querySelector(".finish")?.addEventListener("click", () => this.c.onDone());

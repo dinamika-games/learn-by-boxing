@@ -360,6 +360,9 @@
     "vision.loading.person": "جارٍ تحميل كاشف الأشخاص…",
     "vision.loading.pose": "جارٍ تحميل متتبّع الوضعية…",
     "mode.levels": "المستويات",
-    "mode.flashcards": "البطاقات التعليمية"
+    "mode.flashcards": "البطاقات التعليمية",
+    "fight.pause": "إيقاف مؤقت",
+    "flashcards.reveal_touch": "انقر: أظهر الإجابة",
+    "levels.how_touch": "انقر على الإجابة الصحيحة."
   }
 }

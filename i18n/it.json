@@ -321,6 +321,9 @@
     "vision.loading.person": "Caricamento del rilevatore di persone…",
     "vision.loading.pose": "Caricamento del tracciatore di pose…",
     "mode.levels": "Livelli",
-    "mode.flashcards": "Flashcard"
+    "mode.flashcards": "Flashcard",
+    "fight.pause": "Pausa",
+    "flashcards.reveal_touch": "Tocca: mostra la risposta",
+    "levels.how_touch": "Tocca la risposta giusta."
   }
 }

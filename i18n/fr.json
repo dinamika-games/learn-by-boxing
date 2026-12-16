@@ -321,6 +321,9 @@
     "vision.loading.person": "Chargement du détecteur de personnes…",
     "vision.loading.pose": "Chargement du suivi de la posture…",
     "mode.levels": "Niveaux",
-    "mode.flashcards": "Cartes mémoire"
+    "mode.flashcards": "Cartes mémoire",
+    "fight.pause": "Pause",
+    "flashcards.reveal_touch": "Touche : voir la réponse",
+    "levels.how_touch": "Touche la bonne réponse."
   }
 }

@@ -8,7 +8,7 @@
 import type { Deck } from "../content/model";
 import { t, th, tn } from "../i18n";
 import { escapeHtml, plainText, renderInto } from "../content/sanitize";
-import type { Punch } from "../quiz/punches";
+import { touchScreen, type Punch } from "../quiz/punches";
 import { OPTIONS, countAnswer, doneFor, grade, nextCard, reviewCards, reviewCounts, type Grade } from "../quiz/review";
 import type { DeckProgress, Session } from "../storage";
 import { now, type Move } from "../vision/client";
@@ -316,8 +316,9 @@ export class Flashcards {
         <div class="flash-answer"><div class="answer"></div></div>
         <div class="flash-grades">${buttons}</div>
         <div class="flash-done panel"><h2>${th("flashcards.done.title")}</h2><p></p><button class="leave">${th("common.back")}</button></div>
-        <div class="flash-next">${keys ? th("flashcards.reveal_keys") : th("flashcards.reveal_camera")}</div>
+        <div class="flash-next">${keys ? (touchScreen() ? th("flashcards.reveal_touch") : th("flashcards.reveal_keys")) : th("flashcards.reveal_camera")}</div>
       </div>
+      <button class="pause-button" title="${th("fight.pause")}" aria-label="${th("fight.pause")}">❚❚</button>
       <div class="pause"><div class="panel"><h2>${th("fight.paused")}</h2><button class="resume">${th("fight.resume")}</button><button class="leave">${th("flashcards.leave")}</button></div></div>
     `;
     const punchOf: Record<Grade, Punch> = { again: "straight_right", hard: "hook_left", good: "uppercut_right" };
@@ -336,6 +337,8 @@ export class Flashcards {
       }
     });
     this.hud.querySelector(".resume")!.addEventListener("click", () => this.togglePause());
+    // NOTE: Without a keyboard (a phone, a tablet), there is no Escape: the button pauses.
+    this.hud.querySelector(".pause-button")!.addEventListener("click", () => this.togglePause());
     this.hud.querySelectorAll(".leave").forEach((b) => b.addEventListener("click", () => this.onLeave(this.answered, this.known)));
   }
 }

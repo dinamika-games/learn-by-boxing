@@ -321,6 +321,9 @@
     "vision.loading.person": "Učitavam traženje osobe…",
     "vision.loading.pose": "Učitavam praćenje položaja tijela…",
     "mode.levels": "Nivoi",
-    "mode.flashcards": "Kartice za učenje"
+    "mode.flashcards": "Kartice za učenje",
+    "fight.pause": "Pauza",
+    "flashcards.reveal_touch": "Dodirni: prikaži odgovor",
+    "levels.how_touch": "Dodirni tačan odgovor."
   }
 }

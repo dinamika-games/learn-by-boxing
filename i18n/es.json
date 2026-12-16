@@ -321,6 +321,9 @@
     "vision.loading.person": "Cargando el detector de personas…",
     "vision.loading.pose": "Cargando el seguimiento de la postura…",
     "mode.levels": "Niveles",
-    "mode.flashcards": "Tarjetas de memoria"
+    "mode.flashcards": "Tarjetas de memoria",
+    "fight.pause": "Pausa",
+    "flashcards.reveal_touch": "Toca: ver la respuesta",
+    "levels.how_touch": "Toca la respuesta correcta."
   }
 }
