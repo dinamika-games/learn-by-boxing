@@ -2,6 +2,7 @@
 // tougher-looking than the last (a deck of more levels meets the last again).
 
 import type { Looks } from "./boxer";
+import type { Body } from "./boxerModel";
 
 export const PLAYER_LOOKS: Looks = {
   name: "You",
@@ -16,6 +17,11 @@ export const PLAYER_LOOKS: Looks = {
   size: 1,
   bulk: 1,
 };
+
+/** The player's boxer, with the figure they picked for their session. */
+export function playerLooks(body: Body): Looks {
+  return body === "female" ? { ...PLAYER_LOOKS, body, size: 0.96, bulk: 0.92 } : { ...PLAYER_LOOKS, body };
+}
 
 export interface Opponent {
   looks: Looks;

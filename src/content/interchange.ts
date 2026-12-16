@@ -165,6 +165,8 @@ export function readSession(value: unknown): Session {
     updated: finite(raw.updated, now, 0),
     deckId: typeof raw.deckId === "string" && /^[A-Za-z0-9_-]{1,64}$/.test(raw.deckId) ? raw.deckId : null,
     input: raw.input === "keys" ? "keys" : "camera",
+    // NOTE: The sessions from before the choice, and the backups of them, box with the male figure as they did.
+    body: raw.body === "female" ? "female" : "male",
     coached: raw.coached === true,
     progress,
     totals: {

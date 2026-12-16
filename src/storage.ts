@@ -4,6 +4,7 @@
 // deck one after another: a level opens when the player wins the one before it.
 
 import type { Deck } from "./content/model";
+import type { Body } from "./game/boxerModel";
 import { readDeck, readSession } from "./content/interchange";
 import { t } from "./i18n";
 import type { CardStat } from "./quiz/quiz";
@@ -32,6 +33,8 @@ export interface Session {
   /** The deck played last. */
   deckId: string | null;
   input: InputMode;
+  /** The figure of the player's boxer, picked when the session was made. */
+  body: Body;
   /** Whether the player went through "How to box" (it opens by itself once, with the camera). */
   coached: boolean;
   progress: Record<string, DeckProgress>;
@@ -185,8 +188,8 @@ export class Storage {
     return this.store.sessions.find((s) => s.id === id) ?? null;
   }
 
-  createSession(name: string): Session {
-    const session = readSession({ name });
+  createSession(name: string, body: Body = "male"): Session {
+    const session = readSession({ name, body });
     this.store.sessions.push(session);
     this.store.lastSessionId = session.id;
     this.save();

@@ -324,6 +324,9 @@
     "mode.flashcards": "Cartes mémoire",
     "fight.pause": "Pause",
     "flashcards.reveal_touch": "Touche : voir la réponse",
-    "levels.how_touch": "Touche la bonne réponse."
+    "levels.how_touch": "Touche la bonne réponse.",
+    "boxer.title": "Choisis ton personnage",
+    "boxer.male": "Boxeur",
+    "boxer.female": "Boxeuse"
   }
 }

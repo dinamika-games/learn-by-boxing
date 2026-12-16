@@ -2,7 +2,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { deckFromFile, deckFromHtml, deckFromJson, deckToHtml, deckToJson, readDeck } from "../src/content/interchange";
+import { deckFromFile, deckFromHtml, deckFromJson, deckToHtml, deckToJson, readDeck, readSession } from "../src/content/interchange";
 import { levelProblems, newCard, newDeck, poolCards, withFreshIds, type Deck } from "../src/content/model";
 import { plainText } from "../src/content/sanitize";
 import { keyMap, punchesOf, rowsOf } from "../src/quiz/punches";
@@ -211,6 +211,21 @@ describe("interchange", () => {
 });
 
 describe("storage", () => {
+  it("keeps the boxer each player picked, and gives the sessions from before the choice the male one", () => {
+    const backend = memory();
+    const storage = new Storage(backend);
+    expect(storage.createSession("Ana", "female").body).toBe("female");
+    expect(storage.createSession("Ben", "male").body).toBe("male");
+    expect(storage.createSession("Cy").body).toBe("male");
+
+    const again = new Storage(backend);
+    expect(again.sessions().map((s) => [s.name, s.body])).toEqual(
+      expect.arrayContaining([["Ana", "female"], ["Ben", "male"], ["Cy", "male"]]),
+    );
+    expect(readSession({ name: "Old" }).body).toBe("male");
+    expect(readSession({ name: "Odd", body: "robot" }).body).toBe("male");
+  });
+
   it("keeps the decks and the sessions, and the progress per deck", () => {
     const backend = memory();
     const storage = new Storage(backend);

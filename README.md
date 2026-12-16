@@ -32,6 +32,7 @@ Beat the opponent to win the level and open the next one.
 * **The time to answer adapts to you**, per deck: it shrinks as you answer quickly and grows when the clock beats you.
 * **The cards you miss come back more often**, and a level can mix in the cards of the levels before it.
 * **Sessions:** every player has their own session with their own progress, so a class can share one computer.
+  A new session picks its boxer, the male or the female one, who then boxes for that player.
 
 ## Languages
 

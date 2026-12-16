@@ -363,6 +363,9 @@
     "mode.flashcards": "البطاقات التعليمية",
     "fight.pause": "إيقاف مؤقت",
     "flashcards.reveal_touch": "انقر: أظهر الإجابة",
-    "levels.how_touch": "انقر على الإجابة الصحيحة."
+    "levels.how_touch": "انقر على الإجابة الصحيحة.",
+    "boxer.title": "اختر ملاكمك",
+    "boxer.male": "ملاكم",
+    "boxer.female": "ملاكمة"
   }
 }

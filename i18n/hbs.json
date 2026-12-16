@@ -324,6 +324,9 @@
     "mode.flashcards": "Kartice za učenje",
     "fight.pause": "Pauza",
     "flashcards.reveal_touch": "Dodirni: prikaži odgovor",
-    "levels.how_touch": "Dodirni tačan odgovor."
+    "levels.how_touch": "Dodirni tačan odgovor.",
+    "boxer.title": "Izaberi svoj lik",
+    "boxer.male": "Bokser",
+    "boxer.female": "Bokserka"
   }
 }

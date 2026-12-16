@@ -324,6 +324,9 @@
     "mode.flashcards": "Flashcard",
     "fight.pause": "Pausa",
     "flashcards.reveal_touch": "Tocca: mostra la risposta",
-    "levels.how_touch": "Tocca la risposta giusta."
+    "levels.how_touch": "Tocca la risposta giusta.",
+    "boxer.title": "Scegli il tuo personaggio",
+    "boxer.male": "Pugile uomo",
+    "boxer.female": "Pugile donna"
   }
 }

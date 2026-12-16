@@ -16,7 +16,7 @@ import { Coach } from "./game/coach";
 import { FramingTracker, type Framing } from "./vision/framing";
 import { Arena } from "./game/arena";
 import { Sound } from "./game/audio";
-import { OPPONENTS, PLAYER_LOOKS, opponentOf } from "./game/characters";
+import { OPPONENTS, PLAYER_LOOKS, opponentOf, playerLooks } from "./game/characters";
 import { Fight, type FightResult } from "./game/fight";
 import { Flashcards } from "./game/flashcards";
 import { loadBoxerModels } from "./game/boxerModel";
@@ -190,7 +190,7 @@ function sessionsScreen(): void {
   on(".new-session", "submit", (form, e) => {
     e.preventDefault();
     const name = (form.querySelector("input") as HTMLInputElement).value;
-    openSession(storage.createSession(name || t("sessions.default_name")));
+    boxerScreen(name || t("sessions.default_name"));
   });
   on(".session-row .open", "click", (el) => openSession(storage.session(el.parentElement!.dataset.id!)!));
   on(".session-row .delete", "click", (el) => {
@@ -203,8 +203,35 @@ function sessionsScreen(): void {
   on(".back", "click", () => titleScreen());
 }
 
+/** A new session: the player picks their boxer, the male or the female figure, which then boxes for them. */
+function boxerScreen(name: string): void {
+  const choice = (body: Session["body"], icon: string) => `
+        <button class="mode boxer-choice" data-body="${body}">
+          <span class="icon">${icon}</span>
+          <b>${th(`boxer.${body}`)}</b>
+        </button>`;
+  show(`
+    <div class="panel-screen mode-screen boxer-screen">
+      <h2>${th("boxer.title")}</h2>
+      <p class="small">${escapeHtml(name)}</p>
+      <div class="modes">${choice("male", "🧔")}${choice("female", "👩")}</div>
+      <div class="menu row"><button class="back">${th("common.back")}</button></div>
+    </div>`);
+  const shown = arena.player.looks;
+  // NOTE: The boxer in the ring behind the dialogue shows the figure under the hand (or the finger, or the focus).
+  for (const event of ["pointerenter", "focus"]) {
+    on(".boxer-choice", event, (el) => arena.setPlayer(playerLooks(el.dataset.body as Session["body"])));
+  }
+  on(".boxer-choice", "click", (el) => openSession(storage.createSession(name, el.dataset.body as Session["body"])));
+  on(".back", "click", () => {
+    arena.setPlayer(shown);
+    sessionsScreen();
+  });
+}
+
 function openSession(s: Session): void {
   session = s;
+  arena.setPlayer(playerLooks(s.body));
   storage.touch(s);
   const deck = storage.deck(s.deckId);
   if (deck !== null) {
@@ -521,6 +548,7 @@ function flashcardsPanel(deck: Deck, progress: DeckProgress): string {
 
 function startFlashcards(deck: Deck): void {
   const s = session!;
+  arena.setPlayer(playerLooks(s.body));
   hide();
   arena.setOpponent(opponentOf(0, deck.levels.length).looks);
   // NOTE: All the punches count: the uppercuts, the hooks and the jabs grade the cards.
@@ -541,6 +569,7 @@ function startFlashcards(deck: Deck): void {
 
 function startCoach(deck: Deck, then: () => void = () => levelsScreen(deck)): void {
   const s = session!;
+  arena.setPlayer(playerLooks(s.body));
   s.coached = true;
   storage.touch(s);
   hide();
@@ -573,6 +602,7 @@ function startCoach(deck: Deck, then: () => void = () => levelsScreen(deck)): vo
 
 function startFight(deck: Deck, index: number): void {
   const s = session!;
+  arena.setPlayer(playerLooks(s.body));
   const opponent = opponentOf(index, deck.levels.length);
   if (poolCards(deck, index).length === 0) {
     levelsScreen(deck);
