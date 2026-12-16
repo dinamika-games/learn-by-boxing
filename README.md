@@ -1,5 +1,11 @@
 # Learn by Boxing
 
+![A fight in the hiragana deck: a kana shows up in the middle with four readings, one on each punch; the player throws the punch of the right one in front of the webcam, the boxer throws it too, lands a critical hit and a combo, and wins two levels, while the camera in the top left shows the player with the face blurred](docs/gameplay.gif)
+
+> **▶ Play: <https://dinamika-games.github.io/learn-by-boxing/>**
+>
+> Open it in a browser with a webcam (a laptop, or an iPad) and allow the camera. Nothing to install. No webcam? Play with the keys or by touch.
+
 Learn anything by boxing: a question shows up with its answers, each on a punch; throw the right punch in front of the webcam.
 
 A card shows up — a word, a letter, a sum, a picture — with 2, 4 or 6 answers, one on each punch:
@@ -113,6 +119,7 @@ npm run dev        # http://localhost:5173
 * `npm run decks` makes the decks of the library (`public/decks/`) anew, from `scripts/make-decks.ts` (the kana come from `scripts/kana-source/`).
 * Pushing a tag `v*` tests and builds the game, attaches it as a zip to the GitHub Release and deploys it to GitHub Pages.
 * `dev/moves/`: the tools to record the punches and to train the move classifier, in Python (see [dev/moves/README.md](dev/moves/README.md)).
+* `dev/recording/`: to record yourself playing on GNOME (Wayland), e.g., for the GIF of the README, with the browser maximized (not in full screen): `python3 dev/recording/record_screen.py ~/Videos/learn-by-boxing.mkv 240` (Mutter's ScreenCast API and GStreamer: `apt install python3-gi gstreamer1.0-pipewire gstreamer1.0-plugins-ugly`; Ctrl+C stops earlier), then `dev/recording/make_gif.sh` cuts the GIF out of it, the face blurred (see the script for the bits of `docs/gameplay.gif`).
 * `?demo=fight&deck=0&level=0` starts a fight at once; `?demo=flashcards&deck=0` the flashcards; `?demo=deck&deck=0` the choice of the levels or the flashcards of a deck (`&screen=levels` or `&screen=flashcards` opens one); `?demo=editor` opens the editor; `?demo=pose` lets you step the boxers from the console (`lb.arena.player.play("straight_left"); lb.step(0.05)`).
 
 The code:
