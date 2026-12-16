@@ -26,12 +26,12 @@ jobs:
   release:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # The models and the test picture are in Git LFS.
           lfs: true
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: "24"
           cache: npm
@@ -48,7 +48,7 @@ jobs:
           mkdir -p build
           (cd dist && zip -r ../build/learn-by-boxing-web.zip .)
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: release
           path: build/learn-by-boxing-web.zip
@@ -63,7 +63,7 @@ jobs:
             || gh release create "$TAG" --title "Learn by Boxing $TAG" --generate-notes
           gh release upload "$TAG" build/learn-by-boxing-web.zip --clobber
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
 
@@ -75,4 +75,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
