@@ -1,9 +1,9 @@
 // The flashcards of a deck, as in Anki, played with the punches: the prompt of
-// a card shows, the player recalls its answer and grades how well they knew it,
-// with Anki's buttons. An uppercut: Good ("I knew it"); a hook: Hard ("I knew it,
-// roughly"); a jab: Again ("show me the answer": they did not know it; the
-// answer stays until the next punch). The wrong answers of the cards play no
-// part. The cards are scheduled as Anki schedules them (see quiz/review.ts).
+// a card shows and the player recalls its answer; any punch shows the answer,
+// and then the player grades how well they knew it, with Anki's buttons. An
+// uppercut: Good ("I knew it"); a hook: Hard ("I knew it, roughly"); a jab:
+// Again ("I didn't know it"). The wrong answers of the cards play no part. The
+// cards are scheduled as Anki schedules them (see quiz/review.ts).
 
 import type { Deck } from "../content/model";
 import { t, th, tn } from "../i18n";
@@ -18,7 +18,7 @@ import { HIT_REACTION } from "./fight";
 
 type Phase = "intro" | "ask" | "shown" | "graded" | "paused" | "empty" | "done";
 
-/** The grade of a punch: an uppercut is Good, a hook Hard, a jab Again (show the answer). */
+/** The grade of a punch, once the answer shows: an uppercut is Good, a hook Hard, a jab Again. */
 export function gradeOf(punch: string): Grade | null {
   if (punch.startsWith("uppercut")) return "good";
   if (punch.startsWith("hook")) return "hard";
@@ -43,10 +43,14 @@ const KEYS: Record<string, Punch> = {
   Space: "straight_right",
 };
 
-const GRADED: Record<Exclude<Grade, "again">, { text: string; kind: string }> = {
+const GRADED: Record<Grade, { text: string; kind: string }> = {
   good: { text: "flashcards.banner.good", kind: "good" },
   hard: { text: "flashcards.banner.hard", kind: "ok" },
+  again: { text: "flashcards.banner.again", kind: "bad" },
 };
+
+/** How long a punch seen by the camera counts as the one which showed the answer, not as a grade (s). */
+const AFTER_REVEAL = 0.6;
 
 export class Flashcards {
   private phase: Phase = "intro";
@@ -109,22 +113,23 @@ export class Flashcards {
 
   /** A move from the camera. */
   move(move: Move): void {
-    // NOTE: A punch which the camera saw before the card showed is no answer to it.
-    if (move.time < this.shownAt + 0.3) {
+    // NOTE: A punch which the camera saw before the card (or its answer) showed is no answer to it.
+    if (move.time < this.shownAt + (this.phase === "shown" ? AFTER_REVEAL : 0.3)) {
       return;
     }
     this.punch(move.name);
   }
 
+  /** The first punch shows the answer, whichever it is; the second grades how well the player knew it. */
   private punch(name: string): void {
     const g = gradeOf(name);
     if (g === null) {
       return;
     }
     if (this.phase === "ask") {
-      this.answer(g, name as Punch);
+      this.reveal(name as Punch);
     } else if (this.phase === "shown") {
-      this.ask();
+      this.answer(g, name as Punch);
     }
   }
 
@@ -218,6 +223,21 @@ export class Flashcards {
     this.updateCounts();
   }
 
+  /** Show the answer and the grades; the punch lands lightly, it grades nothing. */
+  private reveal(punch: Punch): void {
+    const flash = this.hud.querySelector<HTMLElement>(".flash")!;
+    renderInto(this.hud.querySelector(".flash-answer .answer")!, this.card!.answer);
+    this.phase = "shown";
+    this.shownAt = now();
+    flash.classList.add("shown");
+    this.sound.whoosh();
+    this.arena.player.play(punch, () => {
+      this.arena.impact(this.arena.opponent.headWorld(), 0x9fb3ff, 0.6);
+      this.sound.punch(false);
+      this.arena.opponent.play(HIT_REACTION[punch]);
+    });
+  }
+
   private answer(g: Grade, punch: Punch): void {
     const card = this.card!;
     const at = Date.now();
@@ -231,8 +251,9 @@ export class Flashcards {
     this.updateCounts();
 
     const flash = this.hud.querySelector<HTMLElement>(".flash")!;
-    renderInto(this.hud.querySelector(".flash-answer .answer")!, card.answer);
-    flash.classList.add(g);
+    flash.classList.remove("shown");
+    flash.classList.add("graded", g);
+    this.phase = "graded";
     this.sound.whoosh();
     this.arena.player.play(punch, () => {
       this.arena.impact(this.arena.opponent.headWorld(), g === "good" ? 0xffd23f : g === "hard" ? 0xff9800 : 0x9fb3ff, g === "good" ? 1.2 : 0.8);
@@ -240,16 +261,9 @@ export class Flashcards {
       this.sound.punch(g === "good");
       this.arena.opponent.play(HIT_REACTION[punch]);
     });
-    if (g === "again") {
-      // NOTE: The answer stays until the next punch: the player reads it, and goes on when they have it.
-      this.phase = "shown";
-      this.shownAt = now();
-      flash.classList.add("shown");
-      return;
+    if (g !== "again") {
+      this.sound.right();
     }
-    this.phase = "graded";
-    flash.classList.add("graded");
-    this.sound.right();
     this.announce(t(GRADED[g].text), GRADED[g].kind, 900);
     this.later(1500, () => this.ask());
   }
@@ -302,7 +316,7 @@ export class Flashcards {
         <div class="flash-answer"><div class="answer"></div></div>
         <div class="flash-grades">${buttons}</div>
         <div class="flash-done panel"><h2>${th("flashcards.done.title")}</h2><p></p><button class="leave">${th("common.back")}</button></div>
-        <div class="flash-next">${keys ? th("flashcards.next_keys") : th("flashcards.next_camera")}</div>
+        <div class="flash-next">${keys ? th("flashcards.reveal_keys") : th("flashcards.reveal_camera")}</div>
       </div>
       <div class="pause"><div class="panel"><h2>${th("fight.paused")}</h2><button class="resume">${th("fight.resume")}</button><button class="leave">${th("flashcards.leave")}</button></div></div>
     `;
@@ -315,9 +329,10 @@ export class Flashcards {
       });
     });
     this.hud.querySelector(".flash")!.addEventListener("pointerdown", (e) => {
-      // NOTE: With the answer shown, a tap anywhere goes on.
-      if (this.phase === "shown" && !(e.target as HTMLElement).closest(".grade")) {
-        this.ask();
+      // NOTE: Before the answer shows (and the grades with it), a tap anywhere shows it.
+      if (this.phase === "ask" && !(e.target as HTMLElement).closest(".grade")) {
+        this.sound.unlock();
+        this.reveal("straight_right");
       }
     });
     this.hud.querySelector(".resume")!.addEventListener("click", () => this.togglePause());

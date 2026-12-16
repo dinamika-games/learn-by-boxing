@@ -1058,9 +1058,16 @@ body.backdrop.camera-behind .levels-screen {
 }
 
 .banner.good,
-.banner.ok {
+.banner.ok,
+.banner.bad {
   font-size: clamp(2rem, 6vw, 4.5rem);
   margin-top: -40vh;
+}
+
+.banner.bad {
+  background: linear-gradient(180deg, #eef2ff, #9fb3ff 55%, #3a4fa8);
+  -webkit-background-clip: text;
+  background-clip: text;
 }
 
 .banner.ok {
@@ -1187,10 +1194,22 @@ body.backdrop.camera-behind .levels-screen {
   border-color: #ffb300;
 }
 
+/* NOTE: The grades show with the answer: first any punch shows the answer, then a punch grades it. Hidden, they
+   keep their room, so that nothing jumps when they show. */
 .flash-grades {
   display: flex;
   gap: 1rem;
   margin-top: 1vh;
+  visibility: hidden;
+}
+
+.flash.shown .flash-grades,
+.flash.graded .flash-grades {
+  visibility: visible;
+}
+
+.flash.shown .flash-grades {
+  animation: pop 0.3s cubic-bezier(0.2, 1.6, 0.4, 1);
 }
 
 .grade {
@@ -1262,8 +1281,7 @@ body.backdrop.camera-behind .levels-screen {
   border-color: var(--green);
 }
 
-/* NOTE: Once the card is graded (or shown), the punches step back: the answer is what to look at. */
-.flash.shown .grade,
+/* NOTE: Once the card is graded, the other punches step back. */
 .flash.graded .grade {
   opacity: 0.25;
 }
@@ -1283,7 +1301,8 @@ body.backdrop.camera-behind .levels-screen {
   text-shadow: 0 1px 4px #000;
 }
 
-.flash.shown .flash-next {
+/* NOTE: While the player recalls the answer: any punch shows it. */
+.flash:not(.shown, .graded, .done) .flash-next {
   visibility: visible;
   animation: blink 0.6s ease-in-out infinite alternate;
 }

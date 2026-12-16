@@ -54,7 +54,7 @@ They are loaded on the first start; load them again from the library to reset th
 
 ### Flashcards
 
-Beside the fights (multiple choice), every deck has **flashcards**, as in Anki: the prompt shows, you recall the answer, and grade how well you knew it with a punch: an **uppercut** is *Good*, a **hook** *Hard*, a **jab** *Again* (it shows the answer, which stays until the next punch).
+Beside the fights (multiple choice), every deck has **flashcards**, as in Anki: the prompt shows and you recall the answer; any punch shows it, and then you grade how well you knew it with a punch: an **uppercut** is *Good*, a **hook** *Hard*, a **jab** *Again* (you did not know it).
 The wrong answers of the cards play no part.
 The cards are scheduled as Anki's default scheduler (SM-2) with its default options: the learning steps of 1 and 10 minutes, a day to graduate, the ease of 250% (Hard: 120% and −15% of the ease; Again: −20% and relearning for 10 minutes), the fuzz of the intervals, 20 new cards and 200 reviews a day, a day starting at 4 am, and its order (the learning cards due, then the reviews with the new cards among them, then learning ahead by 20 minutes).
 The progress is kept per player and deck (`src/quiz/review.ts`).
