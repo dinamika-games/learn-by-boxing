@@ -1,0 +1,32 @@
+[
+  {
+    "file": "hiragana.json",
+    "id": "hiragana",
+    "title": "Hiragana ひらがな",
+    "description": "The hiragana of Japanese, row by row, then dakuten, the combinations, and whole words. The readings are in Hepburn (shi, chi, tsu, fu)."
+  },
+  {
+    "file": "katakana.json",
+    "id": "katakana",
+    "title": "Katakana カタカナ",
+    "description": "The katakana of Japanese, row by row, then dakuten, the combinations, and whole words. The readings are in Hepburn (shi, chi, tsu, fu)."
+  },
+  {
+    "file": "times-tables.json",
+    "id": "times-tables",
+    "title": "Times tables",
+    "description": "The times tables from 2 to 10: two answers at first, then four, then six."
+  },
+  {
+    "file": "capitals-europe.json",
+    "id": "capitals-europe",
+    "title": "Capitals of Europe",
+    "description": "Which city is the capital? The big cities which are not are the traps."
+  },
+  {
+    "file": "flags.json",
+    "id": "flags",
+    "title": "Flags of the world",
+    "description": "Which country's flag is it? The flags which look alike are the traps (Romania and Chad, Indonesia and Monaco)."
+  }
+]

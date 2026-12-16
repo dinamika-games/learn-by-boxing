@@ -1,0 +1,8 @@
+The punches (medium_*.ogg, heavy_*.ogg) are made by dev/sounds/make_punches.py from two packs of OpenGameArt,
+both released into the public domain under Creative Commons Zero (CC0 1.0,
+http://creativecommons.org/publicdomain/zero/1.0/):
+
+* "Punch" by qubodup: https://opengameart.org/content/punch
+* "37 hits/punches" by Independent.nu: https://opengameart.org/content/37-hitspunches
+
+A medium blow is one punch; a heavy one lays a sharp crack over a deep thump.

@@ -1,0 +1,78 @@
+name: Release
+
+# Pushing a tag v* tests and builds the game, and attaches it as a zip to the
+# GitHub Release of that tag. Both a tag and a run by hand deploy the game to
+# GitHub Pages.
+#
+# NOTE: GitHub Pages cannot send the headers for cross-origin isolation, so
+# ONNX Runtime runs there on one thread (slower, but it runs).
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # The models and the test picture are in Git LFS.
+          lfs: true
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+
+      - name: Install the tools
+        run: npm ci
+
+      - name: Test
+        run: npm test
+
+      - name: Build the game
+        run: |
+          npm run build
+          mkdir -p build
+          (cd dist && zip -r ../build/learn-by-boxing-web.zip .)
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release
+          path: build/learn-by-boxing-web.zip
+
+      - name: Attach to the release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 \
+            || gh release create "$TAG" --title "Learn by Boxing $TAG" --generate-notes
+          gh release upload "$TAG" build/learn-by-boxing-web.zip --clobber
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  pages:
+    needs: release
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

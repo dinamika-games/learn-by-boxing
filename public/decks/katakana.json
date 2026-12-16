@@ -1,0 +1,2978 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "katakana",
+  "title": "Katakana カタカナ",
+  "description": "The katakana of Japanese, row by row, then dakuten, the combinations, and whole words. The readings are in Hepburn (shi, chi, tsu, fu).",
+  "lang": "ja",
+  "levels": [
+   {
+    "id": "katakana-a",
+    "title": "ア row · A",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "uuUwt0SsN0zD",
+      "prompt": "ア",
+      "answer": "a",
+      "wrong": [
+       "ma",
+       "i"
+      ]
+     },
+     {
+      "id": "KNtZx4WQcvz7",
+      "prompt": "イ",
+      "answer": "i",
+      "wrong": [
+       "to",
+       "a"
+      ]
+     },
+     {
+      "id": "3maVbNJU9mIv",
+      "prompt": "ウ",
+      "answer": "u",
+      "wrong": [
+       "ku",
+       "a"
+      ]
+     },
+     {
+      "id": "D4AW6atf2tTM",
+      "prompt": "エ",
+      "answer": "e",
+      "wrong": [
+       "ko",
+       "he"
+      ]
+     },
+     {
+      "id": "8w8JS120TCg-",
+      "prompt": "オ",
+      "answer": "o",
+      "wrong": [
+       "ne",
+       "wo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-ka",
+    "title": "カ row · KA",
+    "choices": 4,
+    "review": true,
+    "cards": [
+     {
+      "id": "1tPFyNRk3_aS",
+      "prompt": "カ",
+      "answer": "ka",
+      "wrong": [
+       "ya",
+       "ki"
+      ]
+     },
+     {
+      "id": "8vmExoQm81wh",
+      "prompt": "キ",
+      "answer": "ki",
+      "wrong": [
+       "chi",
+       "ka"
+      ]
+     },
+     {
+      "id": "Rn42GkpGAxz4",
+      "prompt": "ク",
+      "answer": "ku",
+      "wrong": [
+       "ke",
+       "ka"
+      ]
+     },
+     {
+      "id": "kFvlKeYra5cV",
+      "prompt": "ケ",
+      "answer": "ke",
+      "wrong": [
+       "ku",
+       "ka"
+      ]
+     },
+     {
+      "id": "1CVx2fdRdmps",
+      "prompt": "コ",
+      "answer": "ko",
+      "wrong": [
+       "yu",
+       "ka"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-sa",
+    "title": "サ row · SA",
+    "choices": 4,
+    "review": true,
+    "cards": [
+     {
+      "id": "IDQAiF-4nMyu",
+      "prompt": "サ",
+      "answer": "sa",
+      "wrong": [
+       "se",
+       "su"
+      ]
+     },
+     {
+      "id": "q08OdWLzS3u0",
+      "prompt": "シ",
+      "answer": "shi",
+      "wrong": [
+       "tsu",
+       "chi"
+      ]
+     },
+     {
+      "id": "EKlGRxTTF-yV",
+      "prompt": "ス",
+      "answer": "su",
+      "wrong": [
+       "nu",
+       "sa"
+      ]
+     },
+     {
+      "id": "RLWH5GT665qS",
+      "prompt": "セ",
+      "answer": "se",
+      "wrong": [
+       "sa"
+      ]
+     },
+     {
+      "id": "5CPJLkn9Q8x6",
+      "prompt": "ソ",
+      "answer": "so",
+      "wrong": [
+       "shi",
+       "sa"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-ta",
+    "title": "タ row · TA",
+    "choices": 4,
+    "review": true,
+    "cards": [
+     {
+      "id": "dExBDkmSZ922",
+      "prompt": "タ",
+      "answer": "ta",
+      "wrong": [
+       "ku",
+       "te"
+      ]
+     },
+     {
+      "id": "fo0B7EK9ifv7",
+      "prompt": "チ",
+      "answer": "chi",
+      "wrong": [
+       "te",
+       "shi"
+      ]
+     },
+     {
+      "id": "gxrX1S-5MT1t",
+      "prompt": "ツ",
+      "answer": "tsu",
+      "wrong": [
+       "shi",
+       "su"
+      ]
+     },
+     {
+      "id": "MCLgm3i7CyZn",
+      "prompt": "テ",
+      "answer": "te",
+      "wrong": [
+       "chi",
+       "ta"
+      ]
+     },
+     {
+      "id": "-RWwaejSZGZo",
+      "prompt": "ト",
+      "answer": "to",
+      "wrong": [
+       "i",
+       "ta"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-na",
+    "title": "ナ row · NA",
+    "choices": 4,
+    "review": true,
+    "cards": [
+     {
+      "id": "hcYhwjX47D9d",
+      "prompt": "ナ",
+      "answer": "na",
+      "wrong": [
+       "chi",
+       "ni"
+      ]
+     },
+     {
+      "id": "QkygYDfMvvJl",
+      "prompt": "ニ",
+      "answer": "ni",
+      "wrong": [
+       "ko",
+       "na"
+      ]
+     },
+     {
+      "id": "xjhW3LKapzaC",
+      "prompt": "ヌ",
+      "answer": "nu",
+      "wrong": [
+       "su",
+       "na"
+      ]
+     },
+     {
+      "id": "4q0QT3e5pqAe",
+      "prompt": "ネ",
+      "answer": "ne",
+      "wrong": [
+       "ho",
+       "na"
+      ]
+     },
+     {
+      "id": "bUfzrtdg_A2t",
+      "prompt": "ノ",
+      "answer": "no",
+      "wrong": [
+       "me",
+       "na"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-ha",
+    "title": "ハ row · HA",
+    "choices": 4,
+    "review": true,
+    "cards": [
+     {
+      "id": "Q8FFuQMhvMSj",
+      "prompt": "ハ",
+      "answer": "ha",
+      "wrong": [
+       "he",
+       "wa"
+      ]
+     },
+     {
+      "id": "s37zLIFxWRSq",
+      "prompt": "ヒ",
+      "answer": "hi",
+      "wrong": [
+       "se",
+       "ha"
+      ]
+     },
+     {
+      "id": "p8LmxYKhb1Y9",
+      "prompt": "フ",
+      "answer": "fu",
+      "wrong": [
+       "ku",
+       "ho"
+      ]
+     },
+     {
+      "id": "p3eja3ZqBSXy",
+      "prompt": "ヘ",
+      "answer": "he",
+      "wrong": [
+       "ha",
+       "e"
+      ]
+     },
+     {
+      "id": "3AD4qGPC-JPf",
+      "prompt": "ホ",
+      "answer": "ho",
+      "wrong": [
+       "ne",
+       "ha"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-ma",
+    "title": "マ row · MA",
+    "choices": 4,
+    "review": true,
+    "cards": [
+     {
+      "id": "lHx4nZXy-b80",
+      "prompt": "マ",
+      "answer": "ma",
+      "wrong": [
+       "a",
+       "mi"
+      ]
+     },
+     {
+      "id": "h6GBdE3Xe4mJ",
+      "prompt": "ミ",
+      "answer": "mi",
+      "wrong": [
+       "shi",
+       "ma"
+      ]
+     },
+     {
+      "id": "-OxEUidjqlya",
+      "prompt": "ム",
+      "answer": "mu",
+      "wrong": [
+       "a",
+       "ma"
+      ]
+     },
+     {
+      "id": "gowAn2nzB8Ye",
+      "prompt": "メ",
+      "answer": "me",
+      "wrong": [
+       "no",
+       "ma"
+      ]
+     },
+     {
+      "id": "guMjNBpygOH9",
+      "prompt": "モ",
+      "answer": "mo",
+      "wrong": [
+       "chi",
+       "ma"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-ya",
+    "title": "ヤ row · YA",
+    "choices": 4,
+    "review": true,
+    "cards": [
+     {
+      "id": "2mfPtWbfmEJU",
+      "prompt": "ヤ",
+      "answer": "ya",
+      "wrong": [
+       "a",
+       "yu"
+      ]
+     },
+     {
+      "id": "1AGTtUxE3LwW",
+      "prompt": "ユ",
+      "answer": "yu",
+      "wrong": [
+       "ko",
+       "ya"
+      ]
+     },
+     {
+      "id": "hPxwkW4r9vfI",
+      "prompt": "ヨ",
+      "answer": "yo",
+      "wrong": [
+       "ko",
+       "ya"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-ra",
+    "title": "ラ row · RA",
+    "choices": 4,
+    "review": true,
+    "cards": [
+     {
+      "id": "iGVhnFmz-box",
+      "prompt": "ラ",
+      "answer": "ra",
+      "wrong": [
+       "su",
+       "da"
+      ]
+     },
+     {
+      "id": "A3twvSiu1Ju2",
+      "prompt": "リ",
+      "answer": "ri",
+      "wrong": [
+       "no",
+       "ni"
+      ]
+     },
+     {
+      "id": "ezAPLl7HxvUG",
+      "prompt": "ル",
+      "answer": "ru",
+      "wrong": [
+       "no",
+       "nu"
+      ]
+     },
+     {
+      "id": "KhoOyblji_rP",
+      "prompt": "レ",
+      "answer": "re",
+      "wrong": [
+       "no",
+       "ne"
+      ]
+     },
+     {
+      "id": "h4Dl_1skGUg6",
+      "prompt": "ロ",
+      "answer": "ro",
+      "wrong": [
+       "ko",
+       "ru"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-wa",
+    "title": "ワ row · WA",
+    "choices": 4,
+    "review": true,
+    "cards": [
+     {
+      "id": "Bt2y-kXC_Ftm",
+      "prompt": "ワ",
+      "answer": "wa",
+      "wrong": [
+       "ku",
+       "wo"
+      ]
+     },
+     {
+      "id": "EPYZShaaNROm",
+      "prompt": "ヲ",
+      "answer": "wo",
+      "wrong": [
+       "su",
+       "o"
+      ]
+     },
+     {
+      "id": "Bmkk_U8R_H_m",
+      "prompt": "ン",
+      "answer": "n",
+      "wrong": [
+       "shi",
+       "nu"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-basic",
+    "title": "All the basic kana",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "FiLtxOeCbKMt",
+      "prompt": "ア",
+      "answer": "a",
+      "wrong": [
+       "ma",
+       "i"
+      ]
+     },
+     {
+      "id": "mos1waEgU54n",
+      "prompt": "イ",
+      "answer": "i",
+      "wrong": [
+       "to",
+       "a"
+      ]
+     },
+     {
+      "id": "nTHASZIAwHRh",
+      "prompt": "ウ",
+      "answer": "u",
+      "wrong": [
+       "ku",
+       "a"
+      ]
+     },
+     {
+      "id": "UaaD7YE6Iuvc",
+      "prompt": "エ",
+      "answer": "e",
+      "wrong": [
+       "ko",
+       "he"
+      ]
+     },
+     {
+      "id": "3TdIghpUORFN",
+      "prompt": "オ",
+      "answer": "o",
+      "wrong": [
+       "ne",
+       "wo"
+      ]
+     },
+     {
+      "id": "2D6kAR7Df-Do",
+      "prompt": "カ",
+      "answer": "ka",
+      "wrong": [
+       "ya",
+       "ki"
+      ]
+     },
+     {
+      "id": "SYco8MZzP122",
+      "prompt": "キ",
+      "answer": "ki",
+      "wrong": [
+       "chi",
+       "ka"
+      ]
+     },
+     {
+      "id": "ar6s4_q9c3UB",
+      "prompt": "ク",
+      "answer": "ku",
+      "wrong": [
+       "ke",
+       "ka"
+      ]
+     },
+     {
+      "id": "AMbgSu8OoFRH",
+      "prompt": "ケ",
+      "answer": "ke",
+      "wrong": [
+       "ku",
+       "ka"
+      ]
+     },
+     {
+      "id": "Ns33BY_Hmc4R",
+      "prompt": "コ",
+      "answer": "ko",
+      "wrong": [
+       "yu",
+       "ka"
+      ]
+     },
+     {
+      "id": "gldHhPlR2RrO",
+      "prompt": "サ",
+      "answer": "sa",
+      "wrong": [
+       "se",
+       "su"
+      ]
+     },
+     {
+      "id": "hKYdkgwps6Sy",
+      "prompt": "シ",
+      "answer": "shi",
+      "wrong": [
+       "tsu",
+       "chi"
+      ]
+     },
+     {
+      "id": "JK_HLutb9mjQ",
+      "prompt": "ス",
+      "answer": "su",
+      "wrong": [
+       "nu",
+       "sa"
+      ]
+     },
+     {
+      "id": "wgmyIcWhXv3I",
+      "prompt": "セ",
+      "answer": "se",
+      "wrong": [
+       "sa"
+      ]
+     },
+     {
+      "id": "2uBLuupGxnhs",
+      "prompt": "ソ",
+      "answer": "so",
+      "wrong": [
+       "shi",
+       "sa"
+      ]
+     },
+     {
+      "id": "WQlWkKnJjEPc",
+      "prompt": "タ",
+      "answer": "ta",
+      "wrong": [
+       "ku",
+       "te"
+      ]
+     },
+     {
+      "id": "Ay0mzeJQ6gD0",
+      "prompt": "チ",
+      "answer": "chi",
+      "wrong": [
+       "te",
+       "shi"
+      ]
+     },
+     {
+      "id": "o-qYRI1e0tQL",
+      "prompt": "ツ",
+      "answer": "tsu",
+      "wrong": [
+       "shi",
+       "su"
+      ]
+     },
+     {
+      "id": "HHxCX6MhunrK",
+      "prompt": "テ",
+      "answer": "te",
+      "wrong": [
+       "chi",
+       "ta"
+      ]
+     },
+     {
+      "id": "A3j7_Ks6rRKn",
+      "prompt": "ト",
+      "answer": "to",
+      "wrong": [
+       "i",
+       "ta"
+      ]
+     },
+     {
+      "id": "ZQ0vQzDW5mLE",
+      "prompt": "ナ",
+      "answer": "na",
+      "wrong": [
+       "chi",
+       "ni"
+      ]
+     },
+     {
+      "id": "iJIdLU_1tKOg",
+      "prompt": "ニ",
+      "answer": "ni",
+      "wrong": [
+       "ko",
+       "na"
+      ]
+     },
+     {
+      "id": "GtqE68ikl2u2",
+      "prompt": "ヌ",
+      "answer": "nu",
+      "wrong": [
+       "su",
+       "na"
+      ]
+     },
+     {
+      "id": "pRQF1KQImgQO",
+      "prompt": "ネ",
+      "answer": "ne",
+      "wrong": [
+       "ho",
+       "na"
+      ]
+     },
+     {
+      "id": "wXMPOo1roj-F",
+      "prompt": "ノ",
+      "answer": "no",
+      "wrong": [
+       "me",
+       "na"
+      ]
+     },
+     {
+      "id": "5VzXYdrP2WUj",
+      "prompt": "ハ",
+      "answer": "ha",
+      "wrong": [
+       "he",
+       "wa"
+      ]
+     },
+     {
+      "id": "IziTglgcUQ4I",
+      "prompt": "ヒ",
+      "answer": "hi",
+      "wrong": [
+       "se",
+       "ha"
+      ]
+     },
+     {
+      "id": "3nhXyowfo_jL",
+      "prompt": "フ",
+      "answer": "fu",
+      "wrong": [
+       "ku",
+       "ho"
+      ]
+     },
+     {
+      "id": "4Y7grGurbBdf",
+      "prompt": "ヘ",
+      "answer": "he",
+      "wrong": [
+       "ha",
+       "e"
+      ]
+     },
+     {
+      "id": "08qMjlWnFElw",
+      "prompt": "ホ",
+      "answer": "ho",
+      "wrong": [
+       "ne",
+       "ha"
+      ]
+     },
+     {
+      "id": "Mfhz_scyx_W3",
+      "prompt": "マ",
+      "answer": "ma",
+      "wrong": [
+       "a",
+       "mi"
+      ]
+     },
+     {
+      "id": "W-t7R1e0OXaE",
+      "prompt": "ミ",
+      "answer": "mi",
+      "wrong": [
+       "shi",
+       "ma"
+      ]
+     },
+     {
+      "id": "3fHFtFsWBW3F",
+      "prompt": "ム",
+      "answer": "mu",
+      "wrong": [
+       "a",
+       "ma"
+      ]
+     },
+     {
+      "id": "SOkI2NbTGDUY",
+      "prompt": "メ",
+      "answer": "me",
+      "wrong": [
+       "no",
+       "ma"
+      ]
+     },
+     {
+      "id": "oNLUEc4v2-R8",
+      "prompt": "モ",
+      "answer": "mo",
+      "wrong": [
+       "chi",
+       "ma"
+      ]
+     },
+     {
+      "id": "nvM8eTIH8thT",
+      "prompt": "ヤ",
+      "answer": "ya",
+      "wrong": [
+       "a",
+       "yu"
+      ]
+     },
+     {
+      "id": "28mBzP9eaxYy",
+      "prompt": "ユ",
+      "answer": "yu",
+      "wrong": [
+       "ko",
+       "ya"
+      ]
+     },
+     {
+      "id": "F-WVPdQs0-iF",
+      "prompt": "ヨ",
+      "answer": "yo",
+      "wrong": [
+       "ko",
+       "ya"
+      ]
+     },
+     {
+      "id": "HEWnFZu9oL8d",
+      "prompt": "ラ",
+      "answer": "ra",
+      "wrong": [
+       "su",
+       "da"
+      ]
+     },
+     {
+      "id": "lOhQZ4g0aGdx",
+      "prompt": "リ",
+      "answer": "ri",
+      "wrong": [
+       "no",
+       "ni"
+      ]
+     },
+     {
+      "id": "njsbkLOk6lfY",
+      "prompt": "ル",
+      "answer": "ru",
+      "wrong": [
+       "no",
+       "nu"
+      ]
+     },
+     {
+      "id": "rzxhmS4m6yFT",
+      "prompt": "レ",
+      "answer": "re",
+      "wrong": [
+       "no",
+       "ne"
+      ]
+     },
+     {
+      "id": "PUrwBJ1S5c0O",
+      "prompt": "ロ",
+      "answer": "ro",
+      "wrong": [
+       "ko",
+       "ru"
+      ]
+     },
+     {
+      "id": "X4Yykf_FIdFd",
+      "prompt": "ワ",
+      "answer": "wa",
+      "wrong": [
+       "ku",
+       "wo"
+      ]
+     },
+     {
+      "id": "tW6cSCQcFGNw",
+      "prompt": "ヲ",
+      "answer": "wo",
+      "wrong": [
+       "su",
+       "o"
+      ]
+     },
+     {
+      "id": "baoC96kU4GPO",
+      "prompt": "ン",
+      "answer": "n",
+      "wrong": [
+       "shi",
+       "nu"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-dakuten-1",
+    "title": "ガ ザ ダ · Dakuten",
+    "choices": 4,
+    "review": true,
+    "cards": [
+     {
+      "id": "LFaPLjLOC_PD",
+      "prompt": "ガ",
+      "answer": "ga",
+      "wrong": [
+       "gi"
+      ]
+     },
+     {
+      "id": "6O6LGoycoMb5",
+      "prompt": "ギ",
+      "answer": "gi",
+      "wrong": [
+       "ga"
+      ]
+     },
+     {
+      "id": "IcZyT5B_S438",
+      "prompt": "グ",
+      "answer": "gu",
+      "wrong": [
+       "ga"
+      ]
+     },
+     {
+      "id": "9g4uPAd_ohzB",
+      "prompt": "ゲ",
+      "answer": "ge",
+      "wrong": [
+       "ga"
+      ]
+     },
+     {
+      "id": "_PWio6s2XogB",
+      "prompt": "ゴ",
+      "answer": "go",
+      "wrong": [
+       "ga"
+      ]
+     },
+     {
+      "id": "u2X6UM7bUZ7P",
+      "prompt": "ザ",
+      "answer": "za",
+      "wrong": [
+       "zu"
+      ]
+     },
+     {
+      "id": "aQZCaF4aUv-J",
+      "prompt": "ジ",
+      "answer": "ji",
+      "wrong": [
+       "shi"
+      ]
+     },
+     {
+      "id": "v8sCTaPwYDfn",
+      "prompt": "ズ",
+      "answer": "zu",
+      "wrong": [
+       "su"
+      ]
+     },
+     {
+      "id": "EfXI_v83MUze",
+      "prompt": "ゼ",
+      "answer": "ze",
+      "wrong": [
+       "za"
+      ]
+     },
+     {
+      "id": "6xkrRQ2ED_-a",
+      "prompt": "ゾ",
+      "answer": "zo",
+      "wrong": [
+       "za"
+      ]
+     },
+     {
+      "id": "fdlt8L7kPKHh",
+      "prompt": "ダ",
+      "answer": "da",
+      "wrong": [
+       "de"
+      ]
+     },
+     {
+      "id": "y095xeq4I7k_",
+      "prompt": "ヂ",
+      "answer": "ji",
+      "wrong": [
+       "shi"
+      ]
+     },
+     {
+      "id": "S0Z1dFFi8gAe",
+      "prompt": "ヅ",
+      "answer": "zu",
+      "wrong": [
+       "su"
+      ]
+     },
+     {
+      "id": "OdV44b81Wuby",
+      "prompt": "デ",
+      "answer": "de",
+      "wrong": [
+       "da"
+      ]
+     },
+     {
+      "id": "0PviZFuL8DSE",
+      "prompt": "ド",
+      "answer": "do",
+      "wrong": [
+       "da"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-dakuten-2",
+    "title": "バ パ · Dakuten & handakuten",
+    "choices": 4,
+    "review": true,
+    "cards": [
+     {
+      "id": "14Djg2NwPDpW",
+      "prompt": "バ",
+      "answer": "ba",
+      "wrong": [
+       "bi"
+      ]
+     },
+     {
+      "id": "i2PKUzZFzU3L",
+      "prompt": "ビ",
+      "answer": "bi",
+      "wrong": [
+       "ba"
+      ]
+     },
+     {
+      "id": "nqF8_y_uaw5D",
+      "prompt": "ブ",
+      "answer": "bu",
+      "wrong": [
+       "ba"
+      ]
+     },
+     {
+      "id": "3tYQ5UwxGEiH",
+      "prompt": "ベ",
+      "answer": "be",
+      "wrong": [
+       "ba"
+      ]
+     },
+     {
+      "id": "ux1SFJKgB3p9",
+      "prompt": "ボ",
+      "answer": "bo",
+      "wrong": [
+       "ba"
+      ]
+     },
+     {
+      "id": "Fi2hwJ11Y7kz",
+      "prompt": "パ",
+      "answer": "pa",
+      "wrong": [
+       "pi"
+      ]
+     },
+     {
+      "id": "kSmHh8ADimlQ",
+      "prompt": "ピ",
+      "answer": "pi",
+      "wrong": [
+       "pa"
+      ]
+     },
+     {
+      "id": "-ZXCAzZck5F9",
+      "prompt": "プ",
+      "answer": "pu",
+      "wrong": [
+       "pa"
+      ]
+     },
+     {
+      "id": "VfVRQWZFwFl0",
+      "prompt": "ペ",
+      "answer": "pe",
+      "wrong": [
+       "pa"
+      ]
+     },
+     {
+      "id": "oprRTwjqtq5O",
+      "prompt": "ポ",
+      "answer": "po",
+      "wrong": [
+       "pa"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-yoon-1",
+    "title": "キャ シュ · Yōon",
+    "choices": 4,
+    "review": true,
+    "cards": [
+     {
+      "id": "G4HjSsBJoNwR",
+      "prompt": "キャ",
+      "answer": "kya",
+      "wrong": [
+       "cha",
+       "kyu"
+      ]
+     },
+     {
+      "id": "-3UV1M0NnQ7-",
+      "prompt": "キュ",
+      "answer": "kyu",
+      "wrong": [
+       "chu",
+       "kya"
+      ]
+     },
+     {
+      "id": "fDt56afTE-nF",
+      "prompt": "キョ",
+      "answer": "kyo",
+      "wrong": [
+       "cho",
+       "kya"
+      ]
+     },
+     {
+      "id": "6hlLiWaUDpcd",
+      "prompt": "シャ",
+      "answer": "sha",
+      "wrong": [
+       "mya",
+       "cha"
+      ]
+     },
+     {
+      "id": "KReIE7oCeFiR",
+      "prompt": "シュ",
+      "answer": "shu",
+      "wrong": [
+       "myu",
+       "chu"
+      ]
+     },
+     {
+      "id": "crlWSLfdlgAY",
+      "prompt": "ショ",
+      "answer": "sho",
+      "wrong": [
+       "myo",
+       "cho"
+      ]
+     },
+     {
+      "id": "Z6Owtf2fuzIl",
+      "prompt": "チャ",
+      "answer": "cha",
+      "wrong": [
+       "kya",
+       "sha"
+      ]
+     },
+     {
+      "id": "R6BZlA9Wzo7O",
+      "prompt": "チュ",
+      "answer": "chu",
+      "wrong": [
+       "kyu",
+       "shu"
+      ]
+     },
+     {
+      "id": "Yi_YjOzpEiaT",
+      "prompt": "チョ",
+      "answer": "cho",
+      "wrong": [
+       "kyo",
+       "sho"
+      ]
+     },
+     {
+      "id": "qa3nz0Pg84tr",
+      "prompt": "ニャ",
+      "answer": "nya",
+      "wrong": [
+       "nyu"
+      ]
+     },
+     {
+      "id": "hI0HT41DuxQY",
+      "prompt": "ニュ",
+      "answer": "nyu",
+      "wrong": [
+       "nya"
+      ]
+     },
+     {
+      "id": "0CcfUIs0VB_r",
+      "prompt": "ニョ",
+      "answer": "nyo",
+      "wrong": [
+       "nya"
+      ]
+     },
+     {
+      "id": "6nbkwTXcmeB6",
+      "prompt": "ヒャ",
+      "answer": "hya",
+      "wrong": [
+       "hyu"
+      ]
+     },
+     {
+      "id": "3ADx0bv1eGjT",
+      "prompt": "ヒュ",
+      "answer": "hyu",
+      "wrong": [
+       "hya"
+      ]
+     },
+     {
+      "id": "eOwEWAw-DItb",
+      "prompt": "ヒョ",
+      "answer": "hyo",
+      "wrong": [
+       "hya"
+      ]
+     },
+     {
+      "id": "DiurW-gqbmFy",
+      "prompt": "ミャ",
+      "answer": "mya",
+      "wrong": [
+       "sha",
+       "myu"
+      ]
+     },
+     {
+      "id": "OOgNvS8wlE2T",
+      "prompt": "ミュ",
+      "answer": "myu",
+      "wrong": [
+       "shu",
+       "mya"
+      ]
+     },
+     {
+      "id": "x5ewwV7XSg5C",
+      "prompt": "ミョ",
+      "answer": "myo",
+      "wrong": [
+       "sho",
+       "mya"
+      ]
+     },
+     {
+      "id": "__cie-JFacmW",
+      "prompt": "リャ",
+      "answer": "rya",
+      "wrong": [
+       "ryu"
+      ]
+     },
+     {
+      "id": "lN-zwRKJu7r_",
+      "prompt": "リュ",
+      "answer": "ryu",
+      "wrong": [
+       "rya"
+      ]
+     },
+     {
+      "id": "-y5Y9K6D5DeS",
+      "prompt": "リョ",
+      "answer": "ryo",
+      "wrong": [
+       "rya"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-yoon-2",
+    "title": "ジャ ピョ · Yōon with dakuten",
+    "choices": 4,
+    "review": true,
+    "cards": [
+     {
+      "id": "hjj9nqi2PQH6",
+      "prompt": "ギャ",
+      "answer": "gya",
+      "wrong": [
+       "gyu"
+      ]
+     },
+     {
+      "id": "e3hVIXRcp7VI",
+      "prompt": "ギュ",
+      "answer": "gyu",
+      "wrong": [
+       "gya"
+      ]
+     },
+     {
+      "id": "OsS9Bm3Di2yk",
+      "prompt": "ギョ",
+      "answer": "gyo",
+      "wrong": [
+       "gya"
+      ]
+     },
+     {
+      "id": "JGhDmTifHD0S",
+      "prompt": "ジャ",
+      "answer": "ja",
+      "wrong": [
+       "cha"
+      ]
+     },
+     {
+      "id": "AggltgOoMhH2",
+      "prompt": "ジュ",
+      "answer": "ju",
+      "wrong": [
+       "chu"
+      ]
+     },
+     {
+      "id": "xKM3dk7ovrNZ",
+      "prompt": "ジョ",
+      "answer": "jo",
+      "wrong": [
+       "cho"
+      ]
+     },
+     {
+      "id": "_NfI--jTrmF3",
+      "prompt": "ビャ",
+      "answer": "bya",
+      "wrong": [
+       "byu"
+      ]
+     },
+     {
+      "id": "9hyZCHjlpy_S",
+      "prompt": "ビュ",
+      "answer": "byu",
+      "wrong": [
+       "bya"
+      ]
+     },
+     {
+      "id": "NiHnlzVVVQ9z",
+      "prompt": "ビョ",
+      "answer": "byo",
+      "wrong": [
+       "bya"
+      ]
+     },
+     {
+      "id": "XFgacKSaMYJ8",
+      "prompt": "ピャ",
+      "answer": "pya",
+      "wrong": [
+       "pyu"
+      ]
+     },
+     {
+      "id": "jaPU4RzUo2GF",
+      "prompt": "ピュ",
+      "answer": "pyu",
+      "wrong": [
+       "pya"
+      ]
+     },
+     {
+      "id": "iFYf-CH33dZd",
+      "prompt": "ピョ",
+      "answer": "pyo",
+      "wrong": [
+       "pya"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-champion",
+    "title": "Title fight · Everything",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "FLza1X7oZbJJ",
+      "prompt": "ア",
+      "answer": "a",
+      "wrong": [
+       "ma",
+       "i"
+      ]
+     },
+     {
+      "id": "Zpbdje0ENHDY",
+      "prompt": "イ",
+      "answer": "i",
+      "wrong": [
+       "to",
+       "a"
+      ]
+     },
+     {
+      "id": "7ulLH8wT0LeP",
+      "prompt": "ウ",
+      "answer": "u",
+      "wrong": [
+       "ku",
+       "a"
+      ]
+     },
+     {
+      "id": "oZwvibtyy3CT",
+      "prompt": "エ",
+      "answer": "e",
+      "wrong": [
+       "ko",
+       "he"
+      ]
+     },
+     {
+      "id": "xarsZ-hFsWmU",
+      "prompt": "オ",
+      "answer": "o",
+      "wrong": [
+       "ne",
+       "wo"
+      ]
+     },
+     {
+      "id": "VuJ_T1M-wqii",
+      "prompt": "カ",
+      "answer": "ka",
+      "wrong": [
+       "ya",
+       "ki"
+      ]
+     },
+     {
+      "id": "IAsvz4HyRQ2f",
+      "prompt": "キ",
+      "answer": "ki",
+      "wrong": [
+       "chi",
+       "ka"
+      ]
+     },
+     {
+      "id": "cP-tc_Tr3bmh",
+      "prompt": "ク",
+      "answer": "ku",
+      "wrong": [
+       "ke",
+       "ka"
+      ]
+     },
+     {
+      "id": "bq8uEAz1aKxS",
+      "prompt": "ケ",
+      "answer": "ke",
+      "wrong": [
+       "ku",
+       "ka"
+      ]
+     },
+     {
+      "id": "HkDk8G12sAfQ",
+      "prompt": "コ",
+      "answer": "ko",
+      "wrong": [
+       "yu",
+       "ka"
+      ]
+     },
+     {
+      "id": "RGrmAvMowB7n",
+      "prompt": "サ",
+      "answer": "sa",
+      "wrong": [
+       "se",
+       "su"
+      ]
+     },
+     {
+      "id": "LjUmWSW6OuL7",
+      "prompt": "シ",
+      "answer": "shi",
+      "wrong": [
+       "tsu",
+       "chi"
+      ]
+     },
+     {
+      "id": "76Xdk75-gQq9",
+      "prompt": "ス",
+      "answer": "su",
+      "wrong": [
+       "nu",
+       "sa"
+      ]
+     },
+     {
+      "id": "vqDxa9h0k7ET",
+      "prompt": "セ",
+      "answer": "se",
+      "wrong": [
+       "sa"
+      ]
+     },
+     {
+      "id": "Yoy31MrgP5rB",
+      "prompt": "ソ",
+      "answer": "so",
+      "wrong": [
+       "shi",
+       "sa"
+      ]
+     },
+     {
+      "id": "9Bq3n32mNmbr",
+      "prompt": "タ",
+      "answer": "ta",
+      "wrong": [
+       "ku",
+       "te"
+      ]
+     },
+     {
+      "id": "6fgnHORSG5KC",
+      "prompt": "チ",
+      "answer": "chi",
+      "wrong": [
+       "te",
+       "shi"
+      ]
+     },
+     {
+      "id": "qOZMcTE4AjFZ",
+      "prompt": "ツ",
+      "answer": "tsu",
+      "wrong": [
+       "shi",
+       "su"
+      ]
+     },
+     {
+      "id": "Fgj3C_mwjSi-",
+      "prompt": "テ",
+      "answer": "te",
+      "wrong": [
+       "chi",
+       "ta"
+      ]
+     },
+     {
+      "id": "4ThvMyTxoVou",
+      "prompt": "ト",
+      "answer": "to",
+      "wrong": [
+       "i",
+       "ta"
+      ]
+     },
+     {
+      "id": "On-rXlS_NENU",
+      "prompt": "ナ",
+      "answer": "na",
+      "wrong": [
+       "chi",
+       "ni"
+      ]
+     },
+     {
+      "id": "_GrEdyfdYe-t",
+      "prompt": "ニ",
+      "answer": "ni",
+      "wrong": [
+       "ko",
+       "na"
+      ]
+     },
+     {
+      "id": "KxkWTvALXQxw",
+      "prompt": "ヌ",
+      "answer": "nu",
+      "wrong": [
+       "su",
+       "na"
+      ]
+     },
+     {
+      "id": "wFhEnW0FYTCl",
+      "prompt": "ネ",
+      "answer": "ne",
+      "wrong": [
+       "ho",
+       "na"
+      ]
+     },
+     {
+      "id": "cNPyULM0bVO1",
+      "prompt": "ノ",
+      "answer": "no",
+      "wrong": [
+       "me",
+       "na"
+      ]
+     },
+     {
+      "id": "p7RKo1h_UNT7",
+      "prompt": "ハ",
+      "answer": "ha",
+      "wrong": [
+       "he",
+       "wa"
+      ]
+     },
+     {
+      "id": "cLgPekNNAblW",
+      "prompt": "ヒ",
+      "answer": "hi",
+      "wrong": [
+       "se",
+       "ha"
+      ]
+     },
+     {
+      "id": "1iJIhynhdaCt",
+      "prompt": "フ",
+      "answer": "fu",
+      "wrong": [
+       "ku",
+       "ho"
+      ]
+     },
+     {
+      "id": "vZBhzN7uCEQO",
+      "prompt": "ヘ",
+      "answer": "he",
+      "wrong": [
+       "ha",
+       "e"
+      ]
+     },
+     {
+      "id": "ec1unKoLiMwf",
+      "prompt": "ホ",
+      "answer": "ho",
+      "wrong": [
+       "ne",
+       "ha"
+      ]
+     },
+     {
+      "id": "ae1n5lHdtCh6",
+      "prompt": "マ",
+      "answer": "ma",
+      "wrong": [
+       "a",
+       "mi"
+      ]
+     },
+     {
+      "id": "5471YIH3QMCb",
+      "prompt": "ミ",
+      "answer": "mi",
+      "wrong": [
+       "shi",
+       "ma"
+      ]
+     },
+     {
+      "id": "vGqHxohjXYaV",
+      "prompt": "ム",
+      "answer": "mu",
+      "wrong": [
+       "a",
+       "ma"
+      ]
+     },
+     {
+      "id": "Tw2J7ZBaCYS2",
+      "prompt": "メ",
+      "answer": "me",
+      "wrong": [
+       "no",
+       "ma"
+      ]
+     },
+     {
+      "id": "7oi8ux5GdveC",
+      "prompt": "モ",
+      "answer": "mo",
+      "wrong": [
+       "chi",
+       "ma"
+      ]
+     },
+     {
+      "id": "YF8fodg07r3_",
+      "prompt": "ヤ",
+      "answer": "ya",
+      "wrong": [
+       "a",
+       "yu"
+      ]
+     },
+     {
+      "id": "pmXXL_PQq0Se",
+      "prompt": "ユ",
+      "answer": "yu",
+      "wrong": [
+       "ko",
+       "ya"
+      ]
+     },
+     {
+      "id": "c-W_lIfs_66Q",
+      "prompt": "ヨ",
+      "answer": "yo",
+      "wrong": [
+       "ko",
+       "ya"
+      ]
+     },
+     {
+      "id": "POr78CNJtY6H",
+      "prompt": "ラ",
+      "answer": "ra",
+      "wrong": [
+       "su",
+       "da"
+      ]
+     },
+     {
+      "id": "2LgxI80i5-Kw",
+      "prompt": "リ",
+      "answer": "ri",
+      "wrong": [
+       "no",
+       "ni"
+      ]
+     },
+     {
+      "id": "M2K-zOdVkCLG",
+      "prompt": "ル",
+      "answer": "ru",
+      "wrong": [
+       "no",
+       "nu"
+      ]
+     },
+     {
+      "id": "n71tk7hSiThb",
+      "prompt": "レ",
+      "answer": "re",
+      "wrong": [
+       "no",
+       "ne"
+      ]
+     },
+     {
+      "id": "zTIJkhPdk20D",
+      "prompt": "ロ",
+      "answer": "ro",
+      "wrong": [
+       "ko",
+       "ru"
+      ]
+     },
+     {
+      "id": "wSpygpfPdgVL",
+      "prompt": "ワ",
+      "answer": "wa",
+      "wrong": [
+       "ku",
+       "wo"
+      ]
+     },
+     {
+      "id": "gB32NzK_tEsh",
+      "prompt": "ヲ",
+      "answer": "wo",
+      "wrong": [
+       "su",
+       "o"
+      ]
+     },
+     {
+      "id": "dx--c5F1BzjL",
+      "prompt": "ン",
+      "answer": "n",
+      "wrong": [
+       "shi",
+       "nu"
+      ]
+     },
+     {
+      "id": "k4pbUqKxnxhg",
+      "prompt": "ガ",
+      "answer": "ga",
+      "wrong": [
+       "gi"
+      ]
+     },
+     {
+      "id": "L1sMxWZJwpnj",
+      "prompt": "ギ",
+      "answer": "gi",
+      "wrong": [
+       "ga"
+      ]
+     },
+     {
+      "id": "2jWQ9xztE2g-",
+      "prompt": "グ",
+      "answer": "gu",
+      "wrong": [
+       "ga"
+      ]
+     },
+     {
+      "id": "wrevV6H8SjFQ",
+      "prompt": "ゲ",
+      "answer": "ge",
+      "wrong": [
+       "ga"
+      ]
+     },
+     {
+      "id": "_nZqv3duVtE_",
+      "prompt": "ゴ",
+      "answer": "go",
+      "wrong": [
+       "ga"
+      ]
+     },
+     {
+      "id": "i7udGCHsq-BL",
+      "prompt": "ザ",
+      "answer": "za",
+      "wrong": [
+       "zu"
+      ]
+     },
+     {
+      "id": "A3-4eRl3NRtN",
+      "prompt": "ジ",
+      "answer": "ji",
+      "wrong": [
+       "shi"
+      ]
+     },
+     {
+      "id": "9KgJmk6NH3wQ",
+      "prompt": "ズ",
+      "answer": "zu",
+      "wrong": [
+       "su"
+      ]
+     },
+     {
+      "id": "tiju7T4RtMC7",
+      "prompt": "ゼ",
+      "answer": "ze",
+      "wrong": [
+       "za"
+      ]
+     },
+     {
+      "id": "nCbw91_2Q6ih",
+      "prompt": "ゾ",
+      "answer": "zo",
+      "wrong": [
+       "za"
+      ]
+     },
+     {
+      "id": "lWom9rW10Oyj",
+      "prompt": "ダ",
+      "answer": "da",
+      "wrong": [
+       "de"
+      ]
+     },
+     {
+      "id": "P1rrorfqaZVV",
+      "prompt": "ヂ",
+      "answer": "ji",
+      "wrong": [
+       "shi"
+      ]
+     },
+     {
+      "id": "ANkRiThl-9Vp",
+      "prompt": "ヅ",
+      "answer": "zu",
+      "wrong": [
+       "su"
+      ]
+     },
+     {
+      "id": "GJezT197adB4",
+      "prompt": "デ",
+      "answer": "de",
+      "wrong": [
+       "da"
+      ]
+     },
+     {
+      "id": "k1yx4nSuwm0a",
+      "prompt": "ド",
+      "answer": "do",
+      "wrong": [
+       "da"
+      ]
+     },
+     {
+      "id": "aeDSVeXNr22N",
+      "prompt": "バ",
+      "answer": "ba",
+      "wrong": [
+       "bi"
+      ]
+     },
+     {
+      "id": "amJajmprfb8s",
+      "prompt": "ビ",
+      "answer": "bi",
+      "wrong": [
+       "ba"
+      ]
+     },
+     {
+      "id": "Bx5Z6oExLbh6",
+      "prompt": "ブ",
+      "answer": "bu",
+      "wrong": [
+       "ba"
+      ]
+     },
+     {
+      "id": "foUnMjp8xDRg",
+      "prompt": "ベ",
+      "answer": "be",
+      "wrong": [
+       "ba"
+      ]
+     },
+     {
+      "id": "LXjJAgEmsHzZ",
+      "prompt": "ボ",
+      "answer": "bo",
+      "wrong": [
+       "ba"
+      ]
+     },
+     {
+      "id": "Xb6nXdZq3NmR",
+      "prompt": "パ",
+      "answer": "pa",
+      "wrong": [
+       "pi"
+      ]
+     },
+     {
+      "id": "TbNvFR9APYeB",
+      "prompt": "ピ",
+      "answer": "pi",
+      "wrong": [
+       "pa"
+      ]
+     },
+     {
+      "id": "tLUiJZ5693Ka",
+      "prompt": "プ",
+      "answer": "pu",
+      "wrong": [
+       "pa"
+      ]
+     },
+     {
+      "id": "IxhXV2yg995F",
+      "prompt": "ペ",
+      "answer": "pe",
+      "wrong": [
+       "pa"
+      ]
+     },
+     {
+      "id": "gAvZMAtx8ooh",
+      "prompt": "ポ",
+      "answer": "po",
+      "wrong": [
+       "pa"
+      ]
+     },
+     {
+      "id": "C32YEWUlEt4N",
+      "prompt": "キャ",
+      "answer": "kya",
+      "wrong": [
+       "cha",
+       "kyu"
+      ]
+     },
+     {
+      "id": "bSHVv7Q6q_45",
+      "prompt": "キュ",
+      "answer": "kyu",
+      "wrong": [
+       "chu",
+       "kya"
+      ]
+     },
+     {
+      "id": "_vdr29pcO1uV",
+      "prompt": "キョ",
+      "answer": "kyo",
+      "wrong": [
+       "cho",
+       "kya"
+      ]
+     },
+     {
+      "id": "FBNL4GQWHPcz",
+      "prompt": "シャ",
+      "answer": "sha",
+      "wrong": [
+       "mya",
+       "cha"
+      ]
+     },
+     {
+      "id": "q-13QzhxQQba",
+      "prompt": "シュ",
+      "answer": "shu",
+      "wrong": [
+       "myu",
+       "chu"
+      ]
+     },
+     {
+      "id": "VV38ahIxhYpr",
+      "prompt": "ショ",
+      "answer": "sho",
+      "wrong": [
+       "myo",
+       "cho"
+      ]
+     },
+     {
+      "id": "6haAEY6aIxb0",
+      "prompt": "チャ",
+      "answer": "cha",
+      "wrong": [
+       "kya",
+       "sha"
+      ]
+     },
+     {
+      "id": "hTRU68sGAgdE",
+      "prompt": "チュ",
+      "answer": "chu",
+      "wrong": [
+       "kyu",
+       "shu"
+      ]
+     },
+     {
+      "id": "YdQ0FvHKpSge",
+      "prompt": "チョ",
+      "answer": "cho",
+      "wrong": [
+       "kyo",
+       "sho"
+      ]
+     },
+     {
+      "id": "1gyf8vAwoQLB",
+      "prompt": "ニャ",
+      "answer": "nya",
+      "wrong": [
+       "nyu"
+      ]
+     },
+     {
+      "id": "PbBfqvdsk6vQ",
+      "prompt": "ニュ",
+      "answer": "nyu",
+      "wrong": [
+       "nya"
+      ]
+     },
+     {
+      "id": "CQJ18ylV-xmz",
+      "prompt": "ニョ",
+      "answer": "nyo",
+      "wrong": [
+       "nya"
+      ]
+     },
+     {
+      "id": "T29TIjZGdlfQ",
+      "prompt": "ヒャ",
+      "answer": "hya",
+      "wrong": [
+       "hyu"
+      ]
+     },
+     {
+      "id": "W7T0UmrS4xL-",
+      "prompt": "ヒュ",
+      "answer": "hyu",
+      "wrong": [
+       "hya"
+      ]
+     },
+     {
+      "id": "ZbdHY4gQ_KUD",
+      "prompt": "ヒョ",
+      "answer": "hyo",
+      "wrong": [
+       "hya"
+      ]
+     },
+     {
+      "id": "SUmKL0w1wokB",
+      "prompt": "ミャ",
+      "answer": "mya",
+      "wrong": [
+       "sha",
+       "myu"
+      ]
+     },
+     {
+      "id": "Kc5iEKfSLTFD",
+      "prompt": "ミュ",
+      "answer": "myu",
+      "wrong": [
+       "shu",
+       "mya"
+      ]
+     },
+     {
+      "id": "jdgbPgFar5lr",
+      "prompt": "ミョ",
+      "answer": "myo",
+      "wrong": [
+       "sho",
+       "mya"
+      ]
+     },
+     {
+      "id": "Qujt_gTrpSAe",
+      "prompt": "リャ",
+      "answer": "rya",
+      "wrong": [
+       "ryu"
+      ]
+     },
+     {
+      "id": "9YbPuerpFxpS",
+      "prompt": "リュ",
+      "answer": "ryu",
+      "wrong": [
+       "rya"
+      ]
+     },
+     {
+      "id": "LOqJrZFUyTX0",
+      "prompt": "リョ",
+      "answer": "ryo",
+      "wrong": [
+       "rya"
+      ]
+     },
+     {
+      "id": "Wi1Bk238FmcZ",
+      "prompt": "ギャ",
+      "answer": "gya",
+      "wrong": [
+       "gyu"
+      ]
+     },
+     {
+      "id": "Z1a8AvxEdAmi",
+      "prompt": "ギュ",
+      "answer": "gyu",
+      "wrong": [
+       "gya"
+      ]
+     },
+     {
+      "id": "NzxwVKXCJYUQ",
+      "prompt": "ギョ",
+      "answer": "gyo",
+      "wrong": [
+       "gya"
+      ]
+     },
+     {
+      "id": "mKN1RqaFIhWC",
+      "prompt": "ジャ",
+      "answer": "ja",
+      "wrong": [
+       "cha"
+      ]
+     },
+     {
+      "id": "nH14HHJcLpZx",
+      "prompt": "ジュ",
+      "answer": "ju",
+      "wrong": [
+       "chu"
+      ]
+     },
+     {
+      "id": "w5d4FGKyr-DS",
+      "prompt": "ジョ",
+      "answer": "jo",
+      "wrong": [
+       "cho"
+      ]
+     },
+     {
+      "id": "_HSATefNXxxv",
+      "prompt": "ビャ",
+      "answer": "bya",
+      "wrong": [
+       "byu"
+      ]
+     },
+     {
+      "id": "xYPqvvOD_nEB",
+      "prompt": "ビュ",
+      "answer": "byu",
+      "wrong": [
+       "bya"
+      ]
+     },
+     {
+      "id": "8Lu1kFx0RHeB",
+      "prompt": "ビョ",
+      "answer": "byo",
+      "wrong": [
+       "bya"
+      ]
+     },
+     {
+      "id": "O4eyWbfyTpNW",
+      "prompt": "ピャ",
+      "answer": "pya",
+      "wrong": [
+       "pyu"
+      ]
+     },
+     {
+      "id": "aGVhdEW-I7Za",
+      "prompt": "ピュ",
+      "answer": "pyu",
+      "wrong": [
+       "pya"
+      ]
+     },
+     {
+      "id": "mz1lm70CToYd",
+      "prompt": "ピョ",
+      "answer": "pyo",
+      "wrong": [
+       "pya"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-words-1",
+    "title": "Words · Simple",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "wap8gAsnk5z8",
+      "prompt": "カメラ",
+      "answer": "kamera",
+      "wrong": [
+       "kamefu",
+       "kamira",
+       "karira"
+      ]
+     },
+     {
+      "id": "hJDf8FDOVXZw",
+      "prompt": "ホテル",
+      "answer": "hoteru",
+      "wrong": [
+       "hotteru",
+       "oteru",
+       "hotera"
+      ]
+     },
+     {
+      "id": "dFAR57uq31Zj",
+      "prompt": "トマト",
+      "answer": "tomato",
+      "wrong": [
+       "tomatto",
+       "toyato",
+       "temato"
+      ]
+     },
+     {
+      "id": "BtgSfLfXQu0m",
+      "prompt": "メロン",
+      "answer": "meron",
+      "wrong": [
+       "meroshi",
+       "merun",
+       "reron"
+      ]
+     },
+     {
+      "id": "2gndWWCqF9B4",
+      "prompt": "テニス",
+      "answer": "tenisu",
+      "wrong": [
+       "tenissu",
+       "nanisu",
+       "tenisa"
+      ]
+     },
+     {
+      "id": "5mTz_8WytctI",
+      "prompt": "アニメ",
+      "answer": "anime",
+      "wrong": [
+       "akome",
+       "animu",
+       "aniri"
+      ]
+     },
+     {
+      "id": "jjjkz5yrk-4t",
+      "prompt": "ネクタイ",
+      "answer": "nekutai",
+      "wrong": [
+       "nekuttai",
+       "nekufui",
+       "nokutai"
+      ]
+     },
+     {
+      "id": "oLomoNqqFFeK",
+      "prompt": "ミルク",
+      "answer": "miruku",
+      "wrong": [
+       "mirukku",
+       "shiruku",
+       "mirugu"
+      ]
+     },
+     {
+      "id": "d1m8FfuKVnjJ",
+      "prompt": "レモン",
+      "answer": "remon",
+      "wrong": [
+       "remoso",
+       "remomu",
+       "memon"
+      ]
+     },
+     {
+      "id": "gbl-qTnENKLE",
+      "prompt": "ナイフ",
+      "answer": "naifu",
+      "wrong": [
+       "naiffu",
+       "nayafu",
+       "neifu"
+      ]
+     },
+     {
+      "id": "dpZA9Bu6e_Hr",
+      "prompt": "ハム",
+      "answer": "hamu",
+      "wrong": [
+       "haya",
+       "hami",
+       "hemu"
+      ]
+     },
+     {
+      "id": "MAMSSREXjqFN",
+      "prompt": "クラス",
+      "answer": "kurasu",
+      "wrong": [
+       "kurassu",
+       "kususu",
+       "kunasu"
+      ]
+     },
+     {
+      "id": "YpcEc_2rldW-",
+      "prompt": "アイス",
+      "answer": "aisu",
+      "wrong": [
+       "aissu",
+       "muisu",
+       "aizu"
+      ]
+     },
+     {
+      "id": "6zRkRgzUMb5W",
+      "prompt": "ソフト",
+      "answer": "sofuto",
+      "wrong": [
+       "sofutto",
+       "rufuto",
+       "zofuto"
+      ]
+     },
+     {
+      "id": "ue1e1rHZ_Ytr",
+      "prompt": "マスク",
+      "answer": "masuku",
+      "wrong": [
+       "masukku",
+       "masuta",
+       "maseku"
+      ]
+     },
+     {
+      "id": "7HDBdyCbcpDC",
+      "prompt": "テスト",
+      "answer": "tesuto",
+      "wrong": [
+       "tesutto",
+       "tesui",
+       "tosuto"
+      ]
+     },
+     {
+      "id": "aArvp1NKhsLj",
+      "prompt": "ココア",
+      "answer": "kokoa",
+      "wrong": [
+       "kokkoa",
+       "yukoa",
+       "kukoa"
+      ]
+     },
+     {
+      "id": "4E9lSgyWsCEw",
+      "prompt": "スマホ",
+      "answer": "sumaho",
+      "wrong": [
+       "sumahho",
+       "fumaho",
+       "samaho"
+      ]
+     },
+     {
+      "id": "BQqHfx-C23um",
+      "prompt": "キウイ",
+      "answer": "kiui",
+      "wrong": [
+       "kiuya",
+       "kioi",
+       "moui"
+      ]
+     },
+     {
+      "id": "dQBc0gX_PWBp",
+      "prompt": "オムレツ",
+      "answer": "omuretsu",
+      "wrong": [
+       "omurettsu",
+       "omuremi",
+       "omurezu"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-words-2",
+    "title": "Words · Dakuten & ん",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "I9ywfoCqs1vB",
+      "prompt": "ピアノ",
+      "answer": "piano",
+      "wrong": [
+       "pimano",
+       "piono",
+       "piame"
+      ]
+     },
+     {
+      "id": "JEopaOUUbWsI",
+      "prompt": "パン",
+      "answer": "pan",
+      "wrong": [
+       "patsu",
+       "pin",
+       "pashi"
+      ]
+     },
+     {
+      "id": "e7Cn5Lo3UmBg",
+      "prompt": "バナナ",
+      "answer": "banana",
+      "wrong": [
+       "bamona",
+       "banena",
+       "bamena"
+      ]
+     },
+     {
+      "id": "z7vaoExwkMOq",
+      "prompt": "ドア",
+      "answer": "doa",
+      "wrong": [
+       "doma",
+       "dou",
+       "domu"
+      ]
+     },
+     {
+      "id": "Zggtujhuvox5",
+      "prompt": "テレビ",
+      "answer": "terebi",
+      "wrong": [
+       "terebbi",
+       "morebi",
+       "teebi"
+      ]
+     },
+     {
+      "id": "SzBZxXxVX96s",
+      "prompt": "ラジオ",
+      "answer": "rajio",
+      "wrong": [
+       "wojio",
+       "dajio",
+       "nujio"
+      ]
+     },
+     {
+      "id": "72lQWK4Dxydf",
+      "prompt": "ガラス",
+      "answer": "garasu",
+      "wrong": [
+       "garassu",
+       "ganusu",
+       "garisu"
+      ]
+     },
+     {
+      "id": "fOWsTMoA6zI2",
+      "prompt": "ペン",
+      "answer": "pen",
+      "wrong": [
+       "peshi",
+       "pemu",
+       "pemi"
+      ]
+     },
+     {
+      "id": "hDZ9C-pe9MjW",
+      "prompt": "デザイン",
+      "answer": "dezain",
+      "wrong": [
+       "dezzain",
+       "dezaitsu",
+       "dezein"
+      ]
+     },
+     {
+      "id": "4wjhmiS0ydct",
+      "prompt": "バス",
+      "answer": "basu",
+      "wrong": [
+       "bassu",
+       "bafu",
+       "busu"
+      ]
+     },
+     {
+      "id": "LcK3A5cixjnj",
+      "prompt": "ボタン",
+      "answer": "botan",
+      "wrong": [
+       "bottan",
+       "boken",
+       "botanu"
+      ]
+     },
+     {
+      "id": "39XldPlBhOuw",
+      "prompt": "ズボン",
+      "answer": "zubon",
+      "wrong": [
+       "zubbon",
+       "zubomi",
+       "zubun"
+      ]
+     },
+     {
+      "id": "8Fr-ReQDtmfo",
+      "prompt": "ジム",
+      "answer": "jimu",
+      "wrong": [
+       "jima",
+       "gimu",
+       "jia"
+      ]
+     },
+     {
+      "id": "vBm-qxfX4OQC",
+      "prompt": "ポスト",
+      "answer": "posuto",
+      "wrong": [
+       "possuto",
+       "pofuto",
+       "posoto"
+      ]
+     },
+     {
+      "id": "p9qa5vwRRah7",
+      "prompt": "ドラマ",
+      "answer": "dorama",
+      "wrong": [
+       "doraa",
+       "torama",
+       "doraya"
+      ]
+     },
+     {
+      "id": "ib1JSt7ItIxn",
+      "prompt": "ビル",
+      "answer": "biru",
+      "wrong": [
+       "biri",
+       "baru",
+       "bime"
+      ]
+     },
+     {
+      "id": "n_iHtSeZJ6vR",
+      "prompt": "パンダ",
+      "answer": "panda",
+      "wrong": [
+       "patsuda",
+       "pande",
+       "pamida"
+      ]
+     },
+     {
+      "id": "xtErKxx2sav5",
+      "prompt": "ゴリラ",
+      "answer": "gorira",
+      "wrong": [
+       "gonora",
+       "gurira",
+       "goriwo"
+      ]
+     },
+     {
+      "id": "gb_7e7h6JLFp",
+      "prompt": "ダンス",
+      "answer": "dansu",
+      "wrong": [
+       "dasosu",
+       "danzu",
+       "danra"
+      ]
+     },
+     {
+      "id": "47hmgkMq8s15",
+      "prompt": "ベンチ",
+      "answer": "benchi",
+      "wrong": [
+       "besochi",
+       "bencho",
+       "benmo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "katakana-words-3",
+    "title": "Words · Combinations, っ & long vowels",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "J7l4aC2tdxN-",
+      "prompt": "コーヒー",
+      "answer": "koohii",
+      "wrong": [
+       "koohi",
+       "niihii",
+       "kiihii"
+      ]
+     },
+     {
+      "id": "unBazht2hyJX",
+      "prompt": "ゲーム",
+      "answer": "geemu",
+      "wrong": [
+       "gemu",
+       "geea",
+       "geeme"
+      ]
+     },
+     {
+      "id": "-HtfyMd1RIpT",
+      "prompt": "ケーキ",
+      "answer": "keeki",
+      "wrong": [
+       "keki",
+       "keemo",
+       "geeki"
+      ]
+     },
+     {
+      "id": "dYPV_DNA_Ruf",
+      "prompt": "スーパー",
+      "answer": "suupaa",
+      "wrong": [
+       "suupa",
+       "nuupaa",
+       "suupee"
+      ]
+     },
+     {
+      "id": "w71JR8hVlp3m",
+      "prompt": "ベッド",
+      "answer": "beddo",
+      "wrong": [
+       "bedo",
+       "bedde",
+       "baddo"
+      ]
+     },
+     {
+      "id": "447WgWD5G6QT",
+      "prompt": "サッカー",
+      "answer": "sakkaa",
+      "wrong": [
+       "sakka",
+       "yakkaa",
+       "sukkaa"
+      ]
+     },
+     {
+      "id": "hscfOVbvzq18",
+      "prompt": "チョコレート",
+      "answer": "chokoreeto",
+      "wrong": [
+       "chokkoreeto",
+       "choyoreeto",
+       "chikoreeto"
+      ]
+     },
+     {
+      "id": "vR1zMRic-xXa",
+      "prompt": "ジュース",
+      "answer": "juusu",
+      "wrong": [
+       "jiyuusu",
+       "juufu",
+       "joosu"
+      ]
+     },
+     {
+      "id": "UaQyEyZZcdLx",
+      "prompt": "シャツ",
+      "answer": "shatsu",
+      "wrong": [
+       "shattsu",
+       "shan",
+       "jatsu"
+      ]
+     },
+     {
+      "id": "CoXiHxUGVo_-",
+      "prompt": "ニュース",
+      "answer": "nyuusu",
+      "wrong": [
+       "nyusu",
+       "nyuunu",
+       "nyuuzu"
+      ]
+     },
+     {
+      "id": "pLu6KCM0VV48",
+      "prompt": "コンピューター",
+      "answer": "konpyuutaa",
+      "wrong": [
+       "konpyutaa",
+       "konpyuuuu",
+       "gonpyuutaa"
+      ]
+     },
+     {
+      "id": "ruW8YjedsJrw",
+      "prompt": "メニュー",
+      "answer": "menyuu",
+      "wrong": [
+       "meniyuu",
+       "rinyuu",
+       "minyuu"
+      ]
+     },
+     {
+      "id": "--ztHDiEpQmK",
+      "prompt": "チーズ",
+      "answer": "chiizu",
+      "wrong": [
+       "chizu",
+       "moozu",
+       "chiitsu"
+      ]
+     },
+     {
+      "id": "MpqgPzMwL6Y_",
+      "prompt": "ショッピング",
+      "answer": "shoppingu",
+      "wrong": [
+       "shopingu",
+       "shoppishigu",
+       "shoppingi"
+      ]
+     },
+     {
+      "id": "fAwK4JDkJmmO",
+      "prompt": "キャンプ",
+      "answer": "kyanpu",
+      "wrong": [
+       "kiyanpu",
+       "kyamipu",
+       "kyanpe"
+      ]
+     },
+     {
+      "id": "tYvVOMds90FW",
+      "prompt": "ジャム",
+      "answer": "jamu",
+      "wrong": [
+       "jiyamu",
+       "jama",
+       "shamu"
+      ]
+     },
+     {
+      "id": "hJeUdEJ3cmuU",
+      "prompt": "ビール",
+      "answer": "biiru",
+      "wrong": [
+       "biru",
+       "biime",
+       "beeru"
+      ]
+     },
+     {
+      "id": "QdRON449Om3q",
+      "prompt": "タクシー",
+      "answer": "takushii",
+      "wrong": [
+       "takkushii",
+       "taushii",
+       "takuchii"
+      ]
+     },
+     {
+      "id": "4ADXiHeb2Izf",
+      "prompt": "スキー",
+      "answer": "sukii",
+      "wrong": [
+       "suki",
+       "sunaa",
+       "sakii"
+      ]
+     },
+     {
+      "id": "jmX8MFaNSGEy",
+      "prompt": "ハンバーガー",
+      "answer": "hanbaagaa",
+      "wrong": [
+       "hanbaaga",
+       "hasobaagaa",
+       "honbaagaa"
+      ]
+     },
+     {
+      "id": "wcUPdMaCozmP",
+      "prompt": "シャワー",
+      "answer": "shawaa",
+      "wrong": [
+       "shiyawaa",
+       "shataa",
+       "chawaa"
+      ]
+     },
+     {
+      "id": "MgKsDmUkfN_f",
+      "prompt": "チャンス",
+      "answer": "chansu",
+      "wrong": [
+       "chiyansu",
+       "chanwo",
+       "chansa"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000
+ }
+}
