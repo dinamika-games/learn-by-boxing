@@ -327,6 +327,13 @@
     "levels.how_touch": "Touche la bonne réponse.",
     "boxer.title": "Choisis ton personnage",
     "boxer.male": "Boxeur",
-    "boxer.female": "Boxeuse"
+    "boxer.female": "Boxeuse",
+    "boxer.hair": "Cheveux",
+    "boxer.trunks": "Short",
+    "boxer.gloves": "Gants",
+    "boxer.boots": "Chaussures",
+    "boxer.start": "On boxe !",
+    "boxer.save": "Enregistrer",
+    "boxer.change": "Changer le personnage"
   }
 }

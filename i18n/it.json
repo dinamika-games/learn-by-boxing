@@ -327,6 +327,13 @@
     "levels.how_touch": "Tocca la risposta giusta.",
     "boxer.title": "Scegli il tuo personaggio",
     "boxer.male": "Pugile uomo",
-    "boxer.female": "Pugile donna"
+    "boxer.female": "Pugile donna",
+    "boxer.hair": "Capelli",
+    "boxer.trunks": "Pantaloncini",
+    "boxer.gloves": "Guantoni",
+    "boxer.boots": "Scarpe",
+    "boxer.start": "Si combatte!",
+    "boxer.save": "Salva",
+    "boxer.change": "Cambia il personaggio"
   }
 }

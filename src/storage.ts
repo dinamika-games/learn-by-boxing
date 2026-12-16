@@ -25,6 +25,14 @@ export interface DeckProgress {
   reviewDay: ReviewDay;
 }
 
+/** What the player colors on their boxer. */
+export interface BoxerColors {
+  hair: number;
+  trunks: number;
+  gloves: number;
+  boots: number;
+}
+
 export interface Session {
   id: string;
   name: string;
@@ -35,6 +43,8 @@ export interface Session {
   input: InputMode;
   /** The figure of the player's boxer, picked when the session was made. */
   body: Body;
+  /** The colors the player picked for their boxer (0xRRGGBB). */
+  colors: BoxerColors;
   /** Whether the player went through "How to box" (it opens by itself once, with the camera). */
   coached: boolean;
   progress: Record<string, DeckProgress>;
@@ -188,8 +198,8 @@ export class Storage {
     return this.store.sessions.find((s) => s.id === id) ?? null;
   }
 
-  createSession(name: string, body: Body = "male"): Session {
-    const session = readSession({ name, body });
+  createSession(name: string, body: Body = "male", colors?: BoxerColors): Session {
+    const session = readSession({ name, body, colors });
     this.store.sessions.push(session);
     this.store.lastSessionId = session.id;
     this.save();

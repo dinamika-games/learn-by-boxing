@@ -3,6 +3,7 @@
 
 import type { Looks } from "./boxer";
 import type { Body } from "./boxerModel";
+import type { BoxerColors } from "../storage";
 
 export const PLAYER_LOOKS: Looks = {
   name: "You",
@@ -18,10 +19,19 @@ export const PLAYER_LOOKS: Looks = {
   bulk: 1,
 };
 
-/** The player's boxer, with the figure they picked for their session. */
-export function playerLooks(body: Body): Looks {
-  return body === "female" ? { ...PLAYER_LOOKS, body, size: 0.96, bulk: 0.92 } : { ...PLAYER_LOOKS, body };
+/** The player's boxer, with the figure and the colors they picked for their session. */
+export function playerLooks(body: Body, colors?: BoxerColors): Looks {
+  const looks: Looks = { ...PLAYER_LOOKS, ...colors, body };
+  return body === "female" ? { ...looks, size: 0.96, bulk: 0.92 } : looks;
 }
+
+/** The colors to pick from for the player's boxer, the default of each first. */
+export const PALETTES: Record<keyof BoxerColors, number[]> = {
+  hair: [0x1a1210, 0x4e342e, 0x8d5a3b, 0xe6c068, 0xc2461b, 0x9e9e9e, 0xf5f5f5, 0x2f6bff, 0xff6f9c],
+  trunks: [0xc8102e, 0x1f4fd1, 0x2e7d32, 0xffd23f, 0x111111, 0xf4f4f4, 0x6a1b9a, 0xff8fb1, 0xf28c28],
+  gloves: [0xd0122b, 0x1f4fd1, 0x2e7d32, 0xffd23f, 0x111111, 0xf4f4f4, 0x6a1b9a, 0xff6f9c, 0xf28c28],
+  boots: [0xf4f4f4, 0x111111, 0xc8102e, 0x1f4fd1, 0x2e7d32, 0xffd23f, 0x9e9e9e, 0xff8fb1, 0x6a1b9a],
+};
 
 export interface Opponent {
   looks: Looks;

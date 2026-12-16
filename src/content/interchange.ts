@@ -6,7 +6,8 @@
 // Nothing read is trusted: every field is checked, every text is cut to a
 // length, every id is checked (or made anew), and all the HTML is sanitized.
 
-import type { Session } from "../storage";
+import type { BoxerColors, Session } from "../storage";
+import { PLAYER_LOOKS } from "../game/characters";
 import type { CardStat } from "../quiz/quiz";
 import type { ReviewDay, ReviewState } from "../quiz/review";
 import { initialTiming, type InputMode, type Timing } from "../quiz/timing";
@@ -132,6 +133,18 @@ function readReviewDay(value: unknown): ReviewDay {
   return { day: Math.round(finite(d.day, 0, 0)), fresh: Math.round(finite(d.fresh, 0, 0)), reviews: Math.round(finite(d.reviews, 0, 0)) };
 }
 
+/** The colors of a boxer: each a color 0xRRGGBB, else the one the player's boxer has by default. */
+function readColors(value: unknown): BoxerColors {
+  const raw = object(value);
+  const color = (v: unknown, fallback: number) => (Number.isInteger(v) && (v as number) >= 0 && (v as number) <= 0xffffff ? (v as number) : fallback);
+  return {
+    hair: color(raw.hair, PLAYER_LOOKS.hair),
+    trunks: color(raw.trunks, PLAYER_LOOKS.trunks),
+    gloves: color(raw.gloves, PLAYER_LOOKS.gloves),
+    boots: color(raw.boots, PLAYER_LOOKS.boots),
+  };
+}
+
 export function readSession(value: unknown): Session {
   const raw = object(value);
   const now = Date.now();
@@ -167,6 +180,7 @@ export function readSession(value: unknown): Session {
     input: raw.input === "keys" ? "keys" : "camera",
     // NOTE: The sessions from before the choice, and the backups of them, box with the male figure as they did.
     body: raw.body === "female" ? "female" : "male",
+    colors: readColors(raw.colors),
     coached: raw.coached === true,
     progress,
     totals: {

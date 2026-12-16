@@ -327,6 +327,13 @@
     "levels.how_touch": "Dodirni tačan odgovor.",
     "boxer.title": "Izaberi svoj lik",
     "boxer.male": "Bokser",
-    "boxer.female": "Bokserka"
+    "boxer.female": "Bokserka",
+    "boxer.hair": "Kosa",
+    "boxer.trunks": "Šorc",
+    "boxer.gloves": "Rukavice",
+    "boxer.boots": "Patike",
+    "boxer.start": "Boksujmo!",
+    "boxer.save": "Sačuvaj",
+    "boxer.change": "Promijeni lik"
   }
 }

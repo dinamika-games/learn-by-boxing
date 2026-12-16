@@ -96,7 +96,8 @@ export class Arena {
   /** Swap the player's boxer (another session, or the figure they pick), unless it looks the same already. */
   setPlayer(looks: Looks): void {
     const now = this.player.looks;
-    if ((now.body ?? "male") === (looks.body ?? "male") && now.size === looks.size && now.bulk === looks.bulk) {
+    const same = (["size", "bulk", "skin", "hair", "hairStyle", "trunks", "trim", "gloves", "boots", "band"] as const).every((k) => now[k] === looks[k]);
+    if (same && (now.body ?? "male") === (looks.body ?? "male")) {
       return;
     }
     this.scene.remove(this.player.root);

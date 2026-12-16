@@ -16,12 +16,12 @@ import { Coach } from "./game/coach";
 import { FramingTracker, type Framing } from "./vision/framing";
 import { Arena } from "./game/arena";
 import { Sound } from "./game/audio";
-import { OPPONENTS, PLAYER_LOOKS, opponentOf, playerLooks } from "./game/characters";
+import { OPPONENTS, PALETTES, PLAYER_LOOKS, opponentOf, playerLooks } from "./game/characters";
 import { Fight, type FightResult } from "./game/fight";
 import { Flashcards } from "./game/flashcards";
 import { loadBoxerModels } from "./game/boxerModel";
 import { reviewCards, reviewCounts } from "./quiz/review";
-import { Storage, progressOf, recordWin, type DeckProgress, type Session } from "./storage";
+import { Storage, progressOf, recordWin, type BoxerColors, type DeckProgress, type Session } from "./storage";
 import { VisionClient, now, type Move } from "./vision/client";
 import { HandPointer, StickyTargets, type Point, type Reach } from "./vision/pointer";
 import { placeInset, type Place, type Rect } from "./inset";
@@ -171,6 +171,7 @@ function sessionsScreen(): void {
           <span>${escapeHtml(tn("sessions.decks", played))} · ${escapeHtml(tn("sessions.wins", s.totals.wins))}</span>
           <small>${new Date(s.updated).toLocaleString()}</small>
         </button>
+        <button class="looks" title="${th("boxer.change")}" aria-label="${th("boxer.change")}">🎨</button>
         <button class="delete" title="${th("common.delete")}">🗑</button>
       </div>`;
     })
@@ -190,9 +191,10 @@ function sessionsScreen(): void {
   on(".new-session", "submit", (form, e) => {
     e.preventDefault();
     const name = (form.querySelector("input") as HTMLInputElement).value;
-    boxerScreen(name || t("sessions.default_name"));
+    boxerScreen({ name: name || t("sessions.default_name") });
   });
   on(".session-row .open", "click", (el) => openSession(storage.session(el.parentElement!.dataset.id!)!));
+  on(".session-row .looks", "click", (el) => boxerScreen({ session: storage.session(el.parentElement!.dataset.id!)! }));
   on(".session-row .delete", "click", (el) => {
     const s = storage.session(el.parentElement!.dataset.id!)!;
     if (confirm(t("sessions.delete_confirm", { name: s.name }))) {
@@ -203,26 +205,72 @@ function sessionsScreen(): void {
   on(".back", "click", () => titleScreen());
 }
 
-/** A new session: the player picks their boxer, the male or the female figure, which then boxes for them. */
-function boxerScreen(name: string): void {
-  const choice = (body: Session["body"], icon: string) => `
-        <button class="mode boxer-choice" data-body="${body}">
+/**
+ * The player's boxer: the male or the female figure, and the colors of the hair, the shorts, the gloves and the shoes.
+ * For a new session (by its name) before it starts, or later for a session there is; the boxer in the ring behind
+ * the dialogue shows every pick at once.
+ */
+function boxerScreen(target: { name: string } | { session: Session }): void {
+  const existing = "session" in target ? target.session : null;
+  const shown = arena.player.looks;
+  let body: Session["body"] = existing?.body ?? "male";
+  const colors: BoxerColors = existing !== null ? { ...existing.colors } : { hair: PALETTES.hair[0], trunks: PALETTES.trunks[0], gloves: PALETTES.gloves[0], boots: PALETTES.boots[0] };
+  const choice = (b: Session["body"], icon: string) => `
+        <button class="mode boxer-choice" data-body="${b}">
           <span class="icon">${icon}</span>
-          <b>${th(`boxer.${body}`)}</b>
+          <b>${th(`boxer.${b}`)}</b>
         </button>`;
+  const hex = (color: number) => `#${color.toString(16).padStart(6, "0")}`;
+  const rows = (Object.keys(PALETTES) as (keyof BoxerColors)[])
+    .map(
+      (part) => `
+        <div class="color-row">
+          <span class="color-label">${th(`boxer.${part}`)}</span>
+          <div class="swatches">${PALETTES[part]
+            .map((c, i) => `<button class="swatch" data-part="${part}" data-color="${c}" style="--swatch: ${hex(c)}" aria-label="${th(`boxer.${part}`)} ${i + 1}"></button>`)
+            .join("")}</div>
+        </div>`,
+    )
+    .join("");
   show(`
     <div class="panel-screen mode-screen boxer-screen">
       <h2>${th("boxer.title")}</h2>
-      <p class="small">${escapeHtml(name)}</p>
+      <p class="small">${escapeHtml(existing?.name ?? (target as { name: string }).name)}</p>
       <div class="modes">${choice("male", "🧔")}${choice("female", "👩")}</div>
-      <div class="menu row"><button class="back">${th("common.back")}</button></div>
+      <div class="colors">${rows}</div>
+      <div class="menu row">
+        <button class="back">${th("common.back")}</button>
+        <button class="primary done">${existing !== null ? th("boxer.save") : th("boxer.start")}</button>
+      </div>
     </div>`);
-  const shown = arena.player.looks;
-  // NOTE: The boxer in the ring behind the dialogue shows the figure under the hand (or the finger, or the focus).
-  for (const event of ["pointerenter", "focus"]) {
-    on(".boxer-choice", event, (el) => arena.setPlayer(playerLooks(el.dataset.body as Session["body"])));
-  }
-  on(".boxer-choice", "click", (el) => openSession(storage.createSession(name, el.dataset.body as Session["body"])));
+  const update = () => {
+    screen.querySelectorAll<HTMLElement>(".boxer-choice").forEach((el) => el.classList.toggle("on", el.dataset.body === body));
+    screen.querySelectorAll<HTMLElement>(".swatch").forEach((el) => {
+      const on = colors[el.dataset.part as keyof BoxerColors] === Number(el.dataset.color);
+      el.classList.toggle("on", on);
+      el.setAttribute("aria-pressed", String(on));
+    });
+    arena.setPlayer(playerLooks(body, colors));
+  };
+  update();
+  on(".boxer-choice", "click", (el) => {
+    body = el.dataset.body as Session["body"];
+    update();
+  });
+  on(".swatch", "click", (el) => {
+    colors[el.dataset.part as keyof BoxerColors] = Number(el.dataset.color);
+    update();
+  });
+  on(".done", "click", () => {
+    if (existing !== null) {
+      existing.body = body;
+      existing.colors = colors;
+      storage.touch(existing);
+      sessionsScreen();
+    } else {
+      openSession(storage.createSession((target as { name: string }).name, body, colors));
+    }
+  });
   on(".back", "click", () => {
     arena.setPlayer(shown);
     sessionsScreen();
@@ -231,7 +279,7 @@ function boxerScreen(name: string): void {
 
 function openSession(s: Session): void {
   session = s;
-  arena.setPlayer(playerLooks(s.body));
+  arena.setPlayer(playerLooks(s.body, s.colors));
   storage.touch(s);
   const deck = storage.deck(s.deckId);
   if (deck !== null) {
@@ -548,7 +596,7 @@ function flashcardsPanel(deck: Deck, progress: DeckProgress): string {
 
 function startFlashcards(deck: Deck): void {
   const s = session!;
-  arena.setPlayer(playerLooks(s.body));
+  arena.setPlayer(playerLooks(s.body, s.colors));
   hide();
   arena.setOpponent(opponentOf(0, deck.levels.length).looks);
   // NOTE: All the punches count: the uppercuts, the hooks and the jabs grade the cards.
@@ -569,7 +617,7 @@ function startFlashcards(deck: Deck): void {
 
 function startCoach(deck: Deck, then: () => void = () => levelsScreen(deck)): void {
   const s = session!;
-  arena.setPlayer(playerLooks(s.body));
+  arena.setPlayer(playerLooks(s.body, s.colors));
   s.coached = true;
   storage.touch(s);
   hide();
@@ -602,7 +650,7 @@ function startCoach(deck: Deck, then: () => void = () => levelsScreen(deck)): vo
 
 function startFight(deck: Deck, index: number): void {
   const s = session!;
-  arena.setPlayer(playerLooks(s.body));
+  arena.setPlayer(playerLooks(s.body, s.colors));
   const opponent = opponentOf(index, deck.levels.length);
   if (poolCards(deck, index).length === 0) {
     levelsScreen(deck);

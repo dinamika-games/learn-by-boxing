@@ -366,6 +366,13 @@
     "levels.how_touch": "انقر على الإجابة الصحيحة.",
     "boxer.title": "اختر ملاكمك",
     "boxer.male": "ملاكم",
-    "boxer.female": "ملاكمة"
+    "boxer.female": "ملاكمة",
+    "boxer.hair": "الشعر",
+    "boxer.trunks": "الشورت",
+    "boxer.gloves": "القفازات",
+    "boxer.boots": "الحذاء",
+    "boxer.start": "هيا نلاكم!",
+    "boxer.save": "حفظ",
+    "boxer.change": "غيّر الملاكم"
   }
 }

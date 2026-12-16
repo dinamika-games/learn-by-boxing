@@ -223,6 +223,13 @@ describe("storage", () => {
       expect.arrayContaining([["Ana", "female"], ["Ben", "male"], ["Cy", "male"]]),
     );
     expect(readSession({ name: "Old" }).body).toBe("male");
+
+    const colors = { hair: 0xe6c068, trunks: 0x1f4fd1, gloves: 0x111111, boots: 0xffd23f };
+    const dressed = storage.createSession("Dee", "female", colors);
+    expect(new Storage(backend).session(dressed.id)?.colors).toEqual(colors);
+    // NOTE: A color which is not one (from a backup made by hand, say) is the default, as are those of old sessions.
+    const defaults = readSession({ name: "Old" }).colors;
+    expect(readSession({ name: "Odd", colors: { hair: "red", trunks: -1, gloves: 0x1000000, boots: 1.5 } }).colors).toEqual(defaults);
     expect(readSession({ name: "Odd", body: "robot" }).body).toBe("male");
   });
 

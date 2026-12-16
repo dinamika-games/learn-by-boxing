@@ -2407,6 +2407,63 @@ a.contact {
   z-index: 2;
 }
 
+/* ---------------------------------------------------------------- the player's boxer */
+
+/* NOTE: The figure, then a row of colors for the hair, the shorts, the gloves and the shoes. */
+.boxer-screen .boxer-choice.on {
+  border-color: var(--gold);
+  box-shadow: 0 0 1rem rgba(255, 210, 63, 0.45);
+}
+
+.colors {
+  display: grid;
+  gap: 0.45em;
+  margin: 0 0 1em;
+}
+
+.color-row {
+  display: grid;
+  grid-template-columns: 6em 1fr;
+  align-items: center;
+  gap: 0.6em;
+  text-align: start;
+}
+
+.color-label {
+  font-weight: 700;
+  font-size: 0.85em;
+}
+
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35em;
+}
+
+.swatch {
+  width: 1.6em;
+  height: 1.6em;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  background: var(--swatch);
+  box-shadow: inset 0 -0.15em 0 rgba(0, 0, 0, 0.25);
+}
+
+.swatch.on {
+  outline: 0.15em solid var(--gold);
+  outline-offset: 0.12em;
+  transform: scale(1.1);
+}
+
+.session-row .looks {
+  width: 3.5em;
+  border-radius: 0.6em;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  background: rgba(20, 24, 48, 0.85);
+  font-size: 1.3em;
+}
+
 /* ---------------------------------------------------------------- the pause without a keyboard */
 
 /* NOTE: A phone or a tablet has no Escape: a button pauses the fight, the flashcards and "How to box". */
@@ -2601,9 +2658,29 @@ a.contact {
     margin: 0;
   }
 
-  .session-row .delete {
+  .session-row .delete,
+  .session-row .looks {
     width: 3rem;
     flex: none;
+  }
+
+  /* NOTE: On the phone, the colors under their names, big enough for a finger. */
+  .colors {
+    margin: 0;
+  }
+
+  .color-row {
+    grid-template-columns: 1fr;
+    gap: 0.3rem;
+  }
+
+  .swatches {
+    gap: 0.4rem;
+  }
+
+  .swatch {
+    width: 1.9rem;
+    height: 1.9rem;
   }
 
   .languages {
@@ -3279,6 +3356,23 @@ a.contact {
 
   .mode-screen .modes {
     grid-template-columns: 1fr 1fr;
+  }
+
+  /* NOTE: The boxer, sideways: the figures in a thin row, the colors in two columns. */
+  .boxer-screen .mode {
+    flex-direction: row;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.4rem;
+  }
+
+  .boxer-screen .mode .icon {
+    font-size: 1.6rem;
+  }
+
+  .colors {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1.5rem;
   }
 
   /* NOTE: The fight, sideways: the answers to the left and the right of the card, all in the upper part, so that
