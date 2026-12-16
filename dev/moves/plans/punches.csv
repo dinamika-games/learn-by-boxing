@@ -1,0 +1,16 @@
+label,seconds,title,instruction,calls
+stand 1,8,Stand on your spot,"Stand still on your spot in your guard, facing the camera, the whole body in the picture.",
+look around,12,Look around,"Stay on your spot. Turn your head left and right, nod, look down and up. Do not punch.",
+bounce,15,Bounce in your guard,"Bounce lightly on your feet in your guard, shift your weight, move your hands a little, as between the questions. Do not punch.",
+straight left,11,Jabs with the left,"On your spot, in your guard. Each time you are called, throw ONE straight punch with your LEFT hand at the camera, and back to the guard.",1.5:straight_left 3:straight_left 4.5:straight_left 6:straight_left 7.5:straight_left 9:straight_left
+straight right,11,Jabs with the right,"On your spot, in your guard. Each time you are called, throw ONE straight punch with your RIGHT hand at the camera, and back to the guard.",1.5:straight_right 3:straight_right 4.5:straight_right 6:straight_right 7.5:straight_right 9:straight_right
+hook left,11,Hooks with the left,"On your spot. Each time you are called, throw ONE hook with your LEFT hand: swing it across, at the height of your chin.",1.5:hook_left 3:hook_left 4.5:hook_left 6:hook_left 7.5:hook_left 9:hook_left
+hook right,11,Hooks with the right,"On your spot. Each time you are called, throw ONE hook with your RIGHT hand: swing it across, at the height of your chin.",1.5:hook_right 3:hook_right 4.5:hook_right 6:hook_right 7.5:hook_right 9:hook_right
+uppercut left,14,Uppercuts with the left,"On your spot. Each time you are called, throw ONE uppercut with your LEFT hand: dip a little, and drive the fist from below straight up to the chin.",1.5:uppercut_left 3:uppercut_left 4.5:uppercut_left 6:uppercut_left 7.5:uppercut_left 9:uppercut_left 10.5:uppercut_left 12:uppercut_left
+uppercut right,14,Uppercuts with the right,"On your spot. Each time you are called, throw ONE uppercut with your RIGHT hand: dip a little, and drive the fist from below straight up to the chin.",1.5:uppercut_right 3:uppercut_right 4.5:uppercut_right 6:uppercut_right 7.5:uppercut_right 9:uppercut_right 10.5:uppercut_right 12:uppercut_right
+bounce 2,10,Bounce in your guard,Bounce lightly in your guard. Do not punch.,
+hooks and uppercuts,20,Hooks or uppercuts,"On your spot. Throw exactly the punch which is called: a HOOK swings across, an UPPERCUT drives up from below.",1.5:uppercut_left 3.3:hook_left 5.1:uppercut_right 6.9:hook_right 8.7:uppercut_left 10.5:uppercut_right 12.3:hook_right 14.1:uppercut_left 15.9:hook_left 17.7:uppercut_right
+uppercut left 2,11,"Uppercuts with the left, again","Each time you are called, ONE uppercut with your LEFT hand, from below up to the chin.",1.5:uppercut_left 3:uppercut_left 4.5:uppercut_left 6:uppercut_left 7.5:uppercut_left 9:uppercut_left
+uppercut right 2,11,"Uppercuts with the right, again","Each time you are called, ONE uppercut with your RIGHT hand, from below up to the chin.",1.5:uppercut_right 3:uppercut_right 4.5:uppercut_right 6:uppercut_right 7.5:uppercut_right 9:uppercut_right
+combos,12,Punch freely,"On your spot, punch as in the game: jabs, hooks and uppercuts, both hands. Do not step.",
+stand 2,6,Stand on your spot,"Back on your spot, stand still in your guard.",

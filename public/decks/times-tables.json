@@ -1,0 +1,1787 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "times-tables",
+  "title": "Times tables",
+  "description": "The times tables from 2 to 10: two answers at first, then four, then six.",
+  "lang": "",
+  "levels": [
+   {
+    "id": "times-2-10",
+    "title": "× 2 and × 10",
+    "choices": 2,
+    "review": false,
+    "cards": [
+     {
+      "id": "OFnwoDNtTG-J",
+      "prompt": "2 × 1",
+      "answer": "2",
+      "wrong": [
+       "4"
+      ]
+     },
+     {
+      "id": "F2wYRQGgSNLZ",
+      "prompt": "2 × 2",
+      "answer": "4",
+      "wrong": [
+       "6"
+      ]
+     },
+     {
+      "id": "Muc5J6lxMr3-",
+      "prompt": "2 × 3",
+      "answer": "6",
+      "wrong": [
+       "8"
+      ]
+     },
+     {
+      "id": "gef1qE5j7fV_",
+      "prompt": "2 × 4",
+      "answer": "8",
+      "wrong": [
+       "10"
+      ]
+     },
+     {
+      "id": "YSN_Se8-gG5c",
+      "prompt": "2 × 5",
+      "answer": "10",
+      "wrong": [
+       "12"
+      ]
+     },
+     {
+      "id": "a6XR79-XcRkM",
+      "prompt": "2 × 6",
+      "answer": "12",
+      "wrong": [
+       "14"
+      ]
+     },
+     {
+      "id": "fkAShoRJ-KLD",
+      "prompt": "2 × 7",
+      "answer": "14",
+      "wrong": [
+       "16"
+      ]
+     },
+     {
+      "id": "Q3_XpvknwHLL",
+      "prompt": "2 × 8",
+      "answer": "16",
+      "wrong": [
+       "18"
+      ]
+     },
+     {
+      "id": "pqBxglc4kgaO",
+      "prompt": "2 × 9",
+      "answer": "18",
+      "wrong": [
+       "20"
+      ]
+     },
+     {
+      "id": "sFGxr2t8p7JD",
+      "prompt": "2 × 10",
+      "answer": "20",
+      "wrong": [
+       "22"
+      ]
+     },
+     {
+      "id": "AsiHGQABPawc",
+      "prompt": "10 × 1",
+      "answer": "10",
+      "wrong": [
+       "20"
+      ]
+     },
+     {
+      "id": "JmpErfEFeqVS",
+      "prompt": "10 × 2",
+      "answer": "20",
+      "wrong": [
+       "30"
+      ]
+     },
+     {
+      "id": "UhcPm5Oer1ZT",
+      "prompt": "10 × 3",
+      "answer": "30",
+      "wrong": [
+       "40"
+      ]
+     },
+     {
+      "id": "cpB8BWkTU0Sd",
+      "prompt": "10 × 4",
+      "answer": "40",
+      "wrong": [
+       "50"
+      ]
+     },
+     {
+      "id": "B23f4XmiXTHq",
+      "prompt": "10 × 5",
+      "answer": "50",
+      "wrong": [
+       "60"
+      ]
+     },
+     {
+      "id": "FviOsRv5N8sI",
+      "prompt": "10 × 6",
+      "answer": "60",
+      "wrong": [
+       "70"
+      ]
+     },
+     {
+      "id": "DVPbVPCpmgT2",
+      "prompt": "10 × 7",
+      "answer": "70",
+      "wrong": [
+       "80"
+      ]
+     },
+     {
+      "id": "iCZ2euPZdnT8",
+      "prompt": "10 × 8",
+      "answer": "80",
+      "wrong": [
+       "90"
+      ]
+     },
+     {
+      "id": "HOnPUMHtYa2m",
+      "prompt": "10 × 9",
+      "answer": "90",
+      "wrong": [
+       "100"
+      ]
+     },
+     {
+      "id": "eKV49On7fFsi",
+      "prompt": "10 × 10",
+      "answer": "100",
+      "wrong": [
+       "110"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "times-5",
+    "title": "× 5",
+    "choices": 2,
+    "review": false,
+    "cards": [
+     {
+      "id": "v3nLg1AtOmQI",
+      "prompt": "5 × 1",
+      "answer": "5",
+      "wrong": [
+       "10"
+      ]
+     },
+     {
+      "id": "g486zVr7twgQ",
+      "prompt": "5 × 2",
+      "answer": "10",
+      "wrong": [
+       "15"
+      ]
+     },
+     {
+      "id": "GJxnGfHyWgUB",
+      "prompt": "5 × 3",
+      "answer": "15",
+      "wrong": [
+       "20"
+      ]
+     },
+     {
+      "id": "hgHJI0RCdc_y",
+      "prompt": "5 × 4",
+      "answer": "20",
+      "wrong": [
+       "25"
+      ]
+     },
+     {
+      "id": "iTRZZIRvsPB2",
+      "prompt": "5 × 5",
+      "answer": "25",
+      "wrong": [
+       "30"
+      ]
+     },
+     {
+      "id": "-O_0iOR2BZk_",
+      "prompt": "5 × 6",
+      "answer": "30",
+      "wrong": [
+       "35"
+      ]
+     },
+     {
+      "id": "vFZPXZAAuSVK",
+      "prompt": "5 × 7",
+      "answer": "35",
+      "wrong": [
+       "40"
+      ]
+     },
+     {
+      "id": "cGnLNYgaRsk_",
+      "prompt": "5 × 8",
+      "answer": "40",
+      "wrong": [
+       "45"
+      ]
+     },
+     {
+      "id": "9UrYBjxzrvoa",
+      "prompt": "5 × 9",
+      "answer": "45",
+      "wrong": [
+       "50"
+      ]
+     },
+     {
+      "id": "eAPtLbdj5nDc",
+      "prompt": "5 × 10",
+      "answer": "50",
+      "wrong": [
+       "55"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "times-3",
+    "title": "× 3",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "1Llq_i3OdZlz",
+      "prompt": "3 × 1",
+      "answer": "3",
+      "wrong": [
+       "6",
+       "4",
+       "2"
+      ]
+     },
+     {
+      "id": "aIHx7SkqTqrO",
+      "prompt": "3 × 2",
+      "answer": "6",
+      "wrong": [
+       "9",
+       "3",
+       "8"
+      ]
+     },
+     {
+      "id": "5eB-HY8N1Nnn",
+      "prompt": "3 × 3",
+      "answer": "9",
+      "wrong": [
+       "12",
+       "6",
+       "19"
+      ]
+     },
+     {
+      "id": "vPns2yMbdOiQ",
+      "prompt": "3 × 4",
+      "answer": "12",
+      "wrong": [
+       "15",
+       "9",
+       "16"
+      ]
+     },
+     {
+      "id": "yRcJItvMeHP_",
+      "prompt": "3 × 5",
+      "answer": "15",
+      "wrong": [
+       "18",
+       "12",
+       "20"
+      ]
+     },
+     {
+      "id": "hDJFy-hzFp_8",
+      "prompt": "3 × 6",
+      "answer": "18",
+      "wrong": [
+       "21",
+       "15",
+       "24"
+      ]
+     },
+     {
+      "id": "k1VlVkyIbdqe",
+      "prompt": "3 × 7",
+      "answer": "21",
+      "wrong": [
+       "24",
+       "18",
+       "28"
+      ]
+     },
+     {
+      "id": "ccl5U0l9PELi",
+      "prompt": "3 × 8",
+      "answer": "24",
+      "wrong": [
+       "27",
+       "21",
+       "32"
+      ]
+     },
+     {
+      "id": "NQ7s8ac4QIIb",
+      "prompt": "3 × 9",
+      "answer": "27",
+      "wrong": [
+       "30",
+       "24",
+       "36"
+      ]
+     },
+     {
+      "id": "FWF590T726q-",
+      "prompt": "3 × 10",
+      "answer": "30",
+      "wrong": [
+       "33",
+       "27",
+       "40"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "times-4",
+    "title": "× 4",
+    "choices": 4,
+    "review": true,
+    "cards": [
+     {
+      "id": "gOs4wTdVZpNq",
+      "prompt": "4 × 1",
+      "answer": "4",
+      "wrong": [
+       "8",
+       "5",
+       "3"
+      ]
+     },
+     {
+      "id": "nh4eBGXEJkxs",
+      "prompt": "4 × 2",
+      "answer": "8",
+      "wrong": [
+       "12",
+       "4",
+       "10"
+      ]
+     },
+     {
+      "id": "qmvdCF2UxAvn",
+      "prompt": "4 × 3",
+      "answer": "12",
+      "wrong": [
+       "16",
+       "8",
+       "15"
+      ]
+     },
+     {
+      "id": "ntx484K3UH6L",
+      "prompt": "4 × 4",
+      "answer": "16",
+      "wrong": [
+       "20",
+       "12",
+       "26"
+      ]
+     },
+     {
+      "id": "xXBuc0J8b0qx",
+      "prompt": "4 × 5",
+      "answer": "20",
+      "wrong": [
+       "24",
+       "16",
+       "25"
+      ]
+     },
+     {
+      "id": "F86JuIJLkmJp",
+      "prompt": "4 × 6",
+      "answer": "24",
+      "wrong": [
+       "28",
+       "20",
+       "30"
+      ]
+     },
+     {
+      "id": "HDBJGq0eO4Eo",
+      "prompt": "4 × 7",
+      "answer": "28",
+      "wrong": [
+       "32",
+       "24",
+       "35"
+      ]
+     },
+     {
+      "id": "zuRNM6XNfjIm",
+      "prompt": "4 × 8",
+      "answer": "32",
+      "wrong": [
+       "36",
+       "28",
+       "40"
+      ]
+     },
+     {
+      "id": "7Tq5XlkZgHSq",
+      "prompt": "4 × 9",
+      "answer": "36",
+      "wrong": [
+       "40",
+       "32",
+       "45"
+      ]
+     },
+     {
+      "id": "l2c3mcXBsipK",
+      "prompt": "4 × 10",
+      "answer": "40",
+      "wrong": [
+       "44",
+       "36",
+       "50"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "times-6",
+    "title": "× 6",
+    "choices": 4,
+    "review": true,
+    "cards": [
+     {
+      "id": "_QVcbth939eP",
+      "prompt": "6 × 1",
+      "answer": "6",
+      "wrong": [
+       "12",
+       "7",
+       "5"
+      ]
+     },
+     {
+      "id": "kdYFH-asoizd",
+      "prompt": "6 × 2",
+      "answer": "12",
+      "wrong": [
+       "18",
+       "6",
+       "14"
+      ]
+     },
+     {
+      "id": "iCwvxOVwFGpt",
+      "prompt": "6 × 3",
+      "answer": "18",
+      "wrong": [
+       "24",
+       "12",
+       "21"
+      ]
+     },
+     {
+      "id": "d2ObzU24oWL-",
+      "prompt": "6 × 4",
+      "answer": "24",
+      "wrong": [
+       "30",
+       "18",
+       "28"
+      ]
+     },
+     {
+      "id": "BJOpvZwDC3dm",
+      "prompt": "6 × 5",
+      "answer": "30",
+      "wrong": [
+       "36",
+       "24",
+       "35"
+      ]
+     },
+     {
+      "id": "wfBrNtyyhdsu",
+      "prompt": "6 × 6",
+      "answer": "36",
+      "wrong": [
+       "42",
+       "30",
+       "46"
+      ]
+     },
+     {
+      "id": "ytA3eIXAoyX7",
+      "prompt": "6 × 7",
+      "answer": "42",
+      "wrong": [
+       "48",
+       "36",
+       "49"
+      ]
+     },
+     {
+      "id": "sbiove4XBusH",
+      "prompt": "6 × 8",
+      "answer": "48",
+      "wrong": [
+       "54",
+       "42",
+       "56"
+      ]
+     },
+     {
+      "id": "f1aviaJOtwLn",
+      "prompt": "6 × 9",
+      "answer": "54",
+      "wrong": [
+       "60",
+       "48",
+       "63"
+      ]
+     },
+     {
+      "id": "-XuAM7f6eWg7",
+      "prompt": "6 × 10",
+      "answer": "60",
+      "wrong": [
+       "66",
+       "54",
+       "70"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "times-7",
+    "title": "× 7",
+    "choices": 6,
+    "review": false,
+    "cards": [
+     {
+      "id": "_LBu_uJ6crHB",
+      "prompt": "7 × 1",
+      "answer": "7",
+      "wrong": [
+       "14",
+       "8",
+       "6",
+       "17",
+       "9"
+      ]
+     },
+     {
+      "id": "Y-bgVigwm-30",
+      "prompt": "7 × 2",
+      "answer": "14",
+      "wrong": [
+       "21",
+       "7",
+       "16",
+       "12",
+       "24"
+      ]
+     },
+     {
+      "id": "v1aB1Jd9RJC_",
+      "prompt": "7 × 3",
+      "answer": "21",
+      "wrong": [
+       "28",
+       "14",
+       "24",
+       "18",
+       "31"
+      ]
+     },
+     {
+      "id": "dg-H-tFDzjgA",
+      "prompt": "7 × 4",
+      "answer": "28",
+      "wrong": [
+       "35",
+       "21",
+       "32",
+       "24",
+       "38"
+      ]
+     },
+     {
+      "id": "Zl0_JETs3h11",
+      "prompt": "7 × 5",
+      "answer": "35",
+      "wrong": [
+       "42",
+       "28",
+       "40",
+       "30",
+       "45"
+      ]
+     },
+     {
+      "id": "E8Chc6OdrfKe",
+      "prompt": "7 × 6",
+      "answer": "42",
+      "wrong": [
+       "49",
+       "35",
+       "48",
+       "36",
+       "52"
+      ]
+     },
+     {
+      "id": "SSYoQrxClQLQ",
+      "prompt": "7 × 7",
+      "answer": "49",
+      "wrong": [
+       "56",
+       "42",
+       "59",
+       "39",
+       "51"
+      ]
+     },
+     {
+      "id": "azWEpP347wOm",
+      "prompt": "7 × 8",
+      "answer": "56",
+      "wrong": [
+       "63",
+       "49",
+       "64",
+       "48",
+       "66"
+      ]
+     },
+     {
+      "id": "YdgaosmfsaKy",
+      "prompt": "7 × 9",
+      "answer": "63",
+      "wrong": [
+       "70",
+       "56",
+       "72",
+       "54",
+       "73"
+      ]
+     },
+     {
+      "id": "0aXFvDFygVHQ",
+      "prompt": "7 × 10",
+      "answer": "70",
+      "wrong": [
+       "77",
+       "63",
+       "80",
+       "60",
+       "72"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "times-8",
+    "title": "× 8",
+    "choices": 6,
+    "review": true,
+    "cards": [
+     {
+      "id": "JDFfGe94sAS-",
+      "prompt": "8 × 1",
+      "answer": "8",
+      "wrong": [
+       "16",
+       "9",
+       "7",
+       "18",
+       "10"
+      ]
+     },
+     {
+      "id": "1VWCvDV8JWot",
+      "prompt": "8 × 2",
+      "answer": "16",
+      "wrong": [
+       "24",
+       "8",
+       "18",
+       "14",
+       "26"
+      ]
+     },
+     {
+      "id": "BmxZb301QZSC",
+      "prompt": "8 × 3",
+      "answer": "24",
+      "wrong": [
+       "32",
+       "16",
+       "27",
+       "21",
+       "34"
+      ]
+     },
+     {
+      "id": "V2TKip8l9ZYA",
+      "prompt": "8 × 4",
+      "answer": "32",
+      "wrong": [
+       "40",
+       "24",
+       "36",
+       "28",
+       "42"
+      ]
+     },
+     {
+      "id": "rCOlxaR3M2jp",
+      "prompt": "8 × 5",
+      "answer": "40",
+      "wrong": [
+       "48",
+       "32",
+       "45",
+       "35",
+       "50"
+      ]
+     },
+     {
+      "id": "C65hmyReV1Op",
+      "prompt": "8 × 6",
+      "answer": "48",
+      "wrong": [
+       "56",
+       "40",
+       "54",
+       "42",
+       "58"
+      ]
+     },
+     {
+      "id": "RX6NaYVGZauK",
+      "prompt": "8 × 7",
+      "answer": "56",
+      "wrong": [
+       "64",
+       "48",
+       "63",
+       "49",
+       "66"
+      ]
+     },
+     {
+      "id": "nRCdIfOOagbW",
+      "prompt": "8 × 8",
+      "answer": "64",
+      "wrong": [
+       "72",
+       "56",
+       "74",
+       "54",
+       "66"
+      ]
+     },
+     {
+      "id": "Nq0zM1gUae5X",
+      "prompt": "8 × 9",
+      "answer": "72",
+      "wrong": [
+       "80",
+       "64",
+       "81",
+       "63",
+       "82"
+      ]
+     },
+     {
+      "id": "BTStwSiVgLu3",
+      "prompt": "8 × 10",
+      "answer": "80",
+      "wrong": [
+       "88",
+       "72",
+       "90",
+       "70",
+       "82"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "times-9",
+    "title": "× 9",
+    "choices": 6,
+    "review": true,
+    "cards": [
+     {
+      "id": "Ao_zTu5ycvSb",
+      "prompt": "9 × 1",
+      "answer": "9",
+      "wrong": [
+       "18",
+       "10",
+       "8",
+       "19",
+       "11"
+      ]
+     },
+     {
+      "id": "LL5IIYvttvjo",
+      "prompt": "9 × 2",
+      "answer": "18",
+      "wrong": [
+       "27",
+       "9",
+       "20",
+       "16",
+       "28"
+      ]
+     },
+     {
+      "id": "yp55PGNqWpX9",
+      "prompt": "9 × 3",
+      "answer": "27",
+      "wrong": [
+       "36",
+       "18",
+       "30",
+       "24",
+       "37"
+      ]
+     },
+     {
+      "id": "2s2Ey0G6hpE_",
+      "prompt": "9 × 4",
+      "answer": "36",
+      "wrong": [
+       "45",
+       "27",
+       "40",
+       "32",
+       "46"
+      ]
+     },
+     {
+      "id": "ezkPRhQkIYI5",
+      "prompt": "9 × 5",
+      "answer": "45",
+      "wrong": [
+       "54",
+       "36",
+       "50",
+       "40",
+       "55"
+      ]
+     },
+     {
+      "id": "zHXMiuQNktjw",
+      "prompt": "9 × 6",
+      "answer": "54",
+      "wrong": [
+       "63",
+       "45",
+       "60",
+       "48",
+       "64"
+      ]
+     },
+     {
+      "id": "Y7kRJp9ylXw9",
+      "prompt": "9 × 7",
+      "answer": "63",
+      "wrong": [
+       "72",
+       "54",
+       "70",
+       "56",
+       "73"
+      ]
+     },
+     {
+      "id": "0zc4oyL27ugJ",
+      "prompt": "9 × 8",
+      "answer": "72",
+      "wrong": [
+       "81",
+       "63",
+       "80",
+       "64",
+       "82"
+      ]
+     },
+     {
+      "id": "-98V1T34Q6YA",
+      "prompt": "9 × 9",
+      "answer": "81",
+      "wrong": [
+       "90",
+       "72",
+       "91",
+       "71",
+       "83"
+      ]
+     },
+     {
+      "id": "1q3nX8qGhsJB",
+      "prompt": "9 × 10",
+      "answer": "90",
+      "wrong": [
+       "99",
+       "81",
+       "100",
+       "80",
+       "92"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "times-all",
+    "title": "Title fight · All the tables",
+    "choices": 6,
+    "review": false,
+    "cards": [
+     {
+      "id": "N4GJ81RaGPyZ",
+      "prompt": "2 × 1",
+      "answer": "2",
+      "wrong": [
+       "4",
+       "3",
+       "1"
+      ]
+     },
+     {
+      "id": "1vuYsJs3BhmE",
+      "prompt": "2 × 2",
+      "answer": "4",
+      "wrong": [
+       "6",
+       "2",
+       "14"
+      ]
+     },
+     {
+      "id": "I8HP2rc3niPt",
+      "prompt": "2 × 3",
+      "answer": "6",
+      "wrong": [
+       "8",
+       "4",
+       "9"
+      ]
+     },
+     {
+      "id": "eEtRAUEPpgjG",
+      "prompt": "2 × 4",
+      "answer": "8",
+      "wrong": [
+       "10",
+       "6",
+       "12"
+      ]
+     },
+     {
+      "id": "WAZz7TTIf_Uy",
+      "prompt": "2 × 5",
+      "answer": "10",
+      "wrong": [
+       "12",
+       "8",
+       "15"
+      ]
+     },
+     {
+      "id": "eTmHxodFNuZw",
+      "prompt": "2 × 6",
+      "answer": "12",
+      "wrong": [
+       "14",
+       "10",
+       "18"
+      ]
+     },
+     {
+      "id": "BdjHEAiHuxjQ",
+      "prompt": "2 × 7",
+      "answer": "14",
+      "wrong": [
+       "16",
+       "12",
+       "21"
+      ]
+     },
+     {
+      "id": "SnI0B9rwPizt",
+      "prompt": "2 × 8",
+      "answer": "16",
+      "wrong": [
+       "18",
+       "14",
+       "24"
+      ]
+     },
+     {
+      "id": "QqwJLxP_6tP0",
+      "prompt": "2 × 9",
+      "answer": "18",
+      "wrong": [
+       "20",
+       "16",
+       "27"
+      ]
+     },
+     {
+      "id": "CZolF11t31Lm",
+      "prompt": "2 × 10",
+      "answer": "20",
+      "wrong": [
+       "22",
+       "18",
+       "30"
+      ]
+     },
+     {
+      "id": "gXAGPYNDLaKH",
+      "prompt": "3 × 1",
+      "answer": "3",
+      "wrong": [
+       "6",
+       "4",
+       "2"
+      ]
+     },
+     {
+      "id": "dFNYvd_3hYX6",
+      "prompt": "3 × 2",
+      "answer": "6",
+      "wrong": [
+       "9",
+       "3",
+       "8"
+      ]
+     },
+     {
+      "id": "ApeCPGUSxlbw",
+      "prompt": "3 × 3",
+      "answer": "9",
+      "wrong": [
+       "12",
+       "6",
+       "19"
+      ]
+     },
+     {
+      "id": "HNFJF9vsjbQN",
+      "prompt": "3 × 4",
+      "answer": "12",
+      "wrong": [
+       "15",
+       "9",
+       "16"
+      ]
+     },
+     {
+      "id": "hCgt0f8jGXql",
+      "prompt": "3 × 5",
+      "answer": "15",
+      "wrong": [
+       "18",
+       "12",
+       "20"
+      ]
+     },
+     {
+      "id": "dZRYOOcb8O8Y",
+      "prompt": "3 × 6",
+      "answer": "18",
+      "wrong": [
+       "21",
+       "15",
+       "24"
+      ]
+     },
+     {
+      "id": "MFcRzzaHGA_R",
+      "prompt": "3 × 7",
+      "answer": "21",
+      "wrong": [
+       "24",
+       "18",
+       "28"
+      ]
+     },
+     {
+      "id": "9iqVMS0Mg9CE",
+      "prompt": "3 × 8",
+      "answer": "24",
+      "wrong": [
+       "27",
+       "21",
+       "32"
+      ]
+     },
+     {
+      "id": "ao997DwdEkQo",
+      "prompt": "3 × 9",
+      "answer": "27",
+      "wrong": [
+       "30",
+       "24",
+       "36"
+      ]
+     },
+     {
+      "id": "0eEyTc-PO_wM",
+      "prompt": "3 × 10",
+      "answer": "30",
+      "wrong": [
+       "33",
+       "27",
+       "40"
+      ]
+     },
+     {
+      "id": "xH7MflsnoD39",
+      "prompt": "4 × 1",
+      "answer": "4",
+      "wrong": [
+       "8",
+       "5",
+       "3"
+      ]
+     },
+     {
+      "id": "k09ubUrMgnno",
+      "prompt": "4 × 2",
+      "answer": "8",
+      "wrong": [
+       "12",
+       "4",
+       "10"
+      ]
+     },
+     {
+      "id": "yJmiqa2hw7_O",
+      "prompt": "4 × 3",
+      "answer": "12",
+      "wrong": [
+       "16",
+       "8",
+       "15"
+      ]
+     },
+     {
+      "id": "GzyQJ41qZNN3",
+      "prompt": "4 × 4",
+      "answer": "16",
+      "wrong": [
+       "20",
+       "12",
+       "26"
+      ]
+     },
+     {
+      "id": "HUd8dEZprMUo",
+      "prompt": "4 × 5",
+      "answer": "20",
+      "wrong": [
+       "24",
+       "16",
+       "25"
+      ]
+     },
+     {
+      "id": "2QZ9n0jzsnAM",
+      "prompt": "4 × 6",
+      "answer": "24",
+      "wrong": [
+       "28",
+       "20",
+       "30"
+      ]
+     },
+     {
+      "id": "qqy-lpIW049j",
+      "prompt": "4 × 7",
+      "answer": "28",
+      "wrong": [
+       "32",
+       "24",
+       "35"
+      ]
+     },
+     {
+      "id": "2E-Y3F-XHgG4",
+      "prompt": "4 × 8",
+      "answer": "32",
+      "wrong": [
+       "36",
+       "28",
+       "40"
+      ]
+     },
+     {
+      "id": "Yi7xtyCj3XHV",
+      "prompt": "4 × 9",
+      "answer": "36",
+      "wrong": [
+       "40",
+       "32",
+       "45"
+      ]
+     },
+     {
+      "id": "4waNrSkv2LH4",
+      "prompt": "4 × 10",
+      "answer": "40",
+      "wrong": [
+       "44",
+       "36",
+       "50"
+      ]
+     },
+     {
+      "id": "atj2VuPH_m9g",
+      "prompt": "5 × 1",
+      "answer": "5",
+      "wrong": [
+       "10",
+       "6",
+       "4"
+      ]
+     },
+     {
+      "id": "WvDQcKm139Am",
+      "prompt": "5 × 2",
+      "answer": "10",
+      "wrong": [
+       "15",
+       "5",
+       "12"
+      ]
+     },
+     {
+      "id": "oIVWMfE7D9xR",
+      "prompt": "5 × 3",
+      "answer": "15",
+      "wrong": [
+       "20",
+       "10",
+       "18"
+      ]
+     },
+     {
+      "id": "POgeAMJ6nJy2",
+      "prompt": "5 × 4",
+      "answer": "20",
+      "wrong": [
+       "25",
+       "15",
+       "24"
+      ]
+     },
+     {
+      "id": "BFZ2arhJmIn8",
+      "prompt": "5 × 5",
+      "answer": "25",
+      "wrong": [
+       "30",
+       "20",
+       "35"
+      ]
+     },
+     {
+      "id": "Ax-VS_AVPcJ_",
+      "prompt": "5 × 6",
+      "answer": "30",
+      "wrong": [
+       "35",
+       "25",
+       "36"
+      ]
+     },
+     {
+      "id": "SU1xf8rktb5Q",
+      "prompt": "5 × 7",
+      "answer": "35",
+      "wrong": [
+       "40",
+       "30",
+       "42"
+      ]
+     },
+     {
+      "id": "gyjExB7y0GnG",
+      "prompt": "5 × 8",
+      "answer": "40",
+      "wrong": [
+       "45",
+       "35",
+       "48"
+      ]
+     },
+     {
+      "id": "szhgelOEy07t",
+      "prompt": "5 × 9",
+      "answer": "45",
+      "wrong": [
+       "50",
+       "40",
+       "54"
+      ]
+     },
+     {
+      "id": "5AyzbPGT5G9R",
+      "prompt": "5 × 10",
+      "answer": "50",
+      "wrong": [
+       "55",
+       "45",
+       "60"
+      ]
+     },
+     {
+      "id": "9hhquOJQ9Q9J",
+      "prompt": "6 × 1",
+      "answer": "6",
+      "wrong": [
+       "12",
+       "7",
+       "5"
+      ]
+     },
+     {
+      "id": "1HvbHZKKA8tK",
+      "prompt": "6 × 2",
+      "answer": "12",
+      "wrong": [
+       "18",
+       "6",
+       "14"
+      ]
+     },
+     {
+      "id": "XH88_78-oe67",
+      "prompt": "6 × 3",
+      "answer": "18",
+      "wrong": [
+       "24",
+       "12",
+       "21"
+      ]
+     },
+     {
+      "id": "LUec08AsFSCt",
+      "prompt": "6 × 4",
+      "answer": "24",
+      "wrong": [
+       "30",
+       "18",
+       "28"
+      ]
+     },
+     {
+      "id": "26wv1d9wbKiu",
+      "prompt": "6 × 5",
+      "answer": "30",
+      "wrong": [
+       "36",
+       "24",
+       "35"
+      ]
+     },
+     {
+      "id": "EzZO-JpveRnX",
+      "prompt": "6 × 6",
+      "answer": "36",
+      "wrong": [
+       "42",
+       "30",
+       "46"
+      ]
+     },
+     {
+      "id": "Rxt3MVFfZVa2",
+      "prompt": "6 × 7",
+      "answer": "42",
+      "wrong": [
+       "48",
+       "36",
+       "49"
+      ]
+     },
+     {
+      "id": "7Mc9na6M2_GO",
+      "prompt": "6 × 8",
+      "answer": "48",
+      "wrong": [
+       "54",
+       "42",
+       "56"
+      ]
+     },
+     {
+      "id": "ip3EB6IkpTB9",
+      "prompt": "6 × 9",
+      "answer": "54",
+      "wrong": [
+       "60",
+       "48",
+       "63"
+      ]
+     },
+     {
+      "id": "7h4uUwkwrbwD",
+      "prompt": "6 × 10",
+      "answer": "60",
+      "wrong": [
+       "66",
+       "54",
+       "70"
+      ]
+     },
+     {
+      "id": "A0NZ614jBuKR",
+      "prompt": "7 × 1",
+      "answer": "7",
+      "wrong": [
+       "14",
+       "8",
+       "6"
+      ]
+     },
+     {
+      "id": "jWGUO98qGbSS",
+      "prompt": "7 × 2",
+      "answer": "14",
+      "wrong": [
+       "21",
+       "7",
+       "16"
+      ]
+     },
+     {
+      "id": "b1lR3jceKHpJ",
+      "prompt": "7 × 3",
+      "answer": "21",
+      "wrong": [
+       "28",
+       "14",
+       "24"
+      ]
+     },
+     {
+      "id": "IyFPyO9V9cwW",
+      "prompt": "7 × 4",
+      "answer": "28",
+      "wrong": [
+       "35",
+       "21",
+       "32"
+      ]
+     },
+     {
+      "id": "tQ1Q0PsiklkP",
+      "prompt": "7 × 5",
+      "answer": "35",
+      "wrong": [
+       "42",
+       "28",
+       "40"
+      ]
+     },
+     {
+      "id": "1ZuLr78Bttyy",
+      "prompt": "7 × 6",
+      "answer": "42",
+      "wrong": [
+       "49",
+       "35",
+       "48"
+      ]
+     },
+     {
+      "id": "ZxHrbak2GXKi",
+      "prompt": "7 × 7",
+      "answer": "49",
+      "wrong": [
+       "56",
+       "42",
+       "59"
+      ]
+     },
+     {
+      "id": "CYG4wqJdaQbN",
+      "prompt": "7 × 8",
+      "answer": "56",
+      "wrong": [
+       "63",
+       "49",
+       "64"
+      ]
+     },
+     {
+      "id": "Y7aJUjA73qkh",
+      "prompt": "7 × 9",
+      "answer": "63",
+      "wrong": [
+       "70",
+       "56",
+       "72"
+      ]
+     },
+     {
+      "id": "52kGKoEw0MaJ",
+      "prompt": "7 × 10",
+      "answer": "70",
+      "wrong": [
+       "77",
+       "63",
+       "80"
+      ]
+     },
+     {
+      "id": "niW6DU52g_yx",
+      "prompt": "8 × 1",
+      "answer": "8",
+      "wrong": [
+       "16",
+       "9",
+       "7"
+      ]
+     },
+     {
+      "id": "BjNC_RX7CB_7",
+      "prompt": "8 × 2",
+      "answer": "16",
+      "wrong": [
+       "24",
+       "8",
+       "18"
+      ]
+     },
+     {
+      "id": "uJce1lsrcuIO",
+      "prompt": "8 × 3",
+      "answer": "24",
+      "wrong": [
+       "32",
+       "16",
+       "27"
+      ]
+     },
+     {
+      "id": "xEPV7Q_kcJe9",
+      "prompt": "8 × 4",
+      "answer": "32",
+      "wrong": [
+       "40",
+       "24",
+       "36"
+      ]
+     },
+     {
+      "id": "XNGlSdz2ywE9",
+      "prompt": "8 × 5",
+      "answer": "40",
+      "wrong": [
+       "48",
+       "32",
+       "45"
+      ]
+     },
+     {
+      "id": "k98_iSPFirys",
+      "prompt": "8 × 6",
+      "answer": "48",
+      "wrong": [
+       "56",
+       "40",
+       "54"
+      ]
+     },
+     {
+      "id": "AlKxKTHit4m0",
+      "prompt": "8 × 7",
+      "answer": "56",
+      "wrong": [
+       "64",
+       "48",
+       "63"
+      ]
+     },
+     {
+      "id": "Qjkx7ME3pjzN",
+      "prompt": "8 × 8",
+      "answer": "64",
+      "wrong": [
+       "72",
+       "56",
+       "74"
+      ]
+     },
+     {
+      "id": "PqUyDQTB-Myl",
+      "prompt": "8 × 9",
+      "answer": "72",
+      "wrong": [
+       "80",
+       "64",
+       "81"
+      ]
+     },
+     {
+      "id": "jaOgJJO7miGf",
+      "prompt": "8 × 10",
+      "answer": "80",
+      "wrong": [
+       "88",
+       "72",
+       "90"
+      ]
+     },
+     {
+      "id": "5kM5HeHBA77A",
+      "prompt": "9 × 1",
+      "answer": "9",
+      "wrong": [
+       "18",
+       "10",
+       "8"
+      ]
+     },
+     {
+      "id": "5t_Wvz2aaF-b",
+      "prompt": "9 × 2",
+      "answer": "18",
+      "wrong": [
+       "27",
+       "9",
+       "20"
+      ]
+     },
+     {
+      "id": "IS_Pn2jPfr4A",
+      "prompt": "9 × 3",
+      "answer": "27",
+      "wrong": [
+       "36",
+       "18",
+       "30"
+      ]
+     },
+     {
+      "id": "vgzNHIWGnSdG",
+      "prompt": "9 × 4",
+      "answer": "36",
+      "wrong": [
+       "45",
+       "27",
+       "40"
+      ]
+     },
+     {
+      "id": "D1J_CxglP-CC",
+      "prompt": "9 × 5",
+      "answer": "45",
+      "wrong": [
+       "54",
+       "36",
+       "50"
+      ]
+     },
+     {
+      "id": "OMlTNYXDpXh3",
+      "prompt": "9 × 6",
+      "answer": "54",
+      "wrong": [
+       "63",
+       "45",
+       "60"
+      ]
+     },
+     {
+      "id": "TJzSd-q131zd",
+      "prompt": "9 × 7",
+      "answer": "63",
+      "wrong": [
+       "72",
+       "54",
+       "70"
+      ]
+     },
+     {
+      "id": "6TkixvY32G_l",
+      "prompt": "9 × 8",
+      "answer": "72",
+      "wrong": [
+       "81",
+       "63",
+       "80"
+      ]
+     },
+     {
+      "id": "EYjNpo0MnM_H",
+      "prompt": "9 × 9",
+      "answer": "81",
+      "wrong": [
+       "90",
+       "72",
+       "91"
+      ]
+     },
+     {
+      "id": "Pv-cwRTQlUDL",
+      "prompt": "9 × 10",
+      "answer": "90",
+      "wrong": [
+       "99",
+       "81",
+       "100"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000
+ }
+}

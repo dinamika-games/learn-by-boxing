@@ -1,0 +1,74 @@
+{
+  "classes": [
+    "none",
+    "straight_left",
+    "straight_right",
+    "hook_left",
+    "hook_right",
+    "uppercut_left",
+    "uppercut_right"
+  ],
+  "offsets": [
+    0.0,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "features": {
+    "kind": "kinematics",
+    "positions": [
+      0.0,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "kinematics": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3
+    ],
+    "stats": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ]
+  },
+  "format": "xgboost",
+  "model": "moves_xgboost.json",
+  "trained_on": [
+    "active-p1-20261206-210553.zip",
+    "active-p1-20261207-125620.zip",
+    "active-p1-20261207-130815.zip",
+    "fight-game-adult1-20261207-212314.zip",
+    "music-game-adult1-20261207-221654.zip",
+    "music-game-adult2-20261207-224015.zip",
+    "music-game-child1-20261208-165141.zip",
+    "music-game-kid1-20261208-130210.zip",
+    "music-game-kid1-20261208-130934.zip",
+    "nopunch-p1-20261206-191941.zip",
+    "nopunch-p1-20261206-192605.zip",
+    "nopunch-p1-20261206-203910.zip",
+    "punches-adult1-20261216-150423-excerpt.zip",
+    "punches-p1-20261206-180245-excerpt.zip",
+    "punches-p1-20261206-181904-excerpt.zip",
+    "punches-p1-20261206-183107-excerpt.zip",
+    "punches-p1-20261206-190516-excerpt.zip",
+    "punches-p1-20261206-202607-excerpt.zip",
+    "punches-p1-20261206-205418-excerpt.zip"
+  ],
+  "label_shift": 0.15,
+  "samples": 1480860,
+  "note": "Made with dev/moves/ml/export.py; see dev/moves/README.md."
+}
