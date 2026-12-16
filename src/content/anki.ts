@@ -464,8 +464,11 @@ function progress(c: Record<string, unknown>, created: number, now: number): Rev
   const due = Number(c.due);
   const ease = Number(c.factor) > 0 ? Number(c.factor) / 1000 : OPTIONS.startingEase;
   const base = { ease, reps: Number(c.reps), lapses: Number(c.lapses), last: now };
-  // NOTE: Anki counts the days of a review from the creation of the collection, which starts at the rollover hour.
-  const dayDue = (days: number) => startOfDay(dayOf(created) + days);
+  // NOTE: Anki counts the days of a review from the creation of the collection, by the time gone since then: today
+  // is the day number of the time gone in whole days. Which calendar day the creation falls on depends on the time
+  // zone (a collection created at the rollover in Zurich was created on the day before in London), so go from today.
+  const today = Math.floor((now - created) / (24 * 60 * 60 * 1000));
+  const dayDue = (days: number) => startOfDay(dayOf(now) + days - today);
   switch (type) {
     case 0:
       return null;
