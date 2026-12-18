@@ -260,7 +260,7 @@ export class Coach {
     const punch = KEYS[e.code];
     if (punch !== undefined) {
       e.preventDefault();
-      this.move({ time: now(), name: punch, probability: 1 });
+      this.move({ time: now(), name: punch, probability: 1, player: 0 });
     }
   }
 

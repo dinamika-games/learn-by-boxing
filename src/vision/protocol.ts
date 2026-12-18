@@ -9,21 +9,28 @@ export type ToWorker =
   /** Whether the player points at the buttons (the menus): then YOLOX finds the head and the hands instead of the pose. */
   | { type: "pointing"; on: boolean }
   /** The moves which may fire (the punches of the level), or null for all. */
-  | { type: "moves"; names: string[] | null };
+  | { type: "moves"; names: string[] | null }
+  /** How many box: one in the whole picture, or two, each in a half of it (see playerRegion in pose.ts). */
+  | { type: "players"; count: 1 | 2 };
 
 export interface PoseMessage {
   type: "pose";
   timestamp: number;
   width: number;
   height: number;
-  /** 17 key points as x, y, score in pixels of the frame (not mirrored), or null if nobody is seen (and while pointing). */
-  keypoints: number[] | null;
-  moves: { time: number; name: string; probability: number }[];
+  /**
+   * The pose of each player (one or two): 17 key points as x, y, score in pixels of the frame (not mirrored), or null
+   * if the player is not seen; all null while pointing.
+   */
+  poses: (number[] | null)[];
+  /** The moves, each of a player (the index into poses). */
+  moves: { time: number; name: string; probability: number; player: number }[];
   /** While pointing: the heads and the hands of YOLOX, each as x0, y0, x1, y1, score in pixels of the frame; else null. */
   heads: number[] | null;
   hands: number[] | null;
   milliseconds: number;
-  tracking: boolean;
+  /** Whether each player is followed from frame to frame. */
+  tracking: boolean[];
 }
 
 /** The parameters of a text of the catalog (see i18n.ts). */

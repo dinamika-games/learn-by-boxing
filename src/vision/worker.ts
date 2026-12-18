@@ -4,13 +4,17 @@
 // the player at the start and whenever they were lost. Each pose goes to the
 // move classifier, whose moves go back to the game.
 //
+// Two players each have a half of the picture, a tracker and a classifier of
+// their own: RTMO finds each in their half, and a player who strays far into
+// the half of the other is lost and found again.
+//
 // In the menus, the player points at the buttons: then YOLOX finds the head
 // and the hands instead, on every frame, and the pose does not run.
 
 // NOTE: The WebGPU build: it runs the networks on the graphics card where the browser offers WebGPU, else on the CPU (WebAssembly).
 import * as ort from "onnxruntime-web/webgpu";
 import { MoveClassifier, type MoveDescription } from "./moveClassifier";
-import { pickPlayer, poseNumbers, type Frame, type Pose } from "./pose";
+import { inRegion, pickPlayer, playerRegion, poseNumbers, type Frame, type Pose } from "./pose";
 import { RTMO_INPUT_SIZE, rtmoDecode, rtmoPreprocess } from "./rtmo";
 import { RTMPOSE_HEIGHT, RTMPOSE_WIDTH, RtmPoseTracker } from "./rtmpose";
 import { YOLOX_HEIGHT, YOLOX_WIDTH, YoloxClass, yoloxDecode, yoloxPreprocess } from "./yolox";
@@ -19,8 +23,10 @@ import type { FromWorker, TextParams, ToWorker } from "./protocol";
 declare const self: DedicatedWorkerGlobalScope;
 
 let rtmo: ort.InferenceSession | null = null;
-let tracker: RtmPoseTracker | null = null;
-let classifier: MoveClassifier | null = null;
+/** A tracker and a classifier for each player (the second only once two play). */
+const trackers: RtmPoseTracker[] = [];
+const classifiers: MoveClassifier[] = [];
+let players: 1 | 2 = 1;
 let canvas: OffscreenCanvas | null = null;
 let context: OffscreenCanvasRenderingContext2D | null = null;
 let yolox: ort.InferenceSession | null = null;
@@ -104,17 +110,19 @@ async function init(base: string): Promise<void> {
   post({ type: "status", key: "vision.loading.classifier" });
   const description = (await (await fetch(model("moves/moves.json"))).json()) as MoveDescription;
   const trees = await (await fetch(model(`moves/${description.model}`))).text();
-  classifier = MoveClassifier.fromDescription(description, trees);
-  classifier.setAllowed(allowed);
+  const classifier = MoveClassifier.fromDescription(description, trees);
+  classifiers.push(classifier, classifier.twin());
+  classifiers.forEach((c) => c.setAllowed(allowed));
 
   post({ type: "status", key: "vision.loading.pose" });
   const rtmpose = await createSession(await fetchBytes(model("rtmpose/rtmpose_t_body7_256x192.onnx")));
-  tracker = new RtmPoseTracker(async (input) => {
+  const runPose = async (input: Float32Array) => {
     const out = await rtmpose.run({
       [rtmpose.inputNames[0]]: new ort.Tensor("float32", input, [1, 3, RTMPOSE_HEIGHT, RTMPOSE_WIDTH]),
     });
     return { simccX: out.simcc_x.data as Float32Array, simccY: out.simcc_y.data as Float32Array };
-  });
+  };
+  trackers.push(new RtmPoseTracker(runPose), new RtmPoseTracker(runPose));
 
   post({ type: "status", key: "vision.loading.person" });
   rtmo = await createSession(await fetchBytes(model("rtmo/rtmo_t_body7_416x416.onnx")));
@@ -124,12 +132,13 @@ async function init(base: string): Promise<void> {
   post({ type: "ready", threads: ort.env.wasm.numThreads ?? 1, backend });
 }
 
-async function findPlayer(frame: Frame): Promise<Pose | null> {
+/** All the persons RTMO sees in the frame. */
+async function findPersons(frame: Frame): Promise<Pose[]> {
   const box = rtmoPreprocess(frame, RTMO_INPUT_SIZE, rtmoInput);
   const out = await rtmo!.run({
     [rtmo!.inputNames[0]]: new ort.Tensor("float32", rtmoInput, [1, 3, RTMO_INPUT_SIZE, RTMO_INPUT_SIZE]),
   });
-  return pickPlayer(rtmoDecode(out.dets.data as Float32Array, out.keypoints.data as Float32Array, box), 0.5, frame.width);
+  return rtmoDecode(out.dets.data as Float32Array, out.keypoints.data as Float32Array, box);
 }
 
 /** The heads and the hands in the frame, each as x0, y0, x1, y1, score. */
@@ -185,35 +194,54 @@ async function processFrame(image: VideoFrame | ImageBitmap, timestamp: number):
       timestamp,
       width: frame.width,
       height: frame.height,
-      keypoints: null,
+      poses: Array.from({ length: players }, () => null),
       moves: [],
       heads,
       hands,
       milliseconds: performance.now() - started,
-      tracking: false,
+      tracking: Array.from({ length: players }, () => false),
     });
     return;
   }
 
-  let pose: Pose | null = null;
-  let found = false;
-  if (tracker!.tracking) {
-    pose = await tracker!.track(frame);
-    found = pose !== null;
-  } else {
-    pose = await findPlayer(frame);
-    found = true;
-    if (pose !== null) {
-      tracker!.seed(pose);
+  // NOTE: Follow each player in the box of their last pose; RTMO runs (once for both) only while one is not followed.
+  const poses: (Pose | null)[] = [];
+  const found: boolean[] = [];
+  let persons: Pose[] | null = null;
+  for (let i = 0; i < players; i++) {
+    const tracker = trackers[i];
+    const region = playerRegion(i, players, frame.width);
+    let pose: Pose | null;
+    if (tracker.tracking) {
+      pose = await tracker.track(frame);
+      if (pose !== null && players > 1 && !inRegion(pose, region, 0.3)) {
+        tracker.lose();
+        pose = null;
+      }
+      found.push(pose !== null);
+    } else {
+      persons ??= await findPersons(frame);
+      pose = players > 1 ? pickPlayer(persons, 0.5, frame.width, region) : pickPlayer(persons, 0.5, frame.width);
+      found.push(true);
+      if (pose !== null) {
+        tracker.seed(pose);
+      }
     }
+    poses.push(pose);
   }
 
-  let moves: { time: number; name: string; probability: number }[] = [];
-  if (found) {
+  const moves: { time: number; name: string; probability: number; player: number }[] = [];
+  for (let i = 0; i < players; i++) {
+    if (!found[i]) {
+      continue;
+    }
+    const pose = poses[i];
     if (pose === null) {
-      classifier!.reset();
+      classifiers[i].reset();
     } else {
-      moves = classifier!.observe(timestamp, poseNumbers(pose, numbers));
+      for (const move of classifiers[i].observe(timestamp, poseNumbers(pose, numbers))) {
+        moves.push({ ...move, player: i });
+      }
     }
   }
 
@@ -222,12 +250,12 @@ async function processFrame(image: VideoFrame | ImageBitmap, timestamp: number):
     timestamp,
     width: frame.width,
     height: frame.height,
-    keypoints: pose === null ? null : pose.keypoints.flatMap((k) => [k.x, k.y, k.score]),
+    poses: poses.map((pose) => (pose === null ? null : pose.keypoints.flatMap((k) => [k.x, k.y, k.score]))),
     moves,
     heads: null,
     hands: null,
     milliseconds: performance.now() - started,
-    tracking: tracker!.tracking,
+    tracking: trackers.slice(0, players).map((tracker) => tracker.tracking),
   });
 }
 
@@ -288,16 +316,22 @@ self.onmessage = async (event: MessageEvent<ToWorker>) => {
       await processFrame(message.image, message.timestamp);
       post({ type: "want" });
     } else if (message.type === "reset") {
-      classifier?.reset();
+      classifiers.forEach((c) => c.reset());
     } else if (message.type === "moves") {
       allowed = message.names;
-      classifier?.setAllowed(allowed);
-      classifier?.reset();
+      classifiers.forEach((c) => {
+        c.setAllowed(allowed);
+        c.reset();
+      });
     } else if (message.type === "pointing") {
       pointing = message.on;
       // NOTE: The player moved meanwhile: find them afresh when the fight starts.
-      tracker?.lose();
-      classifier?.reset();
+      trackers.forEach((t) => t.lose());
+      classifiers.forEach((c) => c.reset());
+    } else if (message.type === "players") {
+      players = message.count;
+      trackers.forEach((t) => t.lose());
+      classifiers.forEach((c) => c.reset());
     }
   } catch (error) {
     postError(error);

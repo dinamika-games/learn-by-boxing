@@ -73,13 +73,13 @@ export class MoveClassifier {
 
   constructor(
     readonly classes: readonly string[],
-    features: FeatureSpec | readonly number[],
+    private readonly spec: FeatureSpec | readonly number[],
     private readonly model: GradientBoostedTrees,
   ) {
     if (model.classCount !== classes.length) {
       throw new Error(`The model gives ${model.classCount} classes, but the description lists ${classes.length}.`);
     }
-    this.features = new MoveFeatures(features);
+    this.features = new MoveFeatures(spec);
     if (model.featureCount !== this.features.count) {
       throw new Error(`The model reads ${model.featureCount} features, but the game computes ${this.features.count}.`);
     }
@@ -121,6 +121,11 @@ export class MoveClassifier {
       throw new Error(`Only the XGBoost move models run in the browser, but got: ${description.format}`);
     }
     return new MoveClassifier(description.classes, description.features ?? description.offsets, GradientBoostedTrees.fromJson(modelJson as string));
+  }
+
+  /** A classifier of the same model with a state of its own, for a second player (the trees are shared). */
+  twin(): MoveClassifier {
+    return new MoveClassifier(this.classes, this.spec, this.model);
   }
 
   /** Let only these moves fire (e.g., the punches of the level), or all of them again with null. */

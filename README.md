@@ -31,6 +31,17 @@ Beat the opponent to win the level and open the next one.
 * **On a phone**, the screens have a layout of their own, upright or sideways: the menus fill the screen, the levels are a list, and in a fight the card is at the top and the answers are at the bottom, where your thumbs are. Without a keyboard, the ❚❚ button in the corner pauses.
 * **The time to answer adapts to you**, per deck: it shrinks as you answer quickly and grows when the clock beats you.
 * **The cards you miss come back more often**, and a level can mix in the cards of the levels before it.
+* **Two players** box each other: player 1 on the left, player 2 on the right, side by side in front of the camera.
+  The camera picture is split down the middle, and each player boxes in their own half (`playerRegion` in `src/vision/pose.ts`): the vision finds and follows one player in each half, each with a move classifier of their own, and loses a player who strays far into the half of the other.
+  "Start" asks who boxes:
+  * **one player**, against the opponents of the levels (as above);
+  * **two players: sparring**: both answer every card; once both did (or the time is up), every right answer lands a punch on the other, the quicker first. Which answer a player picked shows only then, so that the other can not copy it;
+  * **two players: first decides**: the first punch counts: right, and it lands on the other; wrong, and the other lands one on you.
+
+  Each picks their session (or makes a new one), and the two play any level which either of them opened.
+  Every player keeps their own stats of the cards and timing; the time to answer is the longer of the two, and the cards either has trouble with come more often.
+  The levels open only in the fights of one player.
+  Without a camera, player 1 uses Q/E and A/D (and Z/C), player 2 U/O and J/L (and M/.) or the number pad.
 * **Sessions:** every player has their own session with their own progress, so a class can share one computer.
   A new session picks its boxer, the male or the female one, and the colors of the hair, the shorts, the gloves and the shoes (🎨 next to a session changes them later).
 
@@ -129,7 +140,7 @@ The code:
 * `src/content/`: the decks (`model.ts`), the sanitizer, the import and export (`interchange.ts`), and the import from Anki (`anki.ts`; SQLite by [sql.js](https://github.com/sql-js/sql.js), zstd by [fzstd](https://github.com/101arrowz/fzstd), zip by [fflate](https://github.com/101arrowz/fflate), loaded only to import).
 * `src/quiz/`: the punches of the answers, the questions, the adaptive timing, and the scheduling of the flashcards (`review.ts`).
 * `src/editor/`: the editor.
-* `src/game/`: the arena, the boxers (faceted polygons, posed by inverse kinematics), the sounds, the fight and the flashcards.
+* `src/game/`: the arena, the boxers (faceted polygons, posed by inverse kinematics), the sounds, the fight, the duel of two players (`duel.ts`) and the flashcards.
 * `src/vision/`: the pose estimation and the move classifier; they run in a web worker.
 * `src/storage.ts`: the decks and the sessions in the browser; `src/library.ts`: the decks which come with the game.
 * `public/models/`: the models, with their licenses (RTMO, RTMPose and YOLOX: Apache-2.0).

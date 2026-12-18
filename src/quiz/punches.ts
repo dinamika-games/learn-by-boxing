@@ -76,3 +76,38 @@ export function keyHelp(choices: Choices): string {
     .map((pair) => pair.map((slot) => t("keys.pair", { key: keyLabelOf(choices, slot), punch: t(`punch.${PUNCHES[slot]}.lower`) })).join(", "))
     .join("; ");
 }
+
+/**
+ * The keys of two players at one keyboard, row by row as on the screen: the first on the left of the keyboard (Q/E,
+ * A/D, Z/C), the second on its right (U/O, J/L, M/.; or the number pad). No digits: they would be of either.
+ */
+const DUEL_ROWS: [string, string][][] = [
+  KEY_ROWS,
+  [["KeyU", "KeyO"], ["KeyJ", "KeyL"], ["KeyM", "Period"]],
+];
+
+/** Which player and slot a key picks, when two play at one keyboard. */
+export function duelKeyMap(choices: Choices): Record<string, { player: number; slot: number }> {
+  const map: Record<string, { player: number; slot: number }> = {};
+  rowsOf(choices).forEach(([left, right], r) => {
+    for (let player = 0; player < 2; player++) {
+      map[DUEL_ROWS[player][r][0]] = { player, slot: left };
+      map[DUEL_ROWS[player][r][1]] = { player, slot: right };
+    }
+    map[NUMPAD_ROWS[r][0]] = { player: 1, slot: left };
+    map[NUMPAD_ROWS[r][1]] = { player: 1, slot: right };
+  });
+  return map;
+}
+
+/** The letters of the keys of a slot for two players ("Q · U"), for the hints. */
+export function duelKeyLabelOf(choices: Choices, slot: number): string {
+  const rows = rowsOf(choices);
+  for (let r = 0; r < rows.length; r++) {
+    const side = rows[r].indexOf(slot);
+    if (side >= 0) {
+      return DUEL_ROWS.map((keys) => (keys[r][side] === "Period" ? "." : keys[r][side].slice(3))).join(" · ");
+    }
+  }
+  return "";
+}

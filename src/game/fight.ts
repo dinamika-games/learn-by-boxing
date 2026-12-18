@@ -200,29 +200,7 @@ export class Fight {
     this.shownAt = now();
     this.deadline = this.shownAt + this.progress.timing[this.mode].limit;
     this.lastTick = -1;
-    const card = this.hud.querySelector<HTMLElement>(".prompt")!;
-    renderInto(card, this.question.card.prompt);
-    const length = [...plainText(this.question.card.prompt)].length;
-    card.classList.toggle("long", length > 1);
-    card.classList.toggle("very-long", length > 24);
-    card.classList.toggle("has-image", card.querySelector("img") !== null);
-    card.style.setProperty("--chars", String(Math.max(1, Math.min(length, 24))));
-    card.classList.remove("pop");
-    void card.offsetWidth;
-    card.classList.add("pop");
-    // NOTE: All the answers in the size of the longest (the smallest), so that the size gives none of them away.
-    const n = Math.max(1, ...this.question.options.map((option) => (option === null ? 1 : [...plainText(option)].length)));
-    this.hud.querySelectorAll<HTMLElement>(".option").forEach((el) => {
-      const slot = Number(el.dataset.slot);
-      const option = this.question!.options[slot];
-      el.classList.remove("right", "wrong", "dim");
-      el.classList.toggle("empty", option === null);
-      const answer = el.querySelector<HTMLElement>(".answer")!;
-      renderInto(answer, option ?? "—");
-      answer.classList.toggle("medium", n > 6);
-      answer.classList.toggle("long", n > 14);
-      answer.classList.toggle("very-long", n > 40);
-    });
+    renderQuestion(this.hud, this.question);
     this.hud.querySelector(".options")!.classList.add("live");
   }
 
@@ -351,64 +329,25 @@ export class Fight {
   }
 
   private announce(text: string, kind: string, ms: number): void {
-    const banner = document.createElement("div");
-    banner.className = `banner ${kind}`;
-    banner.textContent = text;
-    banner.style.setProperty("--ms", `${ms}ms`);
-    this.hud.querySelector(".banners")!.appendChild(banner);
-    window.setTimeout(() => banner.remove(), ms + 50);
+    announce(this.hud, text, kind, ms);
   }
 
   private flashHint(text: string): void {
-    const hint = this.hud.querySelector<HTMLElement>(".hint")!;
-    hint.textContent = text;
-    hint.classList.remove("teach", "show");
-    void hint.offsetWidth;
-    hint.classList.add("show");
+    flashHint(this.hud, text);
   }
 
-  /** After a miss: the prompt and its right answer. */
   private teach(q: Question): void {
-    const hint = this.hud.querySelector<HTMLElement>(".hint")!;
-    const prompt = document.createElement("span");
-    const answer = document.createElement("span");
-    renderInto(prompt, q.card.prompt);
-    renderInto(answer, q.card.answer);
-    hint.replaceChildren(prompt, document.createTextNode(" = "), answer);
-    hint.classList.remove("show");
-    hint.classList.add("teach");
-    void hint.offsetWidth;
-    hint.classList.add("show");
+    teach(this.hud, q);
   }
 
   private updateBars(): void {
-    const set = (selector: string, value: number) => {
-      const bar = this.hud.querySelector<HTMLElement>(selector)!;
-      bar.querySelector<HTMLElement>(".fill")!.style.width = `${value * 100}%`;
-      // NOTE: The red trail shrinks a moment later, as in the fighting games.
-      window.setTimeout(() => (bar.querySelector<HTMLElement>(".trail")!.style.width = `${value * 100}%`), 400);
-      bar.classList.toggle("low", value < 0.3);
-    };
-    set(".bar.player", this.playerHealth);
-    set(".bar.opponent", this.opponentHealth);
+    setBar(this.hud, ".bar.player", this.playerHealth);
+    setBar(this.hud, ".bar.opponent", this.opponentHealth);
   }
 
   private buildHud(): void {
     const choices = this.level.choices;
-    const options = rowsOf(choices)
-      .flat()
-      .map((slot) => {
-        const p = PUNCHES[slot];
-        const kind = p.startsWith("hook") ? "hook" : p.startsWith("uppercut") ? "upper" : "jab";
-        return `
-      <button class="option ${p}" data-slot="${slot}">
-        <span class="glove ${p.endsWith("left") ? "l" : "r"} ${kind}"></span>
-        <span class="punch">${escapeHtml(punchLabel(p))}</span>
-        <span class="answer"></span>
-        <span class="keyhint">${keyLabelOf(choices, slot)}</span>
-      </button>`;
-      })
-      .join("");
+    const options = optionsMarkup(choices, (slot) => keyLabelOf(choices, slot));
     // NOTE: Only our own markup goes through innerHTML; the names are escaped, the cards are rendered as nodes in ask().
     this.hud.innerHTML = `
       <div class="top">
@@ -443,4 +382,92 @@ export class Fight {
     this.hud.querySelector(".pause-button")!.addEventListener("click", () => this.togglePause());
     this.hud.querySelector(".leave")!.addEventListener("click", () => this.onLeave());
   }
+}
+
+// ---------------------------------------------------------------- the parts of the HUD, shared with the duel
+
+/** The buttons of the answers, one per punch, where the punches go (see rowsOf); `keys` gives the hint of a slot's key. */
+export function optionsMarkup(choices: Level["choices"], keys: (slot: number) => string): string {
+  return rowsOf(choices)
+    .flat()
+    .map((slot) => {
+      const p = PUNCHES[slot];
+      const kind = p.startsWith("hook") ? "hook" : p.startsWith("uppercut") ? "upper" : "jab";
+      return `
+      <button class="option ${p}" data-slot="${slot}">
+        <span class="glove ${p.endsWith("left") ? "l" : "r"} ${kind}"></span>
+        <span class="punch">${escapeHtml(punchLabel(p))}</span>
+        <span class="answer"></span>
+        <span class="keyhint">${escapeHtml(keys(slot))}</span>
+      </button>`;
+    })
+    .join("");
+}
+
+/** Show the prompt of a question and its answers, each on its punch, and let them be picked. */
+export function renderQuestion(hud: HTMLElement, question: Question): void {
+  const card = hud.querySelector<HTMLElement>(".prompt")!;
+  renderInto(card, question.card.prompt);
+  const length = [...plainText(question.card.prompt)].length;
+  card.classList.toggle("long", length > 1);
+  card.classList.toggle("very-long", length > 24);
+  card.classList.toggle("has-image", card.querySelector("img") !== null);
+  card.style.setProperty("--chars", String(Math.max(1, Math.min(length, 24))));
+  card.classList.remove("pop");
+  void card.offsetWidth;
+  card.classList.add("pop");
+  // NOTE: All the answers in the size of the longest (the smallest), so that the size gives none of them away.
+  const n = Math.max(1, ...question.options.map((option) => (option === null ? 1 : [...plainText(option)].length)));
+  hud.querySelectorAll<HTMLElement>(".option").forEach((el) => {
+    const slot = Number(el.dataset.slot);
+    const option = question.options[slot];
+    el.classList.remove("right", "wrong", "dim");
+    el.classList.toggle("empty", option === null);
+    const answer = el.querySelector<HTMLElement>(".answer")!;
+    renderInto(answer, option ?? "—");
+    answer.classList.toggle("medium", n > 6);
+    answer.classList.toggle("long", n > 14);
+    answer.classList.toggle("very-long", n > 40);
+  });
+  hud.querySelector(".options")!.classList.add("live");
+}
+
+/** A banner across the middle of the screen, for a while. */
+export function announce(hud: HTMLElement, text: string, kind: string, ms: number): void {
+  const banner = document.createElement("div");
+  banner.className = `banner ${kind}`;
+  banner.textContent = text;
+  banner.style.setProperty("--ms", `${ms}ms`);
+  hud.querySelector(".banners")!.appendChild(banner);
+  window.setTimeout(() => banner.remove(), ms + 50);
+}
+
+export function flashHint(hud: HTMLElement, text: string): void {
+  const hint = hud.querySelector<HTMLElement>(".hint")!;
+  hint.textContent = text;
+  hint.classList.remove("teach", "show");
+  void hint.offsetWidth;
+  hint.classList.add("show");
+}
+
+/** After a miss: the prompt and its right answer. */
+export function teach(hud: HTMLElement, q: Question): void {
+  const hint = hud.querySelector<HTMLElement>(".hint")!;
+  const prompt = document.createElement("span");
+  const answer = document.createElement("span");
+  renderInto(prompt, q.card.prompt);
+  renderInto(answer, q.card.answer);
+  hint.replaceChildren(prompt, document.createTextNode(" = "), answer);
+  hint.classList.remove("show");
+  hint.classList.add("teach");
+  void hint.offsetWidth;
+  hint.classList.add("show");
+}
+
+/** Set a bar of health; the red trail shrinks a moment later, as in the fighting games. */
+export function setBar(hud: HTMLElement, selector: string, value: number): void {
+  const bar = hud.querySelector<HTMLElement>(selector)!;
+  bar.querySelector<HTMLElement>(".fill")!.style.width = `${value * 100}%`;
+  window.setTimeout(() => (bar.querySelector<HTMLElement>(".trail")!.style.width = `${value * 100}%`), 400);
+  bar.classList.toggle("low", value < 0.3);
 }

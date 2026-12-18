@@ -36,6 +36,13 @@ describe("framing", () => {
     expect(framingOf(player(), W, H)).toBe("ok");
   });
 
+  it("centers each of two players in their own half", () => {
+    const left = { x0: W / 2, x1: W };
+    expect(framingOf(player({ x: 480 }), W, H, false, left)).toBe("ok");
+    expect(framingOf(player({ x: 330 }), W, H, false, left)).toBe("center");
+    expect(framingOf(player({ x: 480 }), W, H)).toBe("ok");
+  });
+
   it("asks a player who is too far to step closer", () => {
     expect(framingOf(player({ torso: 0.15 * H, top: 200 }), W, H)).toBe("closer");
   });

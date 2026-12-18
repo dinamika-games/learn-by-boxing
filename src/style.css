@@ -1389,6 +1389,139 @@ body.backdrop.camera-behind .levels-screen {
   opacity: 0.5;
 }
 
+/* ---------------------------------------------------------------- one player or two
+
+   NOTE: The first of two players is red and stands on the left, the second blue on the right (also PLAYER_COLORS in
+   main.ts). */
+:root {
+  --p1: #ff4d6a;
+  --p2: #4d8dff;
+}
+
+.players-screen {
+  width: min(52em, 96vw);
+}
+
+.players-screen .modes {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.players-screen .mode.on {
+  border-color: var(--gold);
+}
+
+.tag {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.5em;
+  height: 1.5em;
+  padding: 0 0.2em;
+  border-radius: 0.4em;
+  font-family: var(--display);
+  font-size: 0.9em;
+  color: #fff;
+  vertical-align: middle;
+}
+
+.p1 .tag,
+.pick.p1 {
+  background: var(--p1);
+}
+
+.p2 .tag,
+.pick.p2 {
+  background: var(--p2);
+}
+
+.pair-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5em;
+  text-align: left;
+}
+
+.pair-column h3 {
+  margin: 0 0 0.6em;
+}
+
+.pair-choice {
+  display: grid;
+  gap: 0.15em;
+  padding: 0.7em 1em;
+  border-radius: 0.6em;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  text-align: left;
+  font: inherit;
+}
+
+.pair-choice span {
+  opacity: 0.6;
+}
+
+.pair-column.p1 .pair-choice.on {
+  border-color: var(--p1);
+  background: rgba(255, 77, 106, 0.3);
+}
+
+.pair-column.p2 .pair-choice.on {
+  border-color: var(--p2);
+  background: rgba(77, 141, 255, 0.3);
+}
+
+.pair-screen {
+  max-width: 52em;
+}
+
+/* NOTE: The duel: the tag of each player by their name, a tick once they picked their answer (sparring hides which),
+   and after the question, who picked what. */
+#hud.duel .fighter .lock {
+  visibility: hidden;
+  color: var(--green);
+}
+
+#hud.duel .fighter.answered .lock {
+  visibility: visible;
+}
+
+#hud.duel .fighter.p1 .bar {
+  border-color: var(--p1);
+}
+
+#hud.duel .fighter.p2 .bar {
+  border-color: var(--p2);
+}
+
+.option .picks {
+  position: absolute;
+  bottom: 0.35rem;
+  right: 0.6rem;
+  display: flex;
+  gap: 0.25rem;
+}
+
+.option[class*="_right"] .picks {
+  right: auto;
+  left: 0.6rem;
+}
+
+.pick {
+  display: grid;
+  place-items: center;
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  font-family: var(--display);
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.duel-result .duel-line {
+  font-size: 1.1em;
+}
+
 /* NOTE: The flashcards of a deck: what is due, one big start, and the punches that grade. */
 .flashcards-panel {
   display: flex;

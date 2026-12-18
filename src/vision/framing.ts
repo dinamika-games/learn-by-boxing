@@ -6,6 +6,8 @@
 // picture, the shoulders around its middle. Too close, the head or the hips
 // leave the picture; too far, the arms are a few pixels long and jitter.
 
+import type { Region } from "./pose";
+
 export type Framing = "none" | "ok" | "closer" | "farther" | "center";
 
 const SCORE = 0.3;
@@ -33,8 +35,9 @@ const mean = (values: number[]) => values.reduce((a, b) => a + b, 0) / values.le
 /**
  * Judge one pose (17 key points as x, y, score, in the pixels of a picture of width × height).
  * `strict` narrows the limits by the margin of the hysteresis (for a player who is not ok now).
+ * With a region (one of two players, see playerRegion), the player is centered in it rather than in the picture.
  */
-export function framingOf(keypoints: ArrayLike<number>, width: number, height: number, strict = false): Framing {
+export function framingOf(keypoints: ArrayLike<number>, width: number, height: number, strict = false, region?: Region): Framing {
   const seen = (i: number) => keypoints[i * 3 + 2] >= SCORE;
   const x = (i: number) => keypoints[i * 3];
   const y = (i: number) => keypoints[i * 3 + 1];
@@ -63,7 +66,9 @@ export function framingOf(keypoints: ArrayLike<number>, width: number, height: n
   if (torso < LIMITS.shortest * (1 + m)) {
     return "closer";
   }
-  if (Math.abs(mean(shoulders.map(x)) / width - 0.5) > LIMITS.offCenter * (1 - m)) {
+  const x0 = region?.x0 ?? 0;
+  const across = (region?.x1 ?? width) - x0;
+  if (Math.abs((mean(shoulders.map(x)) - x0) / across - 0.5) > LIMITS.offCenter * (1 - m)) {
     return "center";
   }
   return "ok";
@@ -83,8 +88,8 @@ export class FramingTracker {
     this.hold = hold;
   }
 
-  update(t: number, keypoints: ArrayLike<number> | null, width: number, height: number): Framing {
-    const verdict = keypoints === null ? "none" : framingOf(keypoints, width, height, this.framing !== "ok");
+  update(t: number, keypoints: ArrayLike<number> | null, width: number, height: number, region?: Region): Framing {
+    const verdict = keypoints === null ? "none" : framingOf(keypoints, width, height, this.framing !== "ok", region);
     if (verdict === this.framing) {
       this.candidate = verdict;
       return this.framing;

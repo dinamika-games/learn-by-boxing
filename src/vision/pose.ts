@@ -92,21 +92,47 @@ export function unitOf(pose: Pose, threshold: number): number | null {
   return eyes !== null ? eyes * 4.4 : null;
 }
 
+/** A stretch of the picture across, in pixels of the frame: where a player stands. */
+export interface Region {
+  readonly x0: number;
+  readonly x1: number;
+}
+
+/**
+ * Where each player stands, in the pixels of the frame (not mirrored): one player has the whole picture; of two, the
+ * first stands on the left of the mirrored picture (as the players see themselves), which is the right half of the
+ * frame, and the second on the right.
+ */
+export function playerRegion(player: number, players: number, frameWidth: number): Region {
+  if (players < 2) {
+    return { x0: 0, x1: frameWidth };
+  }
+  const half = frameWidth / 2;
+  return player === 0 ? { x0: half, x1: frameWidth } : { x0: 0, x1: half };
+}
+
 /**
  * Pick the player among the persons: the biggest (closest), penalized a
- * little by the distance from the middle of the picture.
+ * little by the distance from the middle of the picture. With a region (one of
+ * two players), only the persons whose head is in it, by the distance from its
+ * middle.
  */
-export function pickPlayer(poses: readonly Pose[], threshold: number, frameWidth: number): Pose | null {
+export function pickPlayer(poses: readonly Pose[], threshold: number, frameWidth: number, region?: Region): Pose | null {
   let best: Pose | null = null;
   let bestScore = Number.NEGATIVE_INFINITY;
-  const middle = 0.5 * frameWidth;
+  const x0 = region?.x0 ?? 0;
+  const width = (region?.x1 ?? frameWidth) - x0;
+  const middle = x0 + 0.5 * width;
   for (const pose of poses) {
     const head = headOf(pose, threshold);
     const unit = unitOf(pose, threshold);
     if (head === null || unit === null) {
       continue;
     }
-    const offCenter = Math.abs(head.x - middle) / frameWidth;
+    if (region !== undefined && (head.x < region.x0 || head.x >= region.x1)) {
+      continue;
+    }
+    const offCenter = Math.abs(head.x - middle) / width;
     const score = unit * (1 - 0.5 * offCenter);
     if (score > bestScore) {
       bestScore = score;
@@ -114,6 +140,28 @@ export function pickPlayer(poses: readonly Pose[], threshold: number, frameWidth
     }
   }
   return best;
+}
+
+/**
+ * Whether a pose still stands in its region: the middle of its shoulders (else its head) is in it, or out of it by
+ * less than the margin (a fraction of the width of the region). A player of two who strays farther into the half of
+ * the other is lost, so that the two never follow the same person.
+ */
+export function inRegion(pose: Pose, region: Region, threshold: number, margin = 0.1): boolean {
+  const l = pose.keypoints[BodyPart.LeftShoulder];
+  const r = pose.keypoints[BodyPart.RightShoulder];
+  let x: number;
+  if (l.score >= threshold && r.score >= threshold) {
+    x = (l.x + r.x) / 2;
+  } else {
+    const head = headOf(pose, threshold);
+    if (head === null) {
+      return true;
+    }
+    x = head.x;
+  }
+  const slack = margin * (region.x1 - region.x0);
+  return x >= region.x0 - slack && x < region.x1 + slack;
 }
 
 /** The pose as 51 numbers: x, y and score of each key point, as the move classifier reads it. */

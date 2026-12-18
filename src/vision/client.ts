@@ -13,6 +13,8 @@ export interface Move {
   time: number;
   name: string;
   probability: number;
+  /** Who threw it: 0, or 1 for the second of two players (see setPlayers). */
+  player: number;
 }
 
 /** The clock of the vision and the game, in seconds. */
@@ -38,6 +40,7 @@ export class VisionClient {
   private wanted = false;
   private pointingOn = false;
   private allowed: string[] | null = null;
+  private playerCount: 1 | 2 = 1;
   private lastPoseAt = 0;
   private pump = 0;
 
@@ -67,6 +70,7 @@ export class VisionClient {
         this.send({ type: "pointing", on: true });
       }
       this.send({ type: "moves", names: this.allowed });
+      this.send({ type: "players", count: this.playerCount });
       // NOTE: Hand the camera itself to the worker where we can: it then takes the frames as they come, not when the game loop gets round to it.
       const Processor = (window as unknown as { MediaStreamTrackProcessor?: new (init: { track: MediaStreamTrack }) => { readable: ReadableStream<VideoFrame> } })
         .MediaStreamTrackProcessor;
@@ -102,10 +106,32 @@ export class VisionClient {
     this.send({ type: "reset" });
   }
 
-  /** Whether the camera saw the player within the last second (their pose, or their head while pointing). */
+  /** Whether the camera saw the player within the last second (the pose of any player, or a head while pointing). */
   get seesPlayer(): boolean {
-    const seen = this.latest?.keypoints != null || (this.latest?.heads?.length ?? 0) > 0;
-    return seen && now() - this.latest!.timestamp < 1;
+    const seen = this.latest?.poses.some((pose) => pose !== null) || (this.latest?.heads?.length ?? 0) > 0;
+    return seen === true && now() - this.latest!.timestamp < 1;
+  }
+
+  /** The pose of a player (17 key points as x, y, score), if the camera saw them within the last `seconds`. */
+  poseOf(player: number, seconds = 1): number[] | null {
+    const latest = this.latest;
+    if (latest === null || now() - latest.timestamp >= seconds) {
+      return null;
+    }
+    return latest.poses[player] ?? null;
+  }
+
+  /** How many box: one in the whole picture, or two, each in a half of it. */
+  get players(): 1 | 2 {
+    return this.playerCount;
+  }
+
+  setPlayers(count: 1 | 2): void {
+    if (count !== this.playerCount) {
+      this.playerCount = count;
+      this.latest = null;
+      this.send({ type: "players", count });
+    }
   }
 
   /** Whether the player points at the buttons (the hands) or boxes (the pose). */

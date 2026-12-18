@@ -111,3 +111,23 @@ export function recordAnswer(stats: Record<string, CardStat>, cardId: string, ri
     stat.trouble = Math.min(3, stat.trouble + 1);
   }
 }
+
+/**
+ * The stats of a card for two players who box the same questions: as fresh as the fresher of them, and as much
+ * trouble as the one who has more, so that the cards either of them misses come more often.
+ */
+export function mergeStat(a: CardStat | undefined, b: CardStat | undefined): CardStat | undefined {
+  if (a === undefined || b === undefined) {
+    return a ?? b;
+  }
+  return { seen: Math.min(a.seen, b.seen), correct: Math.min(a.correct, b.correct), trouble: Math.max(a.trouble, b.trouble) };
+}
+
+/** The stats of two players, merged card by card (see mergeStat). */
+export function mergeStats(a: Record<string, CardStat>, b: Record<string, CardStat>): Record<string, CardStat> {
+  const merged: Record<string, CardStat> = {};
+  for (const id of new Set([...Object.keys(a), ...Object.keys(b)])) {
+    merged[id] = mergeStat(a[id], b[id])!;
+  }
+  return merged;
+}
