@@ -185,6 +185,10 @@ function moveOf(keys: [number, BoxerPose][], impact?: number, hold = false): Mov
   return { keys: keys.map(([at, p]) => ({ at, pose: p })), impact, hold };
 }
 
+// NOTE: The touch of the gloves before the fight: the gloves side by side, half way to the other (the two stand the
+// striking gap apart), the arms nearly straight, the elbows down.
+const TOUCH = pose({ stepZ: 0.08, crouch: 0.04, twist: 0, lean: 0.08, yaw: 0, pitch: 0.05, gloveL: [0.07, 0.5, 0.5], gloveR: [-0.07, 0.5, 0.5], elbowL: [0.5, -1, 0], elbowR: [-0.5, -1, 0] });
+
 // NOTE: The end of a fight: both stand upright, the hands down by the sides; the referee raises a hand of the winner,
 // the arm up straight over the shoulder, a little in, towards the referee between them.
 const STAND = pose({ crouch: 0, twist: 0, lean: 0, side: 0, yaw: 0, pitch: -0.05, gloveL: [0.27, 0.02, 0.1], gloveR: [-0.27, 0.02, 0.1], elbowL: [0.5, 0, -1], elbowR: [-0.5, 0, -1] });
@@ -234,6 +238,8 @@ export const MOVES = {
     [0.3, pose({ pitch: -0.2, lean: -0.1, stepZ: -0.2 })],
     [0.6, GUARD],
   ]),
+  /** Before the fight, as a greeting: a step in, and both gloves forward to touch those of the other, in the middle. */
+  touch: moveOf([[0, GUARD], [0.4, TOUCH], [0.65, TOUCH], [1.05, GUARD]], 0.4),
   /** At the end of the fight, side by side before the referee: upright, the hands down, the head up. */
   stand: moveOf([[0, GUARD], [0.5, STAND]], undefined, true),
   /** The winner: the referee raises their left hand (the one by the referee, the winner standing on the left). */

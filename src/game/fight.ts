@@ -36,6 +36,12 @@ export const HIT_REACTION: Record<Punch, "hit_hook_left" | "hit_hook_right" | "h
   straight_right: "hit_straight",
 };
 
+/** The two touch gloves before the fight, in greeting, with a soft tap as they meet. */
+export function greet(arena: Arena, sound: Sound): void {
+  arena.player.play("touch", () => sound.touch());
+  arena.opponent.play("touch");
+}
+
 /** The punches of the level, said in words, for the hint on another punch ("Hooks and uppercuts only!"). */
 const ONLY: Record<number, string> = { 2: "fight.only.2", 4: "fight.only.4", 6: "fight.only.6" };
 
@@ -99,12 +105,14 @@ export class Fight {
     this.hud.classList.add("visible");
     this.updateBars();
     this.announce(t("fight.level", { n: this.levelIndex + 1 }), "round", 1300);
-    this.later(1400, () => {
+    // NOTE: First the two touch gloves, in greeting (scripted: the player does nothing).
+    this.later(250, () => greet(this.arena, this.sound));
+    this.later(1700, () => {
       this.sound.bell(1);
       this.announce(t("fight.fight"), "fight", 900);
       this.arena.setCamera("fight");
     });
-    this.later(2300, () => this.ask());
+    this.later(2600, () => this.ask());
   }
 
   /** Stop everything (leaving the fight). */

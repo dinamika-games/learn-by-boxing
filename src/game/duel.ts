@@ -23,7 +23,7 @@ import { now, type Move } from "../vision/client";
 import type { Arena } from "./arena";
 import type { Sound } from "./audio";
 import type { Boxer } from "./boxer";
-import { HIT_REACTION, announce, flashHint, optionsMarkup, renderQuestion, setBar, teach } from "./fight";
+import { HIT_REACTION, announce, flashHint, greet, optionsMarkup, renderQuestion, setBar, teach } from "./fight";
 
 export type DuelMode = "sparring" | "first";
 
@@ -112,12 +112,14 @@ export class Duel {
     this.hud.classList.add("visible");
     this.updateBars();
     this.announce(t(this.mode === "sparring" ? "duel.sparring" : "duel.first"), "round", 1300);
-    this.later(1400, () => {
+    // NOTE: First the two touch gloves, in greeting (scripted: the players do nothing).
+    this.later(250, () => greet(this.arena, this.sound));
+    this.later(1700, () => {
       this.sound.bell(1);
       this.announce(t("fight.fight"), "fight", 900);
       this.arena.setCamera("fight");
     });
-    this.later(2300, () => this.ask());
+    this.later(2600, () => this.ask());
   }
 
   dispose(): void {

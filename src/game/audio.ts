@@ -173,6 +173,12 @@ export class Sound {
     this.noiseBurst(0.06, 1200, 0.3);
   }
 
+  /** The gloves of the two touching, in greeting: a soft, dull tap. */
+  touch(): void {
+    this.noiseBurst(0.08, 700, 0.3);
+    this.tone(140, 0.12, 0.2, "sine", 90);
+  }
+
   bell(times = 1): void {
     for (let i = 0; i < times; i++) {
       for (const [f, g] of [
