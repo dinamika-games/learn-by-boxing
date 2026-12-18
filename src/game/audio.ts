@@ -10,6 +10,9 @@ const HITS = {
   heavy: [0, 1, 2, 3, 4].map((i) => `heavy_${i}.ogg`),
 };
 
+/** The crowd at rest: not a sound (an exponential ramp can not reach 0). */
+const CROWD_QUIET = 0.0001;
+
 export class Sound {
   private context: AudioContext | null = null;
   private master: GainNode | null = null;
@@ -91,7 +94,8 @@ export class Sound {
     filter.frequency.value = 700;
     filter.Q.value = 0.6;
     this.crowd = c.createGain();
-    this.crowd.gain.value = 0.05;
+    // NOTE: Silent but when it cheers: a murmur all the time hums (the noise loops every 2 s).
+    this.crowd.gain.value = CROWD_QUIET;
     source.connect(filter).connect(this.crowd).connect(this.master!);
     source.start();
   }
@@ -105,7 +109,7 @@ export class Sound {
     this.crowd.gain.cancelScheduledValues(t);
     this.crowd.gain.setValueAtTime(this.crowd.gain.value, t);
     this.crowd.gain.linearRampToValueAtTime(0.05 + 0.25 * strength, t + 0.15);
-    this.crowd.gain.exponentialRampToValueAtTime(0.05, t + 1.8 + strength);
+    this.crowd.gain.exponentialRampToValueAtTime(CROWD_QUIET, t + 1.8 + strength);
   }
 
   private noiseBurst(duration: number, frequency: number, gain: number, type: BiquadFilterType = "lowpass", at = 0): void {
