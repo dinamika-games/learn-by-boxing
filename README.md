@@ -31,19 +31,20 @@ Beat the opponent to win the level and open the next one.
 * **On a phone**, the screens have a layout of their own, upright or sideways: the menus fill the screen, the levels are a list, and in a fight the card is at the top and the answers are at the bottom, where your thumbs are. Without a keyboard, the ❚❚ button in the corner pauses.
 * **The time to answer adapts to you**, per deck: it shrinks as you answer quickly and grows when the clock beats you.
 * **The cards you miss come back more often**, and a level can mix in the cards of the levels before it.
-* **Two players** box each other: player 1 on the left, player 2 on the right, side by side in front of the camera.
+* **Two players** box each other: boxer 1 of the session on the left, boxer 2 on the right, side by side in front of the camera.
   The camera picture is split down the middle, and each player boxes in their own half (`playerRegion` in `src/vision/pose.ts`): the vision finds and follows one player in each half, each with a move classifier of their own, and loses a player who strays far into the half of the other.
-  "Start" asks who boxes:
+  An opened session asks how to play it:
   * **one player**, against the opponents of the levels (as above);
   * **two players: sparring**: both answer every card; once both did (or the time is up), every right answer lands a punch on the other, the quicker first. Which answer a player picked shows only then, so that the other can not copy it;
   * **two players: first decides**: the first punch counts: right, and it lands on the other; wrong, and the other lands one on you.
 
-  Each picks their session (or makes a new one), and the two play any level which either of them opened.
-  Every player keeps their own stats of the cards and timing; the time to answer is the longer of the two, and the cards either has trouble with come more often.
-  The levels open only in the fights of one player.
+  The two play the levels the session opened; the levels open only in the fights of one player.
+  Every boxer keeps their own stats of the cards and timing; the time to answer is the longer of the two, and the cards either has trouble with come more often.
   Without a camera, player 1 uses Q/E and A/D (and Z/C), player 2 U/O and J/L (and M/.) or the number pad.
-* **Sessions:** every player has their own session with their own progress, so a class can share one computer.
-  A new session picks its boxer, the male or the female one, and the colors of the hair, the shorts, the gloves and the shoes (🎨 next to a session changes them later).
+* **Sessions:** every session has its own name and its own progress, so a class can share one computer.
+  A session has two boxers, each with their own name, the male or the female figure, and the colors of the hair, the shorts, the gloves and the shoes: a new session picks the first; before two players box, both are picked side by side, each turning in their panel (drag to turn by hand; 🎨 by a boxer changes one later).
+  Boxer 1 boxes alone and opens the levels; then the two can spar in them.
+  A fight starts only once the figures of the boxers are loaded and, with the camera, the pose models run ("Loading…" until then).
 
 ## Languages
 

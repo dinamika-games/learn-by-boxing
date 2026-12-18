@@ -1433,45 +1433,60 @@ body.backdrop.camera-behind .levels-screen {
   background: var(--p2);
 }
 
-.pair-columns {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.5em;
-  text-align: left;
+/* NOTE: The two boxers of the session, each to change by a tap. */
+.boxer-edits {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6em;
+  margin: 0.6em 0 0.2em;
 }
 
-.pair-column h3 {
-  margin: 0 0 0.6em;
-}
-
-.pair-choice {
-  display: grid;
-  gap: 0.15em;
-  padding: 0.7em 1em;
+.boxer-edit {
+  width: auto;
+  padding: 0.5em 0.9em;
   border-radius: 0.6em;
-  border: 2px solid rgba(255, 255, 255, 0.15);
-  background: rgba(255, 255, 255, 0.06);
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
   color: #fff;
-  text-align: left;
   font: inherit;
+  cursor: pointer;
 }
 
-.pair-choice span {
-  opacity: 0.6;
+.boxer-edit:hover {
+  background: rgba(255, 255, 255, 0.16);
 }
 
-.pair-column.p1 .pair-choice.on {
+.boxer-edit.p1 {
   border-color: var(--p1);
-  background: rgba(255, 77, 106, 0.3);
 }
 
-.pair-column.p2 .pair-choice.on {
+.boxer-edit.p2 {
   border-color: var(--p2);
-  background: rgba(77, 141, 255, 0.3);
 }
 
-.pair-screen {
-  max-width: 52em;
+.boxer-name {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0 0 0.8em;
+  font: inherit;
+  font-size: 1.1em;
+  padding: 0.6em 1em;
+  border-radius: 0.6em;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  text-align: center;
+}
+
+.boxer-panel.p1 .boxer-name {
+  border-color: var(--p1);
+}
+
+.boxer-panel.p2 .boxer-name {
+  border-color: var(--p2);
 }
 
 /* NOTE: The duel: the tag of each player by their name, a tick once they picked their answer (sparring hides which),
@@ -2542,10 +2557,142 @@ a.contact {
 
 /* ---------------------------------------------------------------- the player's boxer */
 
-/* NOTE: The figure, then a row of colors for the hair, the shorts, the gloves and the shoes. */
-.boxer-screen .boxer-choice.on {
+/* NOTE: The boxers to pick, in panels left and right (one after the other on a narrow screen): in each, the boxer
+   turning (drawn by the arena, through the empty box; no ring behind), and beside it the name, the figure and a row
+   of colors for the hair, the shorts, the gloves and the shoes. */
+#screen:has(.boxers-screen) {
+  background: none;
+}
+
+.boxers-screen {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6em;
+  width: 100%;
+  max-width: 76em;
+  max-height: 100%;
+  font-size: 0.72em;
+}
+
+.boxers-screen h2 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 2.2em;
+  color: var(--gold);
+  text-align: center;
+}
+
+.boxer-panels {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 1.2em;
+}
+
+.boxers-screen.n1 .boxer-panels {
+  grid-template-columns: minmax(0, 40em);
+  justify-content: center;
+}
+
+.boxer-panel {
+  display: grid;
+  grid-template-columns: minmax(7em, 38%) minmax(0, 1fr);
+  grid-template-rows: auto auto auto 1fr;
+  column-gap: 1em;
+  padding: 0.9em;
+  border-radius: 1em;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+}
+
+.boxer-panel.p1 {
+  border-color: var(--p1);
+}
+
+.boxer-panel.p2 {
+  border-color: var(--p2);
+}
+
+.boxer-panel h3 {
+  grid-column: 1 / -1;
+  margin: 0 0 0.6em;
+}
+
+/* NOTE: It stays in sight while its colors scroll by (on a small screen). */
+.boxer-figure {
+  grid-column: 1;
+  grid-row: 2 / span 3;
+  align-self: start;
+  position: sticky;
+  top: 0;
+  height: min(20em, 62vh);
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.boxer-figure:active {
+  cursor: grabbing;
+}
+
+.boxer-panel .boxer-name,
+.boxer-panel .figures,
+.boxer-panel .colors {
+  grid-column: 2;
+}
+
+.figures {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5em;
+  margin: 0 0 0.8em;
+}
+
+.boxer-choice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4em;
+  padding: 0.4em;
+  border-radius: 0.6em;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.boxer-choice .icon {
+  font-size: 1.5em;
+}
+
+.boxer-choice.on {
   border-color: var(--gold);
   box-shadow: 0 0 1rem rgba(255, 210, 63, 0.45);
+}
+
+.boxer-panel .colors {
+  margin: 0;
+}
+
+.boxer-panel .color-row {
+  grid-template-columns: 1fr;
+  gap: 0.25em;
+}
+
+.boxers-screen .menu.row {
+  margin: 0;
+}
+
+@media (max-width: 760px), (max-aspect-ratio: 1/1) {
+  .boxer-panels {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .boxer-figure {
+    height: min(16em, 40vh);
+  }
 }
 
 .colors {
@@ -3489,23 +3636,6 @@ a.contact {
 
   .mode-screen .modes {
     grid-template-columns: 1fr 1fr;
-  }
-
-  /* NOTE: The boxer, sideways: the figures in a thin row, the colors in two columns. */
-  .boxer-screen .mode {
-    flex-direction: row;
-    justify-content: center;
-    gap: 0.6rem;
-    padding: 0.4rem;
-  }
-
-  .boxer-screen .mode .icon {
-    font-size: 1.6rem;
-  }
-
-  .colors {
-    grid-template-columns: 1fr 1fr;
-    column-gap: 1.5rem;
   }
 
   /* NOTE: The fight, sideways: the answers to the left and the right of the card, all in the upper part, so that

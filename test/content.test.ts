@@ -211,26 +211,48 @@ describe("interchange", () => {
 });
 
 describe("storage", () => {
-  it("keeps the boxer each player picked, and gives the sessions from before the choice the male one", () => {
+  it("names a session apart from its two boxers, and keeps their names, figures and colors", () => {
     const backend = memory();
     const storage = new Storage(backend);
-    expect(storage.createSession("Ana", "female").body).toBe("female");
-    expect(storage.createSession("Ben", "male").body).toBe("male");
-    expect(storage.createSession("Cy").body).toBe("male");
-
-    const again = new Storage(backend);
-    expect(again.sessions().map((s) => [s.name, s.body])).toEqual(
-      expect.arrayContaining([["Ana", "female"], ["Ben", "male"], ["Cy", "male"]]),
-    );
-    expect(readSession({ name: "Old" }).body).toBe("male");
+    const s = storage.createSession("Saturday");
+    expect(s.name).toBe("Saturday");
+    expect(s.boxers.map((b) => b.name)).toEqual(["Boxer 1", "Boxer 2"]);
+    expect(s.paired).toBe(false);
+    expect(s.mode).toBe("single");
+    // NOTE: The two tell apart by default.
+    expect(s.boxers[0].colors).not.toEqual(s.boxers[1].colors);
 
     const colors = { hair: 0xe6c068, trunks: 0x1f4fd1, gloves: 0x111111, boots: 0xffd23f };
-    const dressed = storage.createSession("Dee", "female", colors);
-    expect(new Storage(backend).session(dressed.id)?.colors).toEqual(colors);
+    s.boxers[0] = { name: "Ana", body: "female", colors, wins: 2 };
+    s.boxers[1].name = "Ben";
+    s.paired = true;
+    s.mode = "sparring";
+    progressOf(s, "deck", 1).stats.card = { seen: 3, correct: 1, trouble: 2 };
+    storage.touch(s);
+
+    const again = new Storage(backend).session(s.id)!;
+    expect(again.name).toBe("Saturday");
+    expect(again.boxers).toEqual([{ name: "Ana", body: "female", colors, wins: 2 }, { ...s.boxers[1] }]);
+    expect(again.paired).toBe(true);
+    expect(again.mode).toBe("sparring");
+    expect(again.progress2.deck.stats.card).toEqual({ seen: 3, correct: 1, trouble: 2 });
+    expect(again.progress.deck).toBeUndefined();
+  });
+
+  it("takes over a session from before the two boxers as the first boxer, named like the session", () => {
+    const colors = { hair: 0xe6c068, trunks: 0x1f4fd1, gloves: 0x111111, boots: 0xffd23f };
+    const old = readSession({ name: "Ana", body: "female", colors });
+    expect(old.name).toBe("Ana");
+    expect(old.boxers[0]).toEqual({ name: "Ana", body: "female", colors, wins: 0 });
+    expect(old.boxers[1].name).toBe("Boxer 2");
+    expect(old.paired).toBe(false);
+    // NOTE: From before the choice of the figure: the male one, as they boxed.
+    expect(readSession({ name: "Old" }).boxers[0].body).toBe("male");
     // NOTE: A color which is not one (from a backup made by hand, say) is the default, as are those of old sessions.
-    const defaults = readSession({ name: "Old" }).colors;
-    expect(readSession({ name: "Odd", colors: { hair: "red", trunks: -1, gloves: 0x1000000, boots: 1.5 } }).colors).toEqual(defaults);
-    expect(readSession({ name: "Odd", body: "robot" }).body).toBe("male");
+    const defaults = readSession({ name: "Old" }).boxers[0].colors;
+    expect(readSession({ name: "Odd", colors: { hair: "red", trunks: -1, gloves: 0x1000000, boots: 1.5 } }).boxers[0].colors).toEqual(defaults);
+    expect(readSession({ name: "Odd", boxers: [{ name: "X", body: "robot" }, "nonsense"] }).boxers.map((b) => [b.name, b.body])).toEqual([["X", "male"], ["Boxer 2", "male"]]);
+    expect(readSession({ name: "Odd", mode: "war" }).mode).toBe("single");
   });
 
   it("keeps the decks and the sessions, and the progress per deck", () => {

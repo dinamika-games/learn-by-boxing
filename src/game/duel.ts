@@ -28,6 +28,9 @@ import { HIT_REACTION, announce, flashHint, optionsMarkup, renderQuestion, setBa
 export type DuelMode = "sparring" | "first";
 
 export interface DuelPlayer {
+  /** The name of the boxer. */
+  name: string;
+  /** The session of the two (for its totals). */
   session: Session;
   progress: DeckProgress;
 }
@@ -133,7 +136,7 @@ export class Duel {
     const slot = this.punches.indexOf(move.name as Punch);
     if (slot < 0) {
       if ((PUNCHES as readonly string[]).includes(move.name)) {
-        flashHint(this.hud, `${this.players[move.player]?.session.name ?? ""}: ${t(ONLY[this.level.choices])}`);
+        flashHint(this.hud, `${this.players[move.player]?.name ?? ""}: ${t(ONLY[this.level.choices])}`);
       }
       return;
     }
@@ -324,7 +327,7 @@ export class Duel {
     // NOTE: Wrong: the other punches back.
     const other = 1 - player;
     this.sound.wrong();
-    this.announce(t("duel.miss", { name: this.players[player].session.name }), "miss", 900);
+    this.announce(t("duel.miss", { name: this.players[player].name }), "miss", 900);
     this.teach(q);
     this.later(250, () => this.land(other, PUNCHES[Math.floor(Math.random() * this.punches.length)], 1, false));
     this.later(2400, () => this.ask());
@@ -349,7 +352,7 @@ export class Duel {
     this.sound.whoosh();
     const combo = earned ? this.combo[player] : 1;
     const damage = (1 / this.hitsNeeded) * (critical ? 1.5 : 1) * (1 + Math.min(0.3, (combo - 1) * 0.1));
-    const name = this.players[player].session.name;
+    const name = this.players[player].name;
     this.boxer(player).play(punch, () => {
       if (this.phase === "over") {
         return;
@@ -387,7 +390,7 @@ export class Duel {
       lost.play("defeated");
       this.arena.winnerCamera(won);
     });
-    this.announce(t("duel.wins", { name: this.players[winner].session.name }), "win", 2600);
+    this.announce(t("duel.wins", { name: this.players[winner].name }), "win", 2600);
     this.result.winner = winner;
     this.later(3600, () => {
       this.sound.fanfare();
@@ -413,7 +416,7 @@ export class Duel {
     const options = optionsMarkup(choices, (slot) => duelKeyLabelOf(choices, slot));
     const fighter = (i: number, side: string, bar: string) => `
         <div class="fighter ${side} p${i + 1}">
-          <div class="name"><span class="tag">${i + 1}</span> ${escapeHtml(this.players[i].session.name)} <span class="lock">✓</span></div>
+          <div class="name"><span class="tag">${i + 1}</span> ${escapeHtml(this.players[i].name)} <span class="lock">✓</span></div>
           <div class="bar ${bar}"><div class="trail"></div><div class="fill"></div></div>
         </div>`;
     this.hud.classList.add("duel");

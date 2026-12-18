@@ -352,7 +352,7 @@ export class Fight {
     this.hud.innerHTML = `
       <div class="top">
         <div class="fighter left">
-          <div class="name">${escapeHtml(this.session.name)}</div>
+          <div class="name">${escapeHtml(this.session.boxers[0].name)}</div>
           <div class="bar player"><div class="trail"></div><div class="fill"></div></div>
         </div>
         <div class="clock"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44"/></svg><span class="seconds"></span></div>

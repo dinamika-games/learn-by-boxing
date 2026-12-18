@@ -28,6 +28,19 @@ interface Spark {
   life: number;
 }
 
+interface Showcase {
+  scene: THREE.Scene;
+  camera: THREE.PerspectiveCamera;
+  boxes: (HTMLElement | null)[];
+  clip: HTMLElement;
+  /** The boxer shown in each box, and the boxer of the ring it shows. */
+  models: (Boxer | null)[];
+  from: (Boxer | null)[];
+  /** How far each is turned (radians), and until when it was turned by hand (then it stays a while). */
+  angles: number[];
+  heldUntil: number[];
+}
+
 interface Ring {
   mesh: THREE.Mesh;
   life: number;
@@ -60,6 +73,8 @@ export class Arena {
   private nextFeint = 1.5;
   /** The middle between the two, which the camera follows. */
   private middle = new THREE.Vector3();
+  /** While the boxers are picked: each boxer alone, in a box of the page, instead of the ring (see showcase()). */
+  private shown: Showcase | null = null;
 
   constructor(container: HTMLElement, playerLooks: Looks, opponentLooks: Looks) {
     this.renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance" });
@@ -397,8 +412,107 @@ export class Arena {
       }
     }
 
+    if (this.shown !== null) {
+      this.renderShowcase(dt);
+      return;
+    }
     this.updateCamera(dt);
     this.renderer.render(this.scene, this.camera);
+  }
+
+  /**
+   * Instead of the ring, show each boxer alone in a box of the page (the player in the first, the opponent in the
+   * second; null for none), within the box `clip` (which scrolls, say), until endShowcase(). The boxers follow
+   * setPlayer() and setOpponent() at once.
+   */
+  showcase(boxes: (HTMLElement | null)[], clip: HTMLElement): void {
+    if (this.shown === null) {
+      const scene = new THREE.Scene();
+      scene.background = new THREE.Color(0x10142c);
+      scene.add(new THREE.HemisphereLight(0xc8d4ff, 0x302020, 1.1));
+      const key = new THREE.DirectionalLight(0xfff2dd, 2.2);
+      key.position.set(1.5, 4, 5);
+      const blue = new THREE.DirectionalLight(0x6fa8ff, 1.2);
+      blue.position.set(-5, 3, -3);
+      const red = new THREE.DirectionalLight(0xff5a7a, 1.2);
+      red.position.set(5, 3, -3);
+      scene.add(key, blue, red);
+      this.shown = { scene, camera: new THREE.PerspectiveCamera(28, 1, 0.1, 50), boxes, clip, models: [null, null], from: [null, null], angles: [0.45, -0.45], heldUntil: [0, 0] };
+    } else {
+      this.shown.boxes = boxes;
+      this.shown.clip = clip;
+    }
+  }
+
+  /** Turn a boxer of the showcase by hand (by radians); it goes on turning by itself a little later. */
+  turnShowcase(index: number, radians: number): void {
+    if (this.shown !== null) {
+      this.shown.angles[index] += radians;
+      this.shown.heldUntil[index] = this.time + 2;
+    }
+  }
+
+  endShowcase(): void {
+    this.shown = null;
+  }
+
+  private renderShowcase(dt: number): void {
+    const shown = this.shown!;
+    const r = this.renderer;
+    const size = r.getSize(new THREE.Vector2());
+    r.setScissorTest(false);
+    r.setViewport(0, 0, size.x, size.y);
+    r.setClearColor(0x05060c, 1);
+    r.clear();
+    const canvas = r.domElement.getBoundingClientRect();
+    const clip = shown.clip.getBoundingClientRect();
+    [this.player, this.opponent].forEach((source, i) => {
+      const box = shown.boxes[i];
+      if (!box) {
+        return;
+      }
+      // NOTE: A boxer of its own (one figure can not stand in two scenes), built again when the source changes.
+      if (shown.from[i] !== source) {
+        if (shown.models[i] !== null) {
+          shown.scene.remove(shown.models[i]!.root);
+        }
+        const model = new Boxer(source.looks);
+        shown.scene.add(model.root);
+        shown.models[i] = model;
+        shown.from[i] = source;
+      }
+      const model = shown.models[i]!;
+      // NOTE: Slowly round and round, to show the boxer from every side (and it stays a while where a hand turned it).
+      if (this.time > shown.heldUntil[i]) {
+        shown.angles[i] += dt * 0.5 * (i === 0 ? 1 : -1);
+      }
+      model.root.rotation.y = shown.angles[i];
+      model.update(dt);
+      const b = box.getBoundingClientRect();
+      const left = Math.max(b.left, clip.left);
+      const right = Math.min(b.right, clip.right);
+      const top = Math.max(b.top, clip.top);
+      const bottom = Math.min(b.bottom, clip.bottom);
+      if (b.width < 2 || b.height < 2 || right <= left || bottom <= top) {
+        return;
+      }
+      // NOTE: The whole figure, from the gloves to the shoes, as big as the box allows.
+      const camera = shown.camera;
+      camera.aspect = b.width / b.height;
+      const half = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+      const distance = Math.max(1.15 / half, 0.75 / (half * camera.aspect));
+      camera.position.set(0, 1.05, distance);
+      camera.lookAt(0, 0.95, 0);
+      camera.updateProjectionMatrix();
+      r.setViewport(b.left - canvas.left, size.y - (b.bottom - canvas.top), b.width, b.height);
+      r.setScissor(left - canvas.left, size.y - (bottom - canvas.top), right - left, bottom - top);
+      r.setScissorTest(true);
+      // NOTE: Both stand in the one scene: each box shows only its own.
+      shown.models.forEach((m, j) => m !== null && (m.root.visible = j === i));
+      r.render(shown.scene, camera);
+      r.setScissorTest(false);
+    });
+    r.setViewport(0, 0, size.x, size.y);
   }
 
   /**

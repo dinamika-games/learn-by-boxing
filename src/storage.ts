@@ -1,7 +1,9 @@
 // Everything is kept in the localStorage of the browser, under one key: the
-// decks, and the sessions of the players (so that several players can share a
-// computer, each with their own progress). A session opens the levels of a
-// deck one after another: a level opens when the player wins the one before it.
+// decks, and the sessions (so that several players can share a computer, each
+// session with its own progress). A session has its own name and two boxers:
+// the first boxes alone and opens the levels of a deck one after another (a
+// level opens when they win the one before it); the two box each other in the
+// levels opened so far.
 
 import type { Deck } from "./content/model";
 import type { Body } from "./game/boxerModel";
@@ -33,21 +35,39 @@ export interface BoxerColors {
   boots: number;
 }
 
+/** A boxer of a session: their name, their figure and their colors. */
+export interface SessionBoxer {
+  name: string;
+  body: Body;
+  colors: BoxerColors;
+  /** The fights of two players this boxer won. */
+  wins: number;
+}
+
+/** How a session is played: one player against the boxers of the levels, or the two boxers against each other. */
+export type PlayMode = "single" | "sparring" | "first";
+
 export interface Session {
   id: string;
+  /** The name of the session (not of a boxer). */
   name: string;
   created: number;
   updated: number;
   /** The deck played last. */
   deckId: string | null;
   input: InputMode;
-  /** The figure of the player's boxer, picked when the session was made. */
-  body: Body;
-  /** The colors the player picked for their boxer (0xRRGGBB). */
-  colors: BoxerColors;
+  /** The first boxer (who also boxes alone) and the second (who joins for two players). */
+  boxers: [SessionBoxer, SessionBoxer];
+  /** Whether the second boxer was picked yet (on the first fight of two players). */
+  paired: boolean;
+  /** How the session was played last. */
+  mode: PlayMode;
   /** Whether the player went through "How to box" (it opens by itself once, with the camera). */
   coached: boolean;
+  /** The levels opened per deck, and what the first boxer knows of the cards. */
   progress: Record<string, DeckProgress>;
+  /** What the second boxer knows of the cards, and their timing, per deck (the levels are those of `progress`). */
+  progress2: Record<string, DeckProgress>;
   totals: { fights: number; wins: number; punches: number; hits: number };
 }
 
@@ -176,6 +196,7 @@ export class Storage {
     this.store.decks = this.store.decks.filter((d) => d.id !== id);
     for (const s of this.store.sessions) {
       delete s.progress[id];
+      delete s.progress2[id];
       if (s.deckId === id) {
         s.deckId = null;
       }
@@ -198,8 +219,9 @@ export class Storage {
     return this.store.sessions.find((s) => s.id === id) ?? null;
   }
 
-  createSession(name: string, body: Body = "male", colors?: BoxerColors): Session {
-    const session = readSession({ name, body, colors });
+  createSession(name: string): Session {
+    // NOTE: No boxers given: they are named "Boxer 1" and "Boxer 2" until the players name them.
+    const session = readSession({ name, boxers: [] });
     this.store.sessions.push(session);
     this.store.lastSessionId = session.id;
     this.save();
@@ -247,9 +269,9 @@ export class Storage {
   }
 }
 
-/** The progress of a session in a deck (created on first use). */
-export function progressOf(session: Session, deckId: string): DeckProgress {
-  return (session.progress[deckId] ??= newProgress());
+/** The progress of a session in a deck (created on first use): of its first boxer, or of the second. */
+export function progressOf(session: Session, deckId: string, boxer = 0): DeckProgress {
+  return ((boxer === 0 ? session.progress : session.progress2)[deckId] ??= newProgress());
 }
 
 /** Record a won level: its stars, and open the next one. */

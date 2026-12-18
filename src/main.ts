@@ -18,12 +18,12 @@ import { Arena } from "./game/arena";
 import { Sound } from "./game/audio";
 import { OPPONENTS, PALETTES, PLAYER_LOOKS, opponentOf, playerLooks } from "./game/characters";
 import { Fight, type FightResult } from "./game/fight";
-import { Duel, type DuelMode, type DuelResult } from "./game/duel";
+import { Duel, type DuelResult } from "./game/duel";
 import { Flashcards } from "./game/flashcards";
 import { loadBoxerModels } from "./game/boxerModel";
 import { reviewCards, reviewCounts } from "./quiz/review";
 import { playerRegion } from "./vision/pose";
-import { Storage, progressOf, recordWin, type BoxerColors, type DeckProgress, type Session } from "./storage";
+import { Storage, progressOf, recordWin, type BoxerColors, type DeckProgress, type PlayMode, type Session, type SessionBoxer } from "./storage";
 import { VisionClient, now, type Move } from "./vision/client";
 import { HandPointer, StickyTargets, type Point, type Reach } from "./vision/pointer";
 import { placeInset, type Place, type Rect } from "./inset";
@@ -42,9 +42,7 @@ storage.onSaveError = (message) => alert(message);
 
 let session: Session | null = null;
 /** How many play, and how: one player against the boxers of the levels, or two against each other (see game/duel.ts). */
-let playMode: "single" | DuelMode = "single";
-/** The two players, left and right, while two play. */
-let pair: [Session, Session] | null = null;
+let playMode: PlayMode = "single";
 /** What is played: a fight (multiple choice), a duel of two players, the flashcards, or "How to box". */
 let fight: Fight | Duel | Flashcards | Coach | null = null;
 /** Where each player stands, as the camera sees them (see vision/framing.ts); the second only while two play. */
@@ -89,6 +87,8 @@ window.addEventListener("keydown", () => sound.unlock());
 
 /** The countdown to the next level on the result screen, if any. */
 let autoNext = 0;
+/** Whether the loading of the rigged figures of the boxers is over (loaded or failed). */
+let figuresDone = false;
 const AUTO_NEXT_SECONDS = 15;
 
 /**
@@ -98,6 +98,7 @@ const AUTO_NEXT_SECONDS = 15;
  */
 function show(html: string, backdrop = false): void {
   clearInterval(autoNext);
+  arena.endShowcase();
   editor.close();
   screen.innerHTML = html;
   screen.classList.add("visible");
@@ -106,6 +107,7 @@ function show(html: string, backdrop = false): void {
 
 function hide(): void {
   clearInterval(autoNext);
+  arena.endShowcase();
   document.body.classList.remove("backdrop");
   screen.classList.remove("visible");
   screen.replaceChildren();
@@ -116,6 +118,39 @@ function on(selector: string, event: string, handler: (el: HTMLElement, e: Event
 }
 
 const stars = (n: number) => "★".repeat(n) + "☆".repeat(3 - n);
+
+// ---------------------------------------------------------------- loading
+
+/**
+ * Whether a fight (or "How to box", or the flashcards) can start: once the figures of the boxers are loaded, and with
+ * the camera, once the pose models run (or the camera failed: then the keys). Else "Loading…", until it can (then
+ * `go`), or until the player goes `back`.
+ */
+function ready(camera: boolean, go: () => void, back: () => void): boolean {
+  const done = () => figuresDone && (!camera || vision.state === "running" || vision.state === "failed");
+  if (done()) {
+    return true;
+  }
+  if (camera && vision.state === "off") {
+    void vision.start();
+  }
+  show(`
+    <div class="panel-screen loading-screen">
+      <h2>${th("loading.title")}</h2>
+      ${figuresDone ? "" : `<p class="how">${th("loading.figures")}</p>`}
+      ${camera ? `<p class="how vision-status">${escapeHtml(visionText())}</p>` : ""}
+      <div class="menu row"><button class="back">${th("common.back")}</button></div>
+    </div>`);
+  on(".back", "click", () => back());
+  // NOTE: show() and hide() stop it, should the player go elsewhere.
+  autoNext = window.setInterval(() => {
+    if (done()) {
+      clearInterval(autoNext);
+      go();
+    }
+  }, 100);
+  return false;
+}
 
 // ---------------------------------------------------------------- the title
 
@@ -139,11 +174,8 @@ function titleScreen(): void {
     </div>`);
   screen.querySelector(".contact-slot")?.replaceWith(contactLink());
   on(".language", "click", () => languageScreen());
-  on(".continue", "click", () => {
-    playMode = "single";
-    openSession(last!);
-  });
-  on(".sessions", "click", () => playersScreen());
+  on(".continue", "click", () => openSession(last!));
+  on(".sessions", "click", () => sessionsScreen());
   on(".edit", "click", () => openEditor());
   on(".data", "click", () => dataScreen());
 }
@@ -171,105 +203,71 @@ function openEditor(): void {
   editor.open();
 }
 
-// ---------------------------------------------------------------- one player or two
+// ---------------------------------------------------------------- the session: one player or two
 
-/** How many play, and how: one player against the boxers of the levels, or two against each other, in two ways. */
+/** The figure and the colors of a boxer of the session, for the arena. */
+function looksOf(s: Session, boxer: number): ReturnType<typeof playerLooks> {
+  const b = s.boxers[boxer];
+  return { ...playerLooks(b.body, b.colors), name: b.name };
+}
+
+/**
+ * A session opened: how to play it. The first boxer alone, against the boxers of the levels (which opens the
+ * levels), or the two boxers of the session against each other in the levels opened so far, in two ways.
+ */
 function playersScreen(): void {
+  const s = session!;
   vision.stop();
   arena.setCamera("menu");
-  const choice = (mode: typeof playMode, icon: string, key: string) => `
-        <button class="mode players-choice ${mode === playMode ? "on" : ""}" data-mode="${mode}">
+  arena.setPlayer(looksOf(s, 0));
+  if (s.paired) {
+    arena.setOpponent(looksOf(s, 1));
+  }
+  const choice = (mode: PlayMode, icon: string, key: string) => `
+        <button class="mode players-choice ${mode === s.mode ? "on" : ""}" data-mode="${mode}">
           <span class="icon">${icon}</span>
           <b>${th(`players.${key}`)}</b>
           <small>${th(`players.${key}_note`)}</small>
         </button>`;
+  const boxer = (i: number) => `
+        <button class="boxer-edit p${i + 1}" data-boxer="${i}" title="${th("boxer.change")}">
+          <span class="tag">${i + 1}</span> ${escapeHtml(s.boxers[i].name)} 🎨
+        </button>`;
   show(`
     <div class="panel-screen mode-screen players-screen">
-      <h2>${th("players.title")}</h2>
+      <h2>${escapeHtml(s.name)}</h2>
       <div class="modes">${choice("single", "🥊", "one")}${choice("sparring", "🤜", "sparring")}${choice("first", "⚡", "first")}</div>
       <p class="small">${th("players.camera_note")}</p>
-      <div class="menu row"><button class="back">${th("common.back")}</button></div>
+      <div class="boxer-edits"><span class="small">${th("players.boxers")}</span>${boxer(0)}${boxer(1)}</div>
+      <div class="menu row"><button class="back">${th("title.sessions")}</button></div>
     </div>`);
   on(".players-choice", "click", (el) => {
-    playMode = el.dataset.mode as typeof playMode;
-    if (playMode === "single") {
-      sessionsScreen();
+    s.mode = el.dataset.mode as PlayMode;
+    playMode = s.mode;
+    storage.touch(s);
+    if (s.mode === "single") {
+      const deck = storage.deck(s.deckId);
+      deck !== null ? modeScreen(deck) : decksScreen();
     } else {
-      pairScreen(pair ?? [storage.lastSession(), null]);
+      // NOTE: Before two box, both boxers side by side: who is who, and how they look (picked as they were last).
+      boxersScreen(s, [0, 1], {
+        title: t(s.mode === "sparring" ? "players.sparring" : "players.first"),
+        button: "start",
+        done: () => duelDecksScreen(),
+        back: () => playersScreen(),
+      });
     }
   });
-  on(".back", "click", () => titleScreen());
+  on(".boxer-edit", "click", (el) =>
+    boxersScreen(s, [Number(el.dataset.boxer)], { title: s.name, button: "save", done: () => playersScreen(), back: () => playersScreen() }),
+  );
+  on(".back", "click", () => sessionsScreen());
 }
 
-/** The two players: a session for the left and one for the right (a new one can be made here, too). */
-function pairScreen(chosen: [Session | null, Session | null]): void {
-  const sessions = storage.sessions();
-  const column = (player: number) => `
-      <div class="pair-column p${player + 1}">
-        <h3><span class="tag">${player + 1}</span> ${th(player === 0 ? "pair.left" : "pair.right")}</h3>
-        <div class="session-list">${
-          sessions
-            .map(
-              (s) => `
-          <button class="pair-choice ${chosen[player]?.id === s.id ? "on" : ""}" data-player="${player}" data-id="${escapeHtml(s.id)}">
-            <b>${escapeHtml(s.name)}</b>
-            <span>${escapeHtml(tn("sessions.wins", s.totals.wins))}</span>
-          </button>`,
-            )
-            .join("") || `<p class="small">${th("sessions.none")}</p>`
-        }</div>
-      </div>`;
-  const ready = chosen[0] !== null && chosen[1] !== null && chosen[0].id !== chosen[1].id;
-  show(`
-    <div class="panel-screen wide pair-screen">
-      <h2>${th(playMode === "sparring" ? "players.sparring" : "players.first")}</h2>
-      <form class="new-session">
-        <input name="name" maxlength="24" placeholder="${th("sessions.name_placeholder")}" autocomplete="off" />
-        <button type="submit">${th("sessions.new")}</button>
-      </form>
-      <div class="pair-columns">${column(0)}${column(1)}</div>
-      ${ready ? "" : `<p class="small">${th("pair.pick_two")}</p>`}
-      <div class="menu row">
-        <button class="back">${th("common.back")}</button>
-        <button class="primary go" ${ready ? "" : "disabled"}>${th("pair.go")}</button>
-      </div>
-    </div>`);
-  on(".new-session", "submit", (form, e) => {
-    e.preventDefault();
-    const name = (form.querySelector("input") as HTMLInputElement).value;
-    boxerScreen({ name: name || t("sessions.default_name") }, {
-      done: (s) => {
-        const next: [Session | null, Session | null] = [...chosen];
-        next[next[0] === null ? 0 : 1] = s;
-        pairScreen(next);
-      },
-      back: () => pairScreen(chosen),
-    });
-  });
-  on(".pair-choice", "click", (el) => {
-    const player = Number(el.dataset.player);
-    const picked = storage.session(el.dataset.id!)!;
-    const next: [Session | null, Session | null] = [...chosen];
-    // NOTE: One session can not box against itself: picked for the other side, the two swap.
-    if (next[1 - player]?.id === picked.id) {
-      next[1 - player] = next[player];
-    }
-    next[player] = picked;
-    pairScreen(next);
-  });
-  on(".go", "click", () => {
-    pair = [chosen[0]!, chosen[1]!];
-    arena.setPlayer(playerLooks(pair[0].body, pair[0].colors));
-    arena.setOpponent({ ...playerLooks(pair[1].body, pair[1].colors), name: pair[1].name });
-    pair.forEach((s) => storage.touch(s));
-    duelDecksScreen();
-  });
-  on(".back", "click", () => playersScreen());
-}
-
-/** The names of the two players, for the heads of the screens. */
+/** The names of the two boxers, for the heads of the screens. */
 function pairNames(): string {
-  return t("pair.names", { left: pair![0].name, right: pair![1].name });
+  const [a, b] = session!.boxers;
+  return t("pair.names", { left: a.name, right: b.name });
 }
 
 function duelDecksScreen(): void {
@@ -292,16 +290,16 @@ function duelDecksScreen(): void {
       <div class="menu row"><button class="back">${th("common.back")}</button></div>
     </div>`, true);
   on(".deck", "click", (el) => duelLevelsScreen(storage.deck(el.dataset.id!)!));
-  on(".back", "click", () => pairScreen(pair!));
+  on(".back", "click", () => playersScreen());
 }
 
-/** How far the two got in a deck: the levels which either opened in the fights of one player. */
+/** How far the session got in a deck: the levels opened in the fights of one player. */
 function pairOpened(deck: Deck): number {
-  return Math.min(Math.max(1, ...pair!.map((s) => progressOf(s, deck.id).opened)), Math.max(1, deck.levels.length));
+  return Math.min(Math.max(1, progressOf(session!, deck.id).opened), Math.max(1, deck.levels.length));
 }
 
 function duelLevelsScreen(deck: Deck): void {
-  const [a] = pair!;
+  const a = session!;
   arena.setCamera("menu");
   vision.setPlayers(2);
   if (a.input === "camera") {
@@ -340,10 +338,8 @@ function duelLevelsScreen(deck: Deck): void {
       <div class="menu row"><button class="back">${th("common.back")}</button></div>
     </div>`, true);
   on(".tab[data-input]", "click", (el) => {
-    for (const s of pair!) {
-      s.input = el.dataset.input as Session["input"];
-      storage.touch(s);
-    }
+    a.input = el.dataset.input as Session["input"];
+    storage.touch(a);
     if (a.input === "keys") {
       vision.stop();
     }
@@ -354,14 +350,17 @@ function duelLevelsScreen(deck: Deck): void {
 }
 
 function startDuel(deck: Deck, index: number): void {
-  const [a, b] = pair!;
+  const s = session!;
   if (poolCards(deck, index).length === 0 || playMode === "single") {
     duelLevelsScreen(deck);
     return;
   }
+  if (!ready(s.input === "camera", () => startDuel(deck, index), () => duelLevelsScreen(deck))) {
+    return;
+  }
   hide();
-  arena.setPlayer(playerLooks(a.body, a.colors));
-  arena.setOpponent({ ...playerLooks(b.body, b.colors), name: b.name });
+  arena.setPlayer(looksOf(s, 0));
+  arena.setOpponent(looksOf(s, 1));
   vision.setPlayers(2);
   vision.setMoves(punchesOf(deck.levels[index].choices));
   vision.reset();
@@ -376,14 +375,14 @@ function startDuel(deck: Deck, index: number): void {
     arena,
     sound,
     [
-      { session: a, progress: progressOf(a, deck.id) },
-      { session: b, progress: progressOf(b, deck.id) },
+      { name: s.boxers[0].name, session: s, progress: progressOf(s, deck.id, 0) },
+      { name: s.boxers[1].name, session: s, progress: progressOf(s, deck.id, 1) },
     ],
     deck,
     index,
     playMode,
-    a.input,
-    () => pair!.forEach((s) => storage.touch(s)),
+    s.input,
+    () => storage.touch(s),
     (result) => leave(() => endDuel(deck, index, result)),
     () => leave(() => duelLevelsScreen(deck)),
   );
@@ -391,19 +390,16 @@ function startDuel(deck: Deck, index: number): void {
 }
 
 function endDuel(deck: Deck, index: number, result: DuelResult): void {
-  const players = pair!;
-  players.forEach((s, i) => {
-    s.totals.fights++;
-    if (i === result.winner) {
-      s.totals.wins++;
-    }
-    storage.touch(s);
-  });
+  const s = session!;
+  const players = s.boxers;
+  s.totals.fights++;
+  players[result.winner].wins++;
+  storage.touch(s);
   const hasNext = index + 1 < Math.min(pairOpened(deck), deck.levels.length) && poolCards(deck, index + 1).length > 0;
   const lines = result.players
     .map(
       (p, i) =>
-        `<p class="duel-line p${i + 1}"><span class="tag">${i + 1}</span> <b>${escapeHtml(players[i].name)}</b>${i === result.winner ? " 🏆" : ""}<br />${th("result.stats", { hits: p.hits, misses: p.misses, combo: p.bestCombo })}</p>`,
+        `<p class="duel-line p${i + 1}"><span class="tag">${i + 1}</span> <b>${escapeHtml(players[i].name)}</b>${i === result.winner ? " 🏆" : ""} <small>${escapeHtml(tn("sessions.wins", players[i].wins))}</small><br />${th("result.stats", { hits: p.hits, misses: p.misses, combo: p.bestCombo })}</p>`,
     )
     .join("");
   show(`
@@ -436,10 +432,9 @@ function sessionsScreen(): void {
       <div class="session-row" data-id="${escapeHtml(s.id)}">
         <button class="open">
           <b>${escapeHtml(s.name)}</b>
-          <span>${escapeHtml(tn("sessions.decks", played))} · ${escapeHtml(tn("sessions.wins", s.totals.wins))}</span>
+          <span>${escapeHtml(s.paired ? t("pair.names", { left: s.boxers[0].name, right: s.boxers[1].name }) : s.boxers[0].name)} · ${escapeHtml(tn("sessions.decks", played))}</span>
           <small>${new Date(s.updated).toLocaleString()}</small>
         </button>
-        <button class="looks" title="${th("boxer.change")}" aria-label="${th("boxer.change")}">🎨</button>
         <button class="delete" title="${th("common.delete")}">🗑</button>
       </div>`;
     })
@@ -459,109 +454,160 @@ function sessionsScreen(): void {
   on(".new-session", "submit", (form, e) => {
     e.preventDefault();
     const name = (form.querySelector("input") as HTMLInputElement).value;
-    boxerScreen({ name: name || t("sessions.default_name") });
+    const created = storage.createSession(name || t("sessions.default_name"));
+    session = created;
+    // NOTE: A new session starts with its first boxer: their name, their figure and their colors.
+    boxersScreen(created, [0], {
+      title: created.name,
+      button: "start",
+      done: () => openSession(created),
+      back: () => {
+        storage.deleteSession(created.id);
+        session = null;
+        sessionsScreen();
+      },
+    });
   });
   on(".session-row .open", "click", (el) => openSession(storage.session(el.parentElement!.dataset.id!)!));
-  on(".session-row .looks", "click", (el) => boxerScreen({ session: storage.session(el.parentElement!.dataset.id!)! }));
   on(".session-row .delete", "click", (el) => {
     const s = storage.session(el.parentElement!.dataset.id!)!;
     if (confirm(t("sessions.delete_confirm", { name: s.name }))) {
       storage.deleteSession(s.id);
-      if (pair?.some((p) => p.id === s.id)) {
-        pair = null;
+      if (session?.id === s.id) {
+        session = null;
       }
       sessionsScreen();
     }
   });
-  on(".back", "click", () => playersScreen());
+  on(".back", "click", () => titleScreen());
 }
 
 /**
- * The player's boxer: the male or the female figure, and the colors of the hair, the shorts, the gloves and the shoes.
- * For a new session (by its name) before it starts, or later for a session there is; the boxer in the ring behind
- * the dialogue shows every pick at once.
+ * The boxers of the session, to pick: each in a panel of their own (the first on the left, the second on the right),
+ * with their name, the male or the female figure, and the colors of the hair, the shorts, the gloves and the shoes.
+ * The two boxers stand in the ring between the panels (above them, on a narrow screen) and show every pick at once.
  */
-function boxerScreen(
-  target: { name: string } | { session: Session },
-  then: { done: (s: Session) => void; back: () => void } = { done: (s) => openSession(s), back: () => sessionsScreen() },
+function boxersScreen(
+  s: Session,
+  which: number[],
+  then: { title: string; button: "start" | "save"; done: () => void; back: () => void },
 ): void {
-  const existing = "session" in target ? target.session : null;
-  const shown = arena.player.looks;
-  let body: Session["body"] = existing?.body ?? "male";
-  const colors: BoxerColors = existing !== null ? { ...existing.colors } : { hair: PALETTES.hair[0], trunks: PALETTES.trunks[0], gloves: PALETTES.gloves[0], boots: PALETTES.boots[0] };
-  const choice = (b: Session["body"], icon: string) => `
-        <button class="mode boxer-choice" data-body="${b}">
-          <span class="icon">${icon}</span>
-          <b>${th(`boxer.${b}`)}</b>
-        </button>`;
+  const shown = [arena.player.looks, arena.opponent.looks];
+  const picks = s.boxers.map((b) => ({ body: b.body, colors: { ...b.colors } }));
+  const choice = (b: SessionBoxer["body"], icon: string) => `
+          <button class="mode boxer-choice" data-body="${b}">
+            <span class="icon">${icon}</span>
+            <b>${th(`boxer.${b}`)}</b>
+          </button>`;
   const hex = (color: number) => `#${color.toString(16).padStart(6, "0")}`;
   const rows = (Object.keys(PALETTES) as (keyof BoxerColors)[])
     .map(
       (part) => `
-        <div class="color-row">
-          <span class="color-label">${th(`boxer.${part}`)}</span>
-          <div class="swatches">${PALETTES[part]
-            .map((c, i) => `<button class="swatch" data-part="${part}" data-color="${c}" style="--swatch: ${hex(c)}" aria-label="${th(`boxer.${part}`)} ${i + 1}"></button>`)
-            .join("")}</div>
-        </div>`,
+          <div class="color-row">
+            <span class="color-label">${th(`boxer.${part}`)}</span>
+            <div class="swatches">${PALETTES[part]
+              .map((c, i) => `<button class="swatch" data-part="${part}" data-color="${c}" style="--swatch: ${hex(c)}" aria-label="${th(`boxer.${part}`)} ${i + 1}"></button>`)
+              .join("")}</div>
+          </div>`,
     )
     .join("");
+  const panel = (i: number) => `
+        <section class="boxer-panel p${i + 1}" data-boxer="${i}">
+          <h3><span class="tag">${i + 1}</span> ${th(i === 0 ? "boxer.left" : "boxer.right")}</h3>
+          <div class="boxer-figure" data-boxer="${i}" title="${th("boxer.turn")}"></div>
+          <input class="boxer-name" maxlength="24" value="${escapeHtml(s.boxers[i].name)}" placeholder="${th("boxer.name_placeholder")}" autocomplete="off" />
+          <div class="figures">${choice("male", "🧔")}${choice("female", "👩")}</div>
+          <div class="colors">${rows}</div>
+        </section>`;
   show(`
-    <div class="panel-screen mode-screen boxer-screen">
-      <h2>${th("boxer.title")}</h2>
-      <p class="small">${escapeHtml(existing?.name ?? (target as { name: string }).name)}</p>
-      <div class="modes">${choice("male", "🧔")}${choice("female", "👩")}</div>
-      <div class="colors">${rows}</div>
+    <div class="boxers-screen n${which.length}">
+      <h2>${escapeHtml(then.title)}</h2>
+      <div class="boxer-panels">${which.map(panel).join("")}</div>
       <div class="menu row">
         <button class="back">${th("common.back")}</button>
-        <button class="primary done">${existing !== null ? th("boxer.save") : th("boxer.start")}</button>
+        <button class="primary done">${th(`boxer.${then.button}`)}</button>
       </div>
     </div>`);
-  const update = () => {
-    screen.querySelectorAll<HTMLElement>(".boxer-choice").forEach((el) => el.classList.toggle("on", el.dataset.body === body));
-    screen.querySelectorAll<HTMLElement>(".swatch").forEach((el) => {
-      const on = colors[el.dataset.part as keyof BoxerColors] === Number(el.dataset.color);
+  // NOTE: Each boxer alone in their panel, turning (a drag turns them by hand), instead of the ring.
+  const figures = [0, 1].map((i) => screen.querySelector<HTMLElement>(`.boxer-figure[data-boxer="${i}"]`));
+  arena.showcase(figures, screen.querySelector<HTMLElement>(".boxer-panels")!);
+  for (const [i, figure] of figures.entries()) {
+    let x: number | null = null;
+    figure?.addEventListener("pointerdown", (e) => {
+      x = e.clientX;
+      figure.setPointerCapture(e.pointerId);
+    });
+    figure?.addEventListener("pointermove", (e) => {
+      if (x !== null) {
+        arena.turnShowcase(i, ((e.clientX - x) / Math.max(1, figure.clientWidth)) * Math.PI * 2);
+        x = e.clientX;
+      }
+    });
+    figure?.addEventListener("pointerup", () => (x = null));
+    figure?.addEventListener("pointercancel", () => (x = null));
+  }
+  const panelOf = (el: HTMLElement) => el.closest<HTMLElement>(".boxer-panel")!;
+  const nameOf = (i: number) => screen.querySelector<HTMLInputElement>(`.boxer-panel[data-boxer="${i}"] .boxer-name`)!.value.trim() || s.boxers[i].name;
+  const update = (i: number) => {
+    const root = screen.querySelector<HTMLElement>(`.boxer-panel[data-boxer="${i}"]`)!;
+    const pick = picks[i];
+    root.querySelectorAll<HTMLElement>(".boxer-choice").forEach((el) => el.classList.toggle("on", el.dataset.body === pick.body));
+    root.querySelectorAll<HTMLElement>(".swatch").forEach((el) => {
+      const on = pick.colors[el.dataset.part as keyof BoxerColors] === Number(el.dataset.color);
       el.classList.toggle("on", on);
       el.setAttribute("aria-pressed", String(on));
     });
-    arena.setPlayer(playerLooks(body, colors));
+    const looks = { ...playerLooks(pick.body, pick.colors), name: nameOf(i) };
+    i === 0 ? arena.setPlayer(looks) : arena.setOpponent(looks);
   };
-  update();
+  // NOTE: Both stand in the ring, the one not picked here as they are.
+  for (const i of [0, 1]) {
+    if (which.includes(i)) {
+      update(i);
+    } else if (i === 1) {
+      arena.setOpponent(looksOf(s, 1));
+    } else {
+      arena.setPlayer(looksOf(s, 0));
+    }
+  }
+  if (then.button === "start" && which.length === 1) {
+    screen.querySelector<HTMLInputElement>(".boxer-name")!.select();
+  }
   on(".boxer-choice", "click", (el) => {
-    body = el.dataset.body as Session["body"];
-    update();
+    const i = Number(panelOf(el).dataset.boxer);
+    picks[i].body = el.dataset.body as SessionBoxer["body"];
+    update(i);
   });
   on(".swatch", "click", (el) => {
-    colors[el.dataset.part as keyof BoxerColors] = Number(el.dataset.color);
-    update();
+    const i = Number(panelOf(el).dataset.boxer);
+    picks[i].colors[el.dataset.part as keyof BoxerColors] = Number(el.dataset.color);
+    update(i);
   });
   on(".done", "click", () => {
-    if (existing !== null) {
-      existing.body = body;
-      existing.colors = colors;
-      storage.touch(existing);
-      sessionsScreen();
-    } else {
-      then.done(storage.createSession((target as { name: string }).name, body, colors));
+    for (const i of which) {
+      const boxer = s.boxers[i];
+      boxer.name = nameOf(i);
+      boxer.body = picks[i].body;
+      boxer.colors = picks[i].colors;
     }
+    if (which.includes(1)) {
+      s.paired = true;
+    }
+    storage.touch(s);
+    then.done();
   });
   on(".back", "click", () => {
-    arena.setPlayer(shown);
+    arena.setPlayer(shown[0]);
+    arena.setOpponent(shown[1]);
     then.back();
   });
 }
 
 function openSession(s: Session): void {
   session = s;
-  playMode = "single";
-  arena.setPlayer(playerLooks(s.body, s.colors));
+  playMode = s.mode;
   storage.touch(s);
-  const deck = storage.deck(s.deckId);
-  if (deck !== null) {
-    modeScreen(deck);
-  } else {
-    decksScreen();
-  }
+  playersScreen();
 }
 
 // ---------------------------------------------------------------- the decks
@@ -590,7 +636,7 @@ function decksScreen(): void {
         <button class="library">${th("decks.library")}</button>
         <button class="anki">${th("decks.anki")}</button>
         <button class="edit">${th("title.edit")}</button>
-        <button class="back">${th("title.sessions")}</button>
+        <button class="back">${th("common.back")}</button>
       </div>
     </div>`, true);
   on(".deck", "click", (el) => {
@@ -602,7 +648,7 @@ function decksScreen(): void {
   on(".library", "click", () => libraryScreen(() => decksScreen()));
   on(".anki", "click", () => void ankiScreen());
   on(".edit", "click", () => openEditor());
-  on(".back", "click", () => sessionsScreen());
+  on(".back", "click", () => playersScreen());
 }
 
 // ---------------------------------------------------------------- the import from Anki
@@ -873,7 +919,10 @@ function flashcardsPanel(deck: Deck, progress: DeckProgress): string {
 
 function startFlashcards(deck: Deck): void {
   const s = session!;
-  arena.setPlayer(playerLooks(s.body, s.colors));
+  if (!ready(s.input === "camera", () => startFlashcards(deck), () => flashcardsScreen(deck))) {
+    return;
+  }
+  arena.setPlayer(looksOf(s, 0));
   hide();
   arena.setOpponent(opponentOf(0, deck.levels.length).looks);
   vision.setPlayers(1);
@@ -895,7 +944,10 @@ function startFlashcards(deck: Deck): void {
 
 function startCoach(deck: Deck, then: () => void = () => levelsScreen(deck)): void {
   const s = session!;
-  arena.setPlayer(playerLooks(s.body, s.colors));
+  if (!ready(s.input === "camera", () => startCoach(deck, then), () => levelsScreen(deck))) {
+    return;
+  }
+  arena.setPlayer(looksOf(s, 0));
   s.coached = true;
   storage.touch(s);
   hide();
@@ -929,7 +981,7 @@ function startCoach(deck: Deck, then: () => void = () => levelsScreen(deck)): vo
 
 function startFight(deck: Deck, index: number): void {
   const s = session!;
-  arena.setPlayer(playerLooks(s.body, s.colors));
+  arena.setPlayer(looksOf(s, 0));
   const opponent = opponentOf(index, deck.levels.length);
   if (poolCards(deck, index).length === 0) {
     levelsScreen(deck);
@@ -938,6 +990,9 @@ function startFight(deck: Deck, index: number): void {
   // NOTE: The first fight with the camera starts with "How to box".
   if (s.input === "camera" && !s.coached) {
     startCoach(deck, () => startFight(deck, index));
+    return;
+  }
+  if (!ready(s.input === "camera", () => startFight(deck, index), () => levelsScreen(deck))) {
     return;
   }
   hide();
@@ -1407,6 +1462,7 @@ async function boot(): Promise<void> {
   } catch (error) {
     console.warn("Could not load the figures of the boxers.", error);
   }
+  figuresDone = true;
   // NOTE: On the first start (and when the library grows), the decks of the library come in by themselves.
   try {
     await installMissing(storage);

@@ -6,7 +6,7 @@
 // Nothing read is trusted: every field is checked, every text is cut to a
 // length, every id is checked (or made anew), and all the HTML is sanitized.
 
-import type { BoxerColors, Session } from "../storage";
+import type { BoxerColors, Session, SessionBoxer } from "../storage";
 import { PLAYER_LOOKS } from "../game/characters";
 import type { CardStat } from "../quiz/quiz";
 import type { ReviewDay, ReviewState } from "../quiz/review";
@@ -145,11 +145,9 @@ function readColors(value: unknown): BoxerColors {
   };
 }
 
-export function readSession(value: unknown): Session {
-  const raw = object(value);
-  const now = Date.now();
+function readProgress(value: unknown): Session["progress"] {
   const progress: Session["progress"] = {};
-  for (const [deckId, p] of Object.entries(object(raw.progress)).slice(0, 10_000)) {
+  for (const [deckId, p] of Object.entries(object(value)).slice(0, 10_000)) {
     if (!/^[A-Za-z0-9_-]{1,64}$/.test(deckId)) {
       continue;
     }
@@ -170,19 +168,49 @@ export function readSession(value: unknown): Session {
       reviewDay: readReviewDay(r.reviewDay),
     };
   }
+  return progress;
+}
+
+/** The colors the second boxer has by default: other than those of the first, so that the two tell apart. */
+const SECOND_COLORS: BoxerColors = { hair: 0x4e342e, trunks: 0x1f4fd1, gloves: 0x1f4fd1, boots: 0x111111 };
+
+function readBoxer(value: unknown, fallback: { name: string; colors: BoxerColors }): SessionBoxer {
+  const raw = object(value);
+  return {
+    name: text(raw.name, LIMITS.name).trim() || fallback.name,
+    // NOTE: The sessions from before the choice, and the backups of them, box with the male figure as they did.
+    body: raw.body === "female" ? "female" : "male",
+    colors: raw.colors === undefined ? { ...fallback.colors } : readColors(raw.colors),
+    wins: Math.round(finite(raw.wins, 0, 0)),
+  };
+}
+
+export function readSession(value: unknown): Session {
+  const raw = object(value);
+  const now = Date.now();
+  const name = text(raw.name, LIMITS.name).trim() || t("deckfile.default_player");
+  const boxers = Array.isArray(raw.boxers) ? raw.boxers : [];
+  const first = t("boxer.number", { n: 1 });
+  const second = t("boxer.number", { n: 2 });
+  const defaults = readColors(undefined);
   const totals = object(raw.totals);
   return {
     id: id(raw.id),
-    name: text(raw.name, LIMITS.name).trim() || t("deckfile.default_player"),
+    name,
     created: finite(raw.created, now, 0),
     updated: finite(raw.updated, now, 0),
     deckId: typeof raw.deckId === "string" && /^[A-Za-z0-9_-]{1,64}$/.test(raw.deckId) ? raw.deckId : null,
     input: raw.input === "keys" ? "keys" : "camera",
-    // NOTE: The sessions from before the choice, and the backups of them, box with the male figure as they did.
-    body: raw.body === "female" ? "female" : "male",
-    colors: readColors(raw.colors),
+    // NOTE: A session from before the two boxers was the one of a player: its name and its boxer are the first boxer.
+    boxers: [
+      readBoxer(boxers[0] ?? { name: raw.boxers === undefined ? name : first, body: raw.body, colors: raw.colors }, { name: first, colors: defaults }),
+      readBoxer(boxers[1], { name: second, colors: SECOND_COLORS }),
+    ],
+    paired: raw.paired === true,
+    mode: raw.mode === "sparring" || raw.mode === "first" ? raw.mode : "single",
     coached: raw.coached === true,
-    progress,
+    progress: readProgress(raw.progress),
+    progress2: readProgress(raw.progress2),
     totals: {
       fights: finite(totals.fights, 0, 0),
       wins: finite(totals.wins, 0, 0),
