@@ -1,10 +1,12 @@
 // The referee, who comes in at the end of a fight and raises the hand of the
-// winner (rather than the winner celebrating over the loser). Faceted, of
-// plain parts, as the boxers drawn without their figures: a white shirt with a
-// black bow tie, black trousers and shoes. The arms are two segments each,
-// bent by inverse kinematics to reach where they are told.
+// winner (rather than the winner celebrating over the loser). The same rigged
+// figure as the boxers (boxerModel.ts), with its face, dressed in a white shirt
+// with a black bow tie, black trousers and shoes. Until the figures are
+// loaded, it is drawn of plain parts, as the boxers are. The arms are bent by
+// inverse kinematics to reach where they are told.
 
 import * as THREE from "three";
+import { BoxerModel, boxerModelsReady } from "./boxerModel";
 
 const UPPER_ARM = 0.34;
 const FOREARM = 0.33;
@@ -33,11 +35,20 @@ export class Referee {
   ];
   private lookAt = 0;
   private clock = 0;
+  /** The rigged figure, if the figures are loaded (else the plain parts). */
+  private readonly figure: BoxerModel | null = null;
 
   constructor() {
     const shirt = 0xf2f2f2;
     const black = 0x16161a;
     const skin = 0xc68a62;
+    if (boxerModelsReady()) {
+      this.figure = new BoxerModel({ body: "male", skin, trunks: black, hair: 0x2a1d16, hairStyle: "short", clothes: { shirt, trousers: black } });
+      this.root.add(this.figure.root);
+      bowTie(this.figure, black);
+      this.update(0);
+      return;
+    }
     for (const side of [-1, 1]) {
       const leg = segment(0.085, 0.07, 0.86, black);
       leg.position.set(side * 0.1, 0.92, 0);
@@ -97,6 +108,10 @@ export class Referee {
     this.clock += dt;
     this.root.updateMatrixWorld();
     this.head.rotation.y += (this.lookAt * 0.6 - this.head.rotation.y) * Math.min(1, dt * 4);
+    if (this.figure !== null) {
+      this.updateFigure(dt, this.figure);
+      return;
+    }
     // NOTE: Breathing, a little.
     this.head.position.y = 1.7 + Math.sin(this.clock * 2.1) * 0.004;
     this.arms.forEach((arm, i) => {
@@ -113,6 +128,36 @@ export class Referee {
         target = rest.clone().lerp(goal, k);
       }
       this.pose(arm, shoulder, target, side);
+    });
+  }
+
+  /** Pose the figure: it stands, turns its head, and its hands hang or reach (as near as they can). */
+  private updateFigure(dt: number, figure: BoxerModel): void {
+    const turn = (yaw: number, pitch = 0) => new THREE.Quaternion().setFromEuler(new THREE.Euler(pitch, yaw, 0, "YXZ"));
+    // NOTE: The figure's own left (its index 0, at +x) is the referee's hand 1.
+    const reaches = [1, 0].map((i) => {
+      const side = i === 0 ? -1 : 1;
+      const shoulder = figure.restShoulders[i === 0 ? 1 : 0];
+      const reach = this.reach[i];
+      reach.k = reach.target === null ? Math.max(0, reach.k - dt * 2) : Math.min(1, reach.k + dt * 1.6);
+      // NOTE: At rest, the hands hang by the sides, a little out and forward, the elbows a little bent.
+      const rest = new THREE.Vector3(side * 0.12, -0.96, 0.12).normalize().multiplyScalar(0.97);
+      if (reach.target === null && reach.k === 0) {
+        return rest;
+      }
+      const goal = reach.target === null ? rest : this.root.worldToLocal(reach.target.clone()).sub(shoulder).divideScalar(figure.arm);
+      const k = reach.k * reach.k * (3 - 2 * reach.k);
+      return rest.clone().lerp(goal, k);
+    }) as [THREE.Vector3, THREE.Vector3];
+    figure.pose({
+      hips: new THREE.Quaternion(),
+      chest: turn(this.head.rotation.y * 0.15),
+      // NOTE: Breathing, a little: the head nods with it.
+      head: turn(this.head.rotation.y, Math.sin(this.clock * 2.1) * 0.02),
+      crouch: 0,
+      reaches,
+      elbows: [new THREE.Vector3(1, -0.6, -0.3), new THREE.Vector3(-1, -0.6, -0.3)],
+      ankles: [figure.restAnkles[0].clone().setX(0.12), figure.restAnkles[1].clone().setX(-0.12)],
     });
   }
 
@@ -139,4 +184,18 @@ export class Referee {
     arm.fore.position.copy(elbow);
     arm.fore.quaternion.setFromUnitVectors(down, wrist.sub(elbow).normalize());
   }
+}
+
+/** The bow tie: two little wedges, point to point, at the collar of the shirt, carried by the chest. */
+function bowTie(figure: BoxerModel, color: number): void {
+  const tie = new THREE.Group();
+  for (const side of [-1, 1]) {
+    const wing = new THREE.Mesh(new THREE.ConeGeometry(0.026, 0.05, 4), material(color, 0.3));
+    wing.rotation.z = (side * Math.PI) / 2;
+    wing.position.x = side * 0.024;
+    tie.add(wing);
+  }
+  const knot = new THREE.Mesh(new THREE.BoxGeometry(0.016, 0.018, 0.016), material(color, 0.3));
+  tie.add(knot);
+  figure.attachToChest(tie, new THREE.Vector3(0, 1.475, 0.075));
 }

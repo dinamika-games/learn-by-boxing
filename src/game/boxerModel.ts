@@ -15,7 +15,18 @@ export interface Dress {
   trunks: number;
   hair: number;
   hairStyle: string;
+  /**
+   * Clothes painted over the body (the referee's): a shirt with short sleeves, and trousers and shoes. Without them,
+   * the figure is a boxer's: in trunks, its hands in gloves and its feet in boots.
+   */
+  clothes?: { shirt: number; trousers: number };
 }
+
+/** Where the clothes end, in the figure at rest (a T, facing +z, m): the waist, the collar round the neck, the sleeves. */
+const WAIST = 0.99;
+const COLLAR = 1.49;
+const NECK = 0.11;
+const SLEEVE = 0.44;
 
 const HAIRS: Record<Body, Record<string, string | null>> = {
   male: { short: "hair_simpleparted", spiky: "hair_simpleparted", mohawk: "hair_buzzed", topknot: "hair_buns", bald: null },
@@ -111,6 +122,10 @@ export class BoxerModel {
   private readonly foreArm: number;
   private readonly thigh: number;
   private readonly shin: number;
+  /** The length of an arm, and where the shoulders and the ankles are at rest (in the figure). */
+  readonly arm: number;
+  readonly restShoulders: [THREE.Vector3, THREE.Vector3];
+  readonly restAnkles: [THREE.Vector3, THREE.Vector3];
 
   constructor(dress: Dress) {
     const t = templates!;
@@ -132,6 +147,9 @@ export class BoxerModel {
         // NOTE: The bones move far from the bind pose (a guard rather than a T); the box of the bind pose would cull them.
         o.frustumCulled = false;
         o.material = (o.material as THREE.MeshStandardMaterial).clone();
+        if (dress.clothes !== undefined && (o.material as THREE.MeshStandardMaterial).name.startsWith("MI_Superhero")) {
+          o.geometry = clothe(o.geometry);
+        }
         this.dressMaterial(o.material as THREE.MeshStandardMaterial, dress, t);
       }
     });
@@ -159,6 +177,12 @@ export class BoxerModel {
     this.foreArm = at("lowerarm_l").distanceTo(at("hand_l"));
     this.thigh = at("thigh_l").distanceTo(at("calf_l"));
     this.shin = at("calf_l").distanceTo(at("foot_l"));
+    this.arm = this.upperArm + this.foreArm;
+    this.restShoulders = [at("upperarm_l").clone(), at("upperarm_r").clone()];
+    this.restAnkles = [at("foot_l").clone(), at("foot_r").clone()];
+    if (dress.clothes !== undefined) {
+      return;
+    }
     // NOTE: The hands are inside the gloves: shrink them away, so that no finger pokes through.
     for (const side of SIDES) {
       this.rest.get(`hand_${side}`)!.bone.scale.setScalar(0.05);
@@ -183,8 +207,27 @@ export class BoxerModel {
       material.color.copy(new THREE.Color(1, 1, 1).lerp(skin.clone().multiplyScalar(1.25), 0.35));
       // NOTE: The trunks (and the top) are painted near black in the texture: give them the boxer's color.
       const trunks = new THREE.Color(dress.trunks);
+      const clothes = dress.clothes;
       material.onBeforeCompile = (shader) => {
         shader.uniforms.trunksColor = { value: trunks };
+        if (clothes !== undefined) {
+          // NOTE: The clothes: the cloth of each vertex (see clothe()), the shading of the texture kept on them.
+          shader.uniforms.shirtColor = { value: new THREE.Color(clothes.shirt) };
+          shader.uniforms.trousersColor = { value: new THREE.Color(clothes.trousers) };
+          shader.vertexShader = shader.vertexShader
+            .replace("void main() {", "attribute vec2 cloth;\nvarying vec2 vCloth;\nvoid main() {\n  vCloth = cloth;");
+          shader.fragmentShader = shader.fragmentShader
+            .replace("void main() {", "uniform vec3 shirtColor;\nuniform vec3 trousersColor;\nvarying vec2 vCloth;\nvoid main() {")
+            .replace(
+              "#include <map_fragment>",
+              `#include <map_fragment>
+              {
+                float shade = clamp(0.55 + dot(diffuseColor.rgb, vec3(0.3, 0.59, 0.11)) * 0.9, 0.6, 1.05);
+                diffuseColor.rgb = mix(diffuseColor.rgb, shirtColor * shade, step(0.5, vCloth.x));
+                diffuseColor.rgb = mix(diffuseColor.rgb, trousersColor * shade, step(0.5, vCloth.y));
+              }`,
+            );
+        }
         shader.fragmentShader = shader.fragmentShader
           .replace("void main() {", "uniform vec3 trunksColor;\nvoid main() {")
           .replace(
@@ -198,8 +241,19 @@ export class BoxerModel {
             }`,
           );
       };
-      material.customProgramCacheKey = () => `trunks-${dress.trunks}`;
+      material.customProgramCacheKey = () => `trunks-${dress.trunks}-${clothes === undefined ? "" : `${clothes.shirt}-${clothes.trousers}`}`;
     }
+  }
+
+  /** Carry a part with the chest, placed where `at` is in the figure at rest (a bow tie, at the collar). */
+  attachToChest(part: THREE.Object3D, at: THREE.Vector3): void {
+    const chest = this.bone("spine_03");
+    const r = this.rest.get("spine_03")!;
+    // NOTE: As the hair onto the head: from the figure at rest into the space of the bone.
+    const restChest = new THREE.Matrix4().compose(r.at, r.world, chest.getWorldScale(new THREE.Vector3()).divide(this.root.getWorldScale(new THREE.Vector3())));
+    part.position.copy(at);
+    part.applyMatrix4(restChest.invert());
+    chest.add(part);
   }
 
   /** Where the head is, in the world (for the sparks). */
@@ -323,6 +377,27 @@ export class BoxerModel {
     });
     return { wrists, forearms, ankles, shins };
   }
+}
+
+/**
+ * A copy of the geometry of the body, each vertex marked by the cloth over it: (1, 0) the shirt, (0, 1) the
+ * trousers and the shoes, (0, 0) the bare skin (the head, the neck, the forearms and the hands).
+ */
+function clothe(geometry: THREE.BufferGeometry): THREE.BufferGeometry {
+  const copy = geometry.clone();
+  const position = copy.getAttribute("position");
+  const cloth = new Float32Array(position.count * 2);
+  for (let i = 0; i < position.count; i++) {
+    const x = Math.abs(position.getX(i));
+    const y = position.getY(i);
+    if (y < WAIST) {
+      cloth[i * 2 + 1] = 1;
+    } else if (x < SLEEVE && (x < NECK ? y < COLLAR : y < COLLAR + 0.12)) {
+      cloth[i * 2] = 1;
+    }
+  }
+  copy.setAttribute("cloth", new THREE.BufferAttribute(cloth, 2));
+  return copy;
 }
 
 /** The middle joint of a limb of two bones `a` and `b` from `root` to `end`, bending towards `pole`. */
