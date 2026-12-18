@@ -178,6 +178,10 @@ async function readFrame(image: VideoFrame | ImageBitmap, timestamp: number): Pr
   return { rgba: data.data, width: data.width, height: data.height, timestamp };
 }
 
+/** How often (ms) to look for a player not followed, while another is followed; and when it was done last. */
+const SEARCH_EVERY = 1000;
+let lastSearch = 0;
+
 async function processFrame(image: VideoFrame | ImageBitmap, timestamp: number): Promise<void> {
   const started = performance.now();
   let frame: Frame;
@@ -219,8 +223,17 @@ async function processFrame(image: VideoFrame | ImageBitmap, timestamp: number):
         pose = null;
       }
       found.push(pose !== null);
+    } else if (persons === null && trackers.slice(0, players).some((t) => t.tracking) && started - lastSearch < SEARCH_EVERY) {
+      // NOTE: RTMO takes several times as long as following a player: while one is followed, look for the other
+      // only now and then, else the one followed is seen a few times a second only (and their skeleton flickers).
+      pose = null;
+      found.push(false);
     } else {
-      persons ??= await findPersons(frame);
+      if (persons === null) {
+        persons = await findPersons(frame);
+        // NOTE: From its end: on a slow computer, the search alone may take longer than the wait.
+        lastSearch = performance.now();
+      }
       pose = players > 1 ? pickPlayer(persons, 0.5, frame.width, region) : pickPlayer(persons, 0.5, frame.width);
       found.push(true);
       if (pose !== null) {
