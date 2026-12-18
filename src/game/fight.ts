@@ -301,26 +301,23 @@ export class Fight {
     this.later(2400, () => this.ask());
   }
 
-  /** The end of the fight: no knockout, the winner celebrates. */
+  /** The end of the fight: no knockout; the referee raises the hand of the winner. */
   private finish(won: boolean): void {
     this.phase = "over";
     this.timers.forEach((t) => clearTimeout(t));
     this.timers = [];
     const winner = won ? this.arena.player : this.arena.opponent;
-    // NOTE: Out of the way of the celebration.
+    // NOTE: Out of the way of the referee and the two.
     this.hud.querySelector(".options")!.classList.add("gone");
     this.sound.bell(3);
     this.sound.cheer(won ? 1.5 : 0.6);
-    const loser = won ? this.arena.opponent : this.arena.player;
-    this.later(350, () => {
-      winner.play("victory");
-      loser.play("defeated");
-      this.arena.winnerCamera(winner);
-    });
+    // NOTE: The referee raises the hand of the winner (see Arena.ceremony()).
+    this.later(350, () => this.arena.ceremony(winner));
     this.announce(won ? t("fight.win") : t("fight.lose"), won ? "win" : "lose", 2600);
     this.result.won = won;
     this.result.stars = !won ? 0 : this.result.misses === 0 ? 3 : this.result.misses <= 2 ? 2 : 1;
-    this.later(3600, () => {
+    // NOTE: Time to see the referee raise the hand of the winner.
+    this.later(4800, () => {
       if (won) {
         this.sound.fanfare();
       }

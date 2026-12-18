@@ -1,15 +1,20 @@
 // The arena: a raised ring with its canvas, posts, turnbuckles and three
 // ropes in the dark under a spotlight, and the broadcast camera which follows
-// the fight, shakes on the blows and circles the winner. Nothing around the
-// ring: the pose models need the computer more than a crowd does.
+// the fight, shakes on the blows and, at the end, faces the referee who raises
+// the hand of the winner. Nothing around the ring: the pose models need the
+// computer more than a crowd does.
 
 import * as THREE from "three";
 import { Boxer, type Looks } from "./boxer";
+import { Referee } from "./referee";
 
 const RING = 6.2;
 const PLATFORM = 0.9;
 /** How far apart the two stand when a blow lands: the moves of the boxers reach that far. */
 const STRIKING_GAP = 1.1;
+/** How far from the referee each boxer stands at the end of a fight. */
+const CEREMONY_GAP = 0.62;
+const CEREMONY_Z = -0.9;
 
 function canvasTexture(width: number, height: number, draw: (g: CanvasRenderingContext2D) => void): THREE.CanvasTexture {
   const canvas = document.createElement("canvas");
@@ -59,12 +64,13 @@ export class Arena {
   private time = 0;
   /** How excited the crowd is, 0 to 1; decays. */
   excitement = 0.2;
-  /** The camera: "fight" follows the two; "win" circles the winner; "intro" sweeps in. */
-  cameraMode: "fight" | "win" | "intro" | "menu" | "coach" = "menu";
+  /** The camera: "fight" follows the two; "ceremony" faces the two and the referee; "intro" sweeps in. */
+  cameraMode: "fight" | "ceremony" | "intro" | "menu" | "coach" = "menu";
   private cameraTime = 0;
   private focus = new THREE.Vector3(0, PLATFORM + 1.3, 0);
   private zoom = 0;
-  private winTarget = new THREE.Vector3();
+  /** The end of a fight: the referee between the two, who raises the hand of the winner (see ceremony()). */
+  private ceremonyOf: { referee: Referee; winner: Boxer; time: number; raised: boolean } | null = null;
   /** The footwork, whatever the player does: 0 standing on their marks, 1 moving about the ring. */
   private footwork = 1;
   /** 1 while a blow is thrown or taken: the two close in to the striking gap. */
@@ -332,13 +338,57 @@ export class Arena {
     this.excitement = Math.min(1, this.excitement + 0.35 * strength);
   }
 
-  /** Circle the winner, who celebrates. */
-  winnerCamera(winner: Boxer): void {
-    this.cameraMode = "win";
+  /**
+   * The end of a fight: the two stand side by side, facing the camera, the referee between them, who takes the hand
+   * of the winner and raises it. No one celebrates over the other: they boxed, and one won.
+   */
+  ceremony(winner: Boxer): void {
+    this.endCeremony();
+    const referee = new Referee();
+    // NOTE: Back from the ropes in front, so that the camera stands in the ring and sees them over no rope.
+    referee.root.position.set(0, PLATFORM, CEREMONY_Z - 0.12);
+    this.scene.add(referee.root);
+    this.player.root.position.set(-CEREMONY_GAP, PLATFORM, CEREMONY_Z);
+    this.opponent.root.position.set(CEREMONY_GAP, PLATFORM, CEREMONY_Z);
+    for (const boxer of [this.player, this.opponent]) {
+      boxer.root.rotation.y = 0;
+      boxer.resetPose();
+      boxer.play("stand");
+    }
+    this.middle.set(0, PLATFORM, CEREMONY_Z);
+    this.ceremonyOf = { referee, winner, time: 0, raised: false };
+    this.cameraMode = "ceremony";
     this.cameraTime = 0;
-    this.winTarget.copy(winner.root.localToWorld(new THREE.Vector3(0, 1.45, 0)));
   }
 
+  /** Back to the fight: the referee leaves, the two face each other again. */
+  private endCeremony(): void {
+    if (this.ceremonyOf === null) {
+      return;
+    }
+    this.scene.remove(this.ceremonyOf.referee.root);
+    this.ceremonyOf = null;
+    this.placeBoxers();
+    this.player.resetPose();
+    this.opponent.resetPose();
+  }
+
+  private updateCeremony(dt: number): void {
+    const c = this.ceremonyOf!;
+    c.time += dt;
+    const left = c.winner === this.player;
+    // NOTE: The hand of the winner by the referee: the left of the one on the left (they face the camera), else the right.
+    const glove = c.winner.gloves[left ? 0 : 1];
+    if (c.time > 0.4) {
+      c.referee.look(left ? -1 : 1);
+      c.referee.reachFor(left ? 0 : 1, glove.getWorldPosition(new THREE.Vector3()).add(new THREE.Vector3(0, -0.06, 0)));
+    }
+    if (c.time > 0.9 && !c.raised) {
+      c.raised = true;
+      c.winner.play(left ? "raised_left" : "raised_right");
+    }
+    c.referee.update(dt);
+  }
   /**
    * Where the two boxers are on the screen, in CSS pixels: the box around both, from the feet to over the head and a
    * step around them (so that it holds while they move a little).
@@ -370,6 +420,7 @@ export class Arena {
   }
 
   setCamera(mode: "fight" | "intro" | "menu" | "coach"): void {
+    this.endCeremony();
     this.cameraMode = mode;
     this.cameraTime = 0;
   }
@@ -378,6 +429,9 @@ export class Arena {
     this.time += dt;
     this.cameraTime += dt;
     this.updateFootwork(dt);
+    if (this.ceremonyOf !== null) {
+      this.updateCeremony(dt);
+    }
     this.player.update(dt);
     this.opponent.update(dt);
     this.excitement = Math.max(0.15, this.excitement - dt * 0.15);
@@ -520,10 +574,10 @@ export class Arena {
    * out, whatever the player does. Where they should be follows waves of their own; their bodies drift there all
    * the time and their feet step after them (see Boxer.stepFeet), as the boxers of motion capture. A blow closes them in to the
    * striking gap at once, so that it lands; they stand on their marks for "How to box", and stay where they are
-   * once one is down or celebrates.
+   * at the end, before the referee.
    */
   private updateFootwork(dt: number): void {
-    if (this.cameraMode === "win" || this.player.holding || this.opponent.holding) {
+    if (this.ceremonyOf !== null || this.player.holding || this.opponent.holding) {
       return;
     }
     const wanted = this.cameraMode === "coach" ? 0 : 1;
@@ -608,12 +662,17 @@ export class Arena {
         look.set(-0.15, PLATFORM + 1.75, 0);
         break;
       }
-      case "win": {
-        // NOTE: Swing round to the open side of the winner, away from the other, who would hide them.
-        const side = this.winTarget.x < 0 ? -1 : 1;
-        const a = side * (0.25 + Math.min(1, t * 0.25));
-        eye.set(this.winTarget.x + Math.sin(a) * 3.4, this.winTarget.y + 0.25, this.winTarget.z + Math.cos(a) * 3.4);
-        look.copy(this.winTarget);
+      case "ceremony": {
+        // NOTE: From the front, the three in the middle, the raised hand within the picture.
+        // NOTE: In the ring; on a narrow screen it needs more room, from outside and above the ropes.
+        const breathe = Math.sin(this.time * 0.3) * 0.08;
+        if (portrait) {
+          eye.set(breathe, PLATFORM + 2.4, 5.1);
+          look.set(0, PLATFORM + 1.0, CEREMONY_Z);
+        } else {
+          eye.set(breathe, PLATFORM + 1.4, 2.6);
+          look.set(0, PLATFORM + 1.15, CEREMONY_Z);
+        }
         break;
       }
     }

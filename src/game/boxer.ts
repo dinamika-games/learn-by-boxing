@@ -175,7 +175,7 @@ export interface Move {
   keys: Key[];
   /** When the blow lands, in seconds from the start. */
   impact?: number;
-  /** Stay in the last pose (the victory). */
+  /** Stay in the last pose (the raised hand). */
   hold?: boolean;
   /** A feint: it stops short and lands nothing, so the two need not close in. */
   feint?: boolean;
@@ -184,6 +184,11 @@ export interface Move {
 function moveOf(keys: [number, BoxerPose][], impact?: number, hold = false): Move {
   return { keys: keys.map(([at, p]) => ({ at, pose: p })), impact, hold };
 }
+
+// NOTE: The end of a fight: both stand upright, the hands down by the sides; the referee raises a hand of the winner,
+// the arm up straight over the shoulder, a little in, towards the referee between them.
+const STAND = pose({ crouch: 0, twist: 0, lean: 0, side: 0, yaw: 0, pitch: -0.05, gloveL: [0.27, 0.02, 0.1], gloveR: [-0.27, 0.02, 0.1], elbowL: [0.5, 0, -1], elbowR: [-0.5, 0, -1] });
+const RAISED = { ...STAND, pitch: -0.15, side: -0.05, gloveL: [0.5, 0.84, 0.1] as Vec, elbowL: [1, 0.2, 0] as Vec };
 
 // NOTE: A feint: a quick jab that stops halfway, and the boxer draws back at once.
 const FEINT_REACH = blend(JAB_LOAD, JAB_HIT, 0.65);
@@ -229,24 +234,11 @@ export const MOVES = {
     [0.3, pose({ pitch: -0.2, lean: -0.1, stepZ: -0.2 })],
     [0.6, GUARD],
   ]),
-  victory: moveOf(
-    [
-      [0, GUARD],
-      [0.3, pose({ crouch: 0.0, lean: -0.1, pitch: -0.3, gloveL: [0.32, 1.05, 0.05], gloveR: [-0.32, 1.05, 0.05], elbowL: [1, 0, 0], elbowR: [-1, 0, 0], twist: 0, yaw: 0 })],
-      [0.6, pose({ crouch: 0.05, lean: -0.1, pitch: -0.25, gloveL: [0.3, 1.02, 0.1], gloveR: [-0.3, 1.02, 0.1], elbowL: [1, 0, 0], elbowR: [-1, 0, 0], twist: 0, yaw: 0 })],
-    ],
-    undefined,
-    true,
-  ),
-  /** The loser of a fight: the hands down, the shoulders slumped, the head hanging. */
-  defeated: moveOf(
-    [
-      [0, GUARD],
-      [0.5, pose({ crouch: 0.02, lean: 0.28, twist: 0, side: 0.04, yaw: 0, pitch: 0.55, gloveL: [0.24, -0.02, 0.14], gloveR: [-0.24, -0.04, 0.12], elbowL: [0.6, 0, -1], elbowR: [-0.6, 0, -1] })],
-    ],
-    undefined,
-    true,
-  ),
+  /** At the end of the fight, side by side before the referee: upright, the hands down, the head up. */
+  stand: moveOf([[0, GUARD], [0.5, STAND]], undefined, true),
+  /** The winner: the referee raises their left hand (the one by the referee, the winner standing on the left). */
+  raised_left: moveOf([[0, STAND], [0.7, RAISED]], undefined, true),
+  raised_right: moveOf([[0, STAND], [0.7, mirror(RAISED)]], undefined, true),
   /** The miss of a punch: the glove meets the guard of the other. */
   blocked: moveOf([
     [0, GUARD],
@@ -730,7 +722,7 @@ export class Boxer {
     return this.move === null;
   }
 
-  /** Whether it holds the end of a move (knocked out, or celebrating). */
+  /** Whether it holds the end of a move (standing before the referee). */
   get holding(): boolean {
     return this.move !== null && this.move.hold === true;
   }

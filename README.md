@@ -17,7 +17,7 @@ A card shows up — a word, a letter, a sum, a picture — with 2, 4 or 6 answer
 | 6 | the hooks, the uppercuts, and the left and right jab |
 
 Throw the right punch in time, and your boxer lands it on the opponent; pick wrong or too late, and you take one on the chin, and see the right answer.
-Beat the opponent to win the level and open the next one.
+Beat the opponent to win the level and open the next one. At the end of a fight, the referee steps between the two and raises the hand of the winner.
 
 * **How to box:** before the first fight with the camera, the game teaches the punches: where to stand, then each of the six punches in turn (your boxer shows it, you throw it until the camera has recognized it twice; a wrong punch says what it was and how to tell the two apart), then all six mixed.
   It opens by itself once for every player, and again with "How to box" on the screen of the levels; every step can be skipped (Enter, the button, or the pause with Escape), and after 30 s without a recognized punch it moves on by itself.

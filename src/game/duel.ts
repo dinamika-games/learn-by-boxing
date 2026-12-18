@@ -384,15 +384,12 @@ export class Duel {
     this.sound.bell(3);
     this.sound.cheer(1.5);
     const won = this.boxer(winner);
-    const lost = this.boxer(1 - winner);
-    this.later(350, () => {
-      won.play("victory");
-      lost.play("defeated");
-      this.arena.winnerCamera(won);
-    });
+    // NOTE: The referee raises the hand of the winner (see Arena.ceremony()).
+    this.later(350, () => this.arena.ceremony(won));
     this.announce(t("duel.wins", { name: this.players[winner].name }), "win", 2600);
     this.result.winner = winner;
-    this.later(3600, () => {
+    // NOTE: Time to see the referee raise the hand of the winner.
+    this.later(4800, () => {
       this.sound.fanfare();
       this.onOver(this.result);
     });
