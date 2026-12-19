@@ -48,7 +48,7 @@ Beat the opponent to win the level and open the next one. Before a fight, the tw
 
 ## Languages
 
-The menus, the fights, the flashcards, "How to box" and the editor are in English, العربية (Arabic, right to left), Bosanski / Hrvatski / Srpski, Deutsch, Español, Français, हिन्दी (Hindi), Italiano, 日本語, 한국어, Português, Shqip, Türkçe and 中文 (simplified).
+The menus, the fights, the flashcards, "How to box" and the editor are in English, العربية (Arabic, right to left), Bosanski / Hrvatski / Srpski, Deutsch, Español, Français, हिन्दी (Hindi), Italiano, 日本語, 한국어, Português, Русский (Russian), Shqip, Türkçe and 中文 (simplified).
 The game starts in the language of the browser (else English); 🌐 on the title screen changes it.
 A deck is in the language its author wrote it in, and may carry translations into other languages (see the editor below): the game shows it in its own language if the deck has it, else in English, else as written.
 The progress is the same in every language of a deck.

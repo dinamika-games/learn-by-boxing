@@ -19,7 +19,7 @@ const PLURAL = /\.(zero|one|two|few|many|other)$/;
 describe("the languages", () => {
   it("are those of the game", () => {
     expect(files.map((file) => file.data.language.code).sort()).toEqual(
-      ["ar", "de", "en", "es", "fr", "hbs", "hi", "it", "ja", "ko", "pt", "sq", "tr", "zh"],
+      ["ar", "de", "en", "es", "fr", "hbs", "hi", "it", "ja", "ko", "pt", "ru", "sq", "tr", "zh"],
     );
   });
 
