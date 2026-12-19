@@ -1,0 +1,1723 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "mu-grade-3-1",
+  "title": "People and the environment · Grade 3 · Quiz 1",
+  "description": "60 questions for grade 3 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+  "lang": "en",
+  "levels": [
+   {
+    "id": "mu-grade-3-1-quiz",
+    "title": "Quiz 1",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "5vMUMijeg8S3",
+      "prompt": "Which tree has white bark with black patches?",
+      "answer": "Birch",
+      "wrong": [
+       "Beech",
+       "Fir",
+       "Oak"
+      ]
+     },
+     {
+      "id": "AW-VdTUE6gMI",
+      "prompt": "Which forest animal digs up the ground with its snout?",
+      "answer": "Wild boar",
+      "wrong": [
+       "Roe deer",
+       "Squirrel",
+       "Woodpecker"
+      ]
+     },
+     {
+      "id": "1ZrPnqAkSgl2",
+      "prompt": "Which forest bird calls out its own name?",
+      "answer": "The cuckoo",
+      "wrong": [
+       "The blackbird",
+       "The woodpecker",
+       "The tit"
+      ]
+     },
+     {
+      "id": "EWn-ahwg3El4",
+      "prompt": "What is the highest storey of the forest called?",
+      "answer": "Tree layer",
+      "wrong": [
+       "Moss layer",
+       "Herb layer",
+       "Shrub layer"
+      ]
+     },
+     {
+      "id": "QSf3Q0S3Aq8B",
+      "prompt": "What does moss do in the forest?",
+      "answer": "It stores water like a sponge",
+      "wrong": [
+       "It makes the trees fall over",
+       "It eats insects",
+       "It makes noise"
+      ]
+     },
+     {
+      "id": "tH_2Me-i307_",
+      "prompt": "Grass → roe deer → ? Who eats the roe deer?",
+      "answer": "Lynx",
+      "wrong": [
+       "Hare",
+       "Squirrel",
+       "Mouse"
+      ]
+     },
+     {
+      "id": "7bftSv4TcZTh",
+      "prompt": "Which small animal clings to your skin, so you check yourself for it after a walk in the forest?",
+      "answer": "Tick",
+      "wrong": [
+       "Ant",
+       "Ladybird",
+       "Snail"
+      ]
+     },
+     {
+      "id": "hlKufBN6Zala",
+      "prompt": "What is a forest with both broadleaf trees and conifers called?",
+      "answer": "Mixed forest",
+      "wrong": [
+       "Broadleaf forest",
+       "Coniferous forest",
+       "Rainforest"
+      ]
+     },
+     {
+      "id": "VQS-0pUK_pfU",
+      "prompt": "What does a stag shed every year?",
+      "answer": "Its antlers",
+      "wrong": [
+       "Its tail",
+       "Its hooves",
+       "Its teeth"
+      ]
+     },
+     {
+      "id": "gxBktQ-lcJiA",
+      "prompt": "What protects mountain villages from avalanches?",
+      "answer": "The protection forest",
+      "wrong": [
+       "A lake",
+       "A meadow",
+       "A road"
+      ]
+     },
+     {
+      "id": "WIr1EPXlILpC",
+      "prompt": "Why do you stay on the paths in the forest?",
+      "answer": "So you don't disturb the animals",
+      "wrong": [
+       "So the trees grow faster",
+       "So it doesn't rain",
+       "So your shoes stay clean"
+      ]
+     },
+     {
+      "id": "U6JxN0Br8Zdt",
+      "prompt": "Which forest berry is poisonous?",
+      "answer": "Deadly nightshade",
+      "wrong": [
+       "Blueberry",
+       "Raspberry",
+       "Blackberry"
+      ]
+     },
+     {
+      "id": "6N3zO4mM1LHE",
+      "prompt": "What are the tubes that the blood flows in called?",
+      "answer": "Blood vessels",
+      "wrong": [
+       "Nerves",
+       "Muscles",
+       "Bones"
+      ]
+     },
+     {
+      "id": "U24CkehM4Tnt",
+      "prompt": "Which bone is the longest in the body?",
+      "answer": "Thigh bone",
+      "wrong": [
+       "Finger bone",
+       "Rib",
+       "Skull"
+      ]
+     },
+     {
+      "id": "9qSQyMQNonH6",
+      "prompt": "Where does food go after you swallow it?",
+      "answer": "Down the gullet into the stomach",
+      "wrong": [
+       "Into the lungs",
+       "Into the heart",
+       "Into the head"
+      ]
+     },
+     {
+      "id": "yLU83VkmHPl8",
+      "prompt": "What does the body lose when you sweat, which you must drink again?",
+      "answer": "Water",
+      "wrong": [
+       "Blood",
+       "Air",
+       "Hair"
+      ]
+     },
+     {
+      "id": "qQBDgWkehM0x",
+      "prompt": "What are the wide teeth at the back of the mouth that we chew with called?",
+      "answer": "Molars",
+      "wrong": [
+       "Incisors",
+       "Canines",
+       "Milk teeth"
+      ]
+     },
+     {
+      "id": "3A-6rrwVeX9t",
+      "prompt": "What is a hole in a tooth called?",
+      "answer": "Tooth decay (a cavity)",
+      "wrong": [
+       "A brace",
+       "The gum",
+       "Enamel"
+      ]
+     },
+     {
+      "id": "jeFt4L9erBpQ",
+      "prompt": "Why do you warm up before sport?",
+      "answer": "So that the muscles don't get hurt",
+      "wrong": [
+       "So that you get tired",
+       "So that your shoes stay on",
+       "So that you grow taller"
+      ]
+     },
+     {
+      "id": "PZ-kF1PfUC0B",
+      "prompt": "What is a vaccination for?",
+      "answer": "It protects against an illness",
+      "wrong": [
+       "It makes your teeth white",
+       "It makes you faster at sport",
+       "It heals a broken leg"
+      ]
+     },
+     {
+      "id": "8hTtZk6dn1Fm",
+      "prompt": "What gives you energy for a long time?",
+      "answer": "Wholemeal bread",
+      "wrong": [
+       "Gummy bears",
+       "Lemonade",
+       "Sweets"
+      ]
+     },
+     {
+      "id": "Oq-EAmS2zEjU",
+      "prompt": "About how warm is the body of a healthy person?",
+      "answer": "37 °C",
+      "wrong": [
+       "20 °C",
+       "27 °C",
+       "47 °C"
+      ]
+     },
+     {
+      "id": "Hjp1rp0RgBWM",
+      "prompt": "What is it called when the body is too warm during an illness?",
+      "answer": "Fever",
+      "wrong": [
+       "Cough",
+       "Hiccups",
+       "A runny nose"
+      ]
+     },
+     {
+      "id": "e_1p5bNtkr40",
+      "prompt": "What do very dark chocolate and chicory taste like?",
+      "answer": "Bitter",
+      "wrong": [
+       "Sweet",
+       "Salty",
+       "Sour"
+      ]
+     },
+     {
+      "id": "7OK9A8p6u-Wo",
+      "prompt": "What is snow?",
+      "answer": "Frozen water",
+      "wrong": [
+       "White sand",
+       "Cotton wool",
+       "Salt"
+      ]
+     },
+     {
+      "id": "P3wVAo3Efimw",
+      "prompt": "Why does the mirror steam up after a shower?",
+      "answer": "Water vapour turns into tiny drops on the cold mirror",
+      "wrong": [
+       "The mirror sweats",
+       "The soap splashes",
+       "The light makes it cloudy"
+      ]
+     },
+     {
+      "id": "jL3izDlpgpqm",
+      "prompt": "Where does the water of a river flow in the end?",
+      "answer": "Into the sea",
+      "wrong": [
+       "Up the mountain",
+       "Into the sun",
+       "Into the forest"
+      ]
+     },
+     {
+      "id": "GxlhCblrElJC",
+      "prompt": "Where does a stream begin?",
+      "answer": "At a spring",
+      "wrong": [
+       "At the sea",
+       "At a bridge",
+       "At a waterfall"
+      ]
+     },
+     {
+      "id": "Vx4szNWa6vjJ",
+      "prompt": "What is the place called where a river flows into a lake or the sea?",
+      "answer": "Mouth",
+      "wrong": [
+       "Spring",
+       "Bank",
+       "Riverbed"
+      ]
+     },
+     {
+      "id": "alGjLniz6jyu",
+      "prompt": "In the weather forecast, what does a sun with a cloud in front of it mean?",
+      "answer": "Partly cloudy",
+      "wrong": [
+       "Thunderstorm",
+       "Snow",
+       "Fog"
+      ]
+     },
+     {
+      "id": "4Az6C1w6cIVC",
+      "prompt": "Where does the dirty water from the shower and toilet go?",
+      "answer": "To the sewage treatment plant",
+      "wrong": [
+       "Straight into the lake",
+       "Into the forest",
+       "Back into the tap"
+      ]
+     },
+     {
+      "id": "Ox5jot4OvbAu",
+      "prompt": "Which is smaller than a river?",
+      "answer": "A stream",
+      "wrong": [
+       "A lake",
+       "A sea",
+       "An ocean"
+      ]
+     },
+     {
+      "id": "Fbf50FDq5GW6",
+      "prompt": "When can you see your breath as a small white cloud?",
+      "answer": "When it is cold outside",
+      "wrong": [
+       "When it is hot",
+       "When it is windy",
+       "When it rains"
+      ]
+     },
+     {
+      "id": "5OM8DRbtPdTx",
+      "prompt": "What is wind?",
+      "answer": "Moving air",
+      "wrong": [
+       "Flowing water",
+       "Light",
+       "Smoke"
+      ]
+     },
+     {
+      "id": "9doeNJ3nPDez",
+      "prompt": "What does −5 °C mean?",
+      "answer": "5 degrees below zero",
+      "wrong": [
+       "5 degrees above zero",
+       "50 degrees",
+       "5 minutes of rain"
+      ]
+     },
+     {
+      "id": "_-JtPKEqzlEH",
+      "prompt": "Which water can you drink in Switzerland?",
+      "answer": "Water from the tap",
+      "wrong": [
+       "Seawater",
+       "Water from a puddle",
+       "Water from the rain barrel"
+      ]
+     },
+     {
+      "id": "3DIunyhNS1Ng",
+      "prompt": "Where is the sun at midday where we live?",
+      "answer": "In the south",
+      "wrong": [
+       "In the north",
+       "In the east",
+       "In the west"
+      ]
+     },
+     {
+      "id": "UFTqOidORo8M",
+      "prompt": "Which direction is opposite north?",
+      "answer": "South",
+      "wrong": [
+       "East",
+       "West",
+       "Up"
+      ]
+     },
+     {
+      "id": "guJFh_ZH2x9l",
+      "prompt": "Which direction lies between north and east?",
+      "answer": "North-east",
+      "wrong": [
+       "South-west",
+       "North-west",
+       "South-east"
+      ]
+     },
+     {
+      "id": "wFGdEyV13W3w",
+      "prompt": "From where do you see the land on a map?",
+      "answer": "From above",
+      "wrong": [
+       "From below",
+       "From the side",
+       "From inside"
+      ]
+     },
+     {
+      "id": "mud7KQ1Ogcuk",
+      "prompt": "Where are the symbols of a map explained?",
+      "answer": "In the key",
+      "wrong": [
+       "In the title",
+       "In the scale",
+       "In the compass rose"
+      ]
+     },
+     {
+      "id": "dEvE9nBQSufA",
+      "prompt": "Who runs a municipality?",
+      "answer": "The municipal council",
+      "wrong": [
+       "The head teacher",
+       "The police",
+       "The post office"
+      ]
+     },
+     {
+      "id": "0YIkpGlqXUez",
+      "prompt": "Which number do you call in Switzerland if someone has swallowed something poisonous?",
+      "answer": "145",
+      "wrong": [
+       "117",
+       "118",
+       "1414"
+      ]
+     },
+     {
+      "id": "ileN1gdU8nN4",
+      "prompt": "In which zone may pedestrians use the whole street while cars drive at most 20 km/h?",
+      "answer": "Shared zone (Begegnungszone)",
+      "wrong": [
+       "Motorway",
+       "50 km/h zone",
+       "Bike lane"
+      ]
+     },
+     {
+      "id": "otqlAyQ7TLFC",
+      "prompt": "What colour are the signs pointing to the motorway in Switzerland?",
+      "answer": "Green",
+      "wrong": [
+       "Blue",
+       "Yellow",
+       "Red"
+      ]
+     },
+     {
+      "id": "NgEr4-TE_BJj",
+      "prompt": "A round blue sign shows a white bicycle. What does it mean?",
+      "answer": "Cycle path",
+      "wrong": [
+       "Bikes forbidden",
+       "Bike parking",
+       "Bike repair shop"
+      ]
+     },
+     {
+      "id": "QbCYt9mJfOrJ",
+      "prompt": "What does a triangle sign with a red border and its point upwards show?",
+      "answer": "A danger",
+      "wrong": [
+       "A ban",
+       "A car park",
+       "A bus stop"
+      ]
+     },
+     {
+      "id": "vQgYU-5F6fhj",
+      "prompt": "Which side of the road do cars drive on in Switzerland?",
+      "answer": "The right",
+      "wrong": [
+       "The left",
+       "The middle",
+       "Wherever they like"
+      ]
+     },
+     {
+      "id": "SEIFfcvPmYXi",
+      "prompt": "What did people light their homes with before there was electricity?",
+      "answer": "Candles and oil lamps",
+      "wrong": [
+       "LED lamps",
+       "Torches",
+       "Screens"
+      ]
+     },
+     {
+      "id": "W0A5g-TQRCtH",
+      "prompt": "How did people wash clothes long ago?",
+      "answer": "By hand on a washboard",
+      "wrong": [
+       "In the washing machine",
+       "In the dishwasher",
+       "With a hairdryer"
+      ]
+     },
+     {
+      "id": "OENq806SaTuf",
+      "prompt": "What do you call your brother's son?",
+      "answer": "Your nephew",
+      "wrong": [
+       "Your uncle",
+       "Your cousin",
+       "Your grandfather"
+      ]
+     },
+     {
+      "id": "7ts7HVQTd12q",
+      "prompt": "What do you call your grandfather's mother?",
+      "answer": "Your great-grandmother",
+      "wrong": [
+       "Your aunt",
+       "Your grandmother",
+       "Your cousin"
+      ]
+     },
+     {
+      "id": "__q4GFQCT_mt",
+      "prompt": "How many years are there in a century?",
+      "answer": "100",
+      "wrong": [
+       "10",
+       "50",
+       "1000"
+      ]
+     },
+     {
+      "id": "b_ssBp7U-FmP",
+      "prompt": "According to Swiss custom, where does Saint Nicholas come from?",
+      "answer": "From the forest",
+      "wrong": [
+       "From the North Pole",
+       "From the sea",
+       "From the desert"
+      ]
+     },
+     {
+      "id": "GtPN4DkA7Zce",
+      "prompt": "What do people give thanks for at the harvest festival in autumn?",
+      "answer": "For the harvest",
+      "wrong": [
+       "For the snow",
+       "For the holidays",
+       "For the new year"
+      ]
+     },
+     {
+      "id": "PtDu2ggYmxsM",
+      "prompt": "Who makes sausages out of meat?",
+      "answer": "A butcher",
+      "wrong": [
+       "A carpenter",
+       "A painter",
+       "A gardener"
+      ]
+     },
+     {
+      "id": "ZT_U_TS80dkN",
+      "prompt": "Which plant was linen cloth made from long ago?",
+      "answer": "Flax",
+      "wrong": [
+       "Potato",
+       "Fir tree",
+       "Rose"
+      ]
+     },
+     {
+      "id": "PAIxFE4lQaKd",
+      "prompt": "Who made the horseshoes for the horses in the village long ago?",
+      "answer": "The blacksmith",
+      "wrong": [
+       "The baker",
+       "The teacher",
+       "The miller"
+      ]
+     },
+     {
+      "id": "11IC1kxazeUI",
+      "prompt": "Where do the cocoa beans for Swiss chocolate come from?",
+      "answer": "From hot countries far away",
+      "wrong": [
+       "From the Swiss mountains",
+       "From the Swiss lakes",
+       "From Swiss cows"
+      ]
+     },
+     {
+      "id": "3wO6huzEdTmf",
+      "prompt": "Who pulled the plough long ago, before there were tractors?",
+      "answer": "Horses or oxen",
+      "wrong": [
+       "Robots",
+       "Lorries",
+       "Drones"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000,
+  "translations": {
+   "de": {
+    "title": "Mensch und Umwelt · 3. Klasse · Quiz 1",
+    "description": "60 Fragen für die 3. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.",
+    "levels": {
+     "mu-grade-3-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "5vMUMijeg8S3": {
+      "prompt": "Welcher Baum hat eine weisse Rinde mit schwarzen Flecken?",
+      "answer": "Birke",
+      "wrong": [
+       "Buche",
+       "Tanne",
+       "Eiche"
+      ]
+     },
+     "AW-VdTUE6gMI": {
+      "prompt": "Welches Waldtier wühlt mit seiner Schnauze den Boden auf?",
+      "answer": "Wildschwein",
+      "wrong": [
+       "Reh",
+       "Eichhörnchen",
+       "Specht"
+      ]
+     },
+     "1ZrPnqAkSgl2": {
+      "prompt": "Welcher Waldvogel ruft seinen eigenen Namen?",
+      "answer": "Der Kuckuck",
+      "wrong": [
+       "Die Amsel",
+       "Der Specht",
+       "Die Meise"
+      ]
+     },
+     "EWn-ahwg3El4": {
+      "prompt": "Wie heisst das oberste Stockwerk des Waldes?",
+      "answer": "Baumschicht",
+      "wrong": [
+       "Moosschicht",
+       "Krautschicht",
+       "Strauchschicht"
+      ]
+     },
+     "QSf3Q0S3Aq8B": {
+      "prompt": "Was macht das Moos im Wald?",
+      "answer": "Es speichert Wasser wie ein Schwamm",
+      "wrong": [
+       "Es lässt die Bäume umfallen",
+       "Es frisst Insekten",
+       "Es macht Lärm"
+      ]
+     },
+     "tH_2Me-i307_": {
+      "prompt": "Gras → Reh → ? Wer frisst das Reh?",
+      "answer": "Luchs",
+      "wrong": [
+       "Hase",
+       "Eichhörnchen",
+       "Maus"
+      ]
+     },
+     "7bftSv4TcZTh": {
+      "prompt": "Welches kleine Tier beisst sich auf der Haut fest, darum suchst du dich nach dem Wald danach ab?",
+      "answer": "Zecke",
+      "wrong": [
+       "Ameise",
+       "Marienkäfer",
+       "Schnecke"
+      ]
+     },
+     "hlKufBN6Zala": {
+      "prompt": "Wie heisst ein Wald mit Laubbäumen und Nadelbäumen?",
+      "answer": "Mischwald",
+      "wrong": [
+       "Laubwald",
+       "Nadelwald",
+       "Regenwald"
+      ]
+     },
+     "VQS-0pUK_pfU": {
+      "prompt": "Was wirft der Hirsch jedes Jahr ab?",
+      "answer": "Sein Geweih",
+      "wrong": [
+       "Seinen Schwanz",
+       "Seine Hufe",
+       "Seine Zähne"
+      ]
+     },
+     "gxBktQ-lcJiA": {
+      "prompt": "Was schützt Bergdörfer vor Lawinen?",
+      "answer": "Der Schutzwald",
+      "wrong": [
+       "Ein See",
+       "Eine Wiese",
+       "Eine Strasse"
+      ]
+     },
+     "WIr1EPXlILpC": {
+      "prompt": "Warum bleibst du im Wald auf den Wegen?",
+      "answer": "Damit du die Tiere nicht störst",
+      "wrong": [
+       "Damit die Bäume schneller wachsen",
+       "Damit es nicht regnet",
+       "Damit die Schuhe sauber bleiben"
+      ]
+     },
+     "U6JxN0Br8Zdt": {
+      "prompt": "Welche Waldbeere ist giftig?",
+      "answer": "Tollkirsche",
+      "wrong": [
+       "Heidelbeere",
+       "Himbeere",
+       "Brombeere"
+      ]
+     },
+     "6N3zO4mM1LHE": {
+      "prompt": "Wie heissen die Röhren, in denen das Blut fliesst?",
+      "answer": "Blutgefässe",
+      "wrong": [
+       "Nerven",
+       "Muskeln",
+       "Knochen"
+      ]
+     },
+     "U24CkehM4Tnt": {
+      "prompt": "Welcher Knochen ist der längste im Körper?",
+      "answer": "Oberschenkelknochen",
+      "wrong": [
+       "Fingerknochen",
+       "Rippe",
+       "Schädel"
+      ]
+     },
+     "9qSQyMQNonH6": {
+      "prompt": "Wohin geht das Essen, wenn du es geschluckt hast?",
+      "answer": "Durch die Speiseröhre in den Magen",
+      "wrong": [
+       "In die Lunge",
+       "Ins Herz",
+       "In den Kopf"
+      ]
+     },
+     "yLU83VkmHPl8": {
+      "prompt": "Was verliert der Körper beim Schwitzen, das du wieder trinken musst?",
+      "answer": "Wasser",
+      "wrong": [
+       "Blut",
+       "Luft",
+       "Haare"
+      ]
+     },
+     "qQBDgWkehM0x": {
+      "prompt": "Wie heissen die breiten Zähne hinten im Mund, mit denen wir kauen?",
+      "answer": "Backenzähne",
+      "wrong": [
+       "Schneidezähne",
+       "Eckzähne",
+       "Milchzähne"
+      ]
+     },
+     "3A-6rrwVeX9t": {
+      "prompt": "Wie heisst ein Loch im Zahn?",
+      "answer": "Karies",
+      "wrong": [
+       "Zahnspange",
+       "Zahnfleisch",
+       "Zahnschmelz"
+      ]
+     },
+     "jeFt4L9erBpQ": {
+      "prompt": "Warum wärmt man sich vor dem Sport auf?",
+      "answer": "Damit sich die Muskeln nicht verletzen",
+      "wrong": [
+       "Damit man müde wird",
+       "Damit die Schuhe halten",
+       "Damit man grösser wird"
+      ]
+     },
+     "PZ-kF1PfUC0B": {
+      "prompt": "Wozu dient eine Impfung?",
+      "answer": "Sie schützt vor einer Krankheit",
+      "wrong": [
+       "Sie macht die Zähne weiss",
+       "Sie macht schneller beim Sport",
+       "Sie heilt einen Beinbruch"
+      ]
+     },
+     "8hTtZk6dn1Fm": {
+      "prompt": "Was gibt dir lange Energie?",
+      "answer": "Vollkornbrot",
+      "wrong": [
+       "Gummibärchen",
+       "Limonade",
+       "Bonbons"
+      ]
+     },
+     "Oq-EAmS2zEjU": {
+      "prompt": "Wie warm ist der Körper eines gesunden Menschen ungefähr?",
+      "answer": "37 °C",
+      "wrong": [
+       "20 °C",
+       "27 °C",
+       "47 °C"
+      ]
+     },
+     "Hjp1rp0RgBWM": {
+      "prompt": "Wie nennt man es, wenn der Körper bei einer Krankheit zu warm ist?",
+      "answer": "Fieber",
+      "wrong": [
+       "Husten",
+       "Schluckauf",
+       "Schnupfen"
+      ]
+     },
+     "e_1p5bNtkr40": {
+      "prompt": "Wie schmeckt sehr dunkle Schokolade oder Chicorée?",
+      "answer": "Bitter",
+      "wrong": [
+       "Süss",
+       "Salzig",
+       "Sauer"
+      ]
+     },
+     "7OK9A8p6u-Wo": {
+      "prompt": "Was ist Schnee?",
+      "answer": "Gefrorenes Wasser",
+      "wrong": [
+       "Weisser Sand",
+       "Watte",
+       "Salz"
+      ]
+     },
+     "P3wVAo3Efimw": {
+      "prompt": "Warum beschlägt der Spiegel nach dem Duschen?",
+      "answer": "Wasserdampf wird am kalten Spiegel zu Tröpfchen",
+      "wrong": [
+       "Der Spiegel schwitzt",
+       "Die Seife spritzt",
+       "Das Licht macht ihn trüb"
+      ]
+     },
+     "jL3izDlpgpqm": {
+      "prompt": "Wohin fliesst das Wasser eines Flusses am Ende?",
+      "answer": "Ins Meer",
+      "wrong": [
+       "Auf den Berg",
+       "In die Sonne",
+       "In den Wald"
+      ]
+     },
+     "GxlhCblrElJC": {
+      "prompt": "Wo beginnt ein Bach?",
+      "answer": "Bei einer Quelle",
+      "wrong": [
+       "Beim Meer",
+       "Bei einer Brücke",
+       "Bei einem Wasserfall"
+      ]
+     },
+     "Vx4szNWa6vjJ": {
+      "prompt": "Wie heisst die Stelle, wo ein Fluss in einen See oder ins Meer fliesst?",
+      "answer": "Mündung",
+      "wrong": [
+       "Quelle",
+       "Ufer",
+       "Flussbett"
+      ]
+     },
+     "alGjLniz6jyu": {
+      "prompt": "Was bedeutet im Wetterbericht eine Sonne mit einer Wolke davor?",
+      "answer": "Teilweise bewölkt",
+      "wrong": [
+       "Gewitter",
+       "Schnee",
+       "Nebel"
+      ]
+     },
+     "4Az6C1w6cIVC": {
+      "prompt": "Wohin fliesst das schmutzige Wasser aus Dusche und WC?",
+      "answer": "In die Kläranlage",
+      "wrong": [
+       "Direkt in den See",
+       "In den Wald",
+       "Zurück in den Wasserhahn"
+      ]
+     },
+     "Ox5jot4OvbAu": {
+      "prompt": "Was ist kleiner als ein Fluss?",
+      "answer": "Ein Bach",
+      "wrong": [
+       "Ein See",
+       "Ein Meer",
+       "Ein Ozean"
+      ]
+     },
+     "Fbf50FDq5GW6": {
+      "prompt": "Wann siehst du deinen Atem als kleine weisse Wolke?",
+      "answer": "Wenn es draussen kalt ist",
+      "wrong": [
+       "Wenn es heiss ist",
+       "Wenn es windet",
+       "Bei Regen"
+      ]
+     },
+     "5OM8DRbtPdTx": {
+      "prompt": "Was ist Wind?",
+      "answer": "Bewegte Luft",
+      "wrong": [
+       "Fliessendes Wasser",
+       "Licht",
+       "Rauch"
+      ]
+     },
+     "9doeNJ3nPDez": {
+      "prompt": "Was bedeutet −5 °C?",
+      "answer": "5 Grad unter null",
+      "wrong": [
+       "5 Grad über null",
+       "50 Grad",
+       "5 Minuten Regen"
+      ]
+     },
+     "_-JtPKEqzlEH": {
+      "prompt": "Welches Wasser kannst du in der Schweiz trinken?",
+      "answer": "Wasser aus dem Wasserhahn",
+      "wrong": [
+       "Meerwasser",
+       "Wasser aus einer Pfütze",
+       "Wasser aus der Regentonne"
+      ]
+     },
+     "3DIunyhNS1Ng": {
+      "prompt": "Wo steht die Sonne bei uns am Mittag?",
+      "answer": "Im Süden",
+      "wrong": [
+       "Im Norden",
+       "Im Osten",
+       "Im Westen"
+      ]
+     },
+     "UFTqOidORo8M": {
+      "prompt": "Welche Himmelsrichtung liegt Norden gegenüber?",
+      "answer": "Süden",
+      "wrong": [
+       "Osten",
+       "Westen",
+       "Oben"
+      ]
+     },
+     "guJFh_ZH2x9l": {
+      "prompt": "Welche Richtung liegt zwischen Norden und Osten?",
+      "answer": "Nordosten",
+      "wrong": [
+       "Südwesten",
+       "Nordwesten",
+       "Südosten"
+      ]
+     },
+     "wFGdEyV13W3w": {
+      "prompt": "Von wo sieht man die Landschaft auf einer Karte?",
+      "answer": "Von oben",
+      "wrong": [
+       "Von unten",
+       "Von der Seite",
+       "Von innen"
+      ]
+     },
+     "mud7KQ1Ogcuk": {
+      "prompt": "Wo werden die Zeichen einer Karte erklärt?",
+      "answer": "In der Legende",
+      "wrong": [
+       "Im Titel",
+       "Im Massstab",
+       "In der Windrose"
+      ]
+     },
+     "dEvE9nBQSufA": {
+      "prompt": "Wer leitet eine Gemeinde?",
+      "answer": "Der Gemeinderat",
+      "wrong": [
+       "Die Schulleitung",
+       "Die Polizei",
+       "Die Post"
+      ]
+     },
+     "0YIkpGlqXUez": {
+      "prompt": "Welche Nummer rufst du in der Schweiz an, wenn jemand etwas Giftiges geschluckt hat?",
+      "answer": "145",
+      "wrong": [
+       "117",
+       "118",
+       "1414"
+      ]
+     },
+     "ileN1gdU8nN4": {
+      "prompt": "In welcher Zone dürfen Fussgänger die ganze Strasse benutzen und Autos höchstens 20 km/h fahren?",
+      "answer": "Begegnungszone",
+      "wrong": [
+       "Autobahn",
+       "Tempo-50-Zone",
+       "Velostreifen"
+      ]
+     },
+     "otqlAyQ7TLFC": {
+      "prompt": "Welche Farbe haben in der Schweiz die Wegweiser zur Autobahn?",
+      "answer": "Grün",
+      "wrong": [
+       "Blau",
+       "Gelb",
+       "Rot"
+      ]
+     },
+     "NgEr4-TE_BJj": {
+      "prompt": "Ein rundes blaues Signal zeigt ein weisses Velo. Was bedeutet es?",
+      "answer": "Radweg",
+      "wrong": [
+       "Velos verboten",
+       "Veloparkplatz",
+       "Velowerkstatt"
+      ]
+     },
+     "QbCYt9mJfOrJ": {
+      "prompt": "Was zeigt ein Signal mit rotem Rand in Form eines Dreiecks mit der Spitze nach oben?",
+      "answer": "Eine Gefahr",
+      "wrong": [
+       "Ein Verbot",
+       "Einen Parkplatz",
+       "Eine Bushaltestelle"
+      ]
+     },
+     "vQgYU-5F6fhj": {
+      "prompt": "Auf welcher Strassenseite fahren die Autos in der Schweiz?",
+      "answer": "Rechts",
+      "wrong": [
+       "Links",
+       "In der Mitte",
+       "Wo sie wollen"
+      ]
+     },
+     "SEIFfcvPmYXi": {
+      "prompt": "Womit beleuchteten die Menschen ihre Häuser, bevor es Strom gab?",
+      "answer": "Mit Kerzen und Öllampen",
+      "wrong": [
+       "Mit LED-Lampen",
+       "Mit Taschenlampen",
+       "Mit Bildschirmen"
+      ]
+     },
+     "W0A5g-TQRCtH": {
+      "prompt": "Wie wusch man früher die Wäsche?",
+      "answer": "Von Hand mit einem Waschbrett",
+      "wrong": [
+       "In der Waschmaschine",
+       "Im Geschirrspüler",
+       "Mit dem Föhn"
+      ]
+     },
+     "OENq806SaTuf": {
+      "prompt": "Wie nennt man den Sohn deines Bruders?",
+      "answer": "Dein Neffe",
+      "wrong": [
+       "Dein Onkel",
+       "Dein Cousin",
+       "Dein Grossvater"
+      ]
+     },
+     "7ts7HVQTd12q": {
+      "prompt": "Wie nennt man die Mutter deines Grossvaters?",
+      "answer": "Deine Urgrossmutter",
+      "wrong": [
+       "Deine Tante",
+       "Deine Grossmutter",
+       "Deine Cousine"
+      ]
+     },
+     "__q4GFQCT_mt": {
+      "prompt": "Wie viele Jahre hat ein Jahrhundert?",
+      "answer": "100",
+      "wrong": [
+       "10",
+       "50",
+       "1000"
+      ]
+     },
+     "b_ssBp7U-FmP": {
+      "prompt": "Woher kommt der Samichlaus in der Schweiz nach dem Brauch?",
+      "answer": "Aus dem Wald",
+      "wrong": [
+       "Vom Nordpol",
+       "Aus dem Meer",
+       "Aus der Wüste"
+      ]
+     },
+     "GtPN4DkA7Zce": {
+      "prompt": "Wofür dankt man am Erntedankfest im Herbst?",
+      "answer": "Für die Ernte",
+      "wrong": [
+       "Für den Schnee",
+       "Für die Ferien",
+       "Für das neue Jahr"
+      ]
+     },
+     "PtDu2ggYmxsM": {
+      "prompt": "Wer macht aus Fleisch Würste?",
+      "answer": "Metzgerin oder Metzger",
+      "wrong": [
+       "Schreinerin oder Schreiner",
+       "Malerin oder Maler",
+       "Gärtnerin oder Gärtner"
+      ]
+     },
+     "ZT_U_TS80dkN": {
+      "prompt": "Aus welcher Pflanze machte man früher Leinenstoff?",
+      "answer": "Flachs",
+      "wrong": [
+       "Kartoffel",
+       "Tanne",
+       "Rose"
+      ]
+     },
+     "PAIxFE4lQaKd": {
+      "prompt": "Wer machte früher im Dorf die Hufeisen für die Pferde?",
+      "answer": "Der Schmied",
+      "wrong": [
+       "Der Bäcker",
+       "Der Lehrer",
+       "Der Müller"
+      ]
+     },
+     "11IC1kxazeUI": {
+      "prompt": "Woher kommen die Kakaobohnen für die Schweizer Schokolade?",
+      "answer": "Aus heissen Ländern weit weg",
+      "wrong": [
+       "Aus den Schweizer Bergen",
+       "Aus den Schweizer Seen",
+       "Von den Schweizer Kühen"
+      ]
+     },
+     "3wO6huzEdTmf": {
+      "prompt": "Wer zog früher den Pflug, als es noch keine Traktoren gab?",
+      "answer": "Pferde oder Ochsen",
+      "wrong": [
+       "Roboter",
+       "Lastwagen",
+       "Drohnen"
+      ]
+     }
+    }
+   },
+   "fr": {
+    "title": "L'homme et l'environnement · 3e classe (5H) · Quiz 1",
+    "description": "60 questions pour la 3e classe (5H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring.",
+    "levels": {
+     "mu-grade-3-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "5vMUMijeg8S3": {
+      "prompt": "Quel arbre a une écorce blanche avec des taches noires ?",
+      "answer": "Le bouleau",
+      "wrong": [
+       "Le hêtre",
+       "Le sapin",
+       "Le chêne"
+      ]
+     },
+     "AW-VdTUE6gMI": {
+      "prompt": "Quel animal de la forêt retourne la terre avec son groin ?",
+      "answer": "Le sanglier",
+      "wrong": [
+       "Le chevreuil",
+       "L'écureuil",
+       "Le pic"
+      ]
+     },
+     "1ZrPnqAkSgl2": {
+      "prompt": "Quel oiseau de la forêt crie son propre nom ?",
+      "answer": "Le coucou",
+      "wrong": [
+       "Le merle",
+       "Le pic",
+       "La mésange"
+      ]
+     },
+     "EWn-ahwg3El4": {
+      "prompt": "Comment s'appelle l'étage le plus haut de la forêt ?",
+      "answer": "L'étage des arbres",
+      "wrong": [
+       "L'étage des mousses",
+       "L'étage des herbes",
+       "L'étage des buissons"
+      ]
+     },
+     "QSf3Q0S3Aq8B": {
+      "prompt": "Que fait la mousse dans la forêt ?",
+      "answer": "Elle garde l'eau comme une éponge",
+      "wrong": [
+       "Elle fait tomber les arbres",
+       "Elle mange des insectes",
+       "Elle fait du bruit"
+      ]
+     },
+     "tH_2Me-i307_": {
+      "prompt": "Herbe → chevreuil → ? Qui mange le chevreuil ?",
+      "answer": "Le lynx",
+      "wrong": [
+       "Le lièvre",
+       "L'écureuil",
+       "La souris"
+      ]
+     },
+     "7bftSv4TcZTh": {
+      "prompt": "Quelle petite bête s'accroche à la peau, si bien qu'on se vérifie après une balade en forêt ?",
+      "answer": "La tique",
+      "wrong": [
+       "La fourmi",
+       "La coccinelle",
+       "L'escargot"
+      ]
+     },
+     "hlKufBN6Zala": {
+      "prompt": "Comment appelle-t-on une forêt avec des feuillus et des conifères ?",
+      "answer": "Une forêt mixte",
+      "wrong": [
+       "Une forêt de feuillus",
+       "Une forêt de conifères",
+       "Une forêt tropicale"
+      ]
+     },
+     "VQS-0pUK_pfU": {
+      "prompt": "Que perd le cerf chaque année ?",
+      "answer": "Ses bois",
+      "wrong": [
+       "Sa queue",
+       "Ses sabots",
+       "Ses dents"
+      ]
+     },
+     "gxBktQ-lcJiA": {
+      "prompt": "Qu'est-ce qui protège les villages de montagne des avalanches ?",
+      "answer": "La forêt protectrice",
+      "wrong": [
+       "Un lac",
+       "Une prairie",
+       "Une route"
+      ]
+     },
+     "WIr1EPXlILpC": {
+      "prompt": "Pourquoi restes-tu sur les chemins dans la forêt ?",
+      "answer": "Pour ne pas déranger les animaux",
+      "wrong": [
+       "Pour que les arbres poussent plus vite",
+       "Pour qu'il ne pleuve pas",
+       "Pour garder tes chaussures propres"
+      ]
+     },
+     "U6JxN0Br8Zdt": {
+      "prompt": "Quelle baie de la forêt est toxique ?",
+      "answer": "La belladone",
+      "wrong": [
+       "La myrtille",
+       "La framboise",
+       "La mûre"
+      ]
+     },
+     "6N3zO4mM1LHE": {
+      "prompt": "Comment s'appellent les tuyaux dans lesquels coule le sang ?",
+      "answer": "Les vaisseaux sanguins",
+      "wrong": [
+       "Les nerfs",
+       "Les muscles",
+       "Les os"
+      ]
+     },
+     "U24CkehM4Tnt": {
+      "prompt": "Quel os est le plus long du corps ?",
+      "answer": "Le fémur",
+      "wrong": [
+       "Un os du doigt",
+       "Une côte",
+       "Le crâne"
+      ]
+     },
+     "9qSQyMQNonH6": {
+      "prompt": "Où va la nourriture quand tu l'as avalée ?",
+      "answer": "Par l'œsophage dans l'estomac",
+      "wrong": [
+       "Dans les poumons",
+       "Dans le cœur",
+       "Dans la tête"
+      ]
+     },
+     "yLU83VkmHPl8": {
+      "prompt": "Que perd le corps quand on transpire, qu'il faut boire à nouveau ?",
+      "answer": "De l'eau",
+      "wrong": [
+       "Du sang",
+       "De l'air",
+       "Des cheveux"
+      ]
+     },
+     "qQBDgWkehM0x": {
+      "prompt": "Comment s'appellent les dents larges au fond de la bouche, qui servent à mâcher ?",
+      "answer": "Les molaires",
+      "wrong": [
+       "Les incisives",
+       "Les canines",
+       "Les dents de lait"
+      ]
+     },
+     "3A-6rrwVeX9t": {
+      "prompt": "Comment appelle-t-on un trou dans une dent ?",
+      "answer": "Une carie",
+      "wrong": [
+       "Un appareil dentaire",
+       "La gencive",
+       "L'émail"
+      ]
+     },
+     "jeFt4L9erBpQ": {
+      "prompt": "Pourquoi s'échauffe-t-on avant le sport ?",
+      "answer": "Pour ne pas se blesser les muscles",
+      "wrong": [
+       "Pour être fatigué",
+       "Pour que les chaussures tiennent",
+       "Pour grandir"
+      ]
+     },
+     "PZ-kF1PfUC0B": {
+      "prompt": "À quoi sert un vaccin ?",
+      "answer": "Il protège contre une maladie",
+      "wrong": [
+       "Il blanchit les dents",
+       "Il rend plus rapide en sport",
+       "Il guérit une jambe cassée"
+      ]
+     },
+     "8hTtZk6dn1Fm": {
+      "prompt": "Qu'est-ce qui donne de l'énergie longtemps ?",
+      "answer": "Le pain complet",
+      "wrong": [
+       "Les oursons en gomme",
+       "La limonade",
+       "Les bonbons"
+      ]
+     },
+     "Oq-EAmS2zEjU": {
+      "prompt": "Quelle est environ la température du corps d'une personne en bonne santé ?",
+      "answer": "37 °C",
+      "wrong": [
+       "20 °C",
+       "27 °C",
+       "47 °C"
+      ]
+     },
+     "Hjp1rp0RgBWM": {
+      "prompt": "Comment appelle-t-on le corps trop chaud quand on est malade ?",
+      "answer": "La fièvre",
+      "wrong": [
+       "La toux",
+       "Le hoquet",
+       "Le rhume"
+      ]
+     },
+     "e_1p5bNtkr40": {
+      "prompt": "Quel goût ont le chocolat très noir et l'endive ?",
+      "answer": "Amer",
+      "wrong": [
+       "Sucré",
+       "Salé",
+       "Acide"
+      ]
+     },
+     "7OK9A8p6u-Wo": {
+      "prompt": "Qu'est-ce que la neige ?",
+      "answer": "De l'eau gelée",
+      "wrong": [
+       "Du sable blanc",
+       "Du coton",
+       "Du sel"
+      ]
+     },
+     "P3wVAo3Efimw": {
+      "prompt": "Pourquoi le miroir est-il couvert de buée après la douche ?",
+      "answer": "La vapeur d'eau devient des gouttelettes sur le miroir froid",
+      "wrong": [
+       "Le miroir transpire",
+       "Le savon éclabousse",
+       "La lumière le trouble"
+      ]
+     },
+     "jL3izDlpgpqm": {
+      "prompt": "Où va l'eau d'une rivière à la fin ?",
+      "answer": "Dans la mer",
+      "wrong": [
+       "En haut de la montagne",
+       "Dans le soleil",
+       "Dans la forêt"
+      ]
+     },
+     "GxlhCblrElJC": {
+      "prompt": "Où commence un ruisseau ?",
+      "answer": "À une source",
+      "wrong": [
+       "À la mer",
+       "À un pont",
+       "À une cascade"
+      ]
+     },
+     "Vx4szNWa6vjJ": {
+      "prompt": "Comment appelle-t-on l'endroit où une rivière se jette dans un lac ou la mer ?",
+      "answer": "L'embouchure",
+      "wrong": [
+       "La source",
+       "La rive",
+       "Le lit"
+      ]
+     },
+     "alGjLniz6jyu": {
+      "prompt": "Dans la météo, que veut dire un soleil avec un nuage devant ?",
+      "answer": "Partiellement nuageux",
+      "wrong": [
+       "Orage",
+       "Neige",
+       "Brouillard"
+      ]
+     },
+     "4Az6C1w6cIVC": {
+      "prompt": "Où va l'eau sale de la douche et des WC ?",
+      "answer": "À la station d'épuration",
+      "wrong": [
+       "Directement dans le lac",
+       "Dans la forêt",
+       "De nouveau dans le robinet"
+      ]
+     },
+     "Ox5jot4OvbAu": {
+      "prompt": "Qu'est-ce qui est plus petit qu'une rivière ?",
+      "answer": "Un ruisseau",
+      "wrong": [
+       "Un lac",
+       "Une mer",
+       "Un océan"
+      ]
+     },
+     "Fbf50FDq5GW6": {
+      "prompt": "Quand vois-tu ton souffle comme un petit nuage blanc ?",
+      "answer": "Quand il fait froid dehors",
+      "wrong": [
+       "Quand il fait chaud",
+       "Quand il y a du vent",
+       "Quand il pleut"
+      ]
+     },
+     "5OM8DRbtPdTx": {
+      "prompt": "Qu'est-ce que le vent ?",
+      "answer": "De l'air qui bouge",
+      "wrong": [
+       "De l'eau qui coule",
+       "De la lumière",
+       "De la fumée"
+      ]
+     },
+     "9doeNJ3nPDez": {
+      "prompt": "Que veut dire −5 °C ?",
+      "answer": "5 degrés au-dessous de zéro",
+      "wrong": [
+       "5 degrés au-dessus de zéro",
+       "50 degrés",
+       "5 minutes de pluie"
+      ]
+     },
+     "_-JtPKEqzlEH": {
+      "prompt": "Quelle eau peux-tu boire en Suisse ?",
+      "answer": "L'eau du robinet",
+      "wrong": [
+       "L'eau de mer",
+       "L'eau d'une flaque",
+       "L'eau du tonneau de pluie"
+      ]
+     },
+     "3DIunyhNS1Ng": {
+      "prompt": "Où est le soleil à midi chez nous ?",
+      "answer": "Au sud",
+      "wrong": [
+       "Au nord",
+       "À l'est",
+       "À l'ouest"
+      ]
+     },
+     "UFTqOidORo8M": {
+      "prompt": "Quel point cardinal est à l'opposé du nord ?",
+      "answer": "Le sud",
+      "wrong": [
+       "L'est",
+       "L'ouest",
+       "Le haut"
+      ]
+     },
+     "guJFh_ZH2x9l": {
+      "prompt": "Quelle direction est entre le nord et l'est ?",
+      "answer": "Le nord-est",
+      "wrong": [
+       "Le sud-ouest",
+       "Le nord-ouest",
+       "Le sud-est"
+      ]
+     },
+     "wFGdEyV13W3w": {
+      "prompt": "D'où voit-on le paysage sur une carte ?",
+      "answer": "D'en haut",
+      "wrong": [
+       "D'en bas",
+       "De côté",
+       "De l'intérieur"
+      ]
+     },
+     "mud7KQ1Ogcuk": {
+      "prompt": "Où sont expliqués les signes d'une carte ?",
+      "answer": "Dans la légende",
+      "wrong": [
+       "Dans le titre",
+       "Dans l'échelle",
+       "Dans la rose des vents"
+      ]
+     },
+     "dEvE9nBQSufA": {
+      "prompt": "Qui dirige une commune ?",
+      "answer": "Le conseil communal",
+      "wrong": [
+       "La direction de l'école",
+       "La police",
+       "La poste"
+      ]
+     },
+     "0YIkpGlqXUez": {
+      "prompt": "Quel numéro appelles-tu en Suisse si quelqu'un a avalé quelque chose de toxique ?",
+      "answer": "145",
+      "wrong": [
+       "117",
+       "118",
+       "1414"
+      ]
+     },
+     "ileN1gdU8nN4": {
+      "prompt": "Dans quelle zone les piétons peuvent-ils utiliser toute la rue et les voitures rouler à 20 km/h au plus ?",
+      "answer": "La zone de rencontre",
+      "wrong": [
+       "L'autoroute",
+       "La zone 50",
+       "La bande cyclable"
+      ]
+     },
+     "otqlAyQ7TLFC": {
+      "prompt": "De quelle couleur sont en Suisse les panneaux qui indiquent l'autoroute ?",
+      "answer": "Vert",
+      "wrong": [
+       "Bleu",
+       "Jaune",
+       "Rouge"
+      ]
+     },
+     "NgEr4-TE_BJj": {
+      "prompt": "Un panneau rond et bleu montre un vélo blanc. Que signifie-t-il ?",
+      "answer": "Piste cyclable",
+      "wrong": [
+       "Vélos interdits",
+       "Parking à vélos",
+       "Atelier de vélos"
+      ]
+     },
+     "QbCYt9mJfOrJ": {
+      "prompt": "Que montre un signal triangulaire à bord rouge, pointe en haut ?",
+      "answer": "Un danger",
+      "wrong": [
+       "Une interdiction",
+       "Un parking",
+       "Un arrêt de bus"
+      ]
+     },
+     "vQgYU-5F6fhj": {
+      "prompt": "De quel côté de la route roulent les voitures en Suisse ?",
+      "answer": "À droite",
+      "wrong": [
+       "À gauche",
+       "Au milieu",
+       "Où elles veulent"
+      ]
+     },
+     "SEIFfcvPmYXi": {
+      "prompt": "Avec quoi éclairait-on les maisons avant l'électricité ?",
+      "answer": "Avec des bougies et des lampes à huile",
+      "wrong": [
+       "Avec des lampes LED",
+       "Avec des lampes de poche",
+       "Avec des écrans"
+      ]
+     },
+     "W0A5g-TQRCtH": {
+      "prompt": "Comment lavait-on le linge autrefois ?",
+      "answer": "À la main avec une planche à laver",
+      "wrong": [
+       "Dans la machine à laver",
+       "Dans le lave-vaisselle",
+       "Avec un sèche-cheveux"
+      ]
+     },
+     "OENq806SaTuf": {
+      "prompt": "Comment appelle-t-on le fils de ton frère ?",
+      "answer": "Ton neveu",
+      "wrong": [
+       "Ton oncle",
+       "Ton cousin",
+       "Ton grand-père"
+      ]
+     },
+     "7ts7HVQTd12q": {
+      "prompt": "Comment appelle-t-on la mère de ton grand-père ?",
+      "answer": "Ton arrière-grand-mère",
+      "wrong": [
+       "Ta tante",
+       "Ta grand-mère",
+       "Ta cousine"
+      ]
+     },
+     "__q4GFQCT_mt": {
+      "prompt": "Combien d'années y a-t-il dans un siècle ?",
+      "answer": "100",
+      "wrong": [
+       "10",
+       "50",
+       "1000"
+      ]
+     },
+     "b_ssBp7U-FmP": {
+      "prompt": "Selon la coutume suisse, d'où vient le Saint-Nicolas ?",
+      "answer": "De la forêt",
+      "wrong": [
+       "Du pôle Nord",
+       "De la mer",
+       "Du désert"
+      ]
+     },
+     "GtPN4DkA7Zce": {
+      "prompt": "Pour quoi remercie-t-on à la fête des récoltes en automne ?",
+      "answer": "Pour la récolte",
+      "wrong": [
+       "Pour la neige",
+       "Pour les vacances",
+       "Pour la nouvelle année"
+      ]
+     },
+     "PtDu2ggYmxsM": {
+      "prompt": "Qui fait des saucisses avec de la viande ?",
+      "answer": "La bouchère ou le boucher",
+      "wrong": [
+       "La menuisière ou le menuisier",
+       "La peintre ou le peintre",
+       "La jardinière ou le jardinier"
+      ]
+     },
+     "ZT_U_TS80dkN": {
+      "prompt": "Quelle plante cultivait-on autrefois pour en faire du tissu ?",
+      "answer": "Le lin",
+      "wrong": [
+       "La pomme de terre",
+       "Le sapin",
+       "La rose"
+      ]
+     },
+     "PAIxFE4lQaKd": {
+      "prompt": "Qui fabriquait autrefois au village les fers des chevaux ?",
+      "answer": "Le forgeron",
+      "wrong": [
+       "Le boulanger",
+       "L'instituteur",
+       "Le meunier"
+      ]
+     },
+     "11IC1kxazeUI": {
+      "prompt": "D'où viennent les fèves de cacao du chocolat suisse ?",
+      "answer": "De pays chauds lointains",
+      "wrong": [
+       "Des montagnes suisses",
+       "Des lacs suisses",
+       "Des vaches suisses"
+      ]
+     },
+     "3wO6huzEdTmf": {
+      "prompt": "Qui tirait la charrue autrefois, avant les tracteurs ?",
+      "answer": "Des chevaux ou des bœufs",
+      "wrong": [
+       "Des robots",
+       "Des camions",
+       "Des drones"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

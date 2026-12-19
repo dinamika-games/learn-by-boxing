@@ -1,0 +1,1723 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "mu-grade-3-2",
+  "title": "People and the environment · Grade 3 · Quiz 2",
+  "description": "60 questions for grade 3 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+  "lang": "en",
+  "levels": [
+   {
+    "id": "mu-grade-3-2-quiz",
+    "title": "Quiz 2",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "-XisiGxqc7_1",
+      "prompt": "Which animal is a rodent?",
+      "answer": "Mouse",
+      "wrong": [
+       "Hedgehog",
+       "Mole",
+       "Bat"
+      ]
+     },
+     {
+      "id": "43HwNCSvt-dU",
+      "prompt": "What do young mammals drink first?",
+      "answer": "Their mother's milk",
+      "wrong": [
+       "Water",
+       "Nectar",
+       "Juice"
+      ]
+     },
+     {
+      "id": "SVqMA2nsgGpk",
+      "prompt": "What does a carnivore eat?",
+      "answer": "Other animals",
+      "wrong": [
+       "Only grass",
+       "Only fruit",
+       "Only seeds"
+      ]
+     },
+     {
+      "id": "b7fzbJYy80Bz",
+      "prompt": "Which animal grows a white coat in winter?",
+      "answer": "Mountain hare",
+      "wrong": [
+       "Fox",
+       "Roe deer",
+       "Squirrel"
+      ]
+     },
+     {
+      "id": "FfB4dDnLFsTu",
+      "prompt": "Which mountain animal whistles loudly when there is danger?",
+      "answer": "Marmot",
+      "wrong": [
+       "Cow",
+       "Sheep",
+       "Hedgehog"
+      ]
+     },
+     {
+      "id": "T_O0yhXR0alB",
+      "prompt": "Which animal sheds its whole skin as it grows?",
+      "answer": "Snake",
+      "wrong": [
+       "Cat",
+       "Hen",
+       "Dog"
+      ]
+     },
+     {
+      "id": "RTc46-giuPkn",
+      "prompt": "Which pet needs a walk outside every day?",
+      "answer": "Dog",
+      "wrong": [
+       "Goldfish",
+       "Hamster",
+       "Budgie"
+      ]
+     },
+     {
+      "id": "JL8eKYtoBHcA",
+      "prompt": "What do you call it when a cow brings its food back up and chews it again?",
+      "answer": "Chewing the cud",
+      "wrong": [
+       "Hibernating",
+       "Moulting",
+       "Brooding"
+      ]
+     },
+     {
+      "id": "p7azFGvOPF-t",
+      "prompt": "How many stomachs does a cow have?",
+      "answer": "4",
+      "wrong": [
+       "1",
+       "2",
+       "10"
+      ]
+     },
+     {
+      "id": "dlY7SIsOPVQV",
+      "prompt": "What is a male sheep called?",
+      "answer": "Ram",
+      "wrong": [
+       "Stallion",
+       "Bull",
+       "Boar"
+      ]
+     },
+     {
+      "id": "I81Cw-PrUsNg",
+      "prompt": "How does a bat sleep during the day?",
+      "answer": "Hanging upside down",
+      "wrong": [
+       "Floating in the water",
+       "In a nest on the ground",
+       "In a hole in the earth"
+      ]
+     },
+     {
+      "id": "bsdHSIJ6xVXl",
+      "prompt": "Which animal is an insect?",
+      "answer": "Ant",
+      "wrong": [
+       "Spider",
+       "Snail",
+       "Earthworm"
+      ]
+     },
+     {
+      "id": "JubdIOaBQVqh",
+      "prompt": "Which food comes from a plant?",
+      "answer": "Rice",
+      "wrong": [
+       "Cheese",
+       "Egg",
+       "Fish"
+      ]
+     },
+     {
+      "id": "p9gvcdtZQITk",
+      "prompt": "Which food is made from milk?",
+      "answer": "Yoghurt",
+      "wrong": [
+       "Bread",
+       "Jam",
+       "Pasta"
+      ]
+     },
+     {
+      "id": "Rb1bViGdvAct",
+      "prompt": "What is wholemeal bread?",
+      "answer": "Bread made from the whole grain",
+      "wrong": [
+       "Bread without flour",
+       "Bread made from potatoes",
+       "Bread with chocolate"
+      ]
+     },
+     {
+      "id": "QhSSF6ris4EL",
+      "prompt": "Which grain are the flakes in Bircher muesli usually made of?",
+      "answer": "Oats",
+      "wrong": [
+       "Rice",
+       "Maize",
+       "Millet"
+      ]
+     },
+     {
+      "id": "yCjBrKB7HeBJ",
+      "prompt": "What grows in a pod?",
+      "answer": "Peas",
+      "wrong": [
+       "Potatoes",
+       "Apples",
+       "Carrots"
+      ]
+     },
+     {
+      "id": "dUpaONlTki0W",
+      "prompt": "What is rösti made from?",
+      "answer": "Potatoes",
+      "wrong": [
+       "Apples",
+       "Rice",
+       "Cheese"
+      ]
+     },
+     {
+      "id": "5i90-Sb1GyEH",
+      "prompt": "Which Swiss cheese has big holes?",
+      "answer": "Emmental",
+      "wrong": [
+       "Tête de Moine",
+       "Mozzarella",
+       "Quark"
+      ]
+     },
+     {
+      "id": "ROcrWrEQiSVi",
+      "prompt": "What makes bread dough rise?",
+      "answer": "Yeast",
+      "wrong": [
+       "Salt",
+       "Sugar",
+       "Water"
+      ]
+     },
+     {
+      "id": "uEY3Ofnh6DSL",
+      "prompt": "Which plant is sugar made from in Switzerland?",
+      "answer": "Sugar beet",
+      "wrong": [
+       "Potato",
+       "Wheat",
+       "Sunflower"
+      ]
+     },
+     {
+      "id": "KnK7flTO_gL5",
+      "prompt": "Why do you keep milk in the fridge?",
+      "answer": "So that it doesn't go off so quickly",
+      "wrong": [
+       "So that it gets sweeter",
+       "So that it turns into cheese",
+       "So that it stays white"
+      ]
+     },
+     {
+      "id": "XJHniFMft5F2",
+      "prompt": "Which fruit is harvested in Switzerland in autumn?",
+      "answer": "Apples",
+      "wrong": [
+       "Strawberries",
+       "Cherries",
+       "Bananas"
+      ]
+     },
+     {
+      "id": "OaRko7f81E6o",
+      "prompt": "What gives you calcium for strong bones?",
+      "answer": "Milk and cheese",
+      "wrong": [
+       "Sweets",
+       "Cola",
+       "Crisps"
+      ]
+     },
+     {
+      "id": "Zy_TKlFG10Gu",
+      "prompt": "Which material burns well?",
+      "answer": "Wood",
+      "wrong": [
+       "Stone",
+       "Glass",
+       "Sand"
+      ]
+     },
+     {
+      "id": "z4EW2LBshOtP",
+      "prompt": "Which tool do you use to cut through a board?",
+      "answer": "A saw",
+      "wrong": [
+       "A hammer",
+       "Pliers",
+       "A paintbrush"
+      ]
+     },
+     {
+      "id": "-RDBM2AdZPyn",
+      "prompt": "What is a raincoat usually made of?",
+      "answer": "Waterproof plastic fabric",
+      "wrong": [
+       "Paper",
+       "Cardboard",
+       "Cotton"
+      ]
+     },
+     {
+      "id": "gT_RNMzdb-S0",
+      "prompt": "What is a nail usually made of?",
+      "answer": "Metal",
+      "wrong": [
+       "Wood",
+       "Glass",
+       "Rubber"
+      ]
+     },
+     {
+      "id": "MfgMrV3rN2tS",
+      "prompt": "What do you hit a nail in with?",
+      "answer": "A hammer",
+      "wrong": [
+       "A saw",
+       "Scissors",
+       "A screwdriver"
+      ]
+     },
+     {
+      "id": "8SlhrCMB6Pf_",
+      "prompt": "What does a battery supply?",
+      "answer": "Electricity",
+      "wrong": [
+       "Water",
+       "Air",
+       "Sand"
+      ]
+     },
+     {
+      "id": "Mx_CjULQM-Y2",
+      "prompt": "What makes it easier to get a heavy box onto a lorry?",
+      "answer": "A ramp",
+      "wrong": [
+       "A mirror",
+       "A magnet",
+       "A thermometer"
+      ]
+     },
+     {
+      "id": "TNti8ac75HfJ",
+      "prompt": "Which invention made it easier, long ago, to carry heavy loads?",
+      "answer": "The wheel",
+      "wrong": [
+       "The light bulb",
+       "The telephone",
+       "The computer"
+      ]
+     },
+     {
+      "id": "LXU9J9nwqy9M",
+      "prompt": "On a bike, what takes the force from the pedals to the back wheel?",
+      "answer": "The chain",
+      "wrong": [
+       "The bell",
+       "The saddle",
+       "The lamp"
+      ]
+     },
+     {
+      "id": "6sN-PLR0WT4a",
+      "prompt": "What helps you see a bird far away better?",
+      "answer": "Binoculars",
+      "wrong": [
+       "A microscope",
+       "A mirror",
+       "Sunglasses"
+      ]
+     },
+     {
+      "id": "DaydMX3h4-Bc",
+      "prompt": "What do you use to turn a screw into wood?",
+      "answer": "A screwdriver",
+      "wrong": [
+       "A saw",
+       "A paintbrush",
+       "Scissors"
+      ]
+     },
+     {
+      "id": "XTarnxszVNwm",
+      "prompt": "Which object makes its own light?",
+      "answer": "Torch",
+      "wrong": [
+       "Mirror",
+       "Window",
+       "Book"
+      ]
+     },
+     {
+      "id": "sMq5tuGwtvF7",
+      "prompt": "What is a valley?",
+      "answer": "Low land between mountains",
+      "wrong": [
+       "The top of a mountain",
+       "A big lake",
+       "A thick forest"
+      ]
+     },
+     {
+      "id": "BU-Hf6Vw5nBD",
+      "prompt": "Which landform is completely flat?",
+      "answer": "Plain",
+      "wrong": [
+       "Mountain",
+       "Hill",
+       "Peak"
+      ]
+     },
+     {
+      "id": "Zmr2m1qNVwnI",
+      "prompt": "What is the highest point of a mountain called?",
+      "answer": "Summit",
+      "wrong": [
+       "Foot",
+       "Slope",
+       "Valley"
+      ]
+     },
+     {
+      "id": "0VtNYL43YbGL",
+      "prompt": "What is a lake called that people made with a dam?",
+      "answer": "Reservoir",
+      "wrong": [
+       "Sea",
+       "Puddle",
+       "Stream"
+      ]
+     },
+     {
+      "id": "wsZq9YjlnNr_",
+      "prompt": "What colour is the forest on Swiss maps?",
+      "answer": "Green",
+      "wrong": [
+       "Blue",
+       "Red",
+       "Black"
+      ]
+     },
+     {
+      "id": "8jMJTFDUReMi",
+      "prompt": "In which direction does the sun set?",
+      "answer": "West",
+      "wrong": [
+       "East",
+       "North",
+       "South"
+      ]
+     },
+     {
+      "id": "rC8ckAHj9G9G",
+      "prompt": "In which part of Switzerland is Zurich?",
+      "answer": "The Swiss Plateau",
+      "wrong": [
+       "The Alps",
+       "The Jura",
+       "Ticino"
+      ]
+     },
+     {
+      "id": "03zygaxBypqN",
+      "prompt": "Which mountain range lies in the north-west of Switzerland?",
+      "answer": "The Jura",
+      "wrong": [
+       "The Alps",
+       "The Himalayas",
+       "The Pyrenees"
+      ]
+     },
+     {
+      "id": "pwCNFL2uryY_",
+      "prompt": "What is a place with very many houses, shops and people called?",
+      "answer": "Town",
+      "wrong": [
+       "Village",
+       "Hamlet",
+       "Farm"
+      ]
+     },
+     {
+      "id": "lYR2hsJ5OHnH",
+      "prompt": "Which country is not a neighbour of Switzerland?",
+      "answer": "Spain",
+      "wrong": [
+       "Germany",
+       "France",
+       "Italy"
+      ]
+     },
+     {
+      "id": "3HhtfmiMFpn1",
+      "prompt": "What is the Rhine Falls?",
+      "answer": "A big waterfall",
+      "wrong": [
+       "A mountain",
+       "A castle",
+       "A lake"
+      ]
+     },
+     {
+      "id": "mUS9LVF-14Zi",
+      "prompt": "What does the arrow with an N on a map show?",
+      "answer": "Where north is",
+      "wrong": [
+       "Where the nearest shop is",
+       "How far it is",
+       "Which way the river flows"
+      ]
+     },
+     {
+      "id": "udQAYDJfh2py",
+      "prompt": "What did people in the Stone Age make their tools from?",
+      "answer": "Stone, bone and wood",
+      "wrong": [
+       "Plastic",
+       "Steel",
+       "Aluminium"
+      ]
+     },
+     {
+      "id": "XjlJk-OqQWYS",
+      "prompt": "What did the lake dwellers build the walls of their houses from?",
+      "answer": "Wood and clay",
+      "wrong": [
+       "Glass",
+       "Concrete",
+       "Steel"
+      ]
+     },
+     {
+      "id": "cHkup7SYCxWL",
+      "prompt": "How did people in the Stone Age make fire?",
+      "answer": "With flint or by rubbing wood",
+      "wrong": [
+       "With matches",
+       "With a lighter",
+       "With electricity"
+      ]
+     },
+     {
+      "id": "w-3DkLpaDuzB",
+      "prompt": "What did the first hunter-gatherers eat?",
+      "answer": "Wild animals, berries and nuts",
+      "wrong": [
+       "Pizza",
+       "Chocolate",
+       "Chips"
+      ]
+     },
+     {
+      "id": "8idbtpS3a3Dn",
+      "prompt": "What new thing did people learn in the New Stone Age?",
+      "answer": "Farming fields and keeping animals",
+      "wrong": [
+       "Driving cars",
+       "Making phone calls",
+       "Flying"
+      ]
+     },
+     {
+      "id": "3O_YGRkXvoNi",
+      "prompt": "What did the lake dwellers make their pots from?",
+      "answer": "Clay",
+      "wrong": [
+       "Glass",
+       "Plastic",
+       "Iron"
+      ]
+     },
+     {
+      "id": "_oU-A3_qB4Jq",
+      "prompt": "What does an archaeologist do?",
+      "answer": "Digs up and studies old remains",
+      "wrong": [
+       "Builds houses",
+       "Looks after sick animals",
+       "Watches the stars"
+      ]
+     },
+     {
+      "id": "BTkqcNjYSyiw",
+      "prompt": "Which animal did people tame first?",
+      "answer": "The dog",
+      "wrong": [
+       "The cat",
+       "The horse",
+       "The hen"
+      ]
+     },
+     {
+      "id": "8vszlvX6tfvF",
+      "prompt": "What did people wear in the Stone Age?",
+      "answer": "Animal skins and cloth from plant fibres",
+      "wrong": [
+       "Jeans",
+       "Nylon jackets",
+       "Plastic raincoats"
+      ]
+     },
+     {
+      "id": "xx9ouVY0AOX4",
+      "prompt": "Which age came after the Stone Age?",
+      "answer": "The Bronze Age",
+      "wrong": [
+       "The Middle Ages",
+       "Modern times",
+       "The space age"
+      ]
+     },
+     {
+      "id": "jHFvv3_vNhDN",
+      "prompt": "How many years are there in a decade?",
+      "answer": "10",
+      "wrong": [
+       "100",
+       "5",
+       "1000"
+      ]
+     },
+     {
+      "id": "lfPnfTxd2qrs",
+      "prompt": "What is a museum?",
+      "answer": "A place where old and interesting things are shown",
+      "wrong": [
+       "A shop",
+       "A school",
+       "A hospital"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000,
+  "translations": {
+   "de": {
+    "title": "Mensch und Umwelt · 3. Klasse · Quiz 2",
+    "description": "60 Fragen für die 3. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.",
+    "levels": {
+     "mu-grade-3-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "-XisiGxqc7_1": {
+      "prompt": "Welches Tier ist ein Nagetier?",
+      "answer": "Maus",
+      "wrong": [
+       "Igel",
+       "Maulwurf",
+       "Fledermaus"
+      ]
+     },
+     "43HwNCSvt-dU": {
+      "prompt": "Was trinken junge Säugetiere zuerst?",
+      "answer": "Die Milch ihrer Mutter",
+      "wrong": [
+       "Wasser",
+       "Nektar",
+       "Saft"
+      ]
+     },
+     "SVqMA2nsgGpk": {
+      "prompt": "Was frisst ein Fleischfresser?",
+      "answer": "Andere Tiere",
+      "wrong": [
+       "Nur Gras",
+       "Nur Früchte",
+       "Nur Samen"
+      ]
+     },
+     "b7fzbJYy80Bz": {
+      "prompt": "Welches Tier bekommt im Winter ein weisses Fell?",
+      "answer": "Schneehase",
+      "wrong": [
+       "Fuchs",
+       "Reh",
+       "Eichhörnchen"
+      ]
+     },
+     "FfB4dDnLFsTu": {
+      "prompt": "Welches Bergtier pfeift laut, wenn Gefahr droht?",
+      "answer": "Murmeltier",
+      "wrong": [
+       "Kuh",
+       "Schaf",
+       "Igel"
+      ]
+     },
+     "T_O0yhXR0alB": {
+      "prompt": "Welches Tier streift beim Wachsen seine ganze Haut ab?",
+      "answer": "Schlange",
+      "wrong": [
+       "Katze",
+       "Huhn",
+       "Hund"
+      ]
+     },
+     "RTc46-giuPkn": {
+      "prompt": "Welches Haustier muss jeden Tag draussen spazieren gehen?",
+      "answer": "Hund",
+      "wrong": [
+       "Goldfisch",
+       "Hamster",
+       "Wellensittich"
+      ]
+     },
+     "JL8eKYtoBHcA": {
+      "prompt": "Wie nennt man es, wenn die Kuh das Futter wieder hochholt und nochmals kaut?",
+      "answer": "Wiederkäuen",
+      "wrong": [
+       "Winterschlaf",
+       "Häuten",
+       "Brüten"
+      ]
+     },
+     "p7azFGvOPF-t": {
+      "prompt": "Wie viele Mägen hat eine Kuh?",
+      "answer": "4",
+      "wrong": [
+       "1",
+       "2",
+       "10"
+      ]
+     },
+     "dlY7SIsOPVQV": {
+      "prompt": "Wie heisst das männliche Schaf?",
+      "answer": "Widder",
+      "wrong": [
+       "Hengst",
+       "Stier",
+       "Eber"
+      ]
+     },
+     "I81Cw-PrUsNg": {
+      "prompt": "Wie schläft die Fledermaus am Tag?",
+      "answer": "Kopfüber hängend",
+      "wrong": [
+       "Im Wasser schwimmend",
+       "Im Nest auf dem Boden",
+       "In einem Erdloch"
+      ]
+     },
+     "bsdHSIJ6xVXl": {
+      "prompt": "Welches Tier ist ein Insekt?",
+      "answer": "Ameise",
+      "wrong": [
+       "Spinne",
+       "Schnecke",
+       "Regenwurm"
+      ]
+     },
+     "JubdIOaBQVqh": {
+      "prompt": "Welches Lebensmittel kommt von einer Pflanze?",
+      "answer": "Reis",
+      "wrong": [
+       "Käse",
+       "Ei",
+       "Fisch"
+      ]
+     },
+     "p9gvcdtZQITk": {
+      "prompt": "Welches Lebensmittel macht man aus Milch?",
+      "answer": "Joghurt",
+      "wrong": [
+       "Brot",
+       "Konfitüre",
+       "Teigwaren"
+      ]
+     },
+     "Rb1bViGdvAct": {
+      "prompt": "Was ist Vollkornbrot?",
+      "answer": "Brot aus dem ganzen Korn",
+      "wrong": [
+       "Brot ohne Mehl",
+       "Brot aus Kartoffeln",
+       "Brot mit Schokolade"
+      ]
+     },
+     "QhSSF6ris4EL": {
+      "prompt": "Aus welchem Getreide sind die Flocken im Birchermüesli meistens?",
+      "answer": "Hafer",
+      "wrong": [
+       "Reis",
+       "Mais",
+       "Hirse"
+      ]
+     },
+     "yCjBrKB7HeBJ": {
+      "prompt": "Was wächst in einer Hülse?",
+      "answer": "Erbsen",
+      "wrong": [
+       "Kartoffeln",
+       "Äpfel",
+       "Rüebli"
+      ]
+     },
+     "dUpaONlTki0W": {
+      "prompt": "Woraus macht man Rösti?",
+      "answer": "Aus Kartoffeln",
+      "wrong": [
+       "Aus Äpfeln",
+       "Aus Reis",
+       "Aus Käse"
+      ]
+     },
+     "5i90-Sb1GyEH": {
+      "prompt": "Welcher Schweizer Käse hat grosse Löcher?",
+      "answer": "Emmentaler",
+      "wrong": [
+       "Tête de Moine",
+       "Mozzarella",
+       "Quark"
+      ]
+     },
+     "ROcrWrEQiSVi": {
+      "prompt": "Was lässt den Brotteig aufgehen?",
+      "answer": "Hefe",
+      "wrong": [
+       "Salz",
+       "Zucker",
+       "Wasser"
+      ]
+     },
+     "uEY3Ofnh6DSL": {
+      "prompt": "Aus welcher Pflanze macht man in der Schweiz Zucker?",
+      "answer": "Zuckerrübe",
+      "wrong": [
+       "Kartoffel",
+       "Weizen",
+       "Sonnenblume"
+      ]
+     },
+     "KnK7flTO_gL5": {
+      "prompt": "Warum stellt man Milch in den Kühlschrank?",
+      "answer": "Damit sie nicht so schnell verdirbt",
+      "wrong": [
+       "Damit sie süsser wird",
+       "Damit sie zu Käse wird",
+       "Damit sie weiss bleibt"
+      ]
+     },
+     "XJHniFMft5F2": {
+      "prompt": "Welche Früchte erntet man in der Schweiz im Herbst?",
+      "answer": "Äpfel",
+      "wrong": [
+       "Erdbeeren",
+       "Kirschen",
+       "Bananen"
+      ]
+     },
+     "OaRko7f81E6o": {
+      "prompt": "Was gibt dir Kalzium für starke Knochen?",
+      "answer": "Milch und Käse",
+      "wrong": [
+       "Süssigkeiten",
+       "Cola",
+       "Chips"
+      ]
+     },
+     "Zy_TKlFG10Gu": {
+      "prompt": "Welches Material brennt gut?",
+      "answer": "Holz",
+      "wrong": [
+       "Stein",
+       "Glas",
+       "Sand"
+      ]
+     },
+     "z4EW2LBshOtP": {
+      "prompt": "Mit welchem Werkzeug schneidet man ein Brett durch?",
+      "answer": "Mit der Säge",
+      "wrong": [
+       "Mit dem Hammer",
+       "Mit der Zange",
+       "Mit dem Pinsel"
+      ]
+     },
+     "-RDBM2AdZPyn": {
+      "prompt": "Woraus ist eine Regenjacke meistens gemacht?",
+      "answer": "Aus wasserdichtem Kunststoff",
+      "wrong": [
+       "Aus Papier",
+       "Aus Karton",
+       "Aus Baumwolle"
+      ]
+     },
+     "gT_RNMzdb-S0": {
+      "prompt": "Woraus ist ein Nagel meistens?",
+      "answer": "Aus Metall",
+      "wrong": [
+       "Aus Holz",
+       "Aus Glas",
+       "Aus Gummi"
+      ]
+     },
+     "MfgMrV3rN2tS": {
+      "prompt": "Womit schlägst du einen Nagel ein?",
+      "answer": "Mit dem Hammer",
+      "wrong": [
+       "Mit der Säge",
+       "Mit der Schere",
+       "Mit dem Schraubenzieher"
+      ]
+     },
+     "8SlhrCMB6Pf_": {
+      "prompt": "Was liefert eine Batterie?",
+      "answer": "Strom",
+      "wrong": [
+       "Wasser",
+       "Luft",
+       "Sand"
+      ]
+     },
+     "Mx_CjULQM-Y2": {
+      "prompt": "Womit bringt man eine schwere Kiste leichter auf einen Lastwagen?",
+      "answer": "Mit einer Rampe",
+      "wrong": [
+       "Mit einem Spiegel",
+       "Mit einem Magneten",
+       "Mit einem Thermometer"
+      ]
+     },
+     "TNti8ac75HfJ": {
+      "prompt": "Welche Erfindung machte es schon vor langer Zeit leichter, schwere Lasten zu transportieren?",
+      "answer": "Das Rad",
+      "wrong": [
+       "Die Glühbirne",
+       "Das Telefon",
+       "Der Computer"
+      ]
+     },
+     "LXU9J9nwqy9M": {
+      "prompt": "Was bringt beim Velo die Kraft von den Pedalen zum Hinterrad?",
+      "answer": "Die Kette",
+      "wrong": [
+       "Die Klingel",
+       "Der Sattel",
+       "Die Lampe"
+      ]
+     },
+     "6sN-PLR0WT4a": {
+      "prompt": "Womit siehst du einen Vogel weit weg besser?",
+      "answer": "Mit dem Feldstecher",
+      "wrong": [
+       "Mit dem Mikroskop",
+       "Mit dem Spiegel",
+       "Mit der Sonnenbrille"
+      ]
+     },
+     "DaydMX3h4-Bc": {
+      "prompt": "Womit dreht man eine Schraube ins Holz?",
+      "answer": "Mit dem Schraubenzieher",
+      "wrong": [
+       "Mit der Säge",
+       "Mit dem Pinsel",
+       "Mit der Schere"
+      ]
+     },
+     "XTarnxszVNwm": {
+      "prompt": "Welcher Gegenstand macht selber Licht?",
+      "answer": "Taschenlampe",
+      "wrong": [
+       "Spiegel",
+       "Fenster",
+       "Buch"
+      ]
+     },
+     "sMq5tuGwtvF7": {
+      "prompt": "Was ist ein Tal?",
+      "answer": "Tiefes Land zwischen Bergen",
+      "wrong": [
+       "Die Spitze eines Berges",
+       "Ein grosser See",
+       "Ein dichter Wald"
+      ]
+     },
+     "BU-Hf6Vw5nBD": {
+      "prompt": "Welche Landform ist ganz flach?",
+      "answer": "Ebene",
+      "wrong": [
+       "Berg",
+       "Hügel",
+       "Gipfel"
+      ]
+     },
+     "Zmr2m1qNVwnI": {
+      "prompt": "Wie heisst der höchste Punkt eines Berges?",
+      "answer": "Gipfel",
+      "wrong": [
+       "Fuss",
+       "Hang",
+       "Tal"
+      ]
+     },
+     "0VtNYL43YbGL": {
+      "prompt": "Wie heisst ein See, den Menschen mit einer Staumauer gebaut haben?",
+      "answer": "Stausee",
+      "wrong": [
+       "Meer",
+       "Pfütze",
+       "Bach"
+      ]
+     },
+     "wsZq9YjlnNr_": {
+      "prompt": "Welche Farbe hat der Wald auf Schweizer Karten?",
+      "answer": "Grün",
+      "wrong": [
+       "Blau",
+       "Rot",
+       "Schwarz"
+      ]
+     },
+     "8jMJTFDUReMi": {
+      "prompt": "In welcher Himmelsrichtung geht die Sonne unter?",
+      "answer": "Westen",
+      "wrong": [
+       "Osten",
+       "Norden",
+       "Süden"
+      ]
+     },
+     "rC8ckAHj9G9G": {
+      "prompt": "In welchem Teil der Schweiz liegt Zürich?",
+      "answer": "Im Mittelland",
+      "wrong": [
+       "In den Alpen",
+       "Im Jura",
+       "Im Tessin"
+      ]
+     },
+     "03zygaxBypqN": {
+      "prompt": "Welches Gebirge liegt im Nordwesten der Schweiz?",
+      "answer": "Der Jura",
+      "wrong": [
+       "Die Alpen",
+       "Der Himalaya",
+       "Die Pyrenäen"
+      ]
+     },
+     "pwCNFL2uryY_": {
+      "prompt": "Wie heisst ein Ort mit sehr vielen Häusern, Läden und Menschen?",
+      "answer": "Stadt",
+      "wrong": [
+       "Dorf",
+       "Weiler",
+       "Bauernhof"
+      ]
+     },
+     "lYR2hsJ5OHnH": {
+      "prompt": "Welches Land ist kein Nachbarland der Schweiz?",
+      "answer": "Spanien",
+      "wrong": [
+       "Deutschland",
+       "Frankreich",
+       "Italien"
+      ]
+     },
+     "3HhtfmiMFpn1": {
+      "prompt": "Was ist der Rheinfall?",
+      "answer": "Ein grosser Wasserfall",
+      "wrong": [
+       "Ein Berg",
+       "Eine Burg",
+       "Ein See"
+      ]
+     },
+     "mUS9LVF-14Zi": {
+      "prompt": "Was zeigt der Pfeil mit einem N auf einer Karte?",
+      "answer": "Wo Norden ist",
+      "wrong": [
+       "Wo der nächste Laden ist",
+       "Wie weit es ist",
+       "Wohin der Fluss fliesst"
+      ]
+     },
+     "udQAYDJfh2py": {
+      "prompt": "Woraus machten die Menschen in der Steinzeit ihre Werkzeuge?",
+      "answer": "Aus Stein, Knochen und Holz",
+      "wrong": [
+       "Aus Kunststoff",
+       "Aus Stahl",
+       "Aus Aluminium"
+      ]
+     },
+     "XjlJk-OqQWYS": {
+      "prompt": "Woraus bauten die Pfahlbauer die Wände ihrer Häuser?",
+      "answer": "Aus Holz und Lehm",
+      "wrong": [
+       "Aus Glas",
+       "Aus Beton",
+       "Aus Stahl"
+      ]
+     },
+     "cHkup7SYCxWL": {
+      "prompt": "Wie machten die Menschen in der Steinzeit Feuer?",
+      "answer": "Mit Feuerstein oder durch Reiben von Holz",
+      "wrong": [
+       "Mit Streichhölzern",
+       "Mit einem Feuerzeug",
+       "Mit Strom"
+      ]
+     },
+     "w-3DkLpaDuzB": {
+      "prompt": "Was assen die ersten Jäger und Sammlerinnen?",
+      "answer": "Wilde Tiere, Beeren und Nüsse",
+      "wrong": [
+       "Pizza",
+       "Schokolade",
+       "Pommes frites"
+      ]
+     },
+     "8idbtpS3a3Dn": {
+      "prompt": "Was lernten die Menschen in der Jungsteinzeit Neues?",
+      "answer": "Felder bebauen und Tiere halten",
+      "wrong": [
+       "Auto fahren",
+       "Telefonieren",
+       "Fliegen"
+      ]
+     },
+     "3O_YGRkXvoNi": {
+      "prompt": "Woraus machten die Pfahlbauer ihre Töpfe?",
+      "answer": "Aus Ton",
+      "wrong": [
+       "Aus Glas",
+       "Aus Kunststoff",
+       "Aus Eisen"
+      ]
+     },
+     "_oU-A3_qB4Jq": {
+      "prompt": "Was macht eine Archäologin oder ein Archäologe?",
+      "answer": "Alte Funde ausgraben und erforschen",
+      "wrong": [
+       "Häuser bauen",
+       "Kranke Tiere pflegen",
+       "Sterne beobachten"
+      ]
+     },
+     "BTkqcNjYSyiw": {
+      "prompt": "Welches Tier hat der Mensch als erstes gezähmt?",
+      "answer": "Den Hund",
+      "wrong": [
+       "Die Katze",
+       "Das Pferd",
+       "Das Huhn"
+      ]
+     },
+     "8vszlvX6tfvF": {
+      "prompt": "Was trugen die Menschen in der Steinzeit?",
+      "answer": "Felle und Stoffe aus Pflanzenfasern",
+      "wrong": [
+       "Jeans",
+       "Nylonjacken",
+       "Regenjacken aus Kunststoff"
+      ]
+     },
+     "xx9ouVY0AOX4": {
+      "prompt": "Welche Zeit kam nach der Steinzeit?",
+      "answer": "Die Bronzezeit",
+      "wrong": [
+       "Das Mittelalter",
+       "Die Neuzeit",
+       "Das Weltraumzeitalter"
+      ]
+     },
+     "jHFvv3_vNhDN": {
+      "prompt": "Wie viele Jahre hat ein Jahrzehnt?",
+      "answer": "10",
+      "wrong": [
+       "100",
+       "5",
+       "1000"
+      ]
+     },
+     "lfPnfTxd2qrs": {
+      "prompt": "Was ist ein Museum?",
+      "answer": "Ein Ort, wo alte und spannende Dinge ausgestellt sind",
+      "wrong": [
+       "Ein Laden",
+       "Eine Schule",
+       "Ein Spital"
+      ]
+     }
+    }
+   },
+   "fr": {
+    "title": "L'homme et l'environnement · 3e classe (5H) · Quiz 2",
+    "description": "60 questions pour la 3e classe (5H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring.",
+    "levels": {
+     "mu-grade-3-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "-XisiGxqc7_1": {
+      "prompt": "Quel animal est un rongeur ?",
+      "answer": "La souris",
+      "wrong": [
+       "Le hérisson",
+       "La taupe",
+       "La chauve-souris"
+      ]
+     },
+     "43HwNCSvt-dU": {
+      "prompt": "Que boivent d'abord les petits des mammifères ?",
+      "answer": "Le lait de leur mère",
+      "wrong": [
+       "De l'eau",
+       "Du nectar",
+       "Du jus"
+      ]
+     },
+     "SVqMA2nsgGpk": {
+      "prompt": "Que mange un carnivore ?",
+      "answer": "D'autres animaux",
+      "wrong": [
+       "Seulement de l'herbe",
+       "Seulement des fruits",
+       "Seulement des graines"
+      ]
+     },
+     "b7fzbJYy80Bz": {
+      "prompt": "Quel animal devient blanc en hiver ?",
+      "answer": "Le lièvre variable",
+      "wrong": [
+       "Le renard",
+       "Le chevreuil",
+       "L'écureuil"
+      ]
+     },
+     "FfB4dDnLFsTu": {
+      "prompt": "Quel animal de montagne siffle fort quand il y a un danger ?",
+      "answer": "La marmotte",
+      "wrong": [
+       "La vache",
+       "Le mouton",
+       "Le hérisson"
+      ]
+     },
+     "T_O0yhXR0alB": {
+      "prompt": "Quel animal change toute sa peau en grandissant ?",
+      "answer": "Le serpent",
+      "wrong": [
+       "Le chat",
+       "La poule",
+       "Le chien"
+      ]
+     },
+     "RTc46-giuPkn": {
+      "prompt": "Quel animal domestique doit être promené dehors chaque jour ?",
+      "answer": "Le chien",
+      "wrong": [
+       "Le poisson rouge",
+       "Le hamster",
+       "La perruche"
+      ]
+     },
+     "JL8eKYtoBHcA": {
+      "prompt": "Comment appelle-t-on le fait que la vache fait remonter sa nourriture pour la mâcher encore ?",
+      "answer": "Ruminer",
+      "wrong": [
+       "Hiberner",
+       "Muer",
+       "Couver"
+      ]
+     },
+     "p7azFGvOPF-t": {
+      "prompt": "Combien d'estomacs a une vache ?",
+      "answer": "4",
+      "wrong": [
+       "1",
+       "2",
+       "10"
+      ]
+     },
+     "dlY7SIsOPVQV": {
+      "prompt": "Comment s'appelle le mouton mâle ?",
+      "answer": "Le bélier",
+      "wrong": [
+       "L'étalon",
+       "Le taureau",
+       "Le verrat"
+      ]
+     },
+     "I81Cw-PrUsNg": {
+      "prompt": "Comment dort la chauve-souris le jour ?",
+      "answer": "Suspendue la tête en bas",
+      "wrong": [
+       "En flottant dans l'eau",
+       "Dans un nid par terre",
+       "Dans un trou dans la terre"
+      ]
+     },
+     "bsdHSIJ6xVXl": {
+      "prompt": "Quel animal est un insecte ?",
+      "answer": "La fourmi",
+      "wrong": [
+       "L'araignée",
+       "L'escargot",
+       "Le ver de terre"
+      ]
+     },
+     "JubdIOaBQVqh": {
+      "prompt": "Quel aliment vient d'une plante ?",
+      "answer": "Le riz",
+      "wrong": [
+       "Le fromage",
+       "L'œuf",
+       "Le poisson"
+      ]
+     },
+     "p9gvcdtZQITk": {
+      "prompt": "Quel aliment fait-on avec du lait ?",
+      "answer": "Le yogourt",
+      "wrong": [
+       "Le pain",
+       "La confiture",
+       "Les pâtes"
+      ]
+     },
+     "Rb1bViGdvAct": {
+      "prompt": "Qu'est-ce que le pain complet ?",
+      "answer": "Du pain fait avec le grain entier",
+      "wrong": [
+       "Du pain sans farine",
+       "Du pain aux pommes de terre",
+       "Du pain au chocolat"
+      ]
+     },
+     "QhSSF6ris4EL": {
+      "prompt": "De quelle céréale sont faits le plus souvent les flocons du birchermüesli ?",
+      "answer": "L'avoine",
+      "wrong": [
+       "Le riz",
+       "Le maïs",
+       "Le millet"
+      ]
+     },
+     "yCjBrKB7HeBJ": {
+      "prompt": "Qu'est-ce qui pousse dans une cosse ?",
+      "answer": "Les petits pois",
+      "wrong": [
+       "Les pommes de terre",
+       "Les pommes",
+       "Les carottes"
+      ]
+     },
+     "dUpaONlTki0W": {
+      "prompt": "Avec quoi fait-on des röstis ?",
+      "answer": "Avec des pommes de terre",
+      "wrong": [
+       "Avec des pommes",
+       "Avec du riz",
+       "Avec du fromage"
+      ]
+     },
+     "5i90-Sb1GyEH": {
+      "prompt": "Quel fromage suisse a de grands trous ?",
+      "answer": "L'emmental",
+      "wrong": [
+       "La tête de moine",
+       "La mozzarella",
+       "Le séré"
+      ]
+     },
+     "ROcrWrEQiSVi": {
+      "prompt": "Qu'est-ce qui fait lever la pâte à pain ?",
+      "answer": "La levure",
+      "wrong": [
+       "Le sel",
+       "Le sucre",
+       "L'eau"
+      ]
+     },
+     "uEY3Ofnh6DSL": {
+      "prompt": "Avec quelle plante fait-on du sucre en Suisse ?",
+      "answer": "La betterave sucrière",
+      "wrong": [
+       "La pomme de terre",
+       "Le blé",
+       "Le tournesol"
+      ]
+     },
+     "KnK7flTO_gL5": {
+      "prompt": "Pourquoi met-on le lait au frigo ?",
+      "answer": "Pour qu'il ne se gâte pas si vite",
+      "wrong": [
+       "Pour qu'il devienne plus sucré",
+       "Pour qu'il devienne du fromage",
+       "Pour qu'il reste blanc"
+      ]
+     },
+     "XJHniFMft5F2": {
+      "prompt": "Quels fruits récolte-t-on en Suisse en automne ?",
+      "answer": "Les pommes",
+      "wrong": [
+       "Les fraises",
+       "Les cerises",
+       "Les bananes"
+      ]
+     },
+     "OaRko7f81E6o": {
+      "prompt": "Qu'est-ce qui donne du calcium pour des os solides ?",
+      "answer": "Le lait et le fromage",
+      "wrong": [
+       "Les sucreries",
+       "Le cola",
+       "Les chips"
+      ]
+     },
+     "Zy_TKlFG10Gu": {
+      "prompt": "Quelle matière brûle bien ?",
+      "answer": "Le bois",
+      "wrong": [
+       "La pierre",
+       "Le verre",
+       "Le sable"
+      ]
+     },
+     "z4EW2LBshOtP": {
+      "prompt": "Avec quel outil coupe-t-on une planche ?",
+      "answer": "Avec la scie",
+      "wrong": [
+       "Avec le marteau",
+       "Avec la pince",
+       "Avec le pinceau"
+      ]
+     },
+     "-RDBM2AdZPyn": {
+      "prompt": "En quoi est faite une veste de pluie, le plus souvent ?",
+      "answer": "En tissu synthétique imperméable",
+      "wrong": [
+       "En papier",
+       "En carton",
+       "En coton"
+      ]
+     },
+     "gT_RNMzdb-S0": {
+      "prompt": "En quoi est fait un clou, le plus souvent ?",
+      "answer": "En métal",
+      "wrong": [
+       "En bois",
+       "En verre",
+       "En caoutchouc"
+      ]
+     },
+     "MfgMrV3rN2tS": {
+      "prompt": "Avec quoi enfonces-tu un clou ?",
+      "answer": "Avec un marteau",
+      "wrong": [
+       "Avec une scie",
+       "Avec des ciseaux",
+       "Avec un tournevis"
+      ]
+     },
+     "8SlhrCMB6Pf_": {
+      "prompt": "Que fournit une pile ?",
+      "answer": "Du courant électrique",
+      "wrong": [
+       "De l'eau",
+       "De l'air",
+       "Du sable"
+      ]
+     },
+     "Mx_CjULQM-Y2": {
+      "prompt": "Avec quoi monte-t-on plus facilement une caisse lourde sur un camion ?",
+      "answer": "Avec une rampe",
+      "wrong": [
+       "Avec un miroir",
+       "Avec un aimant",
+       "Avec un thermomètre"
+      ]
+     },
+     "TNti8ac75HfJ": {
+      "prompt": "Quelle invention a facilité, il y a très longtemps, le transport des charges lourdes ?",
+      "answer": "La roue",
+      "wrong": [
+       "L'ampoule",
+       "Le téléphone",
+       "L'ordinateur"
+      ]
+     },
+     "LXU9J9nwqy9M": {
+      "prompt": "Sur un vélo, qu'est-ce qui transmet la force des pédales à la roue arrière ?",
+      "answer": "La chaîne",
+      "wrong": [
+       "La sonnette",
+       "La selle",
+       "La lampe"
+      ]
+     },
+     "6sN-PLR0WT4a": {
+      "prompt": "Avec quoi vois-tu mieux un oiseau au loin ?",
+      "answer": "Avec des jumelles",
+      "wrong": [
+       "Avec un microscope",
+       "Avec un miroir",
+       "Avec des lunettes de soleil"
+      ]
+     },
+     "DaydMX3h4-Bc": {
+      "prompt": "Avec quoi visse-t-on une vis dans le bois ?",
+      "answer": "Avec le tournevis",
+      "wrong": [
+       "Avec la scie",
+       "Avec le pinceau",
+       "Avec les ciseaux"
+      ]
+     },
+     "XTarnxszVNwm": {
+      "prompt": "Quel objet produit sa propre lumière ?",
+      "answer": "La lampe de poche",
+      "wrong": [
+       "Le miroir",
+       "La fenêtre",
+       "Le livre"
+      ]
+     },
+     "sMq5tuGwtvF7": {
+      "prompt": "Qu'est-ce qu'une vallée ?",
+      "answer": "Un terrain bas entre des montagnes",
+      "wrong": [
+       "Le haut d'une montagne",
+       "Un grand lac",
+       "Une forêt épaisse"
+      ]
+     },
+     "BU-Hf6Vw5nBD": {
+      "prompt": "Quelle forme de relief est toute plate ?",
+      "answer": "La plaine",
+      "wrong": [
+       "La montagne",
+       "La colline",
+       "Le sommet"
+      ]
+     },
+     "Zmr2m1qNVwnI": {
+      "prompt": "Comment s'appelle le point le plus haut d'une montagne ?",
+      "answer": "Le sommet",
+      "wrong": [
+       "Le pied",
+       "La pente",
+       "La vallée"
+      ]
+     },
+     "0VtNYL43YbGL": {
+      "prompt": "Comment s'appelle un lac créé par l'homme avec un barrage ?",
+      "answer": "Un lac de barrage",
+      "wrong": [
+       "Une mer",
+       "Une flaque",
+       "Un ruisseau"
+      ]
+     },
+     "wsZq9YjlnNr_": {
+      "prompt": "De quelle couleur est la forêt sur les cartes suisses ?",
+      "answer": "Vert",
+      "wrong": [
+       "Bleu",
+       "Rouge",
+       "Noir"
+      ]
+     },
+     "8jMJTFDUReMi": {
+      "prompt": "Dans quelle direction le soleil se couche-t-il ?",
+      "answer": "À l'ouest",
+      "wrong": [
+       "À l'est",
+       "Au nord",
+       "Au sud"
+      ]
+     },
+     "rC8ckAHj9G9G": {
+      "prompt": "Dans quelle partie de la Suisse se trouve Zurich ?",
+      "answer": "Sur le Plateau",
+      "wrong": [
+       "Dans les Alpes",
+       "Dans le Jura",
+       "Au Tessin"
+      ]
+     },
+     "03zygaxBypqN": {
+      "prompt": "Quelle chaîne de montagnes se trouve au nord-ouest de la Suisse ?",
+      "answer": "Le Jura",
+      "wrong": [
+       "Les Alpes",
+       "L'Himalaya",
+       "Les Pyrénées"
+      ]
+     },
+     "pwCNFL2uryY_": {
+      "prompt": "Comment s'appelle un lieu avec beaucoup de maisons, de magasins et de gens ?",
+      "answer": "Une ville",
+      "wrong": [
+       "Un village",
+       "Un hameau",
+       "Une ferme"
+      ]
+     },
+     "lYR2hsJ5OHnH": {
+      "prompt": "Quel pays n'est pas un voisin de la Suisse ?",
+      "answer": "L'Espagne",
+      "wrong": [
+       "L'Allemagne",
+       "La France",
+       "L'Italie"
+      ]
+     },
+     "3HhtfmiMFpn1": {
+      "prompt": "Qu'est-ce que les chutes du Rhin ?",
+      "answer": "Une grande cascade",
+      "wrong": [
+       "Une montagne",
+       "Un château",
+       "Un lac"
+      ]
+     },
+     "mUS9LVF-14Zi": {
+      "prompt": "Que montre la flèche avec un N sur une carte ?",
+      "answer": "Où est le nord",
+      "wrong": [
+       "Où est le magasin le plus proche",
+       "À quelle distance c'est",
+       "Dans quel sens coule la rivière"
+      ]
+     },
+     "udQAYDJfh2py": {
+      "prompt": "Avec quoi les gens de l'âge de la pierre faisaient-ils leurs outils ?",
+      "answer": "Avec de la pierre, de l'os et du bois",
+      "wrong": [
+       "Avec du plastique",
+       "Avec de l'acier",
+       "Avec de l'aluminium"
+      ]
+     },
+     "XjlJk-OqQWYS": {
+      "prompt": "Avec quoi les habitants des palafittes construisaient-ils les murs de leurs maisons ?",
+      "answer": "Avec du bois et de l'argile",
+      "wrong": [
+       "Avec du verre",
+       "Avec du béton",
+       "Avec de l'acier"
+      ]
+     },
+     "cHkup7SYCxWL": {
+      "prompt": "Comment les gens de l'âge de la pierre faisaient-ils du feu ?",
+      "answer": "Avec du silex ou en frottant du bois",
+      "wrong": [
+       "Avec des allumettes",
+       "Avec un briquet",
+       "Avec l'électricité"
+      ]
+     },
+     "w-3DkLpaDuzB": {
+      "prompt": "Que mangeaient les premiers chasseurs-cueilleurs ?",
+      "answer": "Des animaux sauvages, des baies et des noix",
+      "wrong": [
+       "De la pizza",
+       "Du chocolat",
+       "Des frites"
+      ]
+     },
+     "8idbtpS3a3Dn": {
+      "prompt": "Qu'ont appris les gens au néolithique ?",
+      "answer": "Cultiver des champs et élever des animaux",
+      "wrong": [
+       "Conduire des voitures",
+       "Téléphoner",
+       "Voler"
+      ]
+     },
+     "3O_YGRkXvoNi": {
+      "prompt": "Avec quoi les habitants des palafittes faisaient-ils leurs pots ?",
+      "answer": "Avec de l'argile",
+      "wrong": [
+       "Avec du verre",
+       "Avec du plastique",
+       "Avec du fer"
+      ]
+     },
+     "_oU-A3_qB4Jq": {
+      "prompt": "Que fait une archéologue ou un archéologue ?",
+      "answer": "Fouiller et étudier des restes anciens",
+      "wrong": [
+       "Construire des maisons",
+       "Soigner des animaux malades",
+       "Observer les étoiles"
+      ]
+     },
+     "BTkqcNjYSyiw": {
+      "prompt": "Quel animal l'homme a-t-il apprivoisé en premier ?",
+      "answer": "Le chien",
+      "wrong": [
+       "Le chat",
+       "Le cheval",
+       "La poule"
+      ]
+     },
+     "8vszlvX6tfvF": {
+      "prompt": "Que portaient les gens à l'âge de la pierre ?",
+      "answer": "Des peaux de bêtes et des tissus de fibres végétales",
+      "wrong": [
+       "Des jeans",
+       "Des vestes en nylon",
+       "Des imperméables en plastique"
+      ]
+     },
+     "xx9ouVY0AOX4": {
+      "prompt": "Quelle époque est venue après l'âge de la pierre ?",
+      "answer": "L'âge du bronze",
+      "wrong": [
+       "Le Moyen Âge",
+       "Les Temps modernes",
+       "L'ère spatiale"
+      ]
+     },
+     "jHFvv3_vNhDN": {
+      "prompt": "Combien d'années y a-t-il dans une décennie ?",
+      "answer": "10",
+      "wrong": [
+       "100",
+       "5",
+       "1000"
+      ]
+     },
+     "lfPnfTxd2qrs": {
+      "prompt": "Qu'est-ce qu'un musée ?",
+      "answer": "Un lieu où l'on montre des objets anciens et intéressants",
+      "wrong": [
+       "Un magasin",
+       "Une école",
+       "Un hôpital"
+      ]
+     }
+    }
+   }
+  }
+ }
+}
