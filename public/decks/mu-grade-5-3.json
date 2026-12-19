@@ -1,0 +1,1723 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "mu-grade-5-3",
+  "title": "People and the environment · Grade 5 · Quiz 3",
+  "description": "60 questions for grade 5 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+  "lang": "en",
+  "levels": [
+   {
+    "id": "mu-grade-5-3-quiz",
+    "title": "Quiz 3",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "FnxcbCqYZxFT",
+      "prompt": "Which town is the capital of the canton of Graubünden?",
+      "answer": "Chur",
+      "wrong": [
+       "Davos",
+       "St. Moritz",
+       "Sion"
+      ]
+     },
+     {
+      "id": "e0pwJvMFHGVr",
+      "prompt": "Which town is the capital of the canton of Valais?",
+      "answer": "Sion",
+      "wrong": [
+       "Brig",
+       "Zermatt",
+       "Chur"
+      ]
+     },
+     {
+      "id": "jpic17WAb3N1",
+      "prompt": "Which town is the capital of the canton of Ticino?",
+      "answer": "Bellinzona",
+      "wrong": [
+       "Lugano",
+       "Locarno",
+       "Ascona"
+      ]
+     },
+     {
+      "id": "Co4Y_nssV6DJ",
+      "prompt": "In which city does the International Committee of the Red Cross have its seat?",
+      "answer": "Geneva",
+      "wrong": [
+       "Zurich",
+       "Basel",
+       "Lucerne"
+      ]
+     },
+     {
+      "id": "K_2B1_uDQNpN",
+      "prompt": "Which city lies on the Rhine, on the border with Germany and France?",
+      "answer": "Basel",
+      "wrong": [
+       "Geneva",
+       "Lugano",
+       "Chur"
+      ]
+     },
+     {
+      "id": "hvlvJC8pRLes",
+      "prompt": "Where in Switzerland is it warmest on average?",
+      "answer": "In Ticino",
+      "wrong": [
+       "In the Jura",
+       "In the Engadine",
+       "In the Bernese Oberland"
+      ]
+     },
+     {
+      "id": "6RNM3taupnT3",
+      "prompt": "Why is it colder on a high mountain than in the valley?",
+      "answer": "The air gets colder with height",
+      "wrong": [
+       "The mountain is further from the sun",
+       "The sun never shines on mountains",
+       "There is no air on mountains"
+      ]
+     },
+     {
+      "id": "91rnRot6NGHO",
+      "prompt": "What is an \"Alp\" in Switzerland?",
+      "answer": "A summer pasture in the mountains",
+      "wrong": [
+       "A glacier",
+       "A lake in the Jura",
+       "A valley on the Central Plateau"
+      ]
+     },
+     {
+      "id": "Vp3oF063RUL0",
+      "prompt": "Above about what height do trees stop growing in the Swiss Alps?",
+      "answer": "About 2000 m",
+      "wrong": [
+       "About 500 m",
+       "About 4000 m",
+       "About 6000 m"
+      ]
+     },
+     {
+      "id": "gAiRDgxGaE8h",
+      "prompt": "Near which village in Valais does the Matterhorn stand?",
+      "answer": "Zermatt",
+      "wrong": [
+       "Davos",
+       "Grindelwald",
+       "Engelberg"
+      ]
+     },
+     {
+      "id": "1wDoviZj6jhK",
+      "prompt": "Which is the largest glacier in the Alps?",
+      "answer": "Great Aletsch Glacier",
+      "wrong": [
+       "Rhône Glacier",
+       "Morteratsch Glacier",
+       "Gorner Glacier"
+      ]
+     },
+     {
+      "id": "KST50h_EKMOj",
+      "prompt": "What is the rubble that a glacier pushes ahead of it and leaves behind called?",
+      "answer": "Moraine",
+      "wrong": [
+       "Lava",
+       "Delta",
+       "Dune"
+      ]
+     },
+     {
+      "id": "pmILBslmUM-q",
+      "prompt": "What are the tiny sacs in the lungs called, where oxygen passes into the blood?",
+      "answer": "Air sacs (alveoli)",
+      "wrong": [
+       "Stomach sacs",
+       "Skin pores",
+       "Sweat glands"
+      ]
+     },
+     {
+      "id": "IdlPCevMwUjM",
+      "prompt": "Which gas do we breathe out that the body no longer needs?",
+      "answer": "Carbon dioxide",
+      "wrong": [
+       "Oxygen",
+       "Helium",
+       "Hydrogen"
+      ]
+     },
+     {
+      "id": "TtmK2cKqKTWe",
+      "prompt": "Through which tube does air get into the lungs?",
+      "answer": "Windpipe",
+      "wrong": [
+       "Gullet",
+       "Blood vessel",
+       "Gut"
+      ]
+     },
+     {
+      "id": "cl2kdwLdX_qC",
+      "prompt": "Which muscle helps us most to breathe in?",
+      "answer": "The diaphragm",
+      "wrong": [
+       "The biceps",
+       "The calf muscle",
+       "The bottom muscle"
+      ]
+     },
+     {
+      "id": "-ljO0CUnKfzK",
+      "prompt": "What is the time called when children become teenagers?",
+      "answer": "Puberty",
+      "wrong": [
+       "Toddlerhood",
+       "Retirement",
+       "Stone Age"
+      ]
+     },
+     {
+      "id": "loMcTklwgl3K",
+      "prompt": "What happens to many young people during puberty?",
+      "answer": "They grow quickly",
+      "wrong": [
+       "They get smaller",
+       "They lose all their teeth",
+       "They no longer need sleep"
+      ]
+     },
+     {
+      "id": "GuK3YHTepUKL",
+      "prompt": "What controls the changes during puberty?",
+      "answer": "Hormones",
+      "wrong": [
+       "Vitamins",
+       "Muscles",
+       "Teeth"
+      ]
+     },
+     {
+      "id": "EQBn2Nb5sHWy",
+      "prompt": "Why is daily body care especially important during puberty?",
+      "answer": "You sweat more",
+      "wrong": [
+       "Your hair falls out",
+       "Your skin turns blue",
+       "You get smaller"
+      ]
+     },
+     {
+      "id": "VojQaYvad1aH",
+      "prompt": "Which joint allows movement in all directions, like at the shoulder?",
+      "answer": "Ball-and-socket joint",
+      "wrong": [
+       "Hinge joint",
+       "Saddle joint",
+       "None"
+      ]
+     },
+     {
+      "id": "AQ2rGUW41bhM",
+      "prompt": "What connects muscles to bones?",
+      "answer": "Tendons",
+      "wrong": [
+       "Nerves",
+       "Blood vessels",
+       "Hairs"
+      ]
+     },
+     {
+      "id": "-3cGbOkZo38R",
+      "prompt": "Which muscle works without us having to think about it?",
+      "answer": "The heart muscle",
+      "wrong": [
+       "The biceps",
+       "The calf muscle",
+       "The stomach muscle"
+      ]
+     },
+     {
+      "id": "a7n8-nGX5_dr",
+      "prompt": "Why is it good to breathe in through your nose?",
+      "answer": "It warms and cleans the air",
+      "wrong": [
+       "It turns the air into oxygen",
+       "It sends the air to the stomach",
+       "It makes the air drier"
+      ]
+     },
+     {
+      "id": "1hLMBu35-0JN",
+      "prompt": "Which animal lives in the Alps above the tree line?",
+      "answer": "Ibex",
+      "wrong": [
+       "Wild boar",
+       "Brown hare",
+       "Hedgehog"
+      ]
+     },
+     {
+      "id": "E8V_v0-fRtcE",
+      "prompt": "How does the marmot survive the winter?",
+      "answer": "It hibernates",
+      "wrong": [
+       "It flies south",
+       "It eats snow",
+       "It moves to the sea"
+      ]
+     },
+     {
+      "id": "NM69X7zlNWQ3",
+      "prompt": "Which bird of the Alps turns white in winter?",
+      "answer": "Rock ptarmigan",
+      "wrong": [
+       "Blackbird",
+       "Sparrow",
+       "Stork"
+      ]
+     },
+     {
+      "id": "YJQOHKNl6iH-",
+      "prompt": "Which protected flower grows high in the Alps?",
+      "answer": "Edelweiss",
+      "wrong": [
+       "Tulip",
+       "Sunflower",
+       "Water lily"
+      ]
+     },
+     {
+      "id": "PMEfbrqL4N-8",
+      "prompt": "What makes climate change worse the most?",
+      "answer": "Burning oil, gas and coal",
+      "wrong": [
+       "Planting trees",
+       "Cycling",
+       "Rain"
+      ]
+     },
+     {
+      "id": "VRFo245sAFqu",
+      "prompt": "What does \"sustainable\" mean?",
+      "answer": "Living so there is enough for everyone later too",
+      "wrong": [
+       "Buying as much as possible",
+       "Throwing everything away quickly",
+       "Working only in summer"
+      ]
+     },
+     {
+      "id": "MJEur0NAaP7s",
+      "prompt": "What is an area called where animals and plants are specially protected?",
+      "answer": "Nature reserve",
+      "wrong": [
+       "Industrial estate",
+       "Ski area",
+       "Shopping centre"
+      ]
+     },
+     {
+      "id": "6TtJA8wrXasJ",
+      "prompt": "Which fruit has the shortest journey to Zurich?",
+      "answer": "Apples from Thurgau",
+      "wrong": [
+       "Bananas from Ecuador",
+       "Pineapples from Costa Rica",
+       "Mangoes from Peru"
+      ]
+     },
+     {
+      "id": "SMOEFYh27S9Z",
+      "prompt": "What is littering?",
+      "answer": "Just leaving rubbish lying around",
+      "wrong": [
+       "Sorting rubbish",
+       "Recycling rubbish",
+       "Avoiding rubbish"
+      ]
+     },
+     {
+      "id": "Z9wu7Vqg0SXb",
+      "prompt": "How long does a plastic bottle take to break down in nature?",
+      "answer": "Several hundred years",
+      "wrong": [
+       "One week",
+       "One year",
+       "Ten minutes"
+      ]
+     },
+     {
+      "id": "pcDDrQSQJM_o",
+      "prompt": "Why are straightened streams and rivers made natural again?",
+      "answer": "So animals and plants have a home again",
+      "wrong": [
+       "So ships go faster",
+       "So they become even straighter",
+       "So they dry up"
+      ]
+     },
+     {
+      "id": "Irhk48axDFrq",
+      "prompt": "What does biodiversity mean?",
+      "answer": "The variety of living things",
+      "wrong": [
+       "An organic shop",
+       "An illness",
+       "A weather report"
+      ]
+     },
+     {
+      "id": "UE7FQAIFEHjS",
+      "prompt": "When are day and night about equally long everywhere on Earth?",
+      "answer": "In March and in September",
+      "wrong": [
+       "Only on 1 January",
+       "In June",
+       "In December"
+      ]
+     },
+     {
+      "id": "-YqOIzS6z90a",
+      "prompt": "What happens during a solar eclipse?",
+      "answer": "The moon moves in front of the sun",
+      "wrong": [
+       "The Earth moves in front of the sun",
+       "The sun goes out",
+       "A cloud covers the sun"
+      ]
+     },
+     {
+      "id": "OTKb6enhsTbO",
+      "prompt": "What is the outermost solid rock layer of the Earth called?",
+      "answer": "The crust",
+      "wrong": [
+       "The core",
+       "The mantle",
+       "Crude oil"
+      ]
+     },
+     {
+      "id": "Xm7M8gm3t2bT",
+      "prompt": "What does the moon cause in the Earth's seas?",
+      "answer": "Low and high tide",
+      "wrong": [
+       "Earthquakes",
+       "Rain",
+       "Day and night"
+      ]
+     },
+     {
+      "id": "RrU67I-rTHl1",
+      "prompt": "What is the imaginary line called that divides the Earth into a northern and a southern half?",
+      "answer": "The equator",
+      "wrong": [
+       "The prime meridian",
+       "The Arctic Circle",
+       "The date line"
+      ]
+     },
+     {
+      "id": "fJvkI30xE-1A",
+      "prompt": "Which season is it in Australia when it is winter here?",
+      "answer": "Summer",
+      "wrong": [
+       "Winter",
+       "Autumn",
+       "Spring"
+      ]
+     },
+     {
+      "id": "e_sqn_EzlmLE",
+      "prompt": "Which star is almost exactly above the North Pole?",
+      "answer": "The Pole Star",
+      "wrong": [
+       "Sirius",
+       "The Evening Star",
+       "The Sun"
+      ]
+     },
+     {
+      "id": "njOc7ngIeZ-W",
+      "prompt": "Why does an apple fall down from the tree?",
+      "answer": "Because of gravity",
+      "wrong": [
+       "Because of the wind",
+       "Because of magnetism",
+       "Because of light"
+      ]
+     },
+     {
+      "id": "fOXdt2h5Wu2d",
+      "prompt": "Which is the largest ocean?",
+      "answer": "The Pacific",
+      "wrong": [
+       "The Atlantic",
+       "The Indian Ocean",
+       "The Arctic Ocean"
+      ]
+     },
+     {
+      "id": "4PCTvgSJWjFN",
+      "prompt": "Which is the largest continent?",
+      "answer": "Asia",
+      "wrong": [
+       "Africa",
+       "Europe",
+       "Australia"
+      ]
+     },
+     {
+      "id": "dr86Qhxu4ks8",
+      "prompt": "About how much of the Earth's surface is covered by water?",
+      "answer": "About 70 %",
+      "wrong": [
+       "About 10 %",
+       "About 30 %",
+       "About 50 %"
+      ]
+     },
+     {
+      "id": "cmMHU61V048x",
+      "prompt": "What is the hot liquid rock called that flows out of a volcano?",
+      "answer": "Lava",
+      "wrong": [
+       "Granite",
+       "Limestone",
+       "Sand"
+      ]
+     },
+     {
+      "id": "BS-J3HBtz8I2",
+      "prompt": "What is training in a company combined with vocational school called?",
+      "answer": "Apprenticeship",
+      "wrong": [
+       "Grammar school",
+       "Kindergarten",
+       "University"
+      ]
+     },
+     {
+      "id": "AGspY-YrKv2j",
+      "prompt": "Where do most of the world's cocoa beans come from?",
+      "answer": "From West Africa",
+      "wrong": [
+       "From northern Europe",
+       "From Canada",
+       "From Greenland"
+      ]
+     },
+     {
+      "id": "ad774GXubftH",
+      "prompt": "What does Switzerland sell abroad in large amounts?",
+      "answer": "Medicines",
+      "wrong": [
+       "Bananas",
+       "Crude oil",
+       "Rice"
+      ]
+     },
+     {
+      "id": "fj09bteMRd-g",
+      "prompt": "What is it called when a country sells goods abroad?",
+      "answer": "Export",
+      "wrong": [
+       "Import",
+       "Recycling",
+       "Tax"
+      ]
+     },
+     {
+      "id": "wfGfQVY7sPF7",
+      "prompt": "Which of these is a service?",
+      "answer": "A haircut at the hairdresser's",
+      "wrong": [
+       "An apple",
+       "A bicycle",
+       "A table"
+      ]
+     },
+     {
+      "id": "PY4-HEAZhMbY",
+      "prompt": "What does the \"Fairtrade\" label mean?",
+      "answer": "The farmers get a fair price",
+      "wrong": [
+       "The product is free",
+       "The product comes from Switzerland",
+       "The product is extra sweet"
+      ]
+     },
+     {
+      "id": "vTB1-46j6tUn",
+      "prompt": "What does \"buying seasonally\" mean?",
+      "answer": "Buying fruit and vegetables when they are ripe here",
+      "wrong": [
+       "Shopping only in summer",
+       "Buying only frozen food",
+       "Shopping every day"
+      ]
+     },
+     {
+      "id": "nWmBcNPjAGxg",
+      "prompt": "In which month can you pick strawberries fresh from the field in Switzerland?",
+      "answer": "June",
+      "wrong": [
+       "January",
+       "November",
+       "December"
+      ]
+     },
+     {
+      "id": "Wi2t1zUNDJ6Q",
+      "prompt": "What does advertising mainly want to achieve?",
+      "answer": "That you buy something",
+      "wrong": [
+       "That you get neutral information",
+       "That you go to bed earlier",
+       "That you buy less"
+      ]
+     },
+     {
+      "id": "w1HNLXgdm_pt",
+      "prompt": "What is the best way to check whether a piece of news on the internet is true?",
+      "answer": "Compare several sources",
+      "wrong": [
+       "Count the likes",
+       "See whether it is funny",
+       "Believe the first page"
+      ]
+     },
+     {
+      "id": "Zlub2hEB4LLt",
+      "prompt": "What should you never tell a stranger on the internet?",
+      "answer": "Your password",
+      "wrong": [
+       "Your favourite colour",
+       "Your favourite animal",
+       "Your favourite season"
+      ]
+     },
+     {
+      "id": "_5e59F2qRdt8",
+      "prompt": "What is fake news?",
+      "answer": "News that is false on purpose",
+      "wrong": [
+       "An old newspaper",
+       "A weather map",
+       "A children's book"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000,
+  "translations": {
+   "de": {
+    "title": "Mensch und Umwelt · 5. Klasse · Quiz 3",
+    "description": "60 Fragen für die 5. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.",
+    "levels": {
+     "mu-grade-5-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "FnxcbCqYZxFT": {
+      "prompt": "Welche Stadt ist der Hauptort des Kantons Graubünden?",
+      "answer": "Chur",
+      "wrong": [
+       "Davos",
+       "St. Moritz",
+       "Sitten"
+      ]
+     },
+     "e0pwJvMFHGVr": {
+      "prompt": "Welche Stadt ist der Hauptort des Kantons Wallis?",
+      "answer": "Sitten",
+      "wrong": [
+       "Brig",
+       "Zermatt",
+       "Chur"
+      ]
+     },
+     "jpic17WAb3N1": {
+      "prompt": "Welche Stadt ist der Hauptort des Kantons Tessin?",
+      "answer": "Bellinzona",
+      "wrong": [
+       "Lugano",
+       "Locarno",
+       "Ascona"
+      ]
+     },
+     "Co4Y_nssV6DJ": {
+      "prompt": "In welcher Stadt hat das Internationale Komitee vom Roten Kreuz seinen Sitz?",
+      "answer": "Genf",
+      "wrong": [
+       "Zürich",
+       "Basel",
+       "Luzern"
+      ]
+     },
+     "K_2B1_uDQNpN": {
+      "prompt": "Welche Stadt liegt am Rhein, an der Grenze zu Deutschland und Frankreich?",
+      "answer": "Basel",
+      "wrong": [
+       "Genf",
+       "Lugano",
+       "Chur"
+      ]
+     },
+     "hvlvJC8pRLes": {
+      "prompt": "Wo ist es in der Schweiz im Durchschnitt am wärmsten?",
+      "answer": "im Tessin",
+      "wrong": [
+       "im Jura",
+       "im Engadin",
+       "im Berner Oberland"
+      ]
+     },
+     "6RNM3taupnT3": {
+      "prompt": "Warum ist es auf einem hohen Berg kälter als im Tal?",
+      "answer": "Die Luft wird mit der Höhe kälter",
+      "wrong": [
+       "Der Berg ist weiter weg von der Sonne",
+       "Auf Bergen scheint nie die Sonne",
+       "Auf Bergen gibt es keine Luft"
+      ]
+     },
+     "91rnRot6NGHO": {
+      "prompt": "Was ist eine Alp?",
+      "answer": "eine Sommerweide in den Bergen",
+      "wrong": [
+       "ein Gletscher",
+       "ein See im Jura",
+       "ein Tal im Mittelland"
+      ]
+     },
+     "Vp3oF063RUL0": {
+      "prompt": "Ab welcher Höhe wachsen in den Schweizer Alpen ungefähr keine Bäume mehr?",
+      "answer": "etwa 2000 m",
+      "wrong": [
+       "etwa 500 m",
+       "etwa 4000 m",
+       "etwa 6000 m"
+      ]
+     },
+     "gAiRDgxGaE8h": {
+      "prompt": "Bei welchem Dorf im Wallis steht das Matterhorn?",
+      "answer": "Zermatt",
+      "wrong": [
+       "Davos",
+       "Grindelwald",
+       "Engelberg"
+      ]
+     },
+     "1wDoviZj6jhK": {
+      "prompt": "Welches ist der grösste Gletscher der Alpen?",
+      "answer": "Grosser Aletschgletscher",
+      "wrong": [
+       "Rhonegletscher",
+       "Morteratschgletscher",
+       "Gornergletscher"
+      ]
+     },
+     "KST50h_EKMOj": {
+      "prompt": "Wie heisst der Schutt, den ein Gletscher vor sich herschiebt und liegen lässt?",
+      "answer": "Moräne",
+      "wrong": [
+       "Lava",
+       "Delta",
+       "Düne"
+      ]
+     },
+     "pmILBslmUM-q": {
+      "prompt": "Wie heissen die kleinen Bläschen in der Lunge, wo der Sauerstoff ins Blut geht?",
+      "answer": "Lungenbläschen",
+      "wrong": [
+       "Magenbläschen",
+       "Hautporen",
+       "Schweissdrüsen"
+      ]
+     },
+     "IdlPCevMwUjM": {
+      "prompt": "Welches Gas atmen wir aus, das der Körper nicht mehr braucht?",
+      "answer": "Kohlendioxid",
+      "wrong": [
+       "Sauerstoff",
+       "Helium",
+       "Wasserstoff"
+      ]
+     },
+     "TtmK2cKqKTWe": {
+      "prompt": "Durch welches Rohr gelangt die Luft in die Lunge?",
+      "answer": "Luftröhre",
+      "wrong": [
+       "Speiseröhre",
+       "Ader",
+       "Darm"
+      ]
+     },
+     "cl2kdwLdX_qC": {
+      "prompt": "Welcher Muskel hilft uns vor allem beim Einatmen?",
+      "answer": "das Zwerchfell",
+      "wrong": [
+       "der Bizeps",
+       "der Wadenmuskel",
+       "der Pomuskel"
+      ]
+     },
+     "-ljO0CUnKfzK": {
+      "prompt": "Wie nennt man die Zeit, in der Kinder zu Jugendlichen werden?",
+      "answer": "Pubertät",
+      "wrong": [
+       "Kleinkindalter",
+       "Rentenalter",
+       "Steinzeit"
+      ]
+     },
+     "loMcTklwgl3K": {
+      "prompt": "Was passiert in der Pubertät bei vielen Jugendlichen?",
+      "answer": "Sie wachsen schnell",
+      "wrong": [
+       "Sie werden kleiner",
+       "Sie verlieren alle Zähne",
+       "Sie brauchen keinen Schlaf mehr"
+      ]
+     },
+     "GuK3YHTepUKL": {
+      "prompt": "Was steuert die Veränderungen in der Pubertät?",
+      "answer": "Hormone",
+      "wrong": [
+       "Vitamine",
+       "Muskeln",
+       "Zähne"
+      ]
+     },
+     "EQBn2Nb5sHWy": {
+      "prompt": "Warum ist in der Pubertät tägliche Körperpflege besonders wichtig?",
+      "answer": "Man schwitzt mehr",
+      "wrong": [
+       "Die Haare fallen aus",
+       "Die Haut wird blau",
+       "Man wird kleiner"
+      ]
+     },
+     "VojQaYvad1aH": {
+      "prompt": "Welches Gelenk erlaubt Bewegungen in alle Richtungen, wie an der Schulter?",
+      "answer": "Kugelgelenk",
+      "wrong": [
+       "Scharniergelenk",
+       "Sattelgelenk",
+       "Keines"
+      ]
+     },
+     "AQ2rGUW41bhM": {
+      "prompt": "Was verbindet die Muskeln mit den Knochen?",
+      "answer": "Sehnen",
+      "wrong": [
+       "Nerven",
+       "Adern",
+       "Haare"
+      ]
+     },
+     "-3cGbOkZo38R": {
+      "prompt": "Welcher Muskel arbeitet, ohne dass wir daran denken müssen?",
+      "answer": "der Herzmuskel",
+      "wrong": [
+       "der Bizeps",
+       "der Wadenmuskel",
+       "der Bauchmuskel"
+      ]
+     },
+     "a7n8-nGX5_dr": {
+      "prompt": "Warum ist es gut, durch die Nase einzuatmen?",
+      "answer": "Sie wärmt und reinigt die Luft",
+      "wrong": [
+       "Sie macht aus der Luft Sauerstoff",
+       "Sie schickt die Luft in den Magen",
+       "Sie macht die Luft trockener"
+      ]
+     },
+     "1hLMBu35-0JN": {
+      "prompt": "Welches Tier lebt in den Alpen über der Waldgrenze?",
+      "answer": "Steinbock",
+      "wrong": [
+       "Wildschwein",
+       "Feldhase",
+       "Igel"
+      ]
+     },
+     "E8V_v0-fRtcE": {
+      "prompt": "Wie überlebt das Murmeltier den Winter?",
+      "answer": "Es hält Winterschlaf",
+      "wrong": [
+       "Es fliegt in den Süden",
+       "Es frisst Schnee",
+       "Es wandert ans Meer"
+      ]
+     },
+     "NM69X7zlNWQ3": {
+      "prompt": "Welcher Vogel der Alpen wird im Winter weiss?",
+      "answer": "Alpenschneehuhn",
+      "wrong": [
+       "Amsel",
+       "Spatz",
+       "Storch"
+      ]
+     },
+     "YJQOHKNl6iH-": {
+      "prompt": "Welche geschützte Blume wächst hoch in den Alpen?",
+      "answer": "Edelweiss",
+      "wrong": [
+       "Tulpe",
+       "Sonnenblume",
+       "Seerose"
+      ]
+     },
+     "PMEfbrqL4N-8": {
+      "prompt": "Was verstärkt den Klimawandel am meisten?",
+      "answer": "Das Verbrennen von Erdöl, Gas und Kohle",
+      "wrong": [
+       "Das Pflanzen von Bäumen",
+       "Das Velofahren",
+       "Der Regen"
+      ]
+     },
+     "VRFo245sAFqu": {
+      "prompt": "Was bedeutet «nachhaltig»?",
+      "answer": "so leben, dass auch später genug für alle da ist",
+      "wrong": [
+       "möglichst viel kaufen",
+       "alles schnell wegwerfen",
+       "nur im Sommer arbeiten"
+      ]
+     },
+     "MJEur0NAaP7s": {
+      "prompt": "Wie heisst ein Gebiet, in dem Tiere und Pflanzen besonders geschützt sind?",
+      "answer": "Naturschutzgebiet",
+      "wrong": [
+       "Industriegebiet",
+       "Skigebiet",
+       "Einkaufszentrum"
+      ]
+     },
+     "6TtJA8wrXasJ": {
+      "prompt": "Welche Früchte haben den kürzesten Weg bis nach Zürich?",
+      "answer": "Äpfel aus dem Thurgau",
+      "wrong": [
+       "Bananen aus Ecuador",
+       "Ananas aus Costa Rica",
+       "Mangos aus Peru"
+      ]
+     },
+     "SMOEFYh27S9Z": {
+      "prompt": "Was ist Littering?",
+      "answer": "Abfall einfach liegen lassen",
+      "wrong": [
+       "Abfall trennen",
+       "Abfall recyceln",
+       "Abfall vermeiden"
+      ]
+     },
+     "Z9wu7Vqg0SXb": {
+      "prompt": "Wie lange braucht eine Plastikflasche in der Natur, bis sie zerfällt?",
+      "answer": "mehrere Hundert Jahre",
+      "wrong": [
+       "eine Woche",
+       "ein Jahr",
+       "zehn Minuten"
+      ]
+     },
+     "pcDDrQSQJM_o": {
+      "prompt": "Warum werden begradigte Bäche und Flüsse renaturiert?",
+      "answer": "damit Tiere und Pflanzen wieder Lebensraum haben",
+      "wrong": [
+       "damit Schiffe schneller fahren",
+       "damit sie noch gerader werden",
+       "damit sie austrocknen"
+      ]
+     },
+     "Irhk48axDFrq": {
+      "prompt": "Was bedeutet Biodiversität?",
+      "answer": "die Vielfalt der Lebewesen",
+      "wrong": [
+       "ein Bioladen",
+       "eine Krankheit",
+       "ein Wetterbericht"
+      ]
+     },
+     "UE7FQAIFEHjS": {
+      "prompt": "Wann sind Tag und Nacht überall auf der Erde etwa gleich lang?",
+      "answer": "im März und im September",
+      "wrong": [
+       "nur am 1. Januar",
+       "im Juni",
+       "im Dezember"
+      ]
+     },
+     "-YqOIzS6z90a": {
+      "prompt": "Was passiert bei einer Sonnenfinsternis?",
+      "answer": "Der Mond schiebt sich vor die Sonne",
+      "wrong": [
+       "Die Erde schiebt sich vor die Sonne",
+       "Die Sonne geht aus",
+       "Eine Wolke verdeckt die Sonne"
+      ]
+     },
+     "OTKb6enhsTbO": {
+      "prompt": "Wie heisst die äusserste feste Gesteinsschicht der Erde?",
+      "answer": "Erdkruste",
+      "wrong": [
+       "Erdkern",
+       "Erdmantel",
+       "Erdöl"
+      ]
+     },
+     "Xm7M8gm3t2bT": {
+      "prompt": "Was bewirkt der Mond an den Meeren der Erde?",
+      "answer": "Ebbe und Flut",
+      "wrong": [
+       "Erdbeben",
+       "Regen",
+       "Tag und Nacht"
+      ]
+     },
+     "RrU67I-rTHl1": {
+      "prompt": "Wie heisst die gedachte Linie, die die Erde in eine Nord- und eine Südhälfte teilt?",
+      "answer": "Äquator",
+      "wrong": [
+       "Nullmeridian",
+       "Polarkreis",
+       "Datumsgrenze"
+      ]
+     },
+     "fJvkI30xE-1A": {
+      "prompt": "Welche Jahreszeit ist in Australien, wenn bei uns Winter ist?",
+      "answer": "Sommer",
+      "wrong": [
+       "Winter",
+       "Herbst",
+       "Frühling"
+      ]
+     },
+     "e_sqn_EzlmLE": {
+      "prompt": "Welcher Stern steht fast genau über dem Nordpol?",
+      "answer": "Polarstern",
+      "wrong": [
+       "Sirius",
+       "Abendstern",
+       "Sonne"
+      ]
+     },
+     "njOc7ngIeZ-W": {
+      "prompt": "Warum fällt ein Apfel vom Baum nach unten?",
+      "answer": "wegen der Schwerkraft",
+      "wrong": [
+       "wegen des Windes",
+       "wegen des Magnetismus",
+       "wegen des Lichts"
+      ]
+     },
+     "fOXdt2h5Wu2d": {
+      "prompt": "Welches ist der grösste Ozean?",
+      "answer": "Pazifik",
+      "wrong": [
+       "Atlantik",
+       "Indischer Ozean",
+       "Nordpolarmeer"
+      ]
+     },
+     "4PCTvgSJWjFN": {
+      "prompt": "Welches ist der grösste Kontinent?",
+      "answer": "Asien",
+      "wrong": [
+       "Afrika",
+       "Europa",
+       "Australien"
+      ]
+     },
+     "dr86Qhxu4ks8": {
+      "prompt": "Wie viel der Erdoberfläche ist ungefähr mit Wasser bedeckt?",
+      "answer": "etwa 70 %",
+      "wrong": [
+       "etwa 10 %",
+       "etwa 30 %",
+       "etwa 50 %"
+      ]
+     },
+     "cmMHU61V048x": {
+      "prompt": "Wie heisst das flüssige, heisse Gestein, das aus einem Vulkan fliesst?",
+      "answer": "Lava",
+      "wrong": [
+       "Granit",
+       "Kalk",
+       "Sand"
+      ]
+     },
+     "BS-J3HBtz8I2": {
+      "prompt": "Wie heisst die Ausbildung in einem Betrieb mit Berufsschule?",
+      "answer": "Berufslehre",
+      "wrong": [
+       "Gymnasium",
+       "Kindergarten",
+       "Universität"
+      ]
+     },
+     "AGspY-YrKv2j": {
+      "prompt": "Woher kommen die meisten Kakaobohnen der Welt?",
+      "answer": "aus Westafrika",
+      "wrong": [
+       "aus Nordeuropa",
+       "aus Kanada",
+       "aus Grönland"
+      ]
+     },
+     "ad774GXubftH": {
+      "prompt": "Was verkauft die Schweiz in grossen Mengen ins Ausland?",
+      "answer": "Medikamente",
+      "wrong": [
+       "Bananen",
+       "Erdöl",
+       "Reis"
+      ]
+     },
+     "fj09bteMRd-g": {
+      "prompt": "Wie nennt man es, wenn ein Land Waren ins Ausland verkauft?",
+      "answer": "Export",
+      "wrong": [
+       "Import",
+       "Recycling",
+       "Steuer"
+      ]
+     },
+     "wfGfQVY7sPF7": {
+      "prompt": "Was ist eine Dienstleistung?",
+      "answer": "ein Haarschnitt beim Coiffeur",
+      "wrong": [
+       "ein Apfel",
+       "ein Velo",
+       "ein Tisch"
+      ]
+     },
+     "PY4-HEAZhMbY": {
+      "prompt": "Was bedeutet das Label «Fairtrade»?",
+      "answer": "Die Bauern erhalten einen fairen Preis",
+      "wrong": [
+       "Das Produkt ist gratis",
+       "Das Produkt kommt aus der Schweiz",
+       "Das Produkt ist besonders süss"
+      ]
+     },
+     "vTB1-46j6tUn": {
+      "prompt": "Was bedeutet «saisonal einkaufen»?",
+      "answer": "Obst und Gemüse kaufen, wenn es bei uns reif ist",
+      "wrong": [
+       "nur im Sommer einkaufen",
+       "nur Tiefkühlware kaufen",
+       "jeden Tag einkaufen"
+      ]
+     },
+     "nWmBcNPjAGxg": {
+      "prompt": "In welchem Monat kann man in der Schweiz Erdbeeren frisch vom Feld ernten?",
+      "answer": "Juni",
+      "wrong": [
+       "Januar",
+       "November",
+       "Dezember"
+      ]
+     },
+     "Wi2t1zUNDJ6Q": {
+      "prompt": "Was will Werbung vor allem erreichen?",
+      "answer": "dass man etwas kauft",
+      "wrong": [
+       "dass man neutral informiert wird",
+       "dass man früher schlafen geht",
+       "dass man weniger kauft"
+      ]
+     },
+     "w1HNLXgdm_pt": {
+      "prompt": "Wie prüft man am besten, ob eine Nachricht im Internet stimmt?",
+      "answer": "Man vergleicht mehrere Quellen",
+      "wrong": [
+       "Man zählt die Likes",
+       "Man schaut, ob sie lustig ist",
+       "Man glaubt der ersten Seite"
+      ]
+     },
+     "Zlub2hEB4LLt": {
+      "prompt": "Was sollte man im Internet nie einer fremden Person verraten?",
+      "answer": "sein Passwort",
+      "wrong": [
+       "seine Lieblingsfarbe",
+       "sein Lieblingstier",
+       "seine Lieblingsjahreszeit"
+      ]
+     },
+     "_5e59F2qRdt8": {
+      "prompt": "Was ist eine Falschmeldung (Fake News)?",
+      "answer": "eine absichtlich falsche Nachricht",
+      "wrong": [
+       "eine alte Zeitung",
+       "eine Wetterkarte",
+       "ein Kinderbuch"
+      ]
+     }
+    }
+   },
+   "fr": {
+    "title": "L'homme et l'environnement · 5e classe (7H) · Quiz 3",
+    "description": "60 questions pour la 5e classe (7H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring.",
+    "levels": {
+     "mu-grade-5-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "FnxcbCqYZxFT": {
+      "prompt": "Quelle ville est le chef-lieu du canton des Grisons ?",
+      "answer": "Coire",
+      "wrong": [
+       "Davos",
+       "Saint-Moritz",
+       "Sion"
+      ]
+     },
+     "e0pwJvMFHGVr": {
+      "prompt": "Quelle ville est le chef-lieu du canton du Valais ?",
+      "answer": "Sion",
+      "wrong": [
+       "Brigue",
+       "Zermatt",
+       "Coire"
+      ]
+     },
+     "jpic17WAb3N1": {
+      "prompt": "Quelle ville est le chef-lieu du canton du Tessin ?",
+      "answer": "Bellinzone",
+      "wrong": [
+       "Lugano",
+       "Locarno",
+       "Ascona"
+      ]
+     },
+     "Co4Y_nssV6DJ": {
+      "prompt": "Dans quelle ville le Comité international de la Croix-Rouge a-t-il son siège ?",
+      "answer": "Genève",
+      "wrong": [
+       "Zurich",
+       "Bâle",
+       "Lucerne"
+      ]
+     },
+     "K_2B1_uDQNpN": {
+      "prompt": "Quelle ville se trouve au bord du Rhin, à la frontière avec l'Allemagne et la France ?",
+      "answer": "Bâle",
+      "wrong": [
+       "Genève",
+       "Lugano",
+       "Coire"
+      ]
+     },
+     "hvlvJC8pRLes": {
+      "prompt": "Où fait-il en moyenne le plus chaud en Suisse ?",
+      "answer": "Au Tessin",
+      "wrong": [
+       "Dans le Jura",
+       "En Engadine",
+       "Dans l'Oberland bernois"
+      ]
+     },
+     "6RNM3taupnT3": {
+      "prompt": "Pourquoi fait-il plus froid sur une haute montagne que dans la vallée ?",
+      "answer": "L'air se refroidit avec l'altitude",
+      "wrong": [
+       "La montagne est plus loin du Soleil",
+       "Le soleil ne brille jamais en montagne",
+       "Il n'y a pas d'air en montagne"
+      ]
+     },
+     "91rnRot6NGHO": {
+      "prompt": "Qu'est-ce qu'un alpage ?",
+      "answer": "Un pâturage d'été en montagne",
+      "wrong": [
+       "Un glacier",
+       "Un lac du Jura",
+       "Une vallée du Plateau"
+      ]
+     },
+     "Vp3oF063RUL0": {
+      "prompt": "À partir de quelle altitude environ les arbres ne poussent-ils plus dans les Alpes suisses ?",
+      "answer": "Environ 2000 m",
+      "wrong": [
+       "Environ 500 m",
+       "Environ 4000 m",
+       "Environ 6000 m"
+      ]
+     },
+     "gAiRDgxGaE8h": {
+      "prompt": "Près de quel village valaisan se dresse le Cervin ?",
+      "answer": "Zermatt",
+      "wrong": [
+       "Davos",
+       "Grindelwald",
+       "Engelberg"
+      ]
+     },
+     "1wDoviZj6jhK": {
+      "prompt": "Quel est le plus grand glacier des Alpes ?",
+      "answer": "Le grand glacier d'Aletsch",
+      "wrong": [
+       "Le glacier du Rhône",
+       "Le glacier de Morteratsch",
+       "Le glacier du Gorner"
+      ]
+     },
+     "KST50h_EKMOj": {
+      "prompt": "Comment s'appellent les débris qu'un glacier pousse devant lui et abandonne ?",
+      "answer": "La moraine",
+      "wrong": [
+       "La lave",
+       "Le delta",
+       "La dune"
+      ]
+     },
+     "pmILBslmUM-q": {
+      "prompt": "Comment s'appellent les petits sacs des poumons où l'oxygène passe dans le sang ?",
+      "answer": "Les alvéoles pulmonaires",
+      "wrong": [
+       "Les alvéoles de l'estomac",
+       "Les pores de la peau",
+       "Les glandes sudoripares"
+      ]
+     },
+     "IdlPCevMwUjM": {
+      "prompt": "Quel gaz rejetons-nous en expirant, dont le corps n'a plus besoin ?",
+      "answer": "Le gaz carbonique",
+      "wrong": [
+       "L'oxygène",
+       "L'hélium",
+       "L'hydrogène"
+      ]
+     },
+     "TtmK2cKqKTWe": {
+      "prompt": "Par quel tuyau l'air arrive-t-il dans les poumons ?",
+      "answer": "La trachée",
+      "wrong": [
+       "L'œsophage",
+       "Un vaisseau sanguin",
+       "L'intestin"
+      ]
+     },
+     "cl2kdwLdX_qC": {
+      "prompt": "Quel muscle nous aide surtout à inspirer ?",
+      "answer": "Le diaphragme",
+      "wrong": [
+       "Le biceps",
+       "Le mollet",
+       "Le muscle fessier"
+      ]
+     },
+     "-ljO0CUnKfzK": {
+      "prompt": "Comment appelle-t-on la période où les enfants deviennent adolescents ?",
+      "answer": "La puberté",
+      "wrong": [
+       "La petite enfance",
+       "La retraite",
+       "L'âge de pierre"
+      ]
+     },
+     "loMcTklwgl3K": {
+      "prompt": "Que se passe-t-il chez beaucoup de jeunes pendant la puberté ?",
+      "answer": "Ils grandissent vite",
+      "wrong": [
+       "Ils rapetissent",
+       "Ils perdent toutes leurs dents",
+       "Ils n'ont plus besoin de dormir"
+      ]
+     },
+     "GuK3YHTepUKL": {
+      "prompt": "Qu'est-ce qui dirige les changements de la puberté ?",
+      "answer": "Les hormones",
+      "wrong": [
+       "Les vitamines",
+       "Les muscles",
+       "Les dents"
+      ]
+     },
+     "EQBn2Nb5sHWy": {
+      "prompt": "Pourquoi l'hygiène quotidienne est-elle particulièrement importante à la puberté ?",
+      "answer": "On transpire davantage",
+      "wrong": [
+       "Les cheveux tombent",
+       "La peau devient bleue",
+       "On rapetisse"
+      ]
+     },
+     "VojQaYvad1aH": {
+      "prompt": "Quelle articulation permet des mouvements dans toutes les directions, comme à l'épaule ?",
+      "answer": "L'articulation sphérique",
+      "wrong": [
+       "L'articulation en charnière",
+       "L'articulation en selle",
+       "Aucune"
+      ]
+     },
+     "AQ2rGUW41bhM": {
+      "prompt": "Qu'est-ce qui relie les muscles aux os ?",
+      "answer": "Les tendons",
+      "wrong": [
+       "Les nerfs",
+       "Les vaisseaux sanguins",
+       "Les poils"
+      ]
+     },
+     "-3cGbOkZo38R": {
+      "prompt": "Quel muscle travaille sans que nous ayons besoin d'y penser ?",
+      "answer": "Le muscle cardiaque",
+      "wrong": [
+       "Le biceps",
+       "Le mollet",
+       "Les abdominaux"
+      ]
+     },
+     "a7n8-nGX5_dr": {
+      "prompt": "Pourquoi est-il bon d'inspirer par le nez ?",
+      "answer": "Il réchauffe et nettoie l'air",
+      "wrong": [
+       "Il transforme l'air en oxygène",
+       "Il envoie l'air dans l'estomac",
+       "Il rend l'air plus sec"
+      ]
+     },
+     "1hLMBu35-0JN": {
+      "prompt": "Quel animal vit dans les Alpes au-dessus de la limite des forêts ?",
+      "answer": "Le bouquetin",
+      "wrong": [
+       "Le sanglier",
+       "Le lièvre brun",
+       "Le hérisson"
+      ]
+     },
+     "E8V_v0-fRtcE": {
+      "prompt": "Comment la marmotte passe-t-elle l'hiver ?",
+      "answer": "Elle hiberne",
+      "wrong": [
+       "Elle s'envole vers le sud",
+       "Elle mange de la neige",
+       "Elle part au bord de la mer"
+      ]
+     },
+     "NM69X7zlNWQ3": {
+      "prompt": "Quel oiseau des Alpes devient blanc en hiver ?",
+      "answer": "Le lagopède alpin",
+      "wrong": [
+       "Le merle",
+       "Le moineau",
+       "La cigogne"
+      ]
+     },
+     "YJQOHKNl6iH-": {
+      "prompt": "Quelle fleur protégée pousse haut dans les Alpes ?",
+      "answer": "L'edelweiss",
+      "wrong": [
+       "La tulipe",
+       "Le tournesol",
+       "Le nénuphar"
+      ]
+     },
+     "PMEfbrqL4N-8": {
+      "prompt": "Qu'est-ce qui aggrave le plus le changement climatique ?",
+      "answer": "Brûler du pétrole, du gaz et du charbon",
+      "wrong": [
+       "Planter des arbres",
+       "Faire du vélo",
+       "La pluie"
+      ]
+     },
+     "VRFo245sAFqu": {
+      "prompt": "Que veut dire «durable» ?",
+      "answer": "Vivre de sorte qu'il y ait assez pour tous plus tard",
+      "wrong": [
+       "Acheter le plus possible",
+       "Tout jeter vite",
+       "Travailler seulement en été"
+      ]
+     },
+     "MJEur0NAaP7s": {
+      "prompt": "Comment appelle-t-on une zone où les animaux et les plantes sont particulièrement protégés ?",
+      "answer": "Une réserve naturelle",
+      "wrong": [
+       "Une zone industrielle",
+       "Un domaine skiable",
+       "Un centre commercial"
+      ]
+     },
+     "6TtJA8wrXasJ": {
+      "prompt": "Quels fruits font le plus court trajet jusqu'à Zurich ?",
+      "answer": "Des pommes de Thurgovie",
+      "wrong": [
+       "Des bananes d'Équateur",
+       "Des ananas du Costa Rica",
+       "Des mangues du Pérou"
+      ]
+     },
+     "SMOEFYh27S9Z": {
+      "prompt": "Qu'est-ce que le littering ?",
+      "answer": "Laisser traîner ses déchets",
+      "wrong": [
+       "Trier ses déchets",
+       "Recycler ses déchets",
+       "Éviter les déchets"
+      ]
+     },
+     "Z9wu7Vqg0SXb": {
+      "prompt": "Combien de temps une bouteille en plastique met-elle à se décomposer dans la nature ?",
+      "answer": "Plusieurs centaines d'années",
+      "wrong": [
+       "Une semaine",
+       "Un an",
+       "Dix minutes"
+      ]
+     },
+     "pcDDrQSQJM_o": {
+      "prompt": "Pourquoi renaturalise-t-on les ruisseaux et rivières rectifiés ?",
+      "answer": "Pour rendre un milieu de vie aux animaux et aux plantes",
+      "wrong": [
+       "Pour que les bateaux aillent plus vite",
+       "Pour les rendre encore plus droits",
+       "Pour qu'ils s'assèchent"
+      ]
+     },
+     "Irhk48axDFrq": {
+      "prompt": "Que signifie biodiversité ?",
+      "answer": "La diversité des êtres vivants",
+      "wrong": [
+       "Un magasin bio",
+       "Une maladie",
+       "Un bulletin météo"
+      ]
+     },
+     "UE7FQAIFEHjS": {
+      "prompt": "Quand le jour et la nuit sont-ils à peu près aussi longs partout sur Terre ?",
+      "answer": "En mars et en septembre",
+      "wrong": [
+       "Seulement le 1er janvier",
+       "En juin",
+       "En décembre"
+      ]
+     },
+     "-YqOIzS6z90a": {
+      "prompt": "Que se passe-t-il lors d'une éclipse de Soleil ?",
+      "answer": "La Lune passe devant le Soleil",
+      "wrong": [
+       "La Terre passe devant le Soleil",
+       "Le Soleil s'éteint",
+       "Un nuage cache le Soleil"
+      ]
+     },
+     "OTKb6enhsTbO": {
+      "prompt": "Comment s'appelle la couche de roche solide la plus extérieure de la Terre ?",
+      "answer": "La croûte terrestre",
+      "wrong": [
+       "Le noyau",
+       "Le manteau",
+       "Le pétrole"
+      ]
+     },
+     "Xm7M8gm3t2bT": {
+      "prompt": "Que provoque la Lune dans les mers de la Terre ?",
+      "answer": "Les marées",
+      "wrong": [
+       "Les tremblements de terre",
+       "La pluie",
+       "Le jour et la nuit"
+      ]
+     },
+     "RrU67I-rTHl1": {
+      "prompt": "Comment s'appelle la ligne imaginaire qui partage la Terre en une moitié nord et une moitié sud ?",
+      "answer": "L'équateur",
+      "wrong": [
+       "Le méridien d'origine",
+       "Le cercle polaire",
+       "La ligne de changement de date"
+      ]
+     },
+     "fJvkI30xE-1A": {
+      "prompt": "Quelle saison est-ce en Australie quand c'est l'hiver chez nous ?",
+      "answer": "L'été",
+      "wrong": [
+       "L'hiver",
+       "L'automne",
+       "Le printemps"
+      ]
+     },
+     "e_sqn_EzlmLE": {
+      "prompt": "Quelle étoile se trouve presque exactement au-dessus du pôle Nord ?",
+      "answer": "L'étoile Polaire",
+      "wrong": [
+       "Sirius",
+       "L'étoile du Berger",
+       "Le Soleil"
+      ]
+     },
+     "njOc7ngIeZ-W": {
+      "prompt": "Pourquoi une pomme tombe-t-elle de l'arbre vers le bas ?",
+      "answer": "À cause de la pesanteur",
+      "wrong": [
+       "À cause du vent",
+       "À cause du magnétisme",
+       "À cause de la lumière"
+      ]
+     },
+     "fOXdt2h5Wu2d": {
+      "prompt": "Quel est le plus grand océan ?",
+      "answer": "Le Pacifique",
+      "wrong": [
+       "L'Atlantique",
+       "L'océan Indien",
+       "L'océan Arctique"
+      ]
+     },
+     "4PCTvgSJWjFN": {
+      "prompt": "Quel est le plus grand continent ?",
+      "answer": "L'Asie",
+      "wrong": [
+       "L'Afrique",
+       "L'Europe",
+       "L'Australie"
+      ]
+     },
+     "dr86Qhxu4ks8": {
+      "prompt": "Quelle part de la surface de la Terre est couverte d'eau environ ?",
+      "answer": "Environ 70 %",
+      "wrong": [
+       "Environ 10 %",
+       "Environ 30 %",
+       "Environ 50 %"
+      ]
+     },
+     "cmMHU61V048x": {
+      "prompt": "Comment s'appelle la roche chaude et liquide qui sort d'un volcan ?",
+      "answer": "La lave",
+      "wrong": [
+       "Le granit",
+       "Le calcaire",
+       "Le sable"
+      ]
+     },
+     "BS-J3HBtz8I2": {
+      "prompt": "Comment s'appelle la formation en entreprise avec l'école professionnelle ?",
+      "answer": "L'apprentissage",
+      "wrong": [
+       "Le gymnase",
+       "L'école enfantine",
+       "L'université"
+      ]
+     },
+     "AGspY-YrKv2j": {
+      "prompt": "D'où vient la plus grande partie des fèves de cacao du monde ?",
+      "answer": "D'Afrique de l'Ouest",
+      "wrong": [
+       "D'Europe du Nord",
+       "Du Canada",
+       "Du Groenland"
+      ]
+     },
+     "ad774GXubftH": {
+      "prompt": "Qu'est-ce que la Suisse vend en grandes quantités à l'étranger ?",
+      "answer": "Des médicaments",
+      "wrong": [
+       "Des bananes",
+       "Du pétrole",
+       "Du riz"
+      ]
+     },
+     "fj09bteMRd-g": {
+      "prompt": "Comment appelle-t-on la vente de marchandises à l'étranger par un pays ?",
+      "answer": "L'exportation",
+      "wrong": [
+       "L'importation",
+       "Le recyclage",
+       "L'impôt"
+      ]
+     },
+     "wfGfQVY7sPF7": {
+      "prompt": "Lequel est un service ?",
+      "answer": "Une coupe chez le coiffeur",
+      "wrong": [
+       "Une pomme",
+       "Un vélo",
+       "Une table"
+      ]
+     },
+     "PY4-HEAZhMbY": {
+      "prompt": "Que signifie le label «Fairtrade» ?",
+      "answer": "Les paysans reçoivent un prix équitable",
+      "wrong": [
+       "Le produit est gratuit",
+       "Le produit vient de Suisse",
+       "Le produit est très sucré"
+      ]
+     },
+     "vTB1-46j6tUn": {
+      "prompt": "Que veut dire «acheter de saison» ?",
+      "answer": "Acheter fruits et légumes quand ils sont mûrs chez nous",
+      "wrong": [
+       "Faire ses courses seulement en été",
+       "Acheter seulement des surgelés",
+       "Faire ses courses chaque jour"
+      ]
+     },
+     "nWmBcNPjAGxg": {
+      "prompt": "En quel mois peut-on cueillir des fraises fraîches dans les champs en Suisse ?",
+      "answer": "Juin",
+      "wrong": [
+       "Janvier",
+       "Novembre",
+       "Décembre"
+      ]
+     },
+     "Wi2t1zUNDJ6Q": {
+      "prompt": "Que veut surtout obtenir la publicité ?",
+      "answer": "Qu'on achète quelque chose",
+      "wrong": [
+       "Qu'on soit informé de façon neutre",
+       "Qu'on se couche plus tôt",
+       "Qu'on achète moins"
+      ]
+     },
+     "w1HNLXgdm_pt": {
+      "prompt": "Quelle est la meilleure façon de vérifier si une nouvelle sur internet est vraie ?",
+      "answer": "Comparer plusieurs sources",
+      "wrong": [
+       "Compter les likes",
+       "Voir si elle est drôle",
+       "Croire la première page"
+      ]
+     },
+     "Zlub2hEB4LLt": {
+      "prompt": "Que ne faut-il jamais dire à un inconnu sur internet ?",
+      "answer": "Son mot de passe",
+      "wrong": [
+       "Sa couleur préférée",
+       "Son animal préféré",
+       "Sa saison préférée"
+      ]
+     },
+     "_5e59F2qRdt8": {
+      "prompt": "Qu'est-ce qu'une fausse nouvelle (fake news) ?",
+      "answer": "Une nouvelle fausse exprès",
+      "wrong": [
+       "Un vieux journal",
+       "Une carte météo",
+       "Un livre pour enfants"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

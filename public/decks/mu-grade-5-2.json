@@ -1,0 +1,1723 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "mu-grade-5-2",
+  "title": "People and the environment · Grade 5 · Quiz 2",
+  "description": "60 questions for grade 5 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+  "lang": "en",
+  "levels": [
+   {
+    "id": "mu-grade-5-2-quiz",
+    "title": "Quiz 2",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "9CiR0_Wz9g44",
+      "prompt": "Into which sea does the Rhine flow?",
+      "answer": "The North Sea",
+      "wrong": [
+       "The Mediterranean",
+       "The Black Sea",
+       "The Baltic Sea"
+      ]
+     },
+     {
+      "id": "IDnZEO_YCB_p",
+      "prompt": "Into which sea does the Rhône flow?",
+      "answer": "The Mediterranean",
+      "wrong": [
+       "The North Sea",
+       "The Black Sea",
+       "The Baltic Sea"
+      ]
+     },
+     {
+      "id": "hBwNHBtBScrd",
+      "prompt": "Through which lake does the Rhône flow?",
+      "answer": "Lake Geneva",
+      "wrong": [
+       "Lake Constance",
+       "Lake Zurich",
+       "Lake Maggiore"
+      ]
+     },
+     {
+      "id": "F5gSwSxZNpM0",
+      "prompt": "In which canton does the Rhine have its source?",
+      "answer": "Graubünden",
+      "wrong": [
+       "Zurich",
+       "Geneva",
+       "Jura"
+      ]
+     },
+     {
+      "id": "_5eq_XdjYKrq",
+      "prompt": "Near which town are the Rhine Falls?",
+      "answer": "Schaffhausen",
+      "wrong": [
+       "Geneva",
+       "Lugano",
+       "Chur"
+      ]
+     },
+     {
+      "id": "0A2eJdv2QqPe",
+      "prompt": "Which lake borders Switzerland, Germany and Austria?",
+      "answer": "Lake Constance",
+      "wrong": [
+       "Lake Zurich",
+       "Lake Thun",
+       "Lake Zug"
+      ]
+     },
+     {
+      "id": "mobXzeLYDu_9",
+      "prompt": "Which lake lies partly in Italy?",
+      "answer": "Lake Maggiore",
+      "wrong": [
+       "Lake Brienz",
+       "Lake Walen",
+       "Lake Sempach"
+      ]
+     },
+     {
+      "id": "Xx_c-KAV_BCr",
+      "prompt": "What is a pass?",
+      "answer": "A way across the mountains",
+      "wrong": [
+       "A tunnel under a lake",
+       "A river in a valley",
+       "A glacier"
+      ]
+     },
+     {
+      "id": "RrNEaKeLmNG0",
+      "prompt": "What is the longest railway tunnel in the world called?",
+      "answer": "Gotthard Base Tunnel",
+      "wrong": [
+       "Lötschberg Base Tunnel",
+       "Simplon Tunnel",
+       "Albula Tunnel"
+      ]
+     },
+     {
+      "id": "92TuaKdusjyn",
+      "prompt": "On a 1:25,000 map, how long is 1 cm in reality?",
+      "answer": "250 m",
+      "wrong": [
+       "25 m",
+       "2.5 km",
+       "25 km"
+      ]
+     },
+     {
+      "id": "Td08Zp-7muwi",
+      "prompt": "Which map shows the most details?",
+      "answer": "1:25,000",
+      "wrong": [
+       "1:100,000",
+       "1:500,000",
+       "1:1,000,000"
+      ]
+     },
+     {
+      "id": "VSs6C0qZZv0x",
+      "prompt": "Which river flows through Bern?",
+      "answer": "The Aare",
+      "wrong": [
+       "The Limmat",
+       "The Rhône",
+       "The Reuss"
+      ]
+     },
+     {
+      "id": "EPnY2_LI0QYw",
+      "prompt": "What are the blood vessels called that carry blood away from the heart?",
+      "answer": "Arteries",
+      "wrong": [
+       "Veins",
+       "Nerves",
+       "Tendons"
+      ]
+     },
+     {
+      "id": "WhYqYgqSe_w9",
+      "prompt": "About how much blood does an adult have?",
+      "answer": "About 5 litres",
+      "wrong": [
+       "About 1 litre",
+       "About 20 litres",
+       "About 50 litres"
+      ]
+     },
+     {
+      "id": "V-TsfzHRgKel",
+      "prompt": "What do red blood cells carry?",
+      "answer": "Oxygen",
+      "wrong": [
+       "Urine",
+       "Saliva",
+       "Sweat"
+      ]
+     },
+     {
+      "id": "ZA3pFUDc8EKX",
+      "prompt": "What do platelets help with?",
+      "answer": "Closing wounds",
+      "wrong": [
+       "Digesting food",
+       "Growing hair",
+       "Seeing"
+      ]
+     },
+     {
+      "id": "NdTUfCu5_TR6",
+      "prompt": "What do white blood cells fight?",
+      "answer": "Germs",
+      "wrong": [
+       "Oxygen",
+       "Vitamins",
+       "Water"
+      ]
+     },
+     {
+      "id": "lbHAnuP-r8Me",
+      "prompt": "Where are blood cells made?",
+      "answer": "In the bone marrow",
+      "wrong": [
+       "In the stomach",
+       "In the skin",
+       "In the hair"
+      ]
+     },
+     {
+      "id": "Vicf4koDbbac",
+      "prompt": "How many chambers (atria and ventricles) does the heart have?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "6"
+      ]
+     },
+     {
+      "id": "UdMD4ePAjG4x",
+      "prompt": "What is the layer at the back of the eye called that takes in the light?",
+      "answer": "Retina",
+      "wrong": [
+       "Cornea",
+       "Iris",
+       "Eyelash"
+      ]
+     },
+     {
+      "id": "OCMBoT-eaq6E",
+      "prompt": "Where is the smallest bone of the human body?",
+      "answer": "In the ear",
+      "wrong": [
+       "In the foot",
+       "In the nose",
+       "In the finger"
+      ]
+     },
+     {
+      "id": "AOgAdQRWuypG",
+      "prompt": "Which is not a taste the tongue tastes, but a pain?",
+      "answer": "Spicy hot",
+      "wrong": [
+       "Sweet",
+       "Sour",
+       "Bitter"
+      ]
+     },
+     {
+      "id": "DQnrksfHVm59",
+      "prompt": "What carries signals from the sense organs to the brain?",
+      "answer": "Nerves",
+      "wrong": [
+       "Blood vessels",
+       "Tendons",
+       "Bones"
+      ]
+     },
+     {
+      "id": "bOgZLoChNvI5",
+      "prompt": "Why should you not listen to music too loudly with headphones?",
+      "answer": "It can damage your hearing",
+      "wrong": [
+       "It makes your eyes tired",
+       "It makes your hair grow",
+       "It gives you toothache"
+      ]
+     },
+     {
+      "id": "7fx0gqvTmnkj",
+      "prompt": "Which group of animals are vertebrates?",
+      "answer": "Birds",
+      "wrong": [
+       "Insects",
+       "Spiders",
+       "Snails"
+      ]
+     },
+     {
+      "id": "S1s0IzC_nR6Z",
+      "prompt": "Which feature do only birds have?",
+      "answer": "Feathers",
+      "wrong": [
+       "Eggs",
+       "Wings",
+       "Claws"
+      ]
+     },
+     {
+      "id": "kUhsJFhnQVHx",
+      "prompt": "What kind of skin do amphibians like frogs and newts have?",
+      "answer": "Moist, bare skin",
+      "wrong": [
+       "Feathers",
+       "Fur",
+       "Dry scales"
+      ]
+     },
+     {
+      "id": "1dDUiQ7HNTvz",
+      "prompt": "To which group does the whale belong?",
+      "answer": "Mammals",
+      "wrong": [
+       "Fish",
+       "Amphibians",
+       "Reptiles"
+      ]
+     },
+     {
+      "id": "MeFIcMHGfAV6",
+      "prompt": "To which group does the penguin belong?",
+      "answer": "Birds",
+      "wrong": [
+       "Mammals",
+       "Fish",
+       "Amphibians"
+      ]
+     },
+     {
+      "id": "eud3fKYrdW2a",
+      "prompt": "Which animal's body warmth depends on its surroundings (cold-blooded)?",
+      "answer": "Lizard",
+      "wrong": [
+       "Dog",
+       "Blackbird",
+       "Human"
+      ]
+     },
+     {
+      "id": "fGKeF6W1sORo",
+      "prompt": "How many body sections does an insect have?",
+      "answer": "3",
+      "wrong": [
+       "2",
+       "4",
+       "6"
+      ]
+     },
+     {
+      "id": "Cc0heRLKaP4H",
+      "prompt": "To which group does the snail belong?",
+      "answer": "Molluscs",
+      "wrong": [
+       "Insects",
+       "Worms",
+       "Reptiles"
+      ]
+     },
+     {
+      "id": "gVAcJkBdDz64",
+      "prompt": "What is it called when pollen lands on the stigma of a flower?",
+      "answer": "Pollination",
+      "wrong": [
+       "Germination",
+       "Photosynthesis",
+       "Evaporation"
+      ]
+     },
+     {
+      "id": "JySCzDSpWYpK",
+      "prompt": "Which plants have no flowers and reproduce with spores?",
+      "answer": "Ferns",
+      "wrong": [
+       "Roses",
+       "Tulips",
+       "Apple trees"
+      ]
+     },
+     {
+      "id": "c1xo_b0Y7rrz",
+      "prompt": "What is a mushroom (fungus)?",
+      "answer": "Neither plant nor animal",
+      "wrong": [
+       "A plant",
+       "An animal",
+       "A stone"
+      ]
+     },
+     {
+      "id": "UfDGBevCMjNm",
+      "prompt": "What is the green colouring in leaves called?",
+      "answer": "Chlorophyll",
+      "wrong": [
+       "Melanin",
+       "Haemoglobin",
+       "Ink"
+      ]
+     },
+     {
+      "id": "bLpU69zEVKHS",
+      "prompt": "What are the two chambers of the Swiss Parliament called?",
+      "answer": "National Council and Council of States",
+      "wrong": [
+       "Federal Council and Municipal Council",
+       "Cantonal Council and City Council",
+       "Great Council and Small Council"
+      ]
+     },
+     {
+      "id": "ZSWNrds0vJ4h",
+      "prompt": "How many members does the National Council have?",
+      "answer": "200",
+      "wrong": [
+       "46",
+       "7",
+       "26"
+      ]
+     },
+     {
+      "id": "pyy5nAr0c9V8",
+      "prompt": "How many members does the canton of Zurich send to the Council of States?",
+      "answer": "2",
+      "wrong": [
+       "1",
+       "5",
+       "10"
+      ]
+     },
+     {
+      "id": "Yw1-L0ji-8Mf",
+      "prompt": "What is the parliament of the canton of Zurich called?",
+      "answer": "Cantonal Council",
+      "wrong": [
+       "National Council",
+       "Federal Council",
+       "Council of States"
+      ]
+     },
+     {
+      "id": "w4ykj2pOel04",
+      "prompt": "Who elects the members of the Federal Council?",
+      "answer": "The Federal Assembly",
+      "wrong": [
+       "The people directly",
+       "The cantonal governments",
+       "The municipalities"
+      ]
+     },
+     {
+      "id": "ivjizf1gl30h",
+      "prompt": "How often is the National Council elected?",
+      "answer": "Every 4 years",
+      "wrong": [
+       "Every year",
+       "Every 10 years",
+       "Only once"
+      ]
+     },
+     {
+      "id": "kjzDCvNMWi5x",
+      "prompt": "What are the three levels of the Swiss state?",
+      "answer": "Confederation, cantons, municipalities",
+      "wrong": [
+       "Confederation, schools, families",
+       "Cantons, clubs, companies",
+       "Municipalities, districts, houses"
+      ]
+     },
+     {
+      "id": "e1q60U0KKQNN",
+      "prompt": "What is the municipality responsible for in the canton of Zurich?",
+      "answer": "The primary school",
+      "wrong": [
+       "The army",
+       "The money (francs)",
+       "The motorways"
+      ]
+     },
+     {
+      "id": "vYpIoa1XSnOF",
+      "prompt": "What does \"CH\" on cars and coins stand for?",
+      "answer": "Confoederatio Helvetica",
+      "wrong": [
+       "Confederation of Hills",
+       "Canton Helvetia",
+       "Chocolat Helvétique"
+      ]
+     },
+     {
+      "id": "FHjLI7cf6RfX",
+      "prompt": "Which animal is on the coat of arms of the canton of Bern?",
+      "answer": "A bear",
+      "wrong": [
+       "A lion",
+       "A bull",
+       "An ibex"
+      ]
+     },
+     {
+      "id": "GgdGzZgSIv9t",
+      "prompt": "What is the currency of Switzerland called?",
+      "answer": "Swiss franc",
+      "wrong": [
+       "Euro",
+       "Dollar",
+       "Pound"
+      ]
+     },
+     {
+      "id": "0qLeRsLxSuag",
+      "prompt": "What is needed in Switzerland for a popular initiative?",
+      "answer": "100,000 signatures",
+      "wrong": [
+       "100 signatures",
+       "1,000 signatures",
+       "Permission from the Federal Council"
+      ]
+     },
+     {
+      "id": "vFOCF9vpvzGE",
+      "prompt": "How does light travel?",
+      "answer": "In straight lines",
+      "wrong": [
+       "In circles",
+       "In zigzags",
+       "Only downwards"
+      ]
+     },
+     {
+      "id": "xl1FhT7U8Fdk",
+      "prompt": "What does a mirror do with light?",
+      "answer": "It reflects it",
+      "wrong": [
+       "It swallows it",
+       "It turns it into sound",
+       "It colours it"
+      ]
+     },
+     {
+      "id": "9QEZB9Org_7K",
+      "prompt": "What does a prism make out of white light?",
+      "answer": "The colours of the rainbow",
+      "wrong": [
+       "Only black and white",
+       "Gold and silver",
+       "Sound"
+      ]
+     },
+     {
+      "id": "LMvz4Lt9WqkQ",
+      "prompt": "What colour is an object that swallows all light?",
+      "answer": "Black",
+      "wrong": [
+       "White",
+       "Red",
+       "See-through"
+      ]
+     },
+     {
+      "id": "zkhNWrg3p5hv",
+      "prompt": "In what does sound travel fastest?",
+      "answer": "In steel",
+      "wrong": [
+       "In air",
+       "In outer space",
+       "In cotton wool"
+      ]
+     },
+     {
+      "id": "HaZ74bu_JqwQ",
+      "prompt": "About how fast is sound in air?",
+      "answer": "340 m per second",
+      "wrong": [
+       "3 m per second",
+       "300,000 km per second",
+       "1 km per hour"
+      ]
+     },
+     {
+      "id": "nQGN-h5BiWd6",
+      "prompt": "What is an echo?",
+      "answer": "Sound bounced back",
+      "wrong": [
+       "A gentle wind",
+       "A ray of light",
+       "A small earthquake"
+      ]
+     },
+     {
+      "id": "th-nqREpY06M",
+      "prompt": "Which gas makes up most of the air?",
+      "answer": "Nitrogen",
+      "wrong": [
+       "Oxygen",
+       "Carbon dioxide",
+       "Water vapour"
+      ]
+     },
+     {
+      "id": "vvLuRigtOGu9",
+      "prompt": "What is the easiest way to separate sand from water?",
+      "answer": "With a filter",
+      "wrong": [
+       "With a magnet",
+       "By shaking",
+       "By stirring"
+      ]
+     },
+     {
+      "id": "wcrtkpBnQvfZ",
+      "prompt": "What do you use to get iron filings out of sand?",
+      "answer": "A magnet",
+      "wrong": [
+       "A magnifying glass",
+       "Salt",
+       "A thermometer"
+      ]
+     },
+     {
+      "id": "aGnDBpb7duv9",
+      "prompt": "What happens to most materials when you heat them?",
+      "answer": "They expand",
+      "wrong": [
+       "They shrink",
+       "They get heavier",
+       "They become magnetic"
+      ]
+     },
+     {
+      "id": "keJL8uV82ooC",
+      "prompt": "Which spoon gets hot fastest in hot tea?",
+      "answer": "A metal spoon",
+      "wrong": [
+       "A wooden spoon",
+       "A plastic spoon",
+       "A porcelain spoon"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000,
+  "translations": {
+   "de": {
+    "title": "Mensch und Umwelt · 5. Klasse · Quiz 2",
+    "description": "60 Fragen für die 5. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.",
+    "levels": {
+     "mu-grade-5-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "9CiR0_Wz9g44": {
+      "prompt": "In welches Meer fliesst der Rhein?",
+      "answer": "in die Nordsee",
+      "wrong": [
+       "ins Mittelmeer",
+       "ins Schwarze Meer",
+       "in die Ostsee"
+      ]
+     },
+     "IDnZEO_YCB_p": {
+      "prompt": "In welches Meer fliesst die Rhone?",
+      "answer": "ins Mittelmeer",
+      "wrong": [
+       "in die Nordsee",
+       "ins Schwarze Meer",
+       "in die Ostsee"
+      ]
+     },
+     "hBwNHBtBScrd": {
+      "prompt": "Durch welchen See fliesst die Rhone?",
+      "answer": "Genfersee",
+      "wrong": [
+       "Bodensee",
+       "Zürichsee",
+       "Lago Maggiore"
+      ]
+     },
+     "F5gSwSxZNpM0": {
+      "prompt": "In welchem Kanton entspringt der Rhein?",
+      "answer": "Graubünden",
+      "wrong": [
+       "Zürich",
+       "Genf",
+       "Jura"
+      ]
+     },
+     "_5eq_XdjYKrq": {
+      "prompt": "Bei welcher Stadt liegt der Rheinfall?",
+      "answer": "Schaffhausen",
+      "wrong": [
+       "Genf",
+       "Lugano",
+       "Chur"
+      ]
+     },
+     "0A2eJdv2QqPe": {
+      "prompt": "Welcher See grenzt an die Schweiz, Deutschland und Österreich?",
+      "answer": "Bodensee",
+      "wrong": [
+       "Zürichsee",
+       "Thunersee",
+       "Zugersee"
+      ]
+     },
+     "mobXzeLYDu_9": {
+      "prompt": "Welcher See liegt zum Teil in Italien?",
+      "answer": "Lago Maggiore",
+      "wrong": [
+       "Brienzersee",
+       "Walensee",
+       "Sempachersee"
+      ]
+     },
+     "Xx_c-KAV_BCr": {
+      "prompt": "Was ist ein Pass?",
+      "answer": "ein Übergang über die Berge",
+      "wrong": [
+       "ein Tunnel unter einem See",
+       "ein Fluss im Tal",
+       "ein Gletscher"
+      ]
+     },
+     "RrNEaKeLmNG0": {
+      "prompt": "Wie heisst der längste Eisenbahntunnel der Welt?",
+      "answer": "Gotthard-Basistunnel",
+      "wrong": [
+       "Lötschberg-Basistunnel",
+       "Simplontunnel",
+       "Albulatunnel"
+      ]
+     },
+     "92TuaKdusjyn": {
+      "prompt": "Auf einer Karte 1:25'000 ist 1 cm in Wirklichkeit wie lang?",
+      "answer": "250 m",
+      "wrong": [
+       "25 m",
+       "2,5 km",
+       "25 km"
+      ]
+     },
+     "Td08Zp-7muwi": {
+      "prompt": "Welche Karte zeigt am meisten Einzelheiten?",
+      "answer": "1:25'000",
+      "wrong": [
+       "1:100'000",
+       "1:500'000",
+       "1:1'000'000"
+      ]
+     },
+     "VSs6C0qZZv0x": {
+      "prompt": "Welcher Fluss fliesst durch Bern?",
+      "answer": "Aare",
+      "wrong": [
+       "Limmat",
+       "Rhone",
+       "Reuss"
+      ]
+     },
+     "EPnY2_LI0QYw": {
+      "prompt": "Wie heissen die Blutgefässe, die das Blut vom Herzen wegführen?",
+      "answer": "Arterien",
+      "wrong": [
+       "Venen",
+       "Nerven",
+       "Sehnen"
+      ]
+     },
+     "WhYqYgqSe_w9": {
+      "prompt": "Wie viel Blut hat ein Erwachsener ungefähr?",
+      "answer": "etwa 5 Liter",
+      "wrong": [
+       "etwa 1 Liter",
+       "etwa 20 Liter",
+       "etwa 50 Liter"
+      ]
+     },
+     "V-TsfzHRgKel": {
+      "prompt": "Was transportieren die roten Blutkörperchen?",
+      "answer": "Sauerstoff",
+      "wrong": [
+       "Urin",
+       "Speichel",
+       "Schweiss"
+      ]
+     },
+     "ZA3pFUDc8EKX": {
+      "prompt": "Wobei helfen die Blutplättchen?",
+      "answer": "beim Verschliessen von Wunden",
+      "wrong": [
+       "beim Verdauen",
+       "beim Haarwachstum",
+       "beim Sehen"
+      ]
+     },
+     "NdTUfCu5_TR6": {
+      "prompt": "Was bekämpfen die weissen Blutkörperchen?",
+      "answer": "Krankheitserreger",
+      "wrong": [
+       "Sauerstoff",
+       "Vitamine",
+       "Wasser"
+      ]
+     },
+     "lbHAnuP-r8Me": {
+      "prompt": "Wo werden die Blutkörperchen gebildet?",
+      "answer": "im Knochenmark",
+      "wrong": [
+       "im Magen",
+       "in der Haut",
+       "in den Haaren"
+      ]
+     },
+     "Vicf4koDbbac": {
+      "prompt": "Aus wie vielen Hohlräumen (Vorhöfe und Kammern) besteht das Herz?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "6"
+      ]
+     },
+     "UdMD4ePAjG4x": {
+      "prompt": "Wie heisst die Schicht hinten im Auge, die das Licht aufnimmt?",
+      "answer": "Netzhaut",
+      "wrong": [
+       "Hornhaut",
+       "Iris",
+       "Wimper"
+      ]
+     },
+     "OCMBoT-eaq6E": {
+      "prompt": "Wo liegt der kleinste Knochen des Menschen?",
+      "answer": "im Ohr",
+      "wrong": [
+       "im Fuss",
+       "in der Nase",
+       "im Finger"
+      ]
+     },
+     "AOgAdQRWuypG": {
+      "prompt": "Was ist kein Geschmack, den die Zunge schmeckt, sondern ein Schmerz?",
+      "answer": "scharf",
+      "wrong": [
+       "süss",
+       "sauer",
+       "bitter"
+      ]
+     },
+     "DQnrksfHVm59": {
+      "prompt": "Was leitet Signale von den Sinnesorganen zum Gehirn?",
+      "answer": "Nerven",
+      "wrong": [
+       "Adern",
+       "Sehnen",
+       "Knochen"
+      ]
+     },
+     "bOgZLoChNvI5": {
+      "prompt": "Warum soll man Musik mit Kopfhörern nicht zu laut hören?",
+      "answer": "Sie kann das Gehör schädigen",
+      "wrong": [
+       "Sie macht die Augen müde",
+       "Sie lässt die Haare wachsen",
+       "Sie macht Zahnweh"
+      ]
+     },
+     "7fx0gqvTmnkj": {
+      "prompt": "Welche Tiergruppe gehört zu den Wirbeltieren?",
+      "answer": "Vögel",
+      "wrong": [
+       "Insekten",
+       "Spinnen",
+       "Schnecken"
+      ]
+     },
+     "S1s0IzC_nR6Z": {
+      "prompt": "Welches Merkmal haben nur die Vögel?",
+      "answer": "Federn",
+      "wrong": [
+       "Eier",
+       "Flügel",
+       "Krallen"
+      ]
+     },
+     "kUhsJFhnQVHx": {
+      "prompt": "Welche Haut haben Amphibien wie Frösche und Molche?",
+      "answer": "feuchte, nackte Haut",
+      "wrong": [
+       "Federn",
+       "Fell",
+       "trockene Schuppen"
+      ]
+     },
+     "1dDUiQ7HNTvz": {
+      "prompt": "Zu welcher Gruppe gehört der Wal?",
+      "answer": "Säugetiere",
+      "wrong": [
+       "Fische",
+       "Amphibien",
+       "Reptilien"
+      ]
+     },
+     "MeFIcMHGfAV6": {
+      "prompt": "Zu welcher Gruppe gehört der Pinguin?",
+      "answer": "Vögel",
+      "wrong": [
+       "Säugetiere",
+       "Fische",
+       "Amphibien"
+      ]
+     },
+     "eud3fKYrdW2a": {
+      "prompt": "Bei welchem Tier hängt die Körperwärme von der Umgebung ab (wechselwarm)?",
+      "answer": "Eidechse",
+      "wrong": [
+       "Hund",
+       "Amsel",
+       "Mensch"
+      ]
+     },
+     "fGKeF6W1sORo": {
+      "prompt": "Aus wie vielen Körperabschnitten besteht ein Insekt?",
+      "answer": "3",
+      "wrong": [
+       "2",
+       "4",
+       "6"
+      ]
+     },
+     "Cc0heRLKaP4H": {
+      "prompt": "Zu welcher Gruppe gehört die Schnecke?",
+      "answer": "Weichtiere",
+      "wrong": [
+       "Insekten",
+       "Würmer",
+       "Reptilien"
+      ]
+     },
+     "gVAcJkBdDz64": {
+      "prompt": "Wie nennt man es, wenn Blütenstaub auf die Narbe einer Blüte gelangt?",
+      "answer": "Bestäubung",
+      "wrong": [
+       "Keimung",
+       "Fotosynthese",
+       "Verdunstung"
+      ]
+     },
+     "JySCzDSpWYpK": {
+      "prompt": "Welche Pflanzen haben keine Blüten und vermehren sich mit Sporen?",
+      "answer": "Farne",
+      "wrong": [
+       "Rosen",
+       "Tulpen",
+       "Apfelbäume"
+      ]
+     },
+     "c1xo_b0Y7rrz": {
+      "prompt": "Was ist ein Pilz?",
+      "answer": "weder Pflanze noch Tier",
+      "wrong": [
+       "eine Pflanze",
+       "ein Tier",
+       "ein Stein"
+      ]
+     },
+     "UfDGBevCMjNm": {
+      "prompt": "Wie heisst der grüne Farbstoff in den Blättern?",
+      "answer": "Blattgrün (Chlorophyll)",
+      "wrong": [
+       "Melanin",
+       "Hämoglobin",
+       "Tinte"
+      ]
+     },
+     "bLpU69zEVKHS": {
+      "prompt": "Wie heissen die zwei Kammern des Schweizer Parlaments?",
+      "answer": "Nationalrat und Ständerat",
+      "wrong": [
+       "Bundesrat und Gemeinderat",
+       "Kantonsrat und Stadtrat",
+       "Grosser Rat und Kleiner Rat"
+      ]
+     },
+     "ZSWNrds0vJ4h": {
+      "prompt": "Wie viele Mitglieder hat der Nationalrat?",
+      "answer": "200",
+      "wrong": [
+       "46",
+       "7",
+       "26"
+      ]
+     },
+     "pyy5nAr0c9V8": {
+      "prompt": "Wie viele Mitglieder schickt der Kanton Zürich in den Ständerat?",
+      "answer": "2",
+      "wrong": [
+       "1",
+       "5",
+       "10"
+      ]
+     },
+     "Yw1-L0ji-8Mf": {
+      "prompt": "Wie heisst das Parlament des Kantons Zürich?",
+      "answer": "Kantonsrat",
+      "wrong": [
+       "Nationalrat",
+       "Bundesrat",
+       "Ständerat"
+      ]
+     },
+     "w4ykj2pOel04": {
+      "prompt": "Wer wählt die Mitglieder des Bundesrats?",
+      "answer": "die Bundesversammlung",
+      "wrong": [
+       "das Volk direkt",
+       "die Kantonsregierungen",
+       "die Gemeinden"
+      ]
+     },
+     "ivjizf1gl30h": {
+      "prompt": "Wie oft wird der Nationalrat gewählt?",
+      "answer": "alle 4 Jahre",
+      "wrong": [
+       "jedes Jahr",
+       "alle 10 Jahre",
+       "nur einmal"
+      ]
+     },
+     "kjzDCvNMWi5x": {
+      "prompt": "Wie heissen die drei Ebenen des Schweizer Staates?",
+      "answer": "Bund, Kantone, Gemeinden",
+      "wrong": [
+       "Bund, Schulen, Familien",
+       "Kantone, Vereine, Firmen",
+       "Gemeinden, Quartiere, Häuser"
+      ]
+     },
+     "e1q60U0KKQNN": {
+      "prompt": "Wofür ist im Kanton Zürich die Gemeinde zuständig?",
+      "answer": "für die Primarschule",
+      "wrong": [
+       "für die Armee",
+       "für das Geld (Franken)",
+       "für die Autobahnen"
+      ]
+     },
+     "vYpIoa1XSnOF": {
+      "prompt": "Wofür steht «CH» auf Autos und Münzen?",
+      "answer": "Confoederatio Helvetica",
+      "wrong": [
+       "Confederation of Hills",
+       "Canton Helvetia",
+       "Chocolat Helvétique"
+      ]
+     },
+     "FHjLI7cf6RfX": {
+      "prompt": "Welches Tier ist auf dem Wappen des Kantons Bern?",
+      "answer": "ein Bär",
+      "wrong": [
+       "ein Löwe",
+       "ein Stier",
+       "ein Steinbock"
+      ]
+     },
+     "GgdGzZgSIv9t": {
+      "prompt": "Wie heisst die Währung der Schweiz?",
+      "answer": "Schweizer Franken",
+      "wrong": [
+       "Euro",
+       "Dollar",
+       "Pfund"
+      ]
+     },
+     "0qLeRsLxSuag": {
+      "prompt": "Was braucht es in der Schweiz für eine Volksinitiative?",
+      "answer": "100'000 Unterschriften",
+      "wrong": [
+       "100 Unterschriften",
+       "1000 Unterschriften",
+       "die Erlaubnis des Bundesrats"
+      ]
+     },
+     "vFOCF9vpvzGE": {
+      "prompt": "Wie breitet sich Licht aus?",
+      "answer": "geradlinig",
+      "wrong": [
+       "im Kreis",
+       "im Zickzack",
+       "nur nach unten"
+      ]
+     },
+     "xl1FhT7U8Fdk": {
+      "prompt": "Was macht ein Spiegel mit dem Licht?",
+      "answer": "Er wirft es zurück",
+      "wrong": [
+       "Er schluckt es",
+       "Er macht es zu Schall",
+       "Er macht es farbig"
+      ]
+     },
+     "9QEZB9Org_7K": {
+      "prompt": "Was macht ein Prisma aus weissem Licht?",
+      "answer": "die Regenbogenfarben",
+      "wrong": [
+       "nur Schwarz und Weiss",
+       "Gold und Silber",
+       "Schall"
+      ]
+     },
+     "LMvz4Lt9WqkQ": {
+      "prompt": "Welche Farbe hat ein Gegenstand, der alles Licht schluckt?",
+      "answer": "schwarz",
+      "wrong": [
+       "weiss",
+       "rot",
+       "durchsichtig"
+      ]
+     },
+     "zkhNWrg3p5hv": {
+      "prompt": "Worin breitet sich der Schall am schnellsten aus?",
+      "answer": "in Stahl",
+      "wrong": [
+       "in Luft",
+       "im Weltall",
+       "in Watte"
+      ]
+     },
+     "HaZ74bu_JqwQ": {
+      "prompt": "Wie schnell ist der Schall in der Luft ungefähr?",
+      "answer": "340 m pro Sekunde",
+      "wrong": [
+       "3 m pro Sekunde",
+       "300'000 km pro Sekunde",
+       "1 km pro Stunde"
+      ]
+     },
+     "nQGN-h5BiWd6": {
+      "prompt": "Was ist ein Echo?",
+      "answer": "zurückgeworfener Schall",
+      "wrong": [
+       "ein leiser Wind",
+       "ein Lichtstrahl",
+       "ein kleines Erdbeben"
+      ]
+     },
+     "th-nqREpY06M": {
+      "prompt": "Welches Gas macht den grössten Teil der Luft aus?",
+      "answer": "Stickstoff",
+      "wrong": [
+       "Sauerstoff",
+       "Kohlendioxid",
+       "Wasserdampf"
+      ]
+     },
+     "vvLuRigtOGu9": {
+      "prompt": "Wie trennt man Sand von Wasser am einfachsten?",
+      "answer": "mit einem Filter",
+      "wrong": [
+       "mit einem Magneten",
+       "durch Schütteln",
+       "durch Umrühren"
+      ]
+     },
+     "wcrtkpBnQvfZ": {
+      "prompt": "Womit holt man Eisenspäne aus dem Sand?",
+      "answer": "mit einem Magneten",
+      "wrong": [
+       "mit einer Lupe",
+       "mit Salz",
+       "mit einem Thermometer"
+      ]
+     },
+     "aGnDBpb7duv9": {
+      "prompt": "Was passiert mit den meisten Stoffen, wenn man sie erwärmt?",
+      "answer": "Sie dehnen sich aus",
+      "wrong": [
+       "Sie ziehen sich zusammen",
+       "Sie werden schwerer",
+       "Sie werden magnetisch"
+      ]
+     },
+     "keJL8uV82ooC": {
+      "prompt": "Welcher Löffel wird in heissem Tee am schnellsten heiss?",
+      "answer": "ein Metalllöffel",
+      "wrong": [
+       "ein Holzlöffel",
+       "ein Plastiklöffel",
+       "ein Porzellanlöffel"
+      ]
+     }
+    }
+   },
+   "fr": {
+    "title": "L'homme et l'environnement · 5e classe (7H) · Quiz 2",
+    "description": "60 questions pour la 5e classe (7H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring.",
+    "levels": {
+     "mu-grade-5-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "9CiR0_Wz9g44": {
+      "prompt": "Dans quelle mer se jette le Rhin ?",
+      "answer": "La mer du Nord",
+      "wrong": [
+       "La Méditerranée",
+       "La mer Noire",
+       "La mer Baltique"
+      ]
+     },
+     "IDnZEO_YCB_p": {
+      "prompt": "Dans quelle mer se jette le Rhône ?",
+      "answer": "La Méditerranée",
+      "wrong": [
+       "La mer du Nord",
+       "La mer Noire",
+       "La mer Baltique"
+      ]
+     },
+     "hBwNHBtBScrd": {
+      "prompt": "Quel lac le Rhône traverse-t-il ?",
+      "answer": "Le Léman",
+      "wrong": [
+       "Le lac de Constance",
+       "Le lac de Zurich",
+       "Le lac Majeur"
+      ]
+     },
+     "F5gSwSxZNpM0": {
+      "prompt": "Dans quel canton le Rhin prend-il sa source ?",
+      "answer": "Les Grisons",
+      "wrong": [
+       "Zurich",
+       "Genève",
+       "Le Jura"
+      ]
+     },
+     "_5eq_XdjYKrq": {
+      "prompt": "Près de quelle ville se trouvent les chutes du Rhin ?",
+      "answer": "Schaffhouse",
+      "wrong": [
+       "Genève",
+       "Lugano",
+       "Coire"
+      ]
+     },
+     "0A2eJdv2QqPe": {
+      "prompt": "Quel lac borde la Suisse, l'Allemagne et l'Autriche ?",
+      "answer": "Le lac de Constance",
+      "wrong": [
+       "Le lac de Zurich",
+       "Le lac de Thoune",
+       "Le lac de Zoug"
+      ]
+     },
+     "mobXzeLYDu_9": {
+      "prompt": "Quel lac se trouve en partie en Italie ?",
+      "answer": "Le lac Majeur",
+      "wrong": [
+       "Le lac de Brienz",
+       "Le lac de Walenstadt",
+       "Le lac de Sempach"
+      ]
+     },
+     "Xx_c-KAV_BCr": {
+      "prompt": "Qu'est-ce qu'un col ?",
+      "answer": "Un passage à travers les montagnes",
+      "wrong": [
+       "Un tunnel sous un lac",
+       "Une rivière dans la vallée",
+       "Un glacier"
+      ]
+     },
+     "RrNEaKeLmNG0": {
+      "prompt": "Comment s'appelle le plus long tunnel ferroviaire du monde ?",
+      "answer": "Le tunnel de base du Gothard",
+      "wrong": [
+       "Le tunnel de base du Lötschberg",
+       "Le tunnel du Simplon",
+       "Le tunnel de l'Albula"
+      ]
+     },
+     "92TuaKdusjyn": {
+      "prompt": "Sur une carte au 1:25 000, que vaut 1 cm en réalité ?",
+      "answer": "250 m",
+      "wrong": [
+       "25 m",
+       "2,5 km",
+       "25 km"
+      ]
+     },
+     "Td08Zp-7muwi": {
+      "prompt": "Quelle carte montre le plus de détails ?",
+      "answer": "1:25 000",
+      "wrong": [
+       "1:100 000",
+       "1:500 000",
+       "1:1 000 000"
+      ]
+     },
+     "VSs6C0qZZv0x": {
+      "prompt": "Quelle rivière traverse Berne ?",
+      "answer": "L'Aar",
+      "wrong": [
+       "La Limmat",
+       "Le Rhône",
+       "La Reuss"
+      ]
+     },
+     "EPnY2_LI0QYw": {
+      "prompt": "Comment s'appellent les vaisseaux qui éloignent le sang du cœur ?",
+      "answer": "Les artères",
+      "wrong": [
+       "Les veines",
+       "Les nerfs",
+       "Les tendons"
+      ]
+     },
+     "WhYqYgqSe_w9": {
+      "prompt": "Combien de sang un adulte a-t-il environ ?",
+      "answer": "Environ 5 litres",
+      "wrong": [
+       "Environ 1 litre",
+       "Environ 20 litres",
+       "Environ 50 litres"
+      ]
+     },
+     "V-TsfzHRgKel": {
+      "prompt": "Que transportent les globules rouges ?",
+      "answer": "L'oxygène",
+      "wrong": [
+       "L'urine",
+       "La salive",
+       "La sueur"
+      ]
+     },
+     "ZA3pFUDc8EKX": {
+      "prompt": "À quoi servent les plaquettes sanguines ?",
+      "answer": "À refermer les plaies",
+      "wrong": [
+       "À digérer",
+       "À faire pousser les cheveux",
+       "À voir"
+      ]
+     },
+     "NdTUfCu5_TR6": {
+      "prompt": "Que combattent les globules blancs ?",
+      "answer": "Les microbes",
+      "wrong": [
+       "L'oxygène",
+       "Les vitamines",
+       "L'eau"
+      ]
+     },
+     "lbHAnuP-r8Me": {
+      "prompt": "Où les cellules du sang sont-elles fabriquées ?",
+      "answer": "Dans la moelle osseuse",
+      "wrong": [
+       "Dans l'estomac",
+       "Dans la peau",
+       "Dans les cheveux"
+      ]
+     },
+     "Vicf4koDbbac": {
+      "prompt": "Combien de cavités (oreillettes et ventricules) le cœur a-t-il ?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "6"
+      ]
+     },
+     "UdMD4ePAjG4x": {
+      "prompt": "Comment s'appelle la couche au fond de l'œil qui capte la lumière ?",
+      "answer": "La rétine",
+      "wrong": [
+       "La cornée",
+       "L'iris",
+       "Le cil"
+      ]
+     },
+     "OCMBoT-eaq6E": {
+      "prompt": "Où se trouve le plus petit os du corps humain ?",
+      "answer": "Dans l'oreille",
+      "wrong": [
+       "Dans le pied",
+       "Dans le nez",
+       "Dans le doigt"
+      ]
+     },
+     "AOgAdQRWuypG": {
+      "prompt": "Lequel n'est pas un goût perçu par la langue, mais une douleur ?",
+      "answer": "Le piquant",
+      "wrong": [
+       "Le sucré",
+       "L'acide",
+       "L'amer"
+      ]
+     },
+     "DQnrksfHVm59": {
+      "prompt": "Qu'est-ce qui transmet les signaux des organes des sens au cerveau ?",
+      "answer": "Les nerfs",
+      "wrong": [
+       "Les vaisseaux sanguins",
+       "Les tendons",
+       "Les os"
+      ]
+     },
+     "bOgZLoChNvI5": {
+      "prompt": "Pourquoi ne faut-il pas écouter la musique trop fort au casque ?",
+      "answer": "Cela peut abîmer l'ouïe",
+      "wrong": [
+       "Cela fatigue les yeux",
+       "Cela fait pousser les cheveux",
+       "Cela donne mal aux dents"
+      ]
+     },
+     "7fx0gqvTmnkj": {
+      "prompt": "Quel groupe d'animaux fait partie des vertébrés ?",
+      "answer": "Les oiseaux",
+      "wrong": [
+       "Les insectes",
+       "Les araignées",
+       "Les escargots"
+      ]
+     },
+     "S1s0IzC_nR6Z": {
+      "prompt": "Quelle caractéristique seuls les oiseaux ont-ils ?",
+      "answer": "Les plumes",
+      "wrong": [
+       "Les œufs",
+       "Les ailes",
+       "Les griffes"
+      ]
+     },
+     "kUhsJFhnQVHx": {
+      "prompt": "Quelle peau ont les amphibiens comme les grenouilles et les tritons ?",
+      "answer": "Une peau nue et humide",
+      "wrong": [
+       "Des plumes",
+       "Une fourrure",
+       "Des écailles sèches"
+      ]
+     },
+     "1dDUiQ7HNTvz": {
+      "prompt": "À quel groupe appartient la baleine ?",
+      "answer": "Les mammifères",
+      "wrong": [
+       "Les poissons",
+       "Les amphibiens",
+       "Les reptiles"
+      ]
+     },
+     "MeFIcMHGfAV6": {
+      "prompt": "À quel groupe appartient le manchot ?",
+      "answer": "Les oiseaux",
+      "wrong": [
+       "Les mammifères",
+       "Les poissons",
+       "Les amphibiens"
+      ]
+     },
+     "eud3fKYrdW2a": {
+      "prompt": "Chez quel animal la chaleur du corps dépend-elle du milieu (à sang froid) ?",
+      "answer": "Le lézard",
+      "wrong": [
+       "Le chien",
+       "Le merle",
+       "L'être humain"
+      ]
+     },
+     "fGKeF6W1sORo": {
+      "prompt": "En combien de parties le corps d'un insecte est-il divisé ?",
+      "answer": "3",
+      "wrong": [
+       "2",
+       "4",
+       "6"
+      ]
+     },
+     "Cc0heRLKaP4H": {
+      "prompt": "À quel groupe appartient l'escargot ?",
+      "answer": "Les mollusques",
+      "wrong": [
+       "Les insectes",
+       "Les vers",
+       "Les reptiles"
+      ]
+     },
+     "gVAcJkBdDz64": {
+      "prompt": "Comment appelle-t-on l'arrivée du pollen sur le stigmate d'une fleur ?",
+      "answer": "La pollinisation",
+      "wrong": [
+       "La germination",
+       "La photosynthèse",
+       "L'évaporation"
+      ]
+     },
+     "JySCzDSpWYpK": {
+      "prompt": "Quelles plantes n'ont pas de fleurs et se reproduisent par des spores ?",
+      "answer": "Les fougères",
+      "wrong": [
+       "Les roses",
+       "Les tulipes",
+       "Les pommiers"
+      ]
+     },
+     "c1xo_b0Y7rrz": {
+      "prompt": "Qu'est-ce qu'un champignon ?",
+      "answer": "Ni une plante ni un animal",
+      "wrong": [
+       "Une plante",
+       "Un animal",
+       "Une pierre"
+      ]
+     },
+     "UfDGBevCMjNm": {
+      "prompt": "Comment s'appelle le pigment vert des feuilles ?",
+      "answer": "La chlorophylle",
+      "wrong": [
+       "La mélanine",
+       "L'hémoglobine",
+       "L'encre"
+      ]
+     },
+     "bLpU69zEVKHS": {
+      "prompt": "Comment s'appellent les deux chambres du Parlement suisse ?",
+      "answer": "Conseil national et Conseil des États",
+      "wrong": [
+       "Conseil fédéral et Conseil communal",
+       "Conseil cantonal et Conseil municipal",
+       "Grand Conseil et Petit Conseil"
+      ]
+     },
+     "ZSWNrds0vJ4h": {
+      "prompt": "Combien de membres le Conseil national compte-t-il ?",
+      "answer": "200",
+      "wrong": [
+       "46",
+       "7",
+       "26"
+      ]
+     },
+     "pyy5nAr0c9V8": {
+      "prompt": "Combien de membres le canton de Zurich envoie-t-il au Conseil des États ?",
+      "answer": "2",
+      "wrong": [
+       "1",
+       "5",
+       "10"
+      ]
+     },
+     "Yw1-L0ji-8Mf": {
+      "prompt": "Comment s'appelle le parlement du canton de Zurich ?",
+      "answer": "Le Conseil cantonal",
+      "wrong": [
+       "Le Conseil national",
+       "Le Conseil fédéral",
+       "Le Conseil des États"
+      ]
+     },
+     "w4ykj2pOel04": {
+      "prompt": "Qui élit les membres du Conseil fédéral ?",
+      "answer": "L'Assemblée fédérale",
+      "wrong": [
+       "Le peuple directement",
+       "Les gouvernements cantonaux",
+       "Les communes"
+      ]
+     },
+     "ivjizf1gl30h": {
+      "prompt": "Tous les combien le Conseil national est-il élu ?",
+      "answer": "Tous les 4 ans",
+      "wrong": [
+       "Chaque année",
+       "Tous les 10 ans",
+       "Une seule fois"
+      ]
+     },
+     "kjzDCvNMWi5x": {
+      "prompt": "Quels sont les trois niveaux de l'État suisse ?",
+      "answer": "Confédération, cantons, communes",
+      "wrong": [
+       "Confédération, écoles, familles",
+       "Cantons, sociétés, entreprises",
+       "Communes, quartiers, maisons"
+      ]
+     },
+     "e1q60U0KKQNN": {
+      "prompt": "De quoi la commune s'occupe-t-elle dans le canton de Zurich ?",
+      "answer": "De l'école primaire",
+      "wrong": [
+       "De l'armée",
+       "De la monnaie (francs)",
+       "Des autoroutes"
+      ]
+     },
+     "vYpIoa1XSnOF": {
+      "prompt": "Que signifie «CH» sur les voitures et les pièces ?",
+      "answer": "Confoederatio Helvetica",
+      "wrong": [
+       "Confederation of Hills",
+       "Canton Helvetia",
+       "Chocolat Helvétique"
+      ]
+     },
+     "FHjLI7cf6RfX": {
+      "prompt": "Quel animal figure sur les armoiries du canton de Berne ?",
+      "answer": "Un ours",
+      "wrong": [
+       "Un lion",
+       "Un taureau",
+       "Un bouquetin"
+      ]
+     },
+     "GgdGzZgSIv9t": {
+      "prompt": "Comment s'appelle la monnaie de la Suisse ?",
+      "answer": "Le franc suisse",
+      "wrong": [
+       "L'euro",
+       "Le dollar",
+       "La livre"
+      ]
+     },
+     "0qLeRsLxSuag": {
+      "prompt": "Que faut-il en Suisse pour une initiative populaire ?",
+      "answer": "100 000 signatures",
+      "wrong": [
+       "100 signatures",
+       "1000 signatures",
+       "L'accord du Conseil fédéral"
+      ]
+     },
+     "vFOCF9vpvzGE": {
+      "prompt": "Comment la lumière se propage-t-elle ?",
+      "answer": "En ligne droite",
+      "wrong": [
+       "En cercle",
+       "En zigzag",
+       "Seulement vers le bas"
+      ]
+     },
+     "xl1FhT7U8Fdk": {
+      "prompt": "Que fait un miroir avec la lumière ?",
+      "answer": "Il la renvoie",
+      "wrong": [
+       "Il l'avale",
+       "Il la change en son",
+       "Il la colore"
+      ]
+     },
+     "9QEZB9Org_7K": {
+      "prompt": "Que fait un prisme avec la lumière blanche ?",
+      "answer": "Les couleurs de l'arc-en-ciel",
+      "wrong": [
+       "Seulement du noir et du blanc",
+       "De l'or et de l'argent",
+       "Du son"
+      ]
+     },
+     "LMvz4Lt9WqkQ": {
+      "prompt": "De quelle couleur est un objet qui avale toute la lumière ?",
+      "answer": "Noir",
+      "wrong": [
+       "Blanc",
+       "Rouge",
+       "Transparent"
+      ]
+     },
+     "zkhNWrg3p5hv": {
+      "prompt": "Dans quoi le son se propage-t-il le plus vite ?",
+      "answer": "Dans l'acier",
+      "wrong": [
+       "Dans l'air",
+       "Dans l'espace",
+       "Dans le coton"
+      ]
+     },
+     "HaZ74bu_JqwQ": {
+      "prompt": "À quelle vitesse environ le son va-t-il dans l'air ?",
+      "answer": "340 m par seconde",
+      "wrong": [
+       "3 m par seconde",
+       "300 000 km par seconde",
+       "1 km par heure"
+      ]
+     },
+     "nQGN-h5BiWd6": {
+      "prompt": "Qu'est-ce qu'un écho ?",
+      "answer": "Un son renvoyé",
+      "wrong": [
+       "Un vent léger",
+       "Un rayon de lumière",
+       "Un petit tremblement de terre"
+      ]
+     },
+     "th-nqREpY06M": {
+      "prompt": "Quel gaz forme la plus grande partie de l'air ?",
+      "answer": "L'azote",
+      "wrong": [
+       "L'oxygène",
+       "Le gaz carbonique",
+       "La vapeur d'eau"
+      ]
+     },
+     "vvLuRigtOGu9": {
+      "prompt": "Quel est le moyen le plus simple de séparer le sable de l'eau ?",
+      "answer": "Avec un filtre",
+      "wrong": [
+       "Avec un aimant",
+       "En secouant",
+       "En remuant"
+      ]
+     },
+     "wcrtkpBnQvfZ": {
+      "prompt": "Avec quoi retire-t-on la limaille de fer du sable ?",
+      "answer": "Avec un aimant",
+      "wrong": [
+       "Avec une loupe",
+       "Avec du sel",
+       "Avec un thermomètre"
+      ]
+     },
+     "aGnDBpb7duv9": {
+      "prompt": "Que se passe-t-il avec la plupart des matières quand on les chauffe ?",
+      "answer": "Elles se dilatent",
+      "wrong": [
+       "Elles se contractent",
+       "Elles deviennent plus lourdes",
+       "Elles deviennent magnétiques"
+      ]
+     },
+     "keJL8uV82ooC": {
+      "prompt": "Quelle cuillère devient chaude le plus vite dans du thé chaud ?",
+      "answer": "Une cuillère en métal",
+      "wrong": [
+       "Une cuillère en bois",
+       "Une cuillère en plastique",
+       "Une cuillère en porcelaine"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

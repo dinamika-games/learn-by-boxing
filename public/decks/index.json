@@ -234,6 +234,57 @@
     }
   },
   {
+    "file": "mu-grade-5-1.json",
+    "id": "mu-grade-5-1",
+    "title": "People and the environment · Grade 5 · Quiz 1",
+    "description": "60 questions for grade 5 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+    "lang": "en",
+    "translations": {
+      "de": {
+        "title": "Mensch und Umwelt · 5. Klasse · Quiz 1",
+        "description": "60 Fragen für die 5. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring."
+      },
+      "fr": {
+        "title": "L'homme et l'environnement · 5e classe (7H) · Quiz 1",
+        "description": "60 questions pour la 5e classe (7H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      }
+    }
+  },
+  {
+    "file": "mu-grade-5-2.json",
+    "id": "mu-grade-5-2",
+    "title": "People and the environment · Grade 5 · Quiz 2",
+    "description": "60 questions for grade 5 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+    "lang": "en",
+    "translations": {
+      "de": {
+        "title": "Mensch und Umwelt · 5. Klasse · Quiz 2",
+        "description": "60 Fragen für die 5. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring."
+      },
+      "fr": {
+        "title": "L'homme et l'environnement · 5e classe (7H) · Quiz 2",
+        "description": "60 questions pour la 5e classe (7H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      }
+    }
+  },
+  {
+    "file": "mu-grade-5-3.json",
+    "id": "mu-grade-5-3",
+    "title": "People and the environment · Grade 5 · Quiz 3",
+    "description": "60 questions for grade 5 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+    "lang": "en",
+    "translations": {
+      "de": {
+        "title": "Mensch und Umwelt · 5. Klasse · Quiz 3",
+        "description": "60 Fragen für die 5. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring."
+      },
+      "fr": {
+        "title": "L'homme et l'environnement · 5e classe (7H) · Quiz 3",
+        "description": "60 questions pour la 5e classe (7H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      }
+    }
+  },
+  {
     "file": "mu-grade-6-1.json",
     "id": "mu-grade-6-1",
     "title": "People and the environment · Grade 6 · Quiz 1",

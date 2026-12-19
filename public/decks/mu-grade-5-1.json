@@ -1,0 +1,1723 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "mu-grade-5-1",
+  "title": "People and the environment · Grade 5 · Quiz 1",
+  "description": "60 questions for grade 5 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+  "lang": "en",
+  "levels": [
+   {
+    "id": "mu-grade-5-1-quiz",
+    "title": "Quiz 1",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "FH_G-lpho-rU",
+      "prompt": "Into which three large landscapes is Switzerland divided?",
+      "answer": "Jura, Central Plateau, Alps",
+      "wrong": [
+       "Jura, Alps, Seacoast",
+       "Central Plateau, Desert, Alps",
+       "Lowland, Islands, Alps"
+      ]
+     },
+     {
+      "id": "srbOk52J4bfF",
+      "prompt": "In which landscape do most people in Switzerland live?",
+      "answer": "On the Central Plateau",
+      "wrong": [
+       "In the Alps",
+       "In the Jura",
+       "In the Engadine"
+      ]
+     },
+     {
+      "id": "7Y-1kJRD-XES",
+      "prompt": "About how much of Switzerland's area do the Alps cover?",
+      "answer": "About 60 %",
+      "wrong": [
+       "About 10 %",
+       "About 30 %",
+       "About 90 %"
+      ]
+     },
+     {
+      "id": "Tbf4hfuvWyUC",
+      "prompt": "What rock are the Jura hills mostly made of?",
+      "answer": "Limestone",
+      "wrong": [
+       "Granite",
+       "Lava",
+       "Marble"
+      ]
+     },
+     {
+      "id": "bcF95zsWsxyd",
+      "prompt": "How many neighbouring countries does Switzerland have?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "4",
+       "7"
+      ]
+     },
+     {
+      "id": "r3PNjj9EMdMM",
+      "prompt": "Which canton has the smallest area?",
+      "answer": "Basel-Stadt",
+      "wrong": [
+       "Zug",
+       "Geneva",
+       "Appenzell Innerrhoden"
+      ]
+     },
+     {
+      "id": "Vb7-frb-Sp6Y",
+      "prompt": "Which city lies on Lake Geneva?",
+      "answer": "Lausanne",
+      "wrong": [
+       "Lucerne",
+       "Lugano",
+       "Biel"
+      ]
+     },
+     {
+      "id": "sM1SHhDQQGuV",
+      "prompt": "Which canton has the most inhabitants?",
+      "answer": "Zurich",
+      "wrong": [
+       "Bern",
+       "Geneva",
+       "Vaud"
+      ]
+     },
+     {
+      "id": "ZbjnI9vwx6Vf",
+      "prompt": "In which canton do people mainly speak Italian?",
+      "answer": "Ticino",
+      "wrong": [
+       "Valais",
+       "Uri",
+       "Fribourg"
+      ]
+     },
+     {
+      "id": "vNSWj96bNMR7",
+      "prompt": "In which canton do people speak German, Italian and Romansh?",
+      "answer": "Graubünden",
+      "wrong": [
+       "Bern",
+       "Valais",
+       "Fribourg"
+      ]
+     },
+     {
+      "id": "pKc6Mz4WeM-Y",
+      "prompt": "What do people mean by the \"Röstigraben\"?",
+      "answer": "The German/French language border",
+      "wrong": [
+       "A river in the Jura",
+       "A mountain pass",
+       "A canal in Zurich"
+      ]
+     },
+     {
+      "id": "sr-9d1PQYa9s",
+      "prompt": "Which is the youngest canton of Switzerland?",
+      "answer": "Jura",
+      "wrong": [
+       "Zurich",
+       "Uri",
+       "Geneva"
+      ]
+     },
+     {
+      "id": "48cRYuTXT1vD",
+      "prompt": "What closes the windpipe when you swallow, so that nothing gets in?",
+      "answer": "The epiglottis",
+      "wrong": [
+       "The tongue",
+       "The stomach",
+       "The uvula"
+      ]
+     },
+     {
+      "id": "LIqFbYRiN6Jg",
+      "prompt": "Which way does food take through the body?",
+      "answer": "Mouth → gullet → stomach → gut",
+      "wrong": [
+       "Mouth → stomach → gullet → gut",
+       "Stomach → mouth → gut → gullet",
+       "Mouth → gut → stomach → gullet"
+      ]
+     },
+     {
+      "id": "nN4Dxn8Miy7b",
+      "prompt": "Where do the nutrients from food pass into the blood?",
+      "answer": "In the small intestine",
+      "wrong": [
+       "In the mouth",
+       "In the gullet",
+       "In the nose"
+      ]
+     },
+     {
+      "id": "fTiTyhOpvUjd",
+      "prompt": "What does the stomach add to break down food?",
+      "answer": "Stomach acid",
+      "wrong": [
+       "Urine",
+       "Tears",
+       "Sweat"
+      ]
+     },
+     {
+      "id": "Ywc3Z0x15_AT",
+      "prompt": "What already starts digesting food in the mouth?",
+      "answer": "Saliva",
+      "wrong": [
+       "Bile",
+       "Blood",
+       "Urine"
+      ]
+     },
+     {
+      "id": "OIyLG_67Nty_",
+      "prompt": "Which large organ cleans poisons out of the blood and makes bile?",
+      "answer": "The liver",
+      "wrong": [
+       "The spleen",
+       "The appendix",
+       "The stomach"
+      ]
+     },
+     {
+      "id": "ufV8EROLIR34",
+      "prompt": "About how long is the whole gut of an adult?",
+      "answer": "About 7 metres",
+      "wrong": [
+       "About 50 centimetres",
+       "About 1 metre",
+       "About 50 metres"
+      ]
+     },
+     {
+      "id": "th_HX1G73ULV",
+      "prompt": "What does the large intestine mainly do?",
+      "answer": "It takes water out of the food mush",
+      "wrong": [
+       "It chops up the food",
+       "It pumps blood",
+       "It makes saliva"
+      ]
+     },
+     {
+      "id": "uqWBIACk421z",
+      "prompt": "Which nutrients mainly give the body energy?",
+      "answer": "Carbohydrates",
+      "wrong": [
+       "Vitamins",
+       "Minerals",
+       "Water"
+      ]
+     },
+     {
+      "id": "jgML18qPBCH5",
+      "prompt": "Which food contains a lot of carbohydrates?",
+      "answer": "Pasta",
+      "wrong": [
+       "Fish",
+       "Cucumber",
+       "Cheese"
+      ]
+     },
+     {
+      "id": "vM47LH0z_npR",
+      "prompt": "What does the body need the calcium from milk for?",
+      "answer": "For bones and teeth",
+      "wrong": [
+       "For eye colour",
+       "For the sense of smell",
+       "For hair colour"
+      ]
+     },
+     {
+      "id": "Hw8l4os5UV3K",
+      "prompt": "Which food contains a lot of fibre?",
+      "answer": "Wholemeal bread",
+      "wrong": [
+       "Butter",
+       "Sugar",
+       "Mineral water"
+      ]
+     },
+     {
+      "id": "EcQcgXHckOYr",
+      "prompt": "What are living things called that make their own food with sunlight?",
+      "answer": "Producers",
+      "wrong": [
+       "Consumers",
+       "Decomposers",
+       "Predators"
+      ]
+     },
+     {
+      "id": "EkuPA4dm1tC7",
+      "prompt": "What is usually at the start of a food chain?",
+      "answer": "A plant",
+      "wrong": [
+       "A predator",
+       "A fungus",
+       "A human"
+      ]
+     },
+     {
+      "id": "1zD5v0CxMYzu",
+      "prompt": "Which animal is an omnivore?",
+      "answer": "Wild boar",
+      "wrong": [
+       "Roe deer",
+       "Cow",
+       "Lynx"
+      ]
+     },
+     {
+      "id": "j-k3k-5zI_w9",
+      "prompt": "What happens if all the foxes in a forest suddenly disappear?",
+      "answer": "There are more mice",
+      "wrong": [
+       "There are fewer mice",
+       "There are more foxes",
+       "The trees lose their leaves"
+      ]
+     },
+     {
+      "id": "YPmn5WpSyqLd",
+      "prompt": "Which living things are the first to grow on bare rock?",
+      "answer": "Lichens and mosses",
+      "wrong": [
+       "Fir trees",
+       "Sunflowers",
+       "Potatoes"
+      ]
+     },
+     {
+      "id": "ZWcRqSmOsiDl",
+      "prompt": "What do you call a living thing like the tick that lives off another one and harms it?",
+      "answer": "A parasite",
+      "wrong": [
+       "A producer",
+       "A decomposer",
+       "A herbivore"
+      ]
+     },
+     {
+      "id": "zUKC06QC26t2",
+      "prompt": "Why is dead wood important in the forest?",
+      "answer": "It is a home for beetles and fungi",
+      "wrong": [
+       "It makes the forest brighter",
+       "It keeps the rain off",
+       "It is completely useless"
+      ]
+     },
+     {
+      "id": "wYH506cGZqlr",
+      "prompt": "In which canton is the Swiss National Park?",
+      "answer": "Graubünden",
+      "wrong": [
+       "Bern",
+       "Valais",
+       "Ticino"
+      ]
+     },
+     {
+      "id": "0t3XFhXIdnSK",
+      "prompt": "Where does the dragonfly larva live?",
+      "answer": "In the water",
+      "wrong": [
+       "In the soil",
+       "In wood",
+       "In flowers"
+      ]
+     },
+     {
+      "id": "O3fTuVL30Hat",
+      "prompt": "Which animal is a decomposer that eats dead leaves?",
+      "answer": "Woodlouse",
+      "wrong": [
+       "Fox",
+       "Blackbird",
+       "Roe deer"
+      ]
+     },
+     {
+      "id": "MpASVvh-zA5d",
+      "prompt": "Why are hedges important for animals?",
+      "answer": "They give food and hiding places",
+      "wrong": [
+       "They keep all birds away",
+       "They dry out the soil",
+       "They drive away insects"
+      ]
+     },
+     {
+      "id": "tAmRTzOEZpyB",
+      "prompt": "What does the caterpillar of the cabbage white butterfly eat?",
+      "answer": "Cabbage leaves",
+      "wrong": [
+       "Aphids",
+       "Mice",
+       "Nectar"
+      ]
+     },
+     {
+      "id": "6BVb6ar9KtUb",
+      "prompt": "Which language did the ancient Romans speak?",
+      "answer": "Latin",
+      "wrong": [
+       "French",
+       "German",
+       "English"
+      ]
+     },
+     {
+      "id": "GjAm0YRdfo0X",
+      "prompt": "What was the large Roman town near Basel called?",
+      "answer": "Augusta Raurica",
+      "wrong": [
+       "Aventicum",
+       "Turicum",
+       "Vindonissa"
+      ]
+     },
+     {
+      "id": "hEUu4uBM-8k9",
+      "prompt": "What is the Roman town of Aventicum called today?",
+      "answer": "Avenches",
+      "wrong": [
+       "Lausanne",
+       "Geneva",
+       "Sion"
+      ]
+     },
+     {
+      "id": "w66GLROpt01D",
+      "prompt": "What was the Celtic people called that lived on the Central Plateau in Roman times?",
+      "answer": "The Helvetii",
+      "wrong": [
+       "The Vikings",
+       "The Aztecs",
+       "The Egyptians"
+      ]
+     },
+     {
+      "id": "0WUjnbmAxcc2",
+      "prompt": "What did the Romans build to bring water into their towns?",
+      "answer": "Aqueducts",
+      "wrong": [
+       "Concrete dams",
+       "Electric pumping stations",
+       "Plastic pipes"
+      ]
+     },
+     {
+      "id": "2sv9tX-QrQGF",
+      "prompt": "What did the Romans pay with?",
+      "answer": "With coins",
+      "wrong": [
+       "With banknotes",
+       "With cards",
+       "With a mobile phone"
+      ]
+     },
+     {
+      "id": "iJ_rgKuAFP3j",
+      "prompt": "What is the tall main tower of a castle called?",
+      "answer": "Keep",
+      "wrong": [
+       "Church tower",
+       "Lighthouse",
+       "Skyscraper"
+      ]
+     },
+     {
+      "id": "U3F7H7N1Kbh5",
+      "prompt": "Who worked in the fields in the Middle Ages?",
+      "answer": "The peasants",
+      "wrong": [
+       "The knights",
+       "The counts",
+       "The kings"
+      ]
+     },
+     {
+      "id": "bBvuhAswUGb8",
+      "prompt": "Who copied books by hand in the monasteries in the Middle Ages?",
+      "answer": "Monks",
+      "wrong": [
+       "Knights",
+       "Peasants",
+       "Merchants"
+      ]
+     },
+     {
+      "id": "F8btqB8lvvA_",
+      "prompt": "In which city is the famous Abbey Library with very old books?",
+      "answer": "St. Gallen",
+      "wrong": [
+       "Lugano",
+       "Biel",
+       "Zug"
+      ]
+     },
+     {
+      "id": "NvF7iwhYSjcl",
+      "prompt": "What protected a town in the Middle Ages?",
+      "answer": "A town wall",
+      "wrong": [
+       "A garden fence",
+       "An alarm system",
+       "A hedge"
+      ]
+     },
+     {
+      "id": "Txx-WDyJmDqS",
+      "prompt": "How were goods carried over the Alpine passes in the Middle Ages?",
+      "answer": "With pack animals",
+      "wrong": [
+       "With lorries",
+       "By railway",
+       "By aeroplane"
+      ]
+     },
+     {
+      "id": "mOVb6duxWZ0F",
+      "prompt": "In which unit is electrical voltage measured?",
+      "answer": "Volt",
+      "wrong": [
+       "Metre",
+       "Kilogram",
+       "Litre"
+      ]
+     },
+     {
+      "id": "GNoOoWG6LTlk",
+      "prompt": "What voltage does a wall socket in Switzerland have?",
+      "answer": "230 volts",
+      "wrong": [
+       "1.5 volts",
+       "12 volts",
+       "1000 volts"
+      ]
+     },
+     {
+      "id": "cDv2BHCjIQ3C",
+      "prompt": "Two small bulbs are connected one after the other. You unscrew one. What happens?",
+      "answer": "Both are off",
+      "wrong": [
+       "The other one shines brighter",
+       "Both keep shining",
+       "The battery gets fuller"
+      ]
+     },
+     {
+      "id": "oaRyhQ3vncKe",
+      "prompt": "What does a hydroelectric power station turn into electricity?",
+      "answer": "The movement of water",
+      "wrong": [
+       "The heat of the sun",
+       "The wind",
+       "Coal"
+      ]
+     },
+     {
+      "id": "9daOnxY5PwwJ",
+      "prompt": "What does the electricity meter in a house measure?",
+      "answer": "How much electricity has been used",
+      "wrong": [
+       "How warm it is",
+       "How much water flows",
+       "What time it is"
+      ]
+     },
+     {
+      "id": "iDqsrhqnz6MX",
+      "prompt": "What stores electrical energy?",
+      "answer": "A rechargeable battery",
+      "wrong": [
+       "A light bulb",
+       "A cable",
+       "A switch"
+      ]
+     },
+     {
+      "id": "PQmxln8I70rG",
+      "prompt": "What does a switch do in a circuit?",
+      "answer": "It opens and closes the circuit",
+      "wrong": [
+       "It makes electricity",
+       "It stores electricity",
+       "It cools the lamp"
+      ]
+     },
+     {
+      "id": "EizHM5GCI2BM",
+      "prompt": "Where does almost all the energy on Earth originally come from?",
+      "answer": "From the sun",
+      "wrong": [
+       "From the moon",
+       "From the sea",
+       "From the Earth's core"
+      ]
+     },
+     {
+      "id": "D-fuSdlisqiw",
+      "prompt": "About how long does light take to travel from the sun to the Earth?",
+      "answer": "About 8 minutes",
+      "wrong": [
+       "About 1 second",
+       "About 1 day",
+       "About 1 year"
+      ]
+     },
+     {
+      "id": "1fcgnWHmQbTy",
+      "prompt": "What is our galaxy called?",
+      "answer": "The Milky Way",
+      "wrong": [
+       "Andromeda",
+       "The Solar System",
+       "The Big Dipper"
+      ]
+     },
+     {
+      "id": "ExzHv_wgHdEN",
+      "prompt": "Which planet is the hottest?",
+      "answer": "Venus",
+      "wrong": [
+       "Mercury",
+       "Mars",
+       "Jupiter"
+      ]
+     },
+     {
+      "id": "EBsbIUTThqV4",
+      "prompt": "How many planets does our solar system have?",
+      "answer": "8",
+      "wrong": [
+       "7",
+       "9",
+       "12"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000,
+  "translations": {
+   "de": {
+    "title": "Mensch und Umwelt · 5. Klasse · Quiz 1",
+    "description": "60 Fragen für die 5. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.",
+    "levels": {
+     "mu-grade-5-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "FH_G-lpho-rU": {
+      "prompt": "In welche drei grossen Landschaften teilt man die Schweiz ein?",
+      "answer": "Jura, Mittelland, Alpen",
+      "wrong": [
+       "Jura, Alpen, Meeresküste",
+       "Mittelland, Wüste, Alpen",
+       "Tiefland, Inseln, Alpen"
+      ]
+     },
+     "srbOk52J4bfF": {
+      "prompt": "In welcher Landschaft wohnen die meisten Menschen der Schweiz?",
+      "answer": "im Mittelland",
+      "wrong": [
+       "in den Alpen",
+       "im Jura",
+       "im Engadin"
+      ]
+     },
+     "7Y-1kJRD-XES": {
+      "prompt": "Wie viel der Fläche der Schweiz nehmen die Alpen ungefähr ein?",
+      "answer": "etwa 60 %",
+      "wrong": [
+       "etwa 10 %",
+       "etwa 30 %",
+       "etwa 90 %"
+      ]
+     },
+     "Tbf4hfuvWyUC": {
+      "prompt": "Aus welchem Gestein bestehen die Jurahöhen vor allem?",
+      "answer": "Kalkstein",
+      "wrong": [
+       "Granit",
+       "Lava",
+       "Marmor"
+      ]
+     },
+     "bcF95zsWsxyd": {
+      "prompt": "Wie viele Nachbarländer hat die Schweiz?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "4",
+       "7"
+      ]
+     },
+     "r3PNjj9EMdMM": {
+      "prompt": "Welcher Kanton ist flächenmässig der kleinste?",
+      "answer": "Basel-Stadt",
+      "wrong": [
+       "Zug",
+       "Genf",
+       "Appenzell Innerrhoden"
+      ]
+     },
+     "Vb7-frb-Sp6Y": {
+      "prompt": "Welche Stadt liegt am Genfersee?",
+      "answer": "Lausanne",
+      "wrong": [
+       "Luzern",
+       "Lugano",
+       "Biel"
+      ]
+     },
+     "sM1SHhDQQGuV": {
+      "prompt": "Welcher Kanton hat die meisten Einwohner?",
+      "answer": "Zürich",
+      "wrong": [
+       "Bern",
+       "Genf",
+       "Waadt"
+      ]
+     },
+     "ZbjnI9vwx6Vf": {
+      "prompt": "In welchem Kanton spricht man vor allem Italienisch?",
+      "answer": "Tessin",
+      "wrong": [
+       "Wallis",
+       "Uri",
+       "Freiburg"
+      ]
+     },
+     "vNSWj96bNMR7": {
+      "prompt": "In welchem Kanton spricht man Deutsch, Italienisch und Rätoromanisch?",
+      "answer": "Graubünden",
+      "wrong": [
+       "Bern",
+       "Wallis",
+       "Freiburg"
+      ]
+     },
+     "pKc6Mz4WeM-Y": {
+      "prompt": "Was meint man mit dem «Röstigraben»?",
+      "answer": "die Sprachgrenze Deutsch/Französisch",
+      "wrong": [
+       "einen Fluss im Jura",
+       "einen Bergpass",
+       "einen Kanal in Zürich"
+      ]
+     },
+     "sr-9d1PQYa9s": {
+      "prompt": "Welches ist der jüngste Kanton der Schweiz?",
+      "answer": "Jura",
+      "wrong": [
+       "Zürich",
+       "Uri",
+       "Genf"
+      ]
+     },
+     "48cRYuTXT1vD": {
+      "prompt": "Was verschliesst beim Schlucken die Luftröhre, damit nichts hineinkommt?",
+      "answer": "der Kehldeckel",
+      "wrong": [
+       "die Zunge",
+       "der Magen",
+       "das Gaumenzäpfchen"
+      ]
+     },
+     "LIqFbYRiN6Jg": {
+      "prompt": "Welchen Weg nimmt die Nahrung im Körper?",
+      "answer": "Mund → Speiseröhre → Magen → Darm",
+      "wrong": [
+       "Mund → Magen → Speiseröhre → Darm",
+       "Magen → Mund → Darm → Speiseröhre",
+       "Mund → Darm → Magen → Speiseröhre"
+      ]
+     },
+     "nN4Dxn8Miy7b": {
+      "prompt": "Wo gelangen die Nährstoffe aus der Nahrung ins Blut?",
+      "answer": "im Dünndarm",
+      "wrong": [
+       "im Mund",
+       "in der Speiseröhre",
+       "in der Nase"
+      ]
+     },
+     "fTiTyhOpvUjd": {
+      "prompt": "Was gibt der Magen dazu, um die Nahrung zu zersetzen?",
+      "answer": "Magensäure",
+      "wrong": [
+       "Urin",
+       "Tränen",
+       "Schweiss"
+      ]
+     },
+     "Ywc3Z0x15_AT": {
+      "prompt": "Was beginnt schon im Mund mit der Verdauung?",
+      "answer": "der Speichel",
+      "wrong": [
+       "die Galle",
+       "das Blut",
+       "der Urin"
+      ]
+     },
+     "OIyLG_67Nty_": {
+      "prompt": "Welches grosse Organ entgiftet das Blut und macht Galle?",
+      "answer": "Leber",
+      "wrong": [
+       "Milz",
+       "Blinddarm",
+       "Magen"
+      ]
+     },
+     "ufV8EROLIR34": {
+      "prompt": "Wie lang ist der ganze Darm eines Erwachsenen ungefähr?",
+      "answer": "etwa 7 Meter",
+      "wrong": [
+       "etwa 50 Zentimeter",
+       "etwa 1 Meter",
+       "etwa 50 Meter"
+      ]
+     },
+     "th_HX1G73ULV": {
+      "prompt": "Was macht der Dickdarm vor allem?",
+      "answer": "Er holt Wasser aus dem Speisebrei",
+      "wrong": [
+       "Er zerkleinert die Nahrung",
+       "Er pumpt Blut",
+       "Er macht Speichel"
+      ]
+     },
+     "uqWBIACk421z": {
+      "prompt": "Welche Nährstoffe geben dem Körper vor allem Energie?",
+      "answer": "Kohlenhydrate",
+      "wrong": [
+       "Vitamine",
+       "Mineralstoffe",
+       "Wasser"
+      ]
+     },
+     "jgML18qPBCH5": {
+      "prompt": "Welches Lebensmittel enthält viele Kohlenhydrate?",
+      "answer": "Teigwaren",
+      "wrong": [
+       "Fisch",
+       "Gurke",
+       "Käse"
+      ]
+     },
+     "vM47LH0z_npR": {
+      "prompt": "Wofür braucht der Körper das Kalzium aus der Milch?",
+      "answer": "für Knochen und Zähne",
+      "wrong": [
+       "für die Augenfarbe",
+       "für den Geruchssinn",
+       "für die Haarfarbe"
+      ]
+     },
+     "Hw8l4os5UV3K": {
+      "prompt": "Welches Lebensmittel enthält viele Ballaststoffe?",
+      "answer": "Vollkornbrot",
+      "wrong": [
+       "Butter",
+       "Zucker",
+       "Mineralwasser"
+      ]
+     },
+     "EcQcgXHckOYr": {
+      "prompt": "Wie nennt man Lebewesen, die ihre Nahrung mit Sonnenlicht selbst herstellen?",
+      "answer": "Produzenten",
+      "wrong": [
+       "Konsumenten",
+       "Zersetzer",
+       "Räuber"
+      ]
+     },
+     "EkuPA4dm1tC7": {
+      "prompt": "Was steht meistens am Anfang einer Nahrungskette?",
+      "answer": "eine Pflanze",
+      "wrong": [
+       "ein Raubtier",
+       "ein Pilz",
+       "ein Mensch"
+      ]
+     },
+     "1zD5v0CxMYzu": {
+      "prompt": "Welches Tier ist ein Allesfresser?",
+      "answer": "Wildschwein",
+      "wrong": [
+       "Reh",
+       "Kuh",
+       "Luchs"
+      ]
+     },
+     "j-k3k-5zI_w9": {
+      "prompt": "Was passiert, wenn in einem Wald plötzlich alle Füchse fehlen?",
+      "answer": "Es gibt mehr Mäuse",
+      "wrong": [
+       "Es gibt weniger Mäuse",
+       "Es gibt mehr Füchse",
+       "Die Bäume verlieren die Blätter"
+      ]
+     },
+     "YPmn5WpSyqLd": {
+      "prompt": "Welche Lebewesen wachsen als Erste auf einem kahlen Felsen?",
+      "answer": "Flechten und Moose",
+      "wrong": [
+       "Tannen",
+       "Sonnenblumen",
+       "Kartoffeln"
+      ]
+     },
+     "ZWcRqSmOsiDl": {
+      "prompt": "Wie nennt man ein Lebewesen wie die Zecke, das von einem anderen lebt und ihm schadet?",
+      "answer": "Parasit",
+      "wrong": [
+       "Produzent",
+       "Zersetzer",
+       "Pflanzenfresser"
+      ]
+     },
+     "zUKC06QC26t2": {
+      "prompt": "Warum ist totes Holz im Wald wichtig?",
+      "answer": "Es ist Lebensraum für Käfer und Pilze",
+      "wrong": [
+       "Es macht den Wald heller",
+       "Es hält den Regen ab",
+       "Es ist ganz nutzlos"
+      ]
+     },
+     "wYH506cGZqlr": {
+      "prompt": "In welchem Kanton liegt der Schweizerische Nationalpark?",
+      "answer": "Graubünden",
+      "wrong": [
+       "Bern",
+       "Wallis",
+       "Tessin"
+      ]
+     },
+     "0t3XFhXIdnSK": {
+      "prompt": "Wo lebt die Larve der Libelle?",
+      "answer": "im Wasser",
+      "wrong": [
+       "in der Erde",
+       "im Holz",
+       "in Blüten"
+      ]
+     },
+     "O3fTuVL30Hat": {
+      "prompt": "Welches Tier ist ein Zersetzer, der welke Blätter frisst?",
+      "answer": "Assel",
+      "wrong": [
+       "Fuchs",
+       "Amsel",
+       "Reh"
+      ]
+     },
+     "MpASVvh-zA5d": {
+      "prompt": "Warum sind Hecken für Tiere wichtig?",
+      "answer": "Sie bieten Nahrung und Verstecke",
+      "wrong": [
+       "Sie halten alle Vögel fern",
+       "Sie machen den Boden trocken",
+       "Sie vertreiben die Insekten"
+      ]
+     },
+     "tAmRTzOEZpyB": {
+      "prompt": "Was frisst die Raupe des Kohlweisslings?",
+      "answer": "Kohlblätter",
+      "wrong": [
+       "Blattläuse",
+       "Mäuse",
+       "Nektar"
+      ]
+     },
+     "6BVb6ar9KtUb": {
+      "prompt": "Welche Sprache sprachen die alten Römer?",
+      "answer": "Latein",
+      "wrong": [
+       "Französisch",
+       "Deutsch",
+       "Englisch"
+      ]
+     },
+     "GjAm0YRdfo0X": {
+      "prompt": "Wie hiess die grosse Römerstadt bei Basel?",
+      "answer": "Augusta Raurica",
+      "wrong": [
+       "Aventicum",
+       "Turicum",
+       "Vindonissa"
+      ]
+     },
+     "hEUu4uBM-8k9": {
+      "prompt": "Wie heisst die Römerstadt Aventicum heute?",
+      "answer": "Avenches",
+      "wrong": [
+       "Lausanne",
+       "Genf",
+       "Sitten"
+      ]
+     },
+     "w66GLROpt01D": {
+      "prompt": "Wie hiess das keltische Volk, das zur Römerzeit im Mittelland lebte?",
+      "answer": "die Helvetier",
+      "wrong": [
+       "die Wikinger",
+       "die Azteken",
+       "die Ägypter"
+      ]
+     },
+     "0WUjnbmAxcc2": {
+      "prompt": "Was bauten die Römer, um Wasser in ihre Städte zu leiten?",
+      "answer": "Aquädukte",
+      "wrong": [
+       "Staumauern aus Beton",
+       "Pumpwerke mit Strom",
+       "Plastikrohre"
+      ]
+     },
+     "2sv9tX-QrQGF": {
+      "prompt": "Womit bezahlten die Römer?",
+      "answer": "mit Münzen",
+      "wrong": [
+       "mit Banknoten",
+       "mit Karten",
+       "mit dem Handy"
+      ]
+     },
+     "iJ_rgKuAFP3j": {
+      "prompt": "Wie heisst der hohe Hauptturm einer Burg?",
+      "answer": "Bergfried",
+      "wrong": [
+       "Kirchturm",
+       "Leuchtturm",
+       "Wolkenkratzer"
+      ]
+     },
+     "U3F7H7N1Kbh5": {
+      "prompt": "Wer bearbeitete im Mittelalter die Felder?",
+      "answer": "die Bauern",
+      "wrong": [
+       "die Ritter",
+       "die Grafen",
+       "die Könige"
+      ]
+     },
+     "bBvuhAswUGb8": {
+      "prompt": "Wer schrieb im Mittelalter in den Klöstern Bücher von Hand ab?",
+      "answer": "Mönche",
+      "wrong": [
+       "Ritter",
+       "Bauern",
+       "Händler"
+      ]
+     },
+     "F8btqB8lvvA_": {
+      "prompt": "In welcher Stadt steht die berühmte Stiftsbibliothek mit sehr alten Büchern?",
+      "answer": "St. Gallen",
+      "wrong": [
+       "Lugano",
+       "Biel",
+       "Zug"
+      ]
+     },
+     "NvF7iwhYSjcl": {
+      "prompt": "Was schützte eine Stadt im Mittelalter?",
+      "answer": "eine Stadtmauer",
+      "wrong": [
+       "ein Gartenzaun",
+       "eine Alarmanlage",
+       "eine Hecke"
+      ]
+     },
+     "Txx-WDyJmDqS": {
+      "prompt": "Womit wurden im Mittelalter Waren über die Alpenpässe gebracht?",
+      "answer": "mit Saumtieren",
+      "wrong": [
+       "mit Lastwagen",
+       "mit der Eisenbahn",
+       "mit Flugzeugen"
+      ]
+     },
+     "mOVb6duxWZ0F": {
+      "prompt": "In welcher Einheit misst man die elektrische Spannung?",
+      "answer": "Volt",
+      "wrong": [
+       "Meter",
+       "Kilogramm",
+       "Liter"
+      ]
+     },
+     "GNoOoWG6LTlk": {
+      "prompt": "Wie viel Spannung hat eine Steckdose in der Schweiz?",
+      "answer": "230 Volt",
+      "wrong": [
+       "1,5 Volt",
+       "12 Volt",
+       "1000 Volt"
+      ]
+     },
+     "cDv2BHCjIQ3C": {
+      "prompt": "Zwei Lämpchen sind hintereinander geschaltet. Man dreht eines heraus. Was passiert?",
+      "answer": "Beide sind aus",
+      "wrong": [
+       "Das andere leuchtet heller",
+       "Beide leuchten weiter",
+       "Die Batterie wird voller"
+      ]
+     },
+     "oaRyhQ3vncKe": {
+      "prompt": "Was verwandelt ein Wasserkraftwerk in Strom?",
+      "answer": "die Bewegung des Wassers",
+      "wrong": [
+       "die Wärme der Sonne",
+       "den Wind",
+       "die Kohle"
+      ]
+     },
+     "9daOnxY5PwwJ": {
+      "prompt": "Was misst der Stromzähler im Haus?",
+      "answer": "wie viel Strom verbraucht wurde",
+      "wrong": [
+       "wie warm es ist",
+       "wie viel Wasser fliesst",
+       "wie spät es ist"
+      ]
+     },
+     "iDqsrhqnz6MX": {
+      "prompt": "Was speichert elektrische Energie?",
+      "answer": "ein Akku",
+      "wrong": [
+       "eine Glühbirne",
+       "ein Kabel",
+       "ein Schalter"
+      ]
+     },
+     "PQmxln8I70rG": {
+      "prompt": "Was macht ein Schalter im Stromkreis?",
+      "answer": "Er öffnet und schliesst den Stromkreis",
+      "wrong": [
+       "Er erzeugt Strom",
+       "Er speichert Strom",
+       "Er kühlt die Lampe"
+      ]
+     },
+     "EizHM5GCI2BM": {
+      "prompt": "Woher stammt fast alle Energie auf der Erde ursprünglich?",
+      "answer": "von der Sonne",
+      "wrong": [
+       "vom Mond",
+       "vom Meer",
+       "aus dem Erdkern"
+      ]
+     },
+     "D-fuSdlisqiw": {
+      "prompt": "Wie lange braucht das Licht von der Sonne bis zur Erde ungefähr?",
+      "answer": "etwa 8 Minuten",
+      "wrong": [
+       "etwa 1 Sekunde",
+       "etwa 1 Tag",
+       "etwa 1 Jahr"
+      ]
+     },
+     "1fcgnWHmQbTy": {
+      "prompt": "Wie heisst unsere Galaxie?",
+      "answer": "Milchstrasse",
+      "wrong": [
+       "Andromeda",
+       "Sonnensystem",
+       "Grosser Wagen"
+      ]
+     },
+     "ExzHv_wgHdEN": {
+      "prompt": "Welcher Planet ist der heisseste?",
+      "answer": "Venus",
+      "wrong": [
+       "Merkur",
+       "Mars",
+       "Jupiter"
+      ]
+     },
+     "EBsbIUTThqV4": {
+      "prompt": "Wie viele Planeten hat unser Sonnensystem?",
+      "answer": "8",
+      "wrong": [
+       "7",
+       "9",
+       "12"
+      ]
+     }
+    }
+   },
+   "fr": {
+    "title": "L'homme et l'environnement · 5e classe (7H) · Quiz 1",
+    "description": "60 questions pour la 5e classe (7H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring.",
+    "levels": {
+     "mu-grade-5-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "FH_G-lpho-rU": {
+      "prompt": "En quelles trois grandes régions naturelles divise-t-on la Suisse ?",
+      "answer": "Jura, Plateau, Alpes",
+      "wrong": [
+       "Jura, Alpes, Côte maritime",
+       "Plateau, Désert, Alpes",
+       "Plaine, Îles, Alpes"
+      ]
+     },
+     "srbOk52J4bfF": {
+      "prompt": "Dans quelle région vivent la plupart des habitants de la Suisse ?",
+      "answer": "Sur le Plateau",
+      "wrong": [
+       "Dans les Alpes",
+       "Dans le Jura",
+       "En Engadine"
+      ]
+     },
+     "7Y-1kJRD-XES": {
+      "prompt": "Quelle part de la surface de la Suisse les Alpes occupent-elles environ ?",
+      "answer": "Environ 60 %",
+      "wrong": [
+       "Environ 10 %",
+       "Environ 30 %",
+       "Environ 90 %"
+      ]
+     },
+     "Tbf4hfuvWyUC": {
+      "prompt": "De quelle roche sont surtout faites les crêtes du Jura ?",
+      "answer": "Le calcaire",
+      "wrong": [
+       "Le granit",
+       "La lave",
+       "Le marbre"
+      ]
+     },
+     "bcF95zsWsxyd": {
+      "prompt": "Combien de pays voisins la Suisse a-t-elle ?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "4",
+       "7"
+      ]
+     },
+     "r3PNjj9EMdMM": {
+      "prompt": "Quel canton a la plus petite superficie ?",
+      "answer": "Bâle-Ville",
+      "wrong": [
+       "Zoug",
+       "Genève",
+       "Appenzell Rhodes-Intérieures"
+      ]
+     },
+     "Vb7-frb-Sp6Y": {
+      "prompt": "Quelle ville se trouve au bord du Léman ?",
+      "answer": "Lausanne",
+      "wrong": [
+       "Lucerne",
+       "Lugano",
+       "Bienne"
+      ]
+     },
+     "sM1SHhDQQGuV": {
+      "prompt": "Quel canton compte le plus d'habitants ?",
+      "answer": "Zurich",
+      "wrong": [
+       "Berne",
+       "Genève",
+       "Vaud"
+      ]
+     },
+     "ZbjnI9vwx6Vf": {
+      "prompt": "Dans quel canton parle-t-on surtout italien ?",
+      "answer": "Le Tessin",
+      "wrong": [
+       "Le Valais",
+       "Uri",
+       "Fribourg"
+      ]
+     },
+     "vNSWj96bNMR7": {
+      "prompt": "Dans quel canton parle-t-on allemand, italien et romanche ?",
+      "answer": "Les Grisons",
+      "wrong": [
+       "Berne",
+       "Le Valais",
+       "Fribourg"
+      ]
+     },
+     "pKc6Mz4WeM-Y": {
+      "prompt": "Que veut-on dire par le «Röstigraben» ?",
+      "answer": "La frontière des langues allemand/français",
+      "wrong": [
+       "Une rivière du Jura",
+       "Un col de montagne",
+       "Un canal à Zurich"
+      ]
+     },
+     "sr-9d1PQYa9s": {
+      "prompt": "Quel est le plus jeune canton de Suisse ?",
+      "answer": "Le Jura",
+      "wrong": [
+       "Zurich",
+       "Uri",
+       "Genève"
+      ]
+     },
+     "48cRYuTXT1vD": {
+      "prompt": "Qu'est-ce qui ferme la trachée quand on avale, pour que rien n'y entre ?",
+      "answer": "L'épiglotte",
+      "wrong": [
+       "La langue",
+       "L'estomac",
+       "La luette"
+      ]
+     },
+     "LIqFbYRiN6Jg": {
+      "prompt": "Quel chemin la nourriture suit-elle dans le corps ?",
+      "answer": "Bouche → œsophage → estomac → intestin",
+      "wrong": [
+       "Bouche → estomac → œsophage → intestin",
+       "Estomac → bouche → intestin → œsophage",
+       "Bouche → intestin → estomac → œsophage"
+      ]
+     },
+     "nN4Dxn8Miy7b": {
+      "prompt": "Où les nutriments de la nourriture passent-ils dans le sang ?",
+      "answer": "Dans l'intestin grêle",
+      "wrong": [
+       "Dans la bouche",
+       "Dans l'œsophage",
+       "Dans le nez"
+      ]
+     },
+     "fTiTyhOpvUjd": {
+      "prompt": "Qu'ajoute l'estomac pour décomposer la nourriture ?",
+      "answer": "Du suc gastrique (acide)",
+      "wrong": [
+       "De l'urine",
+       "Des larmes",
+       "De la sueur"
+      ]
+     },
+     "Ywc3Z0x15_AT": {
+      "prompt": "Qu'est-ce qui commence déjà la digestion dans la bouche ?",
+      "answer": "La salive",
+      "wrong": [
+       "La bile",
+       "Le sang",
+       "L'urine"
+      ]
+     },
+     "OIyLG_67Nty_": {
+      "prompt": "Quel grand organe nettoie le sang des poisons et fabrique la bile ?",
+      "answer": "Le foie",
+      "wrong": [
+       "La rate",
+       "L'appendice",
+       "L'estomac"
+      ]
+     },
+     "ufV8EROLIR34": {
+      "prompt": "Quelle est la longueur environ de tout l'intestin d'un adulte ?",
+      "answer": "Environ 7 mètres",
+      "wrong": [
+       "Environ 50 centimètres",
+       "Environ 1 mètre",
+       "Environ 50 mètres"
+      ]
+     },
+     "th_HX1G73ULV": {
+      "prompt": "Que fait surtout le gros intestin ?",
+      "answer": "Il retire l'eau de la bouillie alimentaire",
+      "wrong": [
+       "Il broie la nourriture",
+       "Il pompe le sang",
+       "Il fabrique la salive"
+      ]
+     },
+     "uqWBIACk421z": {
+      "prompt": "Quels nutriments donnent surtout de l'énergie au corps ?",
+      "answer": "Les glucides",
+      "wrong": [
+       "Les vitamines",
+       "Les sels minéraux",
+       "L'eau"
+      ]
+     },
+     "jgML18qPBCH5": {
+      "prompt": "Quel aliment contient beaucoup de glucides ?",
+      "answer": "Les pâtes",
+      "wrong": [
+       "Le poisson",
+       "Le concombre",
+       "Le fromage"
+      ]
+     },
+     "vM47LH0z_npR": {
+      "prompt": "À quoi sert au corps le calcium du lait ?",
+      "answer": "Aux os et aux dents",
+      "wrong": [
+       "À la couleur des yeux",
+       "À l'odorat",
+       "À la couleur des cheveux"
+      ]
+     },
+     "Hw8l4os5UV3K": {
+      "prompt": "Quel aliment contient beaucoup de fibres ?",
+      "answer": "Le pain complet",
+      "wrong": [
+       "Le beurre",
+       "Le sucre",
+       "L'eau minérale"
+      ]
+     },
+     "EcQcgXHckOYr": {
+      "prompt": "Comment appelle-t-on les êtres vivants qui fabriquent leur nourriture avec la lumière du soleil ?",
+      "answer": "Les producteurs",
+      "wrong": [
+       "Les consommateurs",
+       "Les décomposeurs",
+       "Les prédateurs"
+      ]
+     },
+     "EkuPA4dm1tC7": {
+      "prompt": "Qu'y a-t-il le plus souvent au début d'une chaîne alimentaire ?",
+      "answer": "Une plante",
+      "wrong": [
+       "Un prédateur",
+       "Un champignon",
+       "Un être humain"
+      ]
+     },
+     "1zD5v0CxMYzu": {
+      "prompt": "Quel animal est omnivore ?",
+      "answer": "Le sanglier",
+      "wrong": [
+       "Le chevreuil",
+       "La vache",
+       "Le lynx"
+      ]
+     },
+     "j-k3k-5zI_w9": {
+      "prompt": "Que se passe-t-il si tous les renards d'une forêt disparaissent soudain ?",
+      "answer": "Il y a plus de souris",
+      "wrong": [
+       "Il y a moins de souris",
+       "Il y a plus de renards",
+       "Les arbres perdent leurs feuilles"
+      ]
+     },
+     "YPmn5WpSyqLd": {
+      "prompt": "Quels êtres vivants poussent en premier sur un rocher nu ?",
+      "answer": "Les lichens et les mousses",
+      "wrong": [
+       "Les sapins",
+       "Les tournesols",
+       "Les pommes de terre"
+      ]
+     },
+     "ZWcRqSmOsiDl": {
+      "prompt": "Comment appelle-t-on un être vivant comme la tique, qui vit aux dépens d'un autre et lui nuit ?",
+      "answer": "Un parasite",
+      "wrong": [
+       "Un producteur",
+       "Un décomposeur",
+       "Un herbivore"
+      ]
+     },
+     "zUKC06QC26t2": {
+      "prompt": "Pourquoi le bois mort est-il important en forêt ?",
+      "answer": "Il abrite des coléoptères et des champignons",
+      "wrong": [
+       "Il rend la forêt plus claire",
+       "Il arrête la pluie",
+       "Il ne sert à rien"
+      ]
+     },
+     "wYH506cGZqlr": {
+      "prompt": "Dans quel canton se trouve le Parc national suisse ?",
+      "answer": "Les Grisons",
+      "wrong": [
+       "Berne",
+       "Le Valais",
+       "Le Tessin"
+      ]
+     },
+     "0t3XFhXIdnSK": {
+      "prompt": "Où vit la larve de la libellule ?",
+      "answer": "Dans l'eau",
+      "wrong": [
+       "Dans la terre",
+       "Dans le bois",
+       "Dans les fleurs"
+      ]
+     },
+     "O3fTuVL30Hat": {
+      "prompt": "Quel animal est un décomposeur qui mange les feuilles mortes ?",
+      "answer": "Le cloporte",
+      "wrong": [
+       "Le renard",
+       "Le merle",
+       "Le chevreuil"
+      ]
+     },
+     "MpASVvh-zA5d": {
+      "prompt": "Pourquoi les haies sont-elles importantes pour les animaux ?",
+      "answer": "Elles offrent nourriture et cachettes",
+      "wrong": [
+       "Elles éloignent tous les oiseaux",
+       "Elles assèchent le sol",
+       "Elles chassent les insectes"
+      ]
+     },
+     "tAmRTzOEZpyB": {
+      "prompt": "Que mange la chenille de la piéride du chou ?",
+      "answer": "Des feuilles de chou",
+      "wrong": [
+       "Des pucerons",
+       "Des souris",
+       "Du nectar"
+      ]
+     },
+     "6BVb6ar9KtUb": {
+      "prompt": "Quelle langue parlaient les anciens Romains ?",
+      "answer": "Le latin",
+      "wrong": [
+       "Le français",
+       "L'allemand",
+       "L'anglais"
+      ]
+     },
+     "GjAm0YRdfo0X": {
+      "prompt": "Comment s'appelait la grande ville romaine près de Bâle ?",
+      "answer": "Augusta Raurica",
+      "wrong": [
+       "Aventicum",
+       "Turicum",
+       "Vindonissa"
+      ]
+     },
+     "hEUu4uBM-8k9": {
+      "prompt": "Comment s'appelle aujourd'hui la ville romaine d'Aventicum ?",
+      "answer": "Avenches",
+      "wrong": [
+       "Lausanne",
+       "Genève",
+       "Sion"
+      ]
+     },
+     "w66GLROpt01D": {
+      "prompt": "Comment s'appelait le peuple celte qui vivait sur le Plateau à l'époque romaine ?",
+      "answer": "Les Helvètes",
+      "wrong": [
+       "Les Vikings",
+       "Les Aztèques",
+       "Les Égyptiens"
+      ]
+     },
+     "0WUjnbmAxcc2": {
+      "prompt": "Qu'ont construit les Romains pour amener l'eau dans leurs villes ?",
+      "answer": "Des aqueducs",
+      "wrong": [
+       "Des barrages en béton",
+       "Des pompes électriques",
+       "Des tuyaux en plastique"
+      ]
+     },
+     "2sv9tX-QrQGF": {
+      "prompt": "Avec quoi les Romains payaient-ils ?",
+      "answer": "Avec des pièces de monnaie",
+      "wrong": [
+       "Avec des billets",
+       "Avec des cartes",
+       "Avec le natel"
+      ]
+     },
+     "iJ_rgKuAFP3j": {
+      "prompt": "Comment s'appelle la haute tour principale d'un château fort ?",
+      "answer": "Le donjon",
+      "wrong": [
+       "Le clocher",
+       "Le phare",
+       "Le gratte-ciel"
+      ]
+     },
+     "U3F7H7N1Kbh5": {
+      "prompt": "Qui travaillait les champs au Moyen Âge ?",
+      "answer": "Les paysans",
+      "wrong": [
+       "Les chevaliers",
+       "Les comtes",
+       "Les rois"
+      ]
+     },
+     "bBvuhAswUGb8": {
+      "prompt": "Qui recopiait les livres à la main dans les monastères au Moyen Âge ?",
+      "answer": "Les moines",
+      "wrong": [
+       "Les chevaliers",
+       "Les paysans",
+       "Les marchands"
+      ]
+     },
+     "F8btqB8lvvA_": {
+      "prompt": "Dans quelle ville se trouve la célèbre bibliothèque abbatiale aux livres très anciens ?",
+      "answer": "Saint-Gall",
+      "wrong": [
+       "Lugano",
+       "Bienne",
+       "Zoug"
+      ]
+     },
+     "NvF7iwhYSjcl": {
+      "prompt": "Qu'est-ce qui protégeait une ville au Moyen Âge ?",
+      "answer": "Un mur d'enceinte",
+      "wrong": [
+       "Une clôture de jardin",
+       "Une alarme",
+       "Une haie"
+      ]
+     },
+     "Txx-WDyJmDqS": {
+      "prompt": "Comment transportait-on les marchandises par les cols alpins au Moyen Âge ?",
+      "answer": "Avec des bêtes de somme",
+      "wrong": [
+       "En camion",
+       "En train",
+       "En avion"
+      ]
+     },
+     "mOVb6duxWZ0F": {
+      "prompt": "Dans quelle unité mesure-t-on la tension électrique ?",
+      "answer": "Le volt",
+      "wrong": [
+       "Le mètre",
+       "Le kilogramme",
+       "Le litre"
+      ]
+     },
+     "GNoOoWG6LTlk": {
+      "prompt": "Quelle est la tension d'une prise électrique en Suisse ?",
+      "answer": "230 volts",
+      "wrong": [
+       "1,5 volt",
+       "12 volts",
+       "1000 volts"
+      ]
+     },
+     "cDv2BHCjIQ3C": {
+      "prompt": "Deux ampoules sont branchées l'une après l'autre. On en dévisse une. Que se passe-t-il ?",
+      "answer": "Les deux s'éteignent",
+      "wrong": [
+       "L'autre brille plus fort",
+       "Les deux restent allumées",
+       "La pile se recharge"
+      ]
+     },
+     "oaRyhQ3vncKe": {
+      "prompt": "Qu'est-ce qu'une centrale hydroélectrique transforme en électricité ?",
+      "answer": "Le mouvement de l'eau",
+      "wrong": [
+       "La chaleur du soleil",
+       "Le vent",
+       "Le charbon"
+      ]
+     },
+     "9daOnxY5PwwJ": {
+      "prompt": "Que mesure le compteur électrique de la maison ?",
+      "answer": "La quantité d'électricité consommée",
+      "wrong": [
+       "La température",
+       "La quantité d'eau qui coule",
+       "L'heure"
+      ]
+     },
+     "iDqsrhqnz6MX": {
+      "prompt": "Qu'est-ce qui stocke l'énergie électrique ?",
+      "answer": "Un accumulateur",
+      "wrong": [
+       "Une ampoule",
+       "Un câble",
+       "Un interrupteur"
+      ]
+     },
+     "PQmxln8I70rG": {
+      "prompt": "Que fait un interrupteur dans un circuit ?",
+      "answer": "Il ouvre et ferme le circuit",
+      "wrong": [
+       "Il produit l'électricité",
+       "Il stocke l'électricité",
+       "Il refroidit la lampe"
+      ]
+     },
+     "EizHM5GCI2BM": {
+      "prompt": "D'où vient à l'origine presque toute l'énergie sur Terre ?",
+      "answer": "Du Soleil",
+      "wrong": [
+       "De la Lune",
+       "De la mer",
+       "Du noyau de la Terre"
+      ]
+     },
+     "D-fuSdlisqiw": {
+      "prompt": "Combien de temps environ la lumière met-elle pour aller du Soleil à la Terre ?",
+      "answer": "Environ 8 minutes",
+      "wrong": [
+       "Environ 1 seconde",
+       "Environ 1 jour",
+       "Environ 1 an"
+      ]
+     },
+     "1fcgnWHmQbTy": {
+      "prompt": "Comment s'appelle notre galaxie ?",
+      "answer": "La Voie lactée",
+      "wrong": [
+       "Andromède",
+       "Le système solaire",
+       "La Grande Ourse"
+      ]
+     },
+     "ExzHv_wgHdEN": {
+      "prompt": "Quelle planète est la plus chaude ?",
+      "answer": "Vénus",
+      "wrong": [
+       "Mercure",
+       "Mars",
+       "Jupiter"
+      ]
+     },
+     "EBsbIUTThqV4": {
+      "prompt": "Combien de planètes notre système solaire compte-t-il ?",
+      "answer": "8",
+      "wrong": [
+       "7",
+       "9",
+       "12"
+      ]
+     }
+    }
+   }
+  }
+ }
+}
