@@ -1,6 +1,6 @@
 {
   "name": "learn-by-boxing",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Learn anything by boxing: punch the right answer of a multiple choice.",
   "scripts": {
     "prepare": "node scripts/copy-ort.mjs",
