@@ -2,6 +2,7 @@
 
 The **bold** answer is right. The other three are the wrong answers.
 One level of 60 cards, open from the start, 4 answers. The parts are only for the review.
+HBS (Bosnian/Croatian/Serbian), SQ (Albanian), TR (Turkish), IT (Italian), ES (Spanish) and RU (Russian) are translations made with Claude, still to be reviewed by native speakers.
 
 ---
 
