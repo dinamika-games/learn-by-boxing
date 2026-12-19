@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 6. razred · Kviz 3",
+    "description": "60 pitanja za 6. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-6-3-quiz": "Kviz 3"
+    },
+    "cards": {
+     "-lqETu_n3y29": {
+      "prompt": "Zašto na Zemlji postoje različite vremenske zone?",
+      "answer": "Nije svugdje dan u isto vrijeme",
+      "wrong": [
+       "Satovi idu različitom brzinom",
+       "Svaka zemlja bira svoje omiljeno vrijeme",
+       "Mjesec pomiče vrijeme"
+      ]
+     },
+     "3gj3fTNv8T_K": {
+      "prompt": "Za koliko se stupnjeva Zemlja okrene u jednom satu?",
+      "answer": "15°",
+      "wrong": [
+       "1°",
+       "60°",
+       "360°"
+      ]
+     },
+     "MIBezGT2PCri": {
+      "prompt": "U Zurichu je 12 sati u podne. Koliko je sati u Londonu?",
+      "answer": "11 sati",
+      "wrong": [
+       "13 sati",
+       "12 sati",
+       "18 sati"
+      ]
+     },
+     "b0KsriYCRWBI": {
+      "prompt": "U kojem od ovih gradova Sunce izlazi najranije?",
+      "answer": "Beč",
+      "wrong": [
+       "Ženeva",
+       "Pariz",
+       "Madrid"
+      ]
+     },
+     "Il2sKs9A-5VE": {
+      "prompt": "Kroz koje mjesto prolazi nulti meridijan?",
+      "answer": "Greenwich kod Londona",
+      "wrong": [
+       "Zürich",
+       "Pariz",
+       "Rim"
+      ]
+     },
+     "jTO1oRBzB7bF": {
+      "prompt": "Zašto postoje godišnja doba?",
+      "answer": "Zemljina os je nagnuta",
+      "wrong": [
+       "Zemlja je ljeti bliže Suncu",
+       "Mjesec zimi prekriva Sunce",
+       "Sunce je ljeti toplije"
+      ]
+     },
+     "yajFiClWn6MC": {
+      "prompt": "Što se ljeti događa na Sjevernom polu?",
+      "answer": "Sunce sedmicama ne zalazi",
+      "wrong": [
+       "Svaka noć traje 12 sati",
+       "Raste tropska prašuma",
+       "Vlada pustinjska vrućina"
+      ]
+     },
+     "2bPVBge0EjkA": {
+      "prompt": "Otprilike koliko je vruće u Zemljinoj jezgri?",
+      "answer": "Nekoliko hiljada stupnjeva Celzija",
+      "wrong": [
+       "Oko 40 stupnjeva Celzija",
+       "Oko 100 stupnjeva Celzija",
+       "Ispod 0 stupnjeva Celzija"
+      ]
+     },
+     "UZg0pVTHrkqm": {
+      "prompt": "Kako su nastale Alpe?",
+      "answer": "Dvije ploče Zemljine kore gurale su se jedna u drugu",
+      "wrong": [
+       "Eruptirao je ogroman vulkan",
+       "Udario je meteorit",
+       "Vjetar je nagomilao pijesak"
+      ]
+     },
+     "qpYvOOMEIPqa": {
+      "prompt": "Što mjeri seizmograf?",
+      "answer": "Potrese",
+      "wrong": [
+       "Vjetar",
+       "Kišu",
+       "Temperaturu"
+      ]
+     },
+     "ZtUuBal-fbGE": {
+      "prompt": "Kako se zove vrući izvor koji uvijek iznova izbacuje vodu visoko u zrak, na primjer na Islandu?",
+      "answer": "Gejzir",
+      "wrong": [
+       "Ledenjak",
+       "Vodopad",
+       "Akumulacijsko jezero"
+      ]
+     },
+     "dnNhzMmcmqoa": {
+      "prompt": "Kako se zovu zamišljene linije na globusu koje idu od Sjevernog do Južnog pola?",
+      "answer": "Linije geografske dužine (meridijani)",
+      "wrong": [
+       "Linije geografske širine",
+       "Izohipse",
+       "Obratnice"
+      ]
+     },
+     "V373S_Qx9pzc": {
+      "prompt": "Što imaju svi gmazovi?",
+      "answer": "Suhu, ljuskavu kožu",
+      "wrong": [
+       "Perje",
+       "Krzno",
+       "Škrge"
+      ]
+     },
+     "q84d3j-qT8Cg": {
+      "prompt": "Koja životinja nije insekt?",
+      "answer": "Krpelj",
+      "wrong": [
+       "Mrav",
+       "Buba",
+       "Vilin konjic"
+      ]
+     },
+     "LL6NFFBTodGH": {
+      "prompt": "Kojoj skupini životinja pripada babura, koja živi pod kamenjem i u opalom lišću?",
+      "answer": "Rakovi",
+      "wrong": [
+       "Insekti",
+       "Paučnjaci",
+       "Crvi"
+      ]
+     },
+     "RT9j-_NqgTzA": {
+      "prompt": "Koji je najveći dio gljive, skriven u tlu?",
+      "answer": "Mreža tankih niti (micelij)",
+      "wrong": [
+       "Debeo korijen kao kod drveta",
+       "Lukovica",
+       "Velika sjemenka"
+      ]
+     },
+     "k_298c02LmFW": {
+      "prompt": "Koji sisavac nese jaja?",
+      "answer": "Čudnovati kljunaš",
+      "wrong": [
+       "Delfin",
+       "Šišmiš",
+       "Klokan"
+      ]
+     },
+     "lu0faJ1w2cT6": {
+      "prompt": "Koliko krakova ima hobotnica?",
+      "answer": "8",
+      "wrong": [
+       "4",
+       "6",
+       "12"
+      ]
+     },
+     "6rw_GQLQaZkN": {
+      "prompt": "Što se nalazi na Crvenoj listi?",
+      "answer": "Ugrožene vrste životinja i biljaka",
+      "wrong": [
+       "Otrovne gljive",
+       "Skupa hrana",
+       "Zabranjene igračke"
+      ]
+     },
+     "IAC-zs_s5Amg": {
+      "prompt": "Kako možeš pomoći bioraznolikosti u školskom vrtu?",
+      "answer": "Livadom s cvijećem umjesto travnjaka",
+      "wrong": [
+       "S puno betona",
+       "Košnjom svake sedmice",
+       "Otrovom protiv insekata"
+      ]
+     },
+     "3Zb64GqiyY_A": {
+      "prompt": "Za što se gradi hotel za insekte?",
+      "answer": "Kao mjesto za gniježđenje divljih pčela",
+      "wrong": [
+       "Kao hranilište za ptice",
+       "Kao kućica za ježeve",
+       "Kao zamka za komarce"
+      ]
+     },
+     "6K7cuYGYuF6o": {
+      "prompt": "Koja je velika ptica grabljivica izumrla u Švicarskoj, a zahvaljujući puštanju u prirodu opet živi u Alpama?",
+      "answer": "Bradati sup",
+      "wrong": [
+       "Suri orao",
+       "Crvena lunja",
+       "Škanjac mišar"
+      ]
+     },
+     "808PyYnKs1P5": {
+      "prompt": "Kako je kaktus prilagođen suhoj pustinji?",
+      "answer": "Čuva vodu u debeloj stabljici",
+      "wrong": [
+       "Ima ogromne, tanke listove",
+       "Pije morsku vodu",
+       "Raste samo u snijegu"
+      ]
+     },
+     "K-KK29Z3yIOI": {
+      "prompt": "Što je parazit?",
+      "answer": "Živo biće koje živi na račun drugoga",
+      "wrong": [
+       "Životinja koja jede samo biljke",
+       "Životinja u zimskom snu",
+       "Biljka bez listova"
+      ]
+     },
+     "ZGH-HYulLqAs": {
+      "prompt": "U kojoj jedinici mjerimo koliko puta nešto zatitra u sekundi (visinu tona)?",
+      "answer": "Herc",
+      "wrong": [
+       "Decibel",
+       "Volt",
+       "Metar"
+      ]
+     },
+     "du4m7KcFVGkd": {
+      "prompt": "Između munje i groma izbrojiš 3 sekunde. Otprilike koliko je daleko nevrijeme?",
+      "answer": "1 km",
+      "wrong": [
+       "10 m",
+       "3 km",
+       "100 km"
+      ]
+     },
+     "jUGeDOS9ZBsh": {
+      "prompt": "Što najbolje prigušuje zvuk u sobi?",
+      "answer": "Tepisi i zavjese",
+      "wrong": [
+       "Glatki betonski zidovi",
+       "Veliki prozori",
+       "Pod od pločica"
+      ]
+     },
+     "5nxw-abO9Z3Q": {
+      "prompt": "Koja se životinja noću snalazi pomoću ultrazvuka i njegove jeke?",
+      "answer": "Šišmiš",
+      "wrong": [
+       "Sova",
+       "Jež",
+       "Mačka"
+      ]
+     },
+     "xHiOH6YDVHeX": {
+      "prompt": "Što nešto brže titra, to je ton …?",
+      "answer": "viši",
+      "wrong": [
+       "niži",
+       "tiši",
+       "kraći"
+      ]
+     },
+     "FflyW_BmBCWh": {
+      "prompt": "U kojoj se jedinici mjeri glasnoća?",
+      "answer": "Decibel",
+      "wrong": [
+       "Herc",
+       "Volt",
+       "Vat"
+      ]
+     },
+     "EhAbrS5m7TrW": {
+      "prompt": "Koji materijal propušta svjetlost, ali se kroz njega ne vidi jasno (mutan je)?",
+      "answer": "Mliječno staklo",
+      "wrong": [
+       "Prozorsko staklo",
+       "Drvena daska",
+       "Aluminijska folija"
+      ]
+     },
+     "Swrjybar9150": {
+      "prompt": "Od koje tri boje svjetlosti ekran slaže sve svoje boje?",
+      "answer": "Crvena, zelena i plava",
+      "wrong": [
+       "Crvena, žuta i plava",
+       "Crna, bijela i siva",
+       "Žuta, narančasta i ljubičasta"
+      ]
+     },
+     "nDbhWpKlGnHc": {
+      "prompt": "Zašto slamka u čaši vode izgleda savijeno?",
+      "answer": "Svjetlost se lomi na površini vode",
+      "wrong": [
+       "Slamka omekša",
+       "Voda je savija",
+       "Voda je hladna"
+      ]
+     },
+     "T4k7IUcyuChF": {
+      "prompt": "Što znači biti kratkovidan?",
+      "answer": "Ono što je daleko vidiš mutno",
+      "wrong": [
+       "Ono što je blizu vidiš mutno",
+       "Ne vidiš boje",
+       "Vidiš samo kratko vrijeme"
+      ]
+     },
+     "rQQ4VZnQwTh8": {
+      "prompt": "U čemu nam pomažu dva oka umjesto jednog?",
+      "answer": "Vidjeti prostorno i procijeniti udaljenosti",
+      "wrong": [
+       "Da jedno oko može spavati",
+       "Vidjeti boje",
+       "Vidjeti u mraku"
+      ]
+     },
+     "y8rnwIp7iz-f": {
+      "prompt": "Zašto crveni automobil vidimo kao crven?",
+      "answer": "Odbija uglavnom crvenu svjetlost",
+      "wrong": [
+       "Upija crvenu svjetlost",
+       "Sam od sebe svijetli crveno",
+       "Naše oči su crvene"
+      ]
+     },
+     "ssWKH9IXw2VO": {
+      "prompt": "Što znači kupovati lokalno?",
+      "answer": "Kupovati proizvode iz blizine",
+      "wrong": [
+       "Kupovati samo u drugim zemljama",
+       "Naručivati samo preko interneta",
+       "Kupovati samo slatkiše"
+      ]
+     },
+     "MPGjQNedB4hD": {
+      "prompt": "Što radiš kad ideš na naukovanje?",
+      "answer": "Učiš zanimanje u firmi i u stručnoj školi",
+      "wrong": [
+       "Studiraš na fakultetu",
+       "Ideš samo na odmor",
+       "Ideš samo u gimnaziju"
+      ]
+     },
+     "XryJxN27SCK7": {
+      "prompt": "Što znači oznaka s pupoljkom (Knospe) na hrani?",
+      "answer": "Ekološku poljoprivredu",
+      "wrong": [
+       "Najnižu cijenu",
+       "Porijeklo iz prekomorskih zemalja",
+       "Dodatni šećer"
+      ]
+     },
+     "Te7PPKoDzJWa": {
+      "prompt": "Mnogo ljudi želi neki proizvod, ali ga ima samo malo. Što se obično događa s cijenom?",
+      "answer": "Raste",
+      "wrong": [
+       "Pada",
+       "Uvijek ostaje ista",
+       "Proizvod postane besplatan"
+      ]
+     },
+     "0DoeH0U1eB-y": {
+      "prompt": "Što općina, kanton i Konfederacija plaćaju porezima?",
+      "answer": "Škole, ceste i bolnice",
+      "wrong": [
+       "Tvoje praznike",
+       "Džeparac",
+       "Tvoju kupovinu"
+      ]
+     },
+     "j6IDVFINt-xZ": {
+      "prompt": "Što pomaže protiv bacanja hrane?",
+      "answer": "Pojesti ostatke sljedeći dan",
+      "wrong": [
+       "Kupovati više nego što treba",
+       "Baciti jučerašnji kruh",
+       "Kupovati samo savršeno voće"
+      ]
+     },
+     "sKR-oI0VBJ-X": {
+      "prompt": "Što pokazuje ekološki otisak?",
+      "answer": "Koliko prirode čovjek treba za svoj način života",
+      "wrong": [
+       "Veličinu cipela",
+       "Tragove životinja u šumi",
+       "Koliko koraka napraviš na dan"
+      ]
+     },
+     "ORs1iimYbOjF": {
+      "prompt": "Kako jedna osoba putuje iz Zuricha u Pariz s najmanje CO2?",
+      "answer": "Vlakom",
+      "wrong": [
+       "Avionom",
+       "Sama automobilom",
+       "Taksijem"
+      ]
+     },
+     "Qr3PbYTvM78B": {
+      "prompt": "Netko te u chatu stalno vrijeđa ili ti prijeti. Što radiš?",
+      "answer": "Kažeš odrasloj osobi kojoj vjeruješ",
+      "wrong": [
+       "Vrijeđaš i ti njega",
+       "Čuvaš to u tajnosti",
+       "Svima pošalješ svoju adresu"
+      ]
+     },
+     "4NFhFhL8-Jt5": {
+      "prompt": "Kako možeš znati da je objava na internetu reklama?",
+      "answer": "Označena je kao oglas ili kao sponzorirana",
+      "wrong": [
+       "Ima naslov",
+       "Duga je",
+       "Ima fotografiju"
+      ]
+     },
+     "8EXYAJdw04wo": {
+      "prompt": "Koja je lozinka najsigurnija?",
+      "answer": "T7#kL!9qzW",
+      "wrong": [
+       "123456",
+       "lozinka",
+       "mojeime"
+      ]
+     },
+     "zpegWwtNAV5G": {
+      "prompt": "Što ne bi trebao javno objaviti na internetu?",
+      "answer": "Svoju adresu i broj telefona",
+      "wrong": [
+       "Fotografiju cvijeta",
+       "Svoju omiljenu boju",
+       "Vic o mačkama"
+      ]
+     },
+     "mKwO9Fzvx-Dn": {
+      "prompt": "Zašto postoje faze Mjeseca?",
+      "answer": "Osvijetljeni dio Mjeseca vidimo iz različitih kutova",
+      "wrong": [
+       "Sjena Zemlje pada na Mjesec",
+       "Mjesec se smanjuje i ponovo raste",
+       "Oblaci prekrivaju Mjesec"
+      ]
+     },
+     "BPjU6ejdW22L": {
+      "prompt": "Otprilike koliko je Mjesec udaljen od Zemlje?",
+      "answer": "Oko 384.000 km",
+      "wrong": [
+       "Oko 3.800 km",
+       "Oko 38 km",
+       "Oko 150 miliona km"
+      ]
+     },
+     "ZvyeSkBdzSG3": {
+      "prompt": "Na kojem planetu bjesni ogromna oluja koja se vidi kao crvena mrlja?",
+      "answer": "Jupiter",
+      "wrong": [
+       "Mars",
+       "Venera",
+       "Merkur"
+      ]
+     },
+     "LeNXHG_hxROb": {
+      "prompt": "Koji je najmanji planet našeg Sunčevog sistema?",
+      "answer": "Merkur",
+      "wrong": [
+       "Mars",
+       "Venera",
+       "Zemlja"
+      ]
+     },
+     "XrKn_TTxFysN": {
+      "prompt": "Koji je planet stjenoviti planet kao Zemlja?",
+      "answer": "Mars",
+      "wrong": [
+       "Jupiter",
+       "Saturn",
+       "Neptun"
+      ]
+     },
+     "7Z8Ezk96IWxp": {
+      "prompt": "Što je zvijezda padalica?",
+      "answer": "Mali komad stijene koji izgori u zraku",
+      "wrong": [
+       "Zvijezda koja pada s neba",
+       "Munja bez groma",
+       "Svjetlo aviona"
+      ]
+     },
+     "BoQdtfhpI9kn": {
+      "prompt": "„Večernja zvijezda“ uopće nije zvijezda. Što je ona?",
+      "answer": "Planet Venera",
+      "wrong": [
+       "Planet Mars",
+       "Kometa",
+       "Satelit"
+      ]
+     },
+     "1__OvHisjQBo": {
+      "prompt": "Koji plin iz prometa i grijanja najviše pojačava efekt staklenika?",
+      "answer": "Ugljen-dioksid",
+      "wrong": [
+       "Kisik",
+       "Dušik",
+       "Helij"
+      ]
+     },
+     "ra0e8ZC1oiJ-": {
+      "prompt": "Koja je razlika između vremena i klime?",
+      "answer": "Klima je vrijeme na nekom mjestu kroz mnogo godina",
+      "wrong": [
+       "Klima je sutrašnje vrijeme",
+       "Klima postoji samo ljeti",
+       "Klima je druga riječ za vjetar"
+      ]
+     },
+     "MmbWBO2Op1lJ": {
+      "prompt": "Koji nas sloj u zraku štiti od Sunčevih UV zraka?",
+      "answer": "Ozonski omotač",
+      "wrong": [
+       "Sloj oblaka",
+       "Zemljina kora",
+       "Sloj leda"
+      ]
+     },
+     "8BMdk0itqYsV": {
+      "prompt": "Kakvo vrijeme obično donosi područje visokog tlaka?",
+      "answer": "Lijepo, suho vrijeme",
+      "wrong": [
+       "Jaku kišu",
+       "Snježnu oluju",
+       "Grmljavinu svaki dan"
+      ]
+     },
+     "x5NMLuNSpBH5": {
+      "prompt": "Što se događa sa snježnom granicom kad klima postane toplija?",
+      "answer": "Penje se više",
+      "wrong": [
+       "Spušta se u dolinu",
+       "Ostaje ista",
+       "Svuda više sniježi"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 6-të · Kuiz 3",
+    "description": "60 pyetje për klasën e 6-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-6-3-quiz": "Kuiz 3"
+    },
+    "cards": {
+     "-lqETu_n3y29": {
+      "prompt": "Pse ka zona orare të ndryshme në Tokë?",
+      "answer": "Nuk është ditë kudo në të njëjtën kohë",
+      "wrong": [
+       "Orët ecin me shpejtësi të ndryshme",
+       "Çdo vend zgjedh orën e tij të preferuar",
+       "Hëna e zhvendos kohën"
+      ]
+     },
+     "3gj3fTNv8T_K": {
+      "prompt": "Me sa gradë rrotullohet Toka në një orë?",
+      "answer": "15°",
+      "wrong": [
+       "1°",
+       "60°",
+       "360°"
+      ]
+     },
+     "MIBezGT2PCri": {
+      "prompt": "Në Cyrih është ora 12 e mesditës. Sa është ora në Londër?",
+      "answer": "Ora 11",
+      "wrong": [
+       "Ora 13",
+       "Ora 12",
+       "Ora 18"
+      ]
+     },
+     "b0KsriYCRWBI": {
+      "prompt": "Në cilin nga këta qytete lind Dielli më herët?",
+      "answer": "Vjena",
+      "wrong": [
+       "Gjeneva",
+       "Parisi",
+       "Madridi"
+      ]
+     },
+     "Il2sKs9A-5VE": {
+      "prompt": "Nëpër cilin vend kalon meridiani zero?",
+      "answer": "Greenwich pranë Londrës",
+      "wrong": [
+       "Cyrihu",
+       "Parisi",
+       "Roma"
+      ]
+     },
+     "jTO1oRBzB7bF": {
+      "prompt": "Pse ka stinë?",
+      "answer": "Boshti i Tokës është i pjerrët",
+      "wrong": [
+       "Toka është më afër Diellit në verë",
+       "Hëna e mbulon Diellin në dimër",
+       "Dielli bëhet më i nxehtë në verë"
+      ]
+     },
+     "yajFiClWn6MC": {
+      "prompt": "Çfarë ndodh në Polin e Veriut në verë?",
+      "answer": "Dielli nuk perëndon për javë të tëra",
+      "wrong": [
+       "Çdo natë zgjat 12 orë",
+       "Rritet pyll tropikal",
+       "Bën vapë si në shkretëtirë"
+      ]
+     },
+     "2bPVBge0EjkA": {
+      "prompt": "Afërsisht sa nxehtë është në bërthamën e Tokës?",
+      "answer": "Disa mijëra gradë Celsius",
+      "wrong": [
+       "Rreth 40 gradë Celsius",
+       "Rreth 100 gradë Celsius",
+       "Nën 0 gradë Celsius"
+      ]
+     },
+     "UZg0pVTHrkqm": {
+      "prompt": "Si u formuan Alpet?",
+      "answer": "Dy pllaka të kores së Tokës u shtynë drejt njëra-tjetrës",
+      "wrong": [
+       "Shpërtheu një vullkan gjigant",
+       "Ra një meteorit",
+       "Era grumbulloi rërë"
+      ]
+     },
+     "qpYvOOMEIPqa": {
+      "prompt": "Çfarë mat një sizmograf?",
+      "answer": "Tërmetet",
+      "wrong": [
+       "Erën",
+       "Shiun",
+       "Temperaturën"
+      ]
+     },
+     "ZtUuBal-fbGE": {
+      "prompt": "Si quhet një burim i nxehtë që hedh ujë lart në ajër herë pas here, për shembull në Islandë?",
+      "answer": "Gejzer",
+      "wrong": [
+       "Akullnajë",
+       "Ujëvarë",
+       "Rezervuar"
+      ]
+     },
+     "dnNhzMmcmqoa": {
+      "prompt": "Si quhen vijat e imagjinuara në glob që shkojnë nga Poli i Veriut te Poli i Jugut?",
+      "answer": "Vijat e gjatësisë (meridianët)",
+      "wrong": [
+       "Vijat e gjerësisë",
+       "Vijat e nivelit",
+       "Tropikët"
+      ]
+     },
+     "V373S_Qx9pzc": {
+      "prompt": "Çfarë kanë të gjithë zvarranikët?",
+      "answer": "Lëkurë të thatë me luspa",
+      "wrong": [
+       "Pupla",
+       "Gëzof",
+       "Verza"
+      ]
+     },
+     "q84d3j-qT8Cg": {
+      "prompt": "Cila kafshë nuk është insekt?",
+      "answer": "Rriqra",
+      "wrong": [
+       "Milingona",
+       "Brumbulli",
+       "Pilivesa"
+      ]
+     },
+     "LL6NFFBTodGH": {
+      "prompt": "Në cilin grup kafshësh bën pjesë gungaçi, që jeton nën gurë dhe nëpër gjethe të rëna?",
+      "answer": "Krustacet",
+      "wrong": [
+       "Insektet",
+       "Araknidet",
+       "Krimbat"
+      ]
+     },
+     "RT9j-_NqgTzA": {
+      "prompt": "Cila është pjesa më e madhe e një kërpudhe, e fshehur në tokë?",
+      "answer": "Një rrjet fijesh të holla (miceli)",
+      "wrong": [
+       "Një rrënjë e trashë si e pemës",
+       "Një zhardhok",
+       "Një farë e madhe"
+      ]
+     },
+     "k_298c02LmFW": {
+      "prompt": "Cili gjitar bën vezë?",
+      "answer": "Ornitorinku",
+      "wrong": [
+       "Delfini",
+       "Lakuriqi i natës",
+       "Kangurui"
+      ]
+     },
+     "lu0faJ1w2cT6": {
+      "prompt": "Sa krahë ka një oktapod?",
+      "answer": "8",
+      "wrong": [
+       "4",
+       "6",
+       "12"
+      ]
+     },
+     "6rw_GQLQaZkN": {
+      "prompt": "Çfarë ka në Listën e Kuqe?",
+      "answer": "Specie kafshësh dhe bimësh të rrezikuara",
+      "wrong": [
+       "Kërpudha helmuese",
+       "Ushqime të shtrenjta",
+       "Lodra të ndaluara"
+      ]
+     },
+     "IAC-zs_s5Amg": {
+      "prompt": "Si mund ta ndihmosh biodiversitetin në kopshtin e shkollës?",
+      "answer": "Me një livadh me lule në vend të lëndinës",
+      "wrong": [
+       "Me shumë beton",
+       "Duke kositur çdo javë",
+       "Me helm kundër insekteve"
+      ]
+     },
+     "3Zb64GqiyY_A": {
+      "prompt": "Për çfarë ndërtohet një hotel për insekte?",
+      "answer": "Si vend foleje për bletët e egra",
+      "wrong": [
+       "Si vend ushqimi për zogjtë",
+       "Si shtëpi për iriqët",
+       "Si kurth për mushkonjat"
+      ]
+     },
+     "6K7cuYGYuF6o": {
+      "prompt": "Cili zog i madh grabitqar ishte zhdukur në Zvicër dhe jeton sërish në Alpe falë lëshimit në natyrë?",
+      "answer": "Shkaba mjekroshe",
+      "wrong": [
+       "Shqiponja e maleve",
+       "Qifti i kuq",
+       "Huta"
+      ]
+     },
+     "808PyYnKs1P5": {
+      "prompt": "Si i është përshtatur kaktusi shkretëtirës së thatë?",
+      "answer": "E ruan ujin në kërcellin e trashë",
+      "wrong": [
+       "Ka gjethe shumë të mëdha dhe të holla",
+       "Pi ujë deti",
+       "Rritet vetëm në borë"
+      ]
+     },
+     "K-KK29Z3yIOI": {
+      "prompt": "Çfarë është një parazit?",
+      "answer": "Një qenie e gjallë që jeton në kurriz të një tjetre",
+      "wrong": [
+       "Një kafshë që ha vetëm bimë",
+       "Një kafshë në gjumë dimëror",
+       "Një bimë pa gjethe"
+      ]
+     },
+     "ZGH-HYulLqAs": {
+      "prompt": "Me cilën njësi matim sa herë dridhet diçka në sekondë (lartësinë e tingullit)?",
+      "answer": "Herc",
+      "wrong": [
+       "Decibel",
+       "Volt",
+       "Metër"
+      ]
+     },
+     "du4m7KcFVGkd": {
+      "prompt": "Numëron 3 sekonda midis vetëtimës dhe bubullimës. Afërsisht sa larg është stuhia?",
+      "answer": "1 km",
+      "wrong": [
+       "10 m",
+       "3 km",
+       "100 km"
+      ]
+     },
+     "jUGeDOS9ZBsh": {
+      "prompt": "Çfarë e zbut më mirë zhurmën në një dhomë?",
+      "answer": "Qilimat dhe perdet",
+      "wrong": [
+       "Muret e lëmuara prej betoni",
+       "Dritaret e mëdha",
+       "Një dysheme me pllaka"
+      ]
+     },
+     "5nxw-abO9Z3Q": {
+      "prompt": "Cila kafshë e gjen rrugën në errësirë me ultratinguj dhe jehonën e tyre?",
+      "answer": "Lakuriqi i natës",
+      "wrong": [
+       "Bufi",
+       "Iriqi",
+       "Macja"
+      ]
+     },
+     "xHiOH6YDVHeX": {
+      "prompt": "Sa më shpejt dridhet diçka, aq më … është tingulli.",
+      "answer": "i lartë",
+      "wrong": [
+       "i ulët",
+       "i qetë",
+       "i shkurtër"
+      ]
+     },
+     "FflyW_BmBCWh": {
+      "prompt": "Me cilën njësi matet fortësia e zërit?",
+      "answer": "Decibel",
+      "wrong": [
+       "Herc",
+       "Volt",
+       "Vat"
+      ]
+     },
+     "EhAbrS5m7TrW": {
+      "prompt": "Cili material e lë dritën të kalojë, por nuk sheh qartë përmes tij (është gjysmë i tejdukshëm)?",
+      "answer": "Xham mat",
+      "wrong": [
+       "Xham dritareje",
+       "Një dërrasë druri",
+       "Letër alumini"
+      ]
+     },
+     "Swrjybar9150": {
+      "prompt": "Nga cilat tri ngjyra drite i krijon një ekran të gjitha ngjyrat?",
+      "answer": "E kuqe, e gjelbër dhe blu",
+      "wrong": [
+       "E kuqe, e verdhë dhe blu",
+       "E zezë, e bardhë dhe gri",
+       "E verdhë, portokalli dhe vjollcë"
+      ]
+     },
+     "nDbhWpKlGnHc": {
+      "prompt": "Pse një kashtë në një gotë me ujë duket e përkulur?",
+      "answer": "Drita përthyhet në sipërfaqen e ujit",
+      "wrong": [
+       "Kashta zbutet",
+       "Uji e përkul",
+       "Uji është i ftohtë"
+      ]
+     },
+     "T4k7IUcyuChF": {
+      "prompt": "Çfarë do të thotë të jesh miop?",
+      "answer": "Sheh të paqarta gjërat që janë larg",
+      "wrong": [
+       "Sheh të paqarta gjërat që janë afër",
+       "Nuk sheh ngjyrat",
+       "Sheh vetëm për pak kohë"
+      ]
+     },
+     "rQQ4VZnQwTh8": {
+      "prompt": "Në çfarë na ndihmojnë dy sy në vend të një?",
+      "answer": "Të shohim në 3D dhe të vlerësojmë largësitë",
+      "wrong": [
+       "Të lëmë një sy të flejë",
+       "Të shohim ngjyrat",
+       "Të shohim në errësirë"
+      ]
+     },
+     "y8rnwIp7iz-f": {
+      "prompt": "Pse e shohim një makinë të kuqe me ngjyrë të kuqe?",
+      "answer": "Kthen mbrapsht kryesisht dritë të kuqe",
+      "wrong": [
+       "E thith dritën e kuqe",
+       "Ndriçon vetë me ngjyrë të kuqe",
+       "Sytë tanë janë të kuq"
+      ]
+     },
+     "ssWKH9IXw2VO": {
+      "prompt": "Çfarë do të thotë të blesh produkte vendore?",
+      "answer": "Të blesh produkte nga afër",
+      "wrong": [
+       "Të bësh pazar vetëm jashtë shtetit",
+       "Të porositësh vetëm online",
+       "Të blesh vetëm ëmbëlsira"
+      ]
+     },
+     "MPGjQNedB4hD": {
+      "prompt": "Çfarë bën një çirak?",
+      "answer": "Mëson një zanat në një firmë dhe në shkollën profesionale",
+      "wrong": [
+       "Studion në universitet",
+       "Vetëm bën pushime",
+       "Shkon vetëm në gjimnaz"
+      ]
+     },
+     "XryJxN27SCK7": {
+      "prompt": "Çfarë garanton etiketa me sythin (Knospe) në ushqime?",
+      "answer": "Bujqësi biologjike",
+      "wrong": [
+       "Çmimin më të ulët",
+       "Prejardhje nga përtej oqeanit",
+       "Sheqer shtesë"
+      ]
+     },
+     "Te7PPKoDzJWa": {
+      "prompt": "Shumë njerëz duan një produkt, por ka vetëm pak prej tij. Çfarë ndodh zakonisht me çmimin?",
+      "answer": "Rritet",
+      "wrong": [
+       "Ulet",
+       "Mbetet gjithmonë i njëjtë",
+       "Produkti bëhet falas"
+      ]
+     },
+     "0DoeH0U1eB-y": {
+      "prompt": "Çfarë paguajnë komuna, kantoni dhe Konfederata me taksat?",
+      "answer": "Shkollat, rrugët dhe spitalet",
+      "wrong": [
+       "Pushimet e tua",
+       "Paratë e xhepit",
+       "Pazarin tënd"
+      ]
+     },
+     "j6IDVFINt-xZ": {
+      "prompt": "Çfarë ndihmon kundër shpërdorimit të ushqimit?",
+      "answer": "Të hash mbetjet të nesërmen",
+      "wrong": [
+       "Të blesh më shumë se sa të duhet",
+       "Të hedhësh bukën e djeshme",
+       "Të blesh vetëm fruta të përsosura"
+      ]
+     },
+     "sKR-oI0VBJ-X": {
+      "prompt": "Çfarë tregon gjurma ekologjike?",
+      "answer": "Sa natyrë i duhet një njeriu për mënyrën e tij të jetesës",
+      "wrong": [
+       "Numrin e këpucëve",
+       "Gjurmët e kafshëve në pyll",
+       "Sa hapa bën në ditë"
+      ]
+     },
+     "ORs1iimYbOjF": {
+      "prompt": "Si udhëton një person nga Cyrihu në Paris me sa më pak CO2?",
+      "answer": "Me tren",
+      "wrong": [
+       "Me aeroplan",
+       "I vetëm me makinë",
+       "Me taksi"
+      ]
+     },
+     "Qr3PbYTvM78B": {
+      "prompt": "Dikush të fyen ose të kërcënon vazhdimisht në një chat. Çfarë bën?",
+      "answer": "I tregon një të rrituri që i beson",
+      "wrong": [
+       "E fyen edhe ti",
+       "E mban sekret",
+       "U dërgon të gjithëve adresën tënde"
+      ]
+     },
+     "4NFhFhL8-Jt5": {
+      "prompt": "Si e kupton që një postim në internet është reklamë?",
+      "answer": "Është shënuar si postim i sponsorizuar",
+      "wrong": [
+       "Ka një titull",
+       "Është i gjatë",
+       "Ka një foto"
+      ]
+     },
+     "8EXYAJdw04wo": {
+      "prompt": "Cili fjalëkalim është më i sigurti?",
+      "answer": "T7#kL!9qzW",
+      "wrong": [
+       "123456",
+       "fjalekalimi",
+       "emriim"
+      ]
+     },
+     "zpegWwtNAV5G": {
+      "prompt": "Çfarë nuk duhet të postosh publikisht në internet?",
+      "answer": "Adresën dhe numrin tënd të telefonit",
+      "wrong": [
+       "Një foto të një luleje",
+       "Ngjyrën tënde të preferuar",
+       "Një shaka për macet"
+      ]
+     },
+     "mKwO9Fzvx-Dn": {
+      "prompt": "Pse ka faza të Hënës?",
+      "answer": "E shohim pjesën e ndriçuar të Hënës nga kënde të ndryshme",
+      "wrong": [
+       "Hija e Tokës bie mbi Hënë",
+       "Hëna zvogëlohet dhe rritet përsëri",
+       "Retë e mbulojnë Hënën"
+      ]
+     },
+     "BPjU6ejdW22L": {
+      "prompt": "Afërsisht sa larg është Hëna nga Toka?",
+      "answer": "Rreth 384 000 km",
+      "wrong": [
+       "Rreth 3800 km",
+       "Rreth 38 km",
+       "Rreth 150 milionë km"
+      ]
+     },
+     "ZvyeSkBdzSG3": {
+      "prompt": "Në cilin planet tërbohet një stuhi gjigante që duket si një njollë e kuqe?",
+      "answer": "Jupiteri",
+      "wrong": [
+       "Marsi",
+       "Venusi",
+       "Merkuri"
+      ]
+     },
+     "LeNXHG_hxROb": {
+      "prompt": "Cili është planeti më i vogël i sistemit tonë diellor?",
+      "answer": "Merkuri",
+      "wrong": [
+       "Marsi",
+       "Venusi",
+       "Toka"
+      ]
+     },
+     "XrKn_TTxFysN": {
+      "prompt": "Cili planet është shkëmbor si Toka?",
+      "answer": "Marsi",
+      "wrong": [
+       "Jupiteri",
+       "Saturni",
+       "Neptuni"
+      ]
+     },
+     "7Z8Ezk96IWxp": {
+      "prompt": "Çfarë është një yll i rënë?",
+      "answer": "Një copë e vogël shkëmbi që digjet në ajër",
+      "wrong": [
+       "Një yll që bie nga qielli",
+       "Një vetëtimë pa bubullimë",
+       "Një dritë nga një aeroplan"
+      ]
+     },
+     "BoQdtfhpI9kn": {
+      "prompt": "«Ylli i mbrëmjes» nuk është fare yll. Çfarë është?",
+      "answer": "Planeti Venus",
+      "wrong": [
+       "Planeti Mars",
+       "Një kometë",
+       "Një satelit"
+      ]
+     },
+     "1__OvHisjQBo": {
+      "prompt": "Cili gaz nga trafiku dhe ngrohja e forcon më shumë efektin serrë?",
+      "answer": "Dioksidi i karbonit",
+      "wrong": [
+       "Oksigjeni",
+       "Azoti",
+       "Heliumi"
+      ]
+     },
+     "ra0e8ZC1oiJ-": {
+      "prompt": "Cili është ndryshimi midis motit dhe klimës?",
+      "answer": "Klima është moti i një vendi gjatë shumë viteve",
+      "wrong": [
+       "Klima është moti i nesërm",
+       "Klima ka vetëm në verë",
+       "Klima është një fjalë tjetër për erën"
+      ]
+     },
+     "MmbWBO2Op1lJ": {
+      "prompt": "Cila shtresë në ajër na mbron nga rrezet UV të Diellit?",
+      "answer": "Shtresa e ozonit",
+      "wrong": [
+       "Shtresa e reve",
+       "Korja e Tokës",
+       "Shtresa e akullit"
+      ]
+     },
+     "8BMdk0itqYsV": {
+      "prompt": "Çfarë moti sjell zakonisht një zonë me presion të lartë?",
+      "answer": "Mot i bukur dhe i thatë",
+      "wrong": [
+       "Shi i fortë",
+       "Një stuhi bore",
+       "Stuhi me bubullima çdo ditë"
+      ]
+     },
+     "x5NMLuNSpBH5": {
+      "prompt": "Çfarë ndodh me kufirin e borës kur klima ngrohet?",
+      "answer": "Ngjitet më lart",
+      "wrong": [
+       "Zbret në luginë",
+       "Mbetet e njëjtë",
+       "Bie më shumë borë kudo"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 6. sınıf · Test 3",
+    "description": "Zürih kantonunda 6. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-6-3-quiz": "Test 3"
+    },
+    "cards": {
+     "-lqETu_n3y29": {
+      "prompt": "Dünya'da neden farklı saat dilimleri vardır?",
+      "answer": "Her yerde aynı anda gündüz olmaz",
+      "wrong": [
+       "Saatler farklı hızda çalışır",
+       "Her ülke en sevdiği saati seçer",
+       "Ay zamanı kaydırır"
+      ]
+     },
+     "3gj3fTNv8T_K": {
+      "prompt": "Dünya bir saatte kaç derece döner?",
+      "answer": "15°",
+      "wrong": [
+       "1°",
+       "60°",
+       "360°"
+      ]
+     },
+     "MIBezGT2PCri": {
+      "prompt": "Zürih'te saat öğlen 12. Londra'da saat kaç?",
+      "answer": "Saat 11",
+      "wrong": [
+       "Saat 13",
+       "Saat 12",
+       "Saat 18"
+      ]
+     },
+     "b0KsriYCRWBI": {
+      "prompt": "Bu şehirlerin hangisinde Güneş en erken doğar?",
+      "answer": "Viyana",
+      "wrong": [
+       "Cenevre",
+       "Paris",
+       "Madrid"
+      ]
+     },
+     "Il2sKs9A-5VE": {
+      "prompt": "Başlangıç meridyeni hangi yerden geçer?",
+      "answer": "Londra yakınındaki Greenwich",
+      "wrong": [
+       "Zürih",
+       "Paris",
+       "Roma"
+      ]
+     },
+     "jTO1oRBzB7bF": {
+      "prompt": "Mevsimler neden vardır?",
+      "answer": "Dünya'nın ekseni eğiktir",
+      "wrong": [
+       "Dünya yazın Güneş'e daha yakındır",
+       "Ay kışın Güneş'i örter",
+       "Güneş yazın daha sıcak olur"
+      ]
+     },
+     "yajFiClWn6MC": {
+      "prompt": "Kuzey Kutbu'nda yazın ne olur?",
+      "answer": "Güneş haftalarca batmaz",
+      "wrong": [
+       "Her gece 12 saat sürer",
+       "Tropikal yağmur ormanı yetişir",
+       "Çöl sıcağı olur"
+      ]
+     },
+     "2bPVBge0EjkA": {
+      "prompt": "Dünya'nın çekirdeği yaklaşık ne kadar sıcaktır?",
+      "answer": "Birkaç bin santigrat derece",
+      "wrong": [
+       "Yaklaşık 40 santigrat derece",
+       "Yaklaşık 100 santigrat derece",
+       "0 santigrat derecenin altında"
+      ]
+     },
+     "UZg0pVTHrkqm": {
+      "prompt": "Alpler nasıl oluştu?",
+      "answer": "Yer kabuğunun iki levhası birbirine doğru itildi",
+      "wrong": [
+       "Dev bir yanardağ patladı",
+       "Bir göktaşı çarptı",
+       "Rüzgâr kum yığdı"
+      ]
+     },
+     "qpYvOOMEIPqa": {
+      "prompt": "Sismograf neyi ölçer?",
+      "answer": "Depremleri",
+      "wrong": [
+       "Rüzgârı",
+       "Yağmuru",
+       "Sıcaklığı"
+      ]
+     },
+     "ZtUuBal-fbGE": {
+      "prompt": "Örneğin İzlanda'da olduğu gibi, suyu tekrar tekrar havaya fışkırtan sıcak kaynağa ne denir?",
+      "answer": "Gayzer",
+      "wrong": [
+       "Buzul",
+       "Şelale",
+       "Baraj gölü"
+      ]
+     },
+     "dnNhzMmcmqoa": {
+      "prompt": "Küre üzerinde Kuzey Kutbu'ndan Güney Kutbu'na uzanan hayali çizgilere ne denir?",
+      "answer": "Boylamlar (meridyenler)",
+      "wrong": [
+       "Enlemler",
+       "Eş yükselti eğrileri",
+       "Dönenceler"
+      ]
+     },
+     "V373S_Qx9pzc": {
+      "prompt": "Bütün sürüngenlerde ne vardır?",
+      "answer": "Kuru, pullu bir deri",
+      "wrong": [
+       "Tüyler",
+       "Kürk",
+       "Solungaçlar"
+      ]
+     },
+     "q84d3j-qT8Cg": {
+      "prompt": "Hangi hayvan bir böcek değildir?",
+      "answer": "Kene",
+      "wrong": [
+       "Karınca",
+       "Mayıs böceği",
+       "Yusufçuk"
+      ]
+     },
+     "LL6NFFBTodGH": {
+      "prompt": "Taşların altında ve yaprakların arasında yaşayan tespih böceği hangi hayvan grubuna girer?",
+      "answer": "Kabuklular",
+      "wrong": [
+       "Böcekler",
+       "Örümceğimsiler",
+       "Solucanlar"
+      ]
+     },
+     "RT9j-_NqgTzA": {
+      "prompt": "Bir mantarın toprakta saklı olan en büyük parçası nedir?",
+      "answer": "İnce ipliklerden bir ağ (miselyum)",
+      "wrong": [
+       "Ağaçtaki gibi kalın bir kök",
+       "Bir soğan",
+       "Büyük bir tohum"
+      ]
+     },
+     "k_298c02LmFW": {
+      "prompt": "Hangi memeli yumurta yumurtlar?",
+      "answer": "Ornitorenk",
+      "wrong": [
+       "Yunus",
+       "Yarasa",
+       "Kanguru"
+      ]
+     },
+     "lu0faJ1w2cT6": {
+      "prompt": "Bir ahtapotun kaç kolu vardır?",
+      "answer": "8",
+      "wrong": [
+       "4",
+       "6",
+       "12"
+      ]
+     },
+     "6rw_GQLQaZkN": {
+      "prompt": "Kırmızı Liste'de ne vardır?",
+      "answer": "Tehlike altındaki hayvan ve bitki türleri",
+      "wrong": [
+       "Zehirli mantarlar",
+       "Pahalı yiyecekler",
+       "Yasak oyuncaklar"
+      ]
+     },
+     "IAC-zs_s5Amg": {
+      "prompt": "Okul bahçesinde biyolojik çeşitliliğe nasıl yardım edebilirsin?",
+      "answer": "Çim yerine çiçekli bir çayırla",
+      "wrong": [
+       "Bol betonla",
+       "Her hafta biçerek",
+       "Böceklere karşı zehirle"
+      ]
+     },
+     "3Zb64GqiyY_A": {
+      "prompt": "Böcek oteli ne için yapılır?",
+      "answer": "Yaban arıları için yuva yeri olarak",
+      "wrong": [
+       "Kuşlar için yem yeri olarak",
+       "Kirpiler için ev olarak",
+       "Sivrisinekler için tuzak olarak"
+      ]
+     },
+     "6K7cuYGYuF6o": {
+      "prompt": "Hangi büyük yırtıcı kuş İsviçre'de yok olmuştu ve doğaya salınması sayesinde yeniden Alplerde yaşıyor?",
+      "answer": "Sakallı akbaba",
+      "wrong": [
+       "Kaya kartalı",
+       "Kızıl çaylak",
+       "Şahin"
+      ]
+     },
+     "808PyYnKs1P5": {
+      "prompt": "Kaktüs kuru çöle nasıl uyum sağlamıştır?",
+      "answer": "Kalın gövdesinde su depolar",
+      "wrong": [
+       "Kocaman, ince yaprakları vardır",
+       "Deniz suyu içer",
+       "Yalnızca karda yetişir"
+      ]
+     },
+     "K-KK29Z3yIOI": {
+      "prompt": "Parazit nedir?",
+      "answer": "Başka bir canlının zararına yaşayan bir canlı",
+      "wrong": [
+       "Yalnızca bitki yiyen bir hayvan",
+       "Kış uykusundaki bir hayvan",
+       "Yapraksız bir bitki"
+      ]
+     },
+     "ZGH-HYulLqAs": {
+      "prompt": "Bir şeyin saniyede kaç kez titreştiğini (sesin perdesini) hangi birimle ölçeriz?",
+      "answer": "Hertz",
+      "wrong": [
+       "Desibel",
+       "Volt",
+       "Metre"
+      ]
+     },
+     "du4m7KcFVGkd": {
+      "prompt": "Şimşek ile gök gürültüsü arasında 3 saniye sayıyorsun. Fırtına yaklaşık ne kadar uzakta?",
+      "answer": "1 km",
+      "wrong": [
+       "10 m",
+       "3 km",
+       "100 km"
+      ]
+     },
+     "jUGeDOS9ZBsh": {
+      "prompt": "Bir odada sesi en iyi ne azaltır?",
+      "answer": "Halılar ve perdeler",
+      "wrong": [
+       "Düz beton duvarlar",
+       "Büyük pencereler",
+       "Fayans döşeli bir zemin"
+      ]
+     },
+     "5nxw-abO9Z3Q": {
+      "prompt": "Hangi hayvan geceleri ultrasesle ve onun yankısıyla yolunu bulur?",
+      "answer": "Yarasa",
+      "wrong": [
+       "Baykuş",
+       "Kirpi",
+       "Kedi"
+      ]
+     },
+     "xHiOH6YDVHeX": {
+      "prompt": "Bir şey ne kadar hızlı titreşirse ses o kadar … olur.",
+      "answer": "ince",
+      "wrong": [
+       "kalın",
+       "kısık",
+       "kısa"
+      ]
+     },
+     "FflyW_BmBCWh": {
+      "prompt": "Sesin şiddeti hangi birimle ölçülür?",
+      "answer": "Desibel",
+      "wrong": [
+       "Hertz",
+       "Volt",
+       "Watt"
+      ]
+     },
+     "EhAbrS5m7TrW": {
+      "prompt": "Hangi malzeme ışığı geçirir ama içinden net göremezsin (yarı saydamdır)?",
+      "answer": "Buzlu cam",
+      "wrong": [
+       "Pencere camı",
+       "Tahta bir levha",
+       "Alüminyum folyo"
+      ]
+     },
+     "Swrjybar9150": {
+      "prompt": "Bir ekran bütün renklerini hangi üç ışık renginden oluşturur?",
+      "answer": "Kırmızı, yeşil ve mavi",
+      "wrong": [
+       "Kırmızı, sarı ve mavi",
+       "Siyah, beyaz ve gri",
+       "Sarı, turuncu ve mor"
+      ]
+     },
+     "nDbhWpKlGnHc": {
+      "prompt": "Su dolu bir bardaktaki pipet neden bükülmüş gibi görünür?",
+      "answer": "Işık su yüzeyinde kırılır",
+      "wrong": [
+       "Pipet yumuşar",
+       "Su onu büker",
+       "Su soğuktur"
+      ]
+     },
+     "T4k7IUcyuChF": {
+      "prompt": "Miyop olmak ne demektir?",
+      "answer": "Uzaktaki şeyleri bulanık görürsün",
+      "wrong": [
+       "Yakındaki şeyleri bulanık görürsün",
+       "Renkleri göremezsin",
+       "Yalnızca kısa bir süre görebilirsin"
+      ]
+     },
+     "rQQ4VZnQwTh8": {
+      "prompt": "Bir yerine iki göz neye yardım eder?",
+      "answer": "Üç boyutlu görmeye ve uzaklıkları tahmin etmeye",
+      "wrong": [
+       "Bir gözün uyumasına",
+       "Renkleri görmeye",
+       "Karanlıkta görmeye"
+      ]
+     },
+     "y8rnwIp7iz-f": {
+      "prompt": "Kırmızı bir arabayı neden kırmızı görürüz?",
+      "answer": "Çoğunlukla kırmızı ışığı geri yansıtır",
+      "wrong": [
+       "Kırmızı ışığı yutar",
+       "Kendi kendine kırmızı parlar",
+       "Gözlerimiz kırmızıdır"
+      ]
+     },
+     "ssWKH9IXw2VO": {
+      "prompt": "Yerel alışveriş ne demektir?",
+      "answer": "Yakında üretilen ürünleri almak",
+      "wrong": [
+       "Sadece yurt dışında alışveriş yapmak",
+       "Sadece internetten sipariş vermek",
+       "Sadece tatlı almak"
+      ]
+     },
+     "MPGjQNedB4hD": {
+      "prompt": "Çıraklıkta ne yaparsın?",
+      "answer": "Bir işletmede ve meslek okulunda bir meslek öğrenirsin",
+      "wrong": [
+       "Üniversitede okursun",
+       "Sadece tatile gidersin",
+       "Sadece liseye gidersin"
+      ]
+     },
+     "XryJxN27SCK7": {
+      "prompt": "Yiyeceklerin üzerindeki tomurcuklu etiket (Knospe) neyi garanti eder?",
+      "answer": "Organik tarımı",
+      "wrong": [
+       "En düşük fiyatı",
+       "Denizaşırı bir kökeni",
+       "Ekstra şekeri"
+      ]
+     },
+     "Te7PPKoDzJWa": {
+      "prompt": "Birçok insan bir ürünü istiyor ama ondan çok az var. Fiyata genellikle ne olur?",
+      "answer": "Yükselir",
+      "wrong": [
+       "Düşer",
+       "Hep aynı kalır",
+       "Ürün bedava olur"
+      ]
+     },
+     "0DoeH0U1eB-y": {
+      "prompt": "Belediye, kanton ve Konfederasyon vergilerle neyin parasını öder?",
+      "answer": "Okulların, yolların ve hastanelerin",
+      "wrong": [
+       "Senin tatillerinin",
+       "Harçlığın",
+       "Senin alışverişinin"
+      ]
+     },
+     "j6IDVFINt-xZ": {
+      "prompt": "Yiyecek israfına karşı ne işe yarar?",
+      "answer": "Artan yemeği ertesi gün yemek",
+      "wrong": [
+       "Gerekenden fazlasını almak",
+       "Dünkü ekmeği atmak",
+       "Sadece kusursuz meyve almak"
+      ]
+     },
+     "sKR-oI0VBJ-X": {
+      "prompt": "Ekolojik ayak izi neyi gösterir?",
+      "answer": "Bir insanın yaşam tarzı için ne kadar doğaya ihtiyaç duyduğunu",
+      "wrong": [
+       "Ayakkabı numarasını",
+       "Ormandaki hayvan izlerini",
+       "Günde kaç adım attığını"
+      ]
+     },
+     "ORs1iimYbOjF": {
+      "prompt": "Bir kişi Zürih'ten Paris'e en az CO2 ile nasıl gider?",
+      "answer": "Trenle",
+      "wrong": [
+       "Uçakla",
+       "Tek başına arabayla",
+       "Taksiyle"
+      ]
+     },
+     "Qr3PbYTvM78B": {
+      "prompt": "Biri sohbette sana sürekli hakaret ediyor ya da seni tehdit ediyor. Ne yaparsın?",
+      "answer": "Güvendiğin bir yetişkine anlatırım",
+      "wrong": [
+       "Ben de ona hakaret ederim",
+       "Bunu gizli tutarım",
+       "Herkese adresimi gönderirim"
+      ]
+     },
+     "4NFhFhL8-Jt5": {
+      "prompt": "İnternetteki bir gönderinin bir tanıtım olduğunu nasıl anlarsın?",
+      "answer": "Reklam ya da sponsorlu diye işaretlenmiştir",
+      "wrong": [
+       "Bir başlığı vardır",
+       "Uzundur",
+       "Bir fotoğrafı vardır"
+      ]
+     },
+     "8EXYAJdw04wo": {
+      "prompt": "Hangi şifre en güvenlidir?",
+      "answer": "T7#kL!9qzW",
+      "wrong": [
+       "123456",
+       "şifre",
+       "benimadım"
+      ]
+     },
+     "zpegWwtNAV5G": {
+      "prompt": "İnternette herkesin görebileceği şekilde neyi paylaşmamalısın?",
+      "answer": "Adresini ve telefon numaranı",
+      "wrong": [
+       "Bir çiçek fotoğrafı",
+       "En sevdiğin rengi",
+       "Kediler hakkında bir şaka"
+      ]
+     },
+     "mKwO9Fzvx-Dn": {
+      "prompt": "Ay'ın evreleri neden vardır?",
+      "answer": "Ay'ın aydınlık kısmını farklı açılardan görürüz",
+      "wrong": [
+       "Dünya'nın gölgesi Ay'ın üstüne düşer",
+       "Ay küçülüp yeniden büyür",
+       "Bulutlar Ay'ı örter"
+      ]
+     },
+     "BPjU6ejdW22L": {
+      "prompt": "Ay, Dünya'dan yaklaşık ne kadar uzaktadır?",
+      "answer": "Yaklaşık 384.000 km",
+      "wrong": [
+       "Yaklaşık 3.800 km",
+       "Yaklaşık 38 km",
+       "Yaklaşık 150 milyon km"
+      ]
+     },
+     "ZvyeSkBdzSG3": {
+      "prompt": "Hangi gezegende kırmızı bir leke olarak görülen dev bir fırtına vardır?",
+      "answer": "Jüpiter",
+      "wrong": [
+       "Mars",
+       "Venüs",
+       "Merkür"
+      ]
+     },
+     "LeNXHG_hxROb": {
+      "prompt": "Güneş Sistemimizin en küçük gezegeni hangisidir?",
+      "answer": "Merkür",
+      "wrong": [
+       "Mars",
+       "Venüs",
+       "Dünya"
+      ]
+     },
+     "XrKn_TTxFysN": {
+      "prompt": "Hangi gezegen Dünya gibi kayalık bir gezegendir?",
+      "answer": "Mars",
+      "wrong": [
+       "Jüpiter",
+       "Satürn",
+       "Neptün"
+      ]
+     },
+     "7Z8Ezk96IWxp": {
+      "prompt": "Kayan yıldız nedir?",
+      "answer": "Havada yanıp biten küçük bir kaya parçası",
+      "wrong": [
+       "Gökten düşen bir yıldız",
+       "Gök gürültüsüz bir şimşek",
+       "Bir uçaktan gelen ışık"
+      ]
+     },
+     "BoQdtfhpI9kn": {
+      "prompt": "\"Akşam yıldızı\" aslında bir yıldız değildir. Nedir?",
+      "answer": "Venüs gezegeni",
+      "wrong": [
+       "Mars gezegeni",
+       "Bir kuyruklu yıldız",
+       "Bir uydu"
+      ]
+     },
+     "1__OvHisjQBo": {
+      "prompt": "Trafikten ve ısıtmadan çıkan hangi gaz sera etkisini en çok artırır?",
+      "answer": "Karbondioksit",
+      "wrong": [
+       "Oksijen",
+       "Azot",
+       "Helyum"
+      ]
+     },
+     "ra0e8ZC1oiJ-": {
+      "prompt": "Hava durumu ile iklim arasındaki fark nedir?",
+      "answer": "İklim, bir yerin uzun yıllar boyunca hava durumudur",
+      "wrong": [
+       "İklim, yarının hava durumudur",
+       "İklim sadece yazın vardır",
+       "İklim, rüzgârın başka bir adıdır"
+      ]
+     },
+     "MmbWBO2Op1lJ": {
+      "prompt": "Havadaki hangi tabaka bizi Güneş'in UV ışınlarından korur?",
+      "answer": "Ozon tabakası",
+      "wrong": [
+       "Bulut tabakası",
+       "Yer kabuğu",
+       "Buz tabakası"
+      ]
+     },
+     "8BMdk0itqYsV": {
+      "prompt": "Yüksek basınç alanı genellikle nasıl bir hava getirir?",
+      "answer": "Güzel, kuru bir hava",
+      "wrong": [
+       "Şiddetli yağmur",
+       "Kar fırtınası",
+       "Her gün gök gürültülü sağanak"
+      ]
+     },
+     "x5NMLuNSpBH5": {
+      "prompt": "İklim ısınınca kar sınırına ne olur?",
+      "answer": "Daha yukarı çıkar",
+      "wrong": [
+       "Vadiye iner",
+       "Aynı kalır",
+       "Her yere daha çok kar yağar"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 6ª classe · Quiz 3",
+    "description": "60 domande per la 6ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-6-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "-lqETu_n3y29": {
+      "prompt": "Perché sulla Terra ci sono fusi orari diversi?",
+      "answer": "Non è giorno dappertutto nello stesso momento",
+      "wrong": [
+       "Gli orologi vanno a velocità diverse",
+       "Ogni Paese sceglie l'ora che preferisce",
+       "La Luna sposta l'ora"
+      ]
+     },
+     "3gj3fTNv8T_K": {
+      "prompt": "Di quanti gradi gira la Terra in un'ora?",
+      "answer": "15°",
+      "wrong": [
+       "1°",
+       "60°",
+       "360°"
+      ]
+     },
+     "MIBezGT2PCri": {
+      "prompt": "A Zurigo è mezzogiorno. Che ore sono a Londra?",
+      "answer": "Le 11",
+      "wrong": [
+       "Le 13",
+       "Mezzogiorno",
+       "Le 18"
+      ]
+     },
+     "b0KsriYCRWBI": {
+      "prompt": "In quale di queste città il sole sorge prima?",
+      "answer": "Vienna",
+      "wrong": [
+       "Ginevra",
+       "Parigi",
+       "Madrid"
+      ]
+     },
+     "Il2sKs9A-5VE": {
+      "prompt": "Da quale luogo passa il meridiano di riferimento (meridiano zero)?",
+      "answer": "Greenwich vicino a Londra",
+      "wrong": [
+       "Zurigo",
+       "Parigi",
+       "Roma"
+      ]
+     },
+     "jTO1oRBzB7bF": {
+      "prompt": "Perché ci sono le stagioni?",
+      "answer": "L'asse della Terra è inclinato",
+      "wrong": [
+       "D'estate la Terra è più vicina al Sole",
+       "D'inverno la Luna copre il Sole",
+       "D'estate il Sole diventa più caldo"
+      ]
+     },
+     "yajFiClWn6MC": {
+      "prompt": "Che cosa succede al Polo Nord d'estate?",
+      "answer": "Il sole non tramonta per settimane",
+      "wrong": [
+       "Ogni notte dura 12 ore",
+       "Cresce la foresta pluviale",
+       "Fa caldo come nel deserto"
+      ]
+     },
+     "2bPVBge0EjkA": {
+      "prompt": "Più o meno quanto fa caldo nel nucleo della Terra?",
+      "answer": "Diverse migliaia di gradi Celsius",
+      "wrong": [
+       "Circa 40 gradi Celsius",
+       "Circa 100 gradi Celsius",
+       "Meno di 0 gradi Celsius"
+      ]
+     },
+     "UZg0pVTHrkqm": {
+      "prompt": "Come si sono formate le Alpi?",
+      "answer": "Due placche della crosta terrestre si sono spinte una contro l'altra",
+      "wrong": [
+       "È esploso un vulcano enorme",
+       "È caduto un meteorite",
+       "Il vento ha ammucchiato la sabbia"
+      ]
+     },
+     "qpYvOOMEIPqa": {
+      "prompt": "Che cosa misura un sismografo?",
+      "answer": "I terremoti",
+      "wrong": [
+       "Il vento",
+       "La pioggia",
+       "La temperatura"
+      ]
+     },
+     "ZtUuBal-fbGE": {
+      "prompt": "Come si chiama una sorgente calda che spara acqua in alto nell'aria più e più volte, per esempio in Islanda?",
+      "answer": "Geyser",
+      "wrong": [
+       "Ghiacciaio",
+       "Cascata",
+       "Lago artificiale"
+      ]
+     },
+     "dnNhzMmcmqoa": {
+      "prompt": "Come si chiamano le linee immaginarie sul mappamondo che vanno dal Polo Nord al Polo Sud?",
+      "answer": "I meridiani (longitudine)",
+      "wrong": [
+       "I paralleli",
+       "Le curve di livello",
+       "I tropici"
+      ]
+     },
+     "V373S_Qx9pzc": {
+      "prompt": "Che cosa hanno tutti i rettili?",
+      "answer": "Una pelle secca coperta di squame",
+      "wrong": [
+       "Le piume",
+       "La pelliccia",
+       "Le branchie"
+      ]
+     },
+     "q84d3j-qT8Cg": {
+      "prompt": "Quale animale non è un insetto?",
+      "answer": "La zecca",
+      "wrong": [
+       "La formica",
+       "Lo scarabeo",
+       "La libellula"
+      ]
+     },
+     "LL6NFFBTodGH": {
+      "prompt": "A quale gruppo di animali appartiene il porcellino di terra, che vive sotto i sassi e tra le foglie secche?",
+      "answer": "Crostacei",
+      "wrong": [
+       "Insetti",
+       "Aracnidi",
+       "Vermi"
+      ]
+     },
+     "RT9j-_NqgTzA": {
+      "prompt": "Qual è la parte più grande di un fungo, nascosta nel terreno?",
+      "answer": "Una rete di fili sottili (micelio)",
+      "wrong": [
+       "Una grossa radice come quella di un albero",
+       "Un bulbo",
+       "Un grosso seme"
+      ]
+     },
+     "k_298c02LmFW": {
+      "prompt": "Quale mammifero depone le uova?",
+      "answer": "L'ornitorinco",
+      "wrong": [
+       "Il delfino",
+       "Il pipistrello",
+       "Il canguro"
+      ]
+     },
+     "lu0faJ1w2cT6": {
+      "prompt": "Quante braccia ha un polpo?",
+      "answer": "8",
+      "wrong": [
+       "4",
+       "6",
+       "12"
+      ]
+     },
+     "6rw_GQLQaZkN": {
+      "prompt": "Che cosa c'è sulla Lista rossa?",
+      "answer": "Specie di animali e piante in pericolo",
+      "wrong": [
+       "Funghi velenosi",
+       "Cibi cari",
+       "Giocattoli vietati"
+      ]
+     },
+     "IAC-zs_s5Amg": {
+      "prompt": "Come puoi aiutare la biodiversità nell'orto della scuola?",
+      "answer": "Un prato fiorito invece di un prato rasato",
+      "wrong": [
+       "Tanto cemento",
+       "Tagliare l'erba ogni settimana",
+       "Veleno contro gli insetti"
+      ]
+     },
+     "3Zb64GqiyY_A": {
+      "prompt": "A che cosa serve un hotel per insetti?",
+      "answer": "Come posto per fare il nido per le api selvatiche",
+      "wrong": [
+       "Come mangiatoia per gli uccelli",
+       "Come casetta per i ricci",
+       "Come trappola per le zanzare"
+      ]
+     },
+     "6K7cuYGYuF6o": {
+      "prompt": "Quale grande rapace era scomparso dalla Svizzera e vive di nuovo nelle Alpi grazie alla liberazione in natura?",
+      "answer": "Il gipeto",
+      "wrong": [
+       "L'aquila reale",
+       "Il nibbio reale",
+       "La poiana"
+      ]
+     },
+     "808PyYnKs1P5": {
+      "prompt": "Come si è adattato il cactus al deserto secco?",
+      "answer": "Tiene l'acqua nel suo fusto spesso",
+      "wrong": [
+       "Ha foglie enormi e sottili",
+       "Beve acqua di mare",
+       "Cresce solo nella neve"
+      ]
+     },
+     "K-KK29Z3yIOI": {
+      "prompt": "Che cos'è un parassita?",
+      "answer": "Un essere vivente che vive a spese di un altro",
+      "wrong": [
+       "Un animale che mangia solo piante",
+       "Un animale in letargo",
+       "Una pianta senza foglie"
+      ]
+     },
+     "ZGH-HYulLqAs": {
+      "prompt": "In quale unità misuriamo quante volte una cosa vibra al secondo (l'altezza del suono)?",
+      "answer": "Hertz",
+      "wrong": [
+       "Decibel",
+       "Volt",
+       "Metri"
+      ]
+     },
+     "du4m7KcFVGkd": {
+      "prompt": "Conti 3 secondi tra il lampo e il tuono. Più o meno quanto è lontano il temporale?",
+      "answer": "1 km",
+      "wrong": [
+       "10 m",
+       "3 km",
+       "100 km"
+      ]
+     },
+     "jUGeDOS9ZBsh": {
+      "prompt": "Che cosa smorza meglio il suono in una stanza?",
+      "answer": "Tappeti e tende",
+      "wrong": [
+       "Pareti lisce di cemento",
+       "Finestre grandi",
+       "Un pavimento di piastrelle"
+      ]
+     },
+     "5nxw-abO9Z3Q": {
+      "prompt": "Quale animale trova la strada di notte con gli ultrasuoni e la loro eco?",
+      "answer": "Il pipistrello",
+      "wrong": [
+       "Il gufo",
+       "Il riccio",
+       "Il gatto"
+      ]
+     },
+     "xHiOH6YDVHeX": {
+      "prompt": "Più una cosa vibra veloce, più il suono è …",
+      "answer": "acuto",
+      "wrong": [
+       "grave",
+       "debole",
+       "corto"
+      ]
+     },
+     "FflyW_BmBCWh": {
+      "prompt": "In quale unità si misura il volume del suono?",
+      "answer": "Decibel",
+      "wrong": [
+       "Hertz",
+       "Volt",
+       "Watt"
+      ]
+     },
+     "EhAbrS5m7TrW": {
+      "prompt": "Quale materiale lascia passare la luce, ma non ci si vede bene attraverso (è traslucido)?",
+      "answer": "Il vetro smerigliato",
+      "wrong": [
+       "Il vetro della finestra",
+       "Un'asse di legno",
+       "La carta stagnola"
+      ]
+     },
+     "Swrjybar9150": {
+      "prompt": "Da quali tre colori di luce uno schermo forma tutti i suoi colori?",
+      "answer": "Rosso, verde e blu",
+      "wrong": [
+       "Rosso, giallo e blu",
+       "Nero, bianco e grigio",
+       "Giallo, arancione e viola"
+      ]
+     },
+     "nDbhWpKlGnHc": {
+      "prompt": "Perché una cannuccia in un bicchiere d'acqua sembra piegata?",
+      "answer": "La luce devia sulla superficie dell'acqua",
+      "wrong": [
+       "La cannuccia diventa molle",
+       "L'acqua la piega",
+       "L'acqua è fredda"
+      ]
+     },
+     "T4k7IUcyuChF": {
+      "prompt": "Che cosa vuol dire essere miope?",
+      "answer": "Vedi sfocate le cose lontane",
+      "wrong": [
+       "Vedi sfocate le cose vicine",
+       "Non vedi i colori",
+       "Vedi solo per poco tempo"
+      ]
+     },
+     "rQQ4VZnQwTh8": {
+      "prompt": "A che cosa ci servono due occhi invece di uno?",
+      "answer": "A vedere in 3D e a capire le distanze",
+      "wrong": [
+       "A far dormire un occhio",
+       "A vedere i colori",
+       "A vedere al buio"
+      ]
+     },
+     "y8rnwIp7iz-f": {
+      "prompt": "Perché vediamo rossa una macchina rossa?",
+      "answer": "Rimanda soprattutto la luce rossa",
+      "wrong": [
+       "Assorbe la luce rossa",
+       "Si illumina di rosso da sola",
+       "I nostri occhi sono rossi"
+      ]
+     },
+     "ssWKH9IXw2VO": {
+      "prompt": "Che cosa vuol dire comprare locale?",
+      "answer": "Comprare prodotti della zona",
+      "wrong": [
+       "Fare la spesa solo all'estero",
+       "Ordinare solo online",
+       "Comprare solo dolciumi"
+      ]
+     },
+     "MPGjQNedB4hD": {
+      "prompt": "Che cosa fai durante un apprendistato?",
+      "answer": "Impari un mestiere in un'azienda e alla scuola professionale",
+      "wrong": [
+       "Studi all'università",
+       "Vai solo in vacanza",
+       "Vai solo al liceo"
+      ]
+     },
+     "XryJxN27SCK7": {
+      "prompt": "Che cosa garantisce sul cibo il marchio con la gemma (Knospe)?",
+      "answer": "Agricoltura biologica",
+      "wrong": [
+       "Il prezzo più basso",
+       "Una provenienza d'oltremare",
+       "Zucchero in più"
+      ]
+     },
+     "Te7PPKoDzJWa": {
+      "prompt": "Tante persone vogliono un prodotto, ma ce n'è poco. Che cosa succede di solito al prezzo?",
+      "answer": "Sale",
+      "wrong": [
+       "Scende",
+       "Resta sempre uguale",
+       "Il prodotto diventa gratis"
+      ]
+     },
+     "0DoeH0U1eB-y": {
+      "prompt": "Che cosa pagano il Comune, il Cantone e la Confederazione con le imposte?",
+      "answer": "Scuole, strade e ospedali",
+      "wrong": [
+       "Le tue vacanze",
+       "La paghetta",
+       "La tua spesa"
+      ]
+     },
+     "j6IDVFINt-xZ": {
+      "prompt": "Che cosa aiuta contro lo spreco di cibo?",
+      "answer": "Mangiare gli avanzi il giorno dopo",
+      "wrong": [
+       "Comprare più del necessario",
+       "Buttare via il pane di ieri",
+       "Comprare solo frutta perfetta"
+      ]
+     },
+     "sKR-oI0VBJ-X": {
+      "prompt": "Che cosa mostra l'impronta ecologica?",
+      "answer": "Quanta natura serve a una persona per il suo modo di vivere",
+      "wrong": [
+       "Il numero di scarpe",
+       "Le tracce degli animali nel bosco",
+       "Quanti passi fai al giorno"
+      ]
+     },
+     "ORs1iimYbOjF": {
+      "prompt": "Come viaggia da Zurigo a Parigi una persona con meno CO2?",
+      "answer": "In treno",
+      "wrong": [
+       "In aereo",
+       "Da sola in auto",
+       "In taxi"
+      ]
+     },
+     "Qr3PbYTvM78B": {
+      "prompt": "Qualcuno continua a insultarti o minacciarti in una chat. Che cosa fai?",
+      "answer": "Lo dico a un adulto di fiducia",
+      "wrong": [
+       "Lo insulto anch'io",
+       "Tengo il segreto",
+       "Mando a tutti il mio indirizzo"
+      ]
+     },
+     "4NFhFhL8-Jt5": {
+      "prompt": "Come capisci che un post su Internet è una pubblicità?",
+      "answer": "È segnato come annuncio o sponsorizzato",
+      "wrong": [
+       "Ha un titolo",
+       "È lungo",
+       "Ha una foto"
+      ]
+     },
+     "8EXYAJdw04wo": {
+      "prompt": "Quale password è la più sicura?",
+      "answer": "T7#kL!9qzW",
+      "wrong": [
+       "123456",
+       "password",
+       "ilmionome"
+      ]
+     },
+     "zpegWwtNAV5G": {
+      "prompt": "Che cosa non dovresti pubblicare in pubblico su Internet?",
+      "answer": "Il tuo indirizzo e il tuo numero di telefono",
+      "wrong": [
+       "La foto di un fiore",
+       "Il tuo colore preferito",
+       "Una barzelletta sui gatti"
+      ]
+     },
+     "mKwO9Fzvx-Dn": {
+      "prompt": "Perché ci sono le fasi della Luna?",
+      "answer": "Vediamo la parte illuminata della Luna da angoli diversi",
+      "wrong": [
+       "L'ombra della Terra cade sulla Luna",
+       "La Luna si rimpicciolisce e poi ricresce",
+       "Le nuvole coprono la Luna"
+      ]
+     },
+     "BPjU6ejdW22L": {
+      "prompt": "Più o meno quanto è lontana la Luna dalla Terra?",
+      "answer": "Circa 384 000 km",
+      "wrong": [
+       "Circa 3800 km",
+       "Circa 38 km",
+       "Circa 150 milioni di km"
+      ]
+     },
+     "ZvyeSkBdzSG3": {
+      "prompt": "Su quale pianeta infuria una tempesta gigante che si vede come una macchia rossa?",
+      "answer": "Giove",
+      "wrong": [
+       "Marte",
+       "Venere",
+       "Mercurio"
+      ]
+     },
+     "LeNXHG_hxROb": {
+      "prompt": "Qual è il pianeta più piccolo del nostro sistema solare?",
+      "answer": "Mercurio",
+      "wrong": [
+       "Marte",
+       "Venere",
+       "La Terra"
+      ]
+     },
+     "XrKn_TTxFysN": {
+      "prompt": "Quale pianeta è roccioso come la Terra?",
+      "answer": "Marte",
+      "wrong": [
+       "Giove",
+       "Saturno",
+       "Nettuno"
+      ]
+     },
+     "7Z8Ezk96IWxp": {
+      "prompt": "Che cos'è una stella cadente?",
+      "answer": "Un pezzetto di roccia che brucia nell'aria",
+      "wrong": [
+       "Una stella che cade dal cielo",
+       "Un lampo senza tuono",
+       "Una luce di un aereo"
+      ]
+     },
+     "BoQdtfhpI9kn": {
+      "prompt": "La \"stella della sera\" non è affatto una stella. Che cos'è?",
+      "answer": "Il pianeta Venere",
+      "wrong": [
+       "Il pianeta Marte",
+       "Una cometa",
+       "Un satellite"
+      ]
+     },
+     "1__OvHisjQBo": {
+      "prompt": "Quale gas del traffico e dei riscaldamenti rafforza di più l'effetto serra?",
+      "answer": "L'anidride carbonica",
+      "wrong": [
+       "L'ossigeno",
+       "L'azoto",
+       "L'elio"
+      ]
+     },
+     "ra0e8ZC1oiJ-": {
+      "prompt": "Qual è la differenza tra tempo meteorologico e clima?",
+      "answer": "Il clima è il tempo di un luogo nel corso di molti anni",
+      "wrong": [
+       "Il clima è il tempo di domani",
+       "Il clima c'è solo d'estate",
+       "Il clima è un'altra parola per vento"
+      ]
+     },
+     "MmbWBO2Op1lJ": {
+      "prompt": "Quale strato dell'aria ci protegge dai raggi UV del sole?",
+      "answer": "Lo strato di ozono",
+      "wrong": [
+       "Lo strato di nuvole",
+       "La crosta terrestre",
+       "Lo strato di ghiaccio"
+      ]
+     },
+     "8BMdk0itqYsV": {
+      "prompt": "Che tempo porta di solito una zona di alta pressione?",
+      "answer": "Tempo bello e asciutto",
+      "wrong": [
+       "Pioggia forte",
+       "Una tempesta di neve",
+       "Temporali ogni giorno"
+      ]
+     },
+     "x5NMLuNSpBH5": {
+      "prompt": "Che cosa succede al limite delle nevicate quando il clima si riscalda?",
+      "answer": "Sale più in alto",
+      "wrong": [
+       "Scende a valle",
+       "Resta uguale",
+       "Nevica di più dappertutto"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 6.º curso · Quiz 3",
+    "description": "60 preguntas para el 6.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-6-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "-lqETu_n3y29": {
+      "prompt": "¿Por qué hay distintas zonas horarias en la Tierra?",
+      "answer": "No es de día en todas partes a la vez",
+      "wrong": [
+       "Los relojes van a distintas velocidades",
+       "Cada país elige su hora favorita",
+       "La Luna mueve la hora"
+      ]
+     },
+     "3gj3fTNv8T_K": {
+      "prompt": "¿Cuántos grados gira la Tierra en una hora?",
+      "answer": "15°",
+      "wrong": [
+       "1°",
+       "60°",
+       "360°"
+      ]
+     },
+     "MIBezGT2PCri": {
+      "prompt": "En Zurich son las 12 del mediodía. ¿Qué hora es en Londres?",
+      "answer": "Las 11 de la mañana",
+      "wrong": [
+       "La 1 de la tarde",
+       "Las 12 del mediodía",
+       "Las 6 de la tarde"
+      ]
+     },
+     "b0KsriYCRWBI": {
+      "prompt": "¿En cuál de estas ciudades sale antes el sol?",
+      "answer": "Viena",
+      "wrong": [
+       "Ginebra",
+       "París",
+       "Madrid"
+      ]
+     },
+     "Il2sKs9A-5VE": {
+      "prompt": "¿Por qué lugar pasa el meridiano cero?",
+      "answer": "Greenwich, cerca de Londres",
+      "wrong": [
+       "Zurich",
+       "París",
+       "Roma"
+      ]
+     },
+     "jTO1oRBzB7bF": {
+      "prompt": "¿Por qué hay estaciones del año?",
+      "answer": "El eje de la Tierra está inclinado",
+      "wrong": [
+       "En verano la Tierra está más cerca del Sol",
+       "En invierno la Luna tapa el Sol",
+       "En verano el Sol se calienta más"
+      ]
+     },
+     "yajFiClWn6MC": {
+      "prompt": "¿Qué pasa en el Polo Norte en verano?",
+      "answer": "El sol no se pone durante semanas",
+      "wrong": [
+       "Cada noche dura 12 horas",
+       "Crece selva tropical",
+       "Hace calor de desierto"
+      ]
+     },
+     "2bPVBge0EjkA": {
+      "prompt": "¿Más o menos qué temperatura hay en el núcleo de la Tierra?",
+      "answer": "Varios miles de grados Celsius",
+      "wrong": [
+       "Unos 40 grados Celsius",
+       "Unos 100 grados Celsius",
+       "Menos de 0 grados Celsius"
+      ]
+     },
+     "UZg0pVTHrkqm": {
+      "prompt": "¿Cómo se formaron los Alpes?",
+      "answer": "Dos placas de la corteza terrestre chocaron y se empujaron",
+      "wrong": [
+       "Entró en erupción un volcán enorme",
+       "Cayó un meteorito",
+       "El viento amontonó arena"
+      ]
+     },
+     "qpYvOOMEIPqa": {
+      "prompt": "¿Qué mide un sismógrafo?",
+      "answer": "Terremotos",
+      "wrong": [
+       "Viento",
+       "Lluvia",
+       "Temperatura"
+      ]
+     },
+     "ZtUuBal-fbGE": {
+      "prompt": "¿Cómo se llama una fuente caliente que lanza agua muy alto una y otra vez, por ejemplo en Islandia?",
+      "answer": "Géiser",
+      "wrong": [
+       "Glaciar",
+       "Cascada",
+       "Embalse"
+      ]
+     },
+     "dnNhzMmcmqoa": {
+      "prompt": "¿Cómo se llaman las líneas imaginarias del globo terráqueo que van del Polo Norte al Polo Sur?",
+      "answer": "Meridianos (longitud)",
+      "wrong": [
+       "Paralelos (latitud)",
+       "Curvas de nivel",
+       "Trópicos"
+      ]
+     },
+     "V373S_Qx9pzc": {
+      "prompt": "¿Qué tienen todos los reptiles?",
+      "answer": "Piel seca con escamas",
+      "wrong": [
+       "Plumas",
+       "Pelo",
+       "Branquias"
+      ]
+     },
+     "q84d3j-qT8Cg": {
+      "prompt": "¿Qué animal no es un insecto?",
+      "answer": "La garrapata",
+      "wrong": [
+       "La hormiga",
+       "El escarabajo",
+       "La libélula"
+      ]
+     },
+     "LL6NFFBTodGH": {
+      "prompt": "¿A qué grupo de animales pertenece la cochinilla de la humedad, que vive bajo las piedras y entre las hojas secas?",
+      "answer": "Crustáceos",
+      "wrong": [
+       "Insectos",
+       "Arácnidos",
+       "Gusanos"
+      ]
+     },
+     "RT9j-_NqgTzA": {
+      "prompt": "¿Cuál es la parte más grande de un hongo, escondida en el suelo?",
+      "answer": "Una red de hilos finos (micelio)",
+      "wrong": [
+       "Una raíz gruesa como la de un árbol",
+       "Un bulbo",
+       "Una semilla grande"
+      ]
+     },
+     "k_298c02LmFW": {
+      "prompt": "¿Qué mamífero pone huevos?",
+      "answer": "El ornitorrinco",
+      "wrong": [
+       "El delfín",
+       "El murciélago",
+       "El canguro"
+      ]
+     },
+     "lu0faJ1w2cT6": {
+      "prompt": "¿Cuántos brazos tiene un pulpo?",
+      "answer": "8",
+      "wrong": [
+       "4",
+       "6",
+       "12"
+      ]
+     },
+     "6rw_GQLQaZkN": {
+      "prompt": "¿Qué aparece en la Lista Roja?",
+      "answer": "Especies de animales y plantas en peligro",
+      "wrong": [
+       "Setas venenosas",
+       "Comida cara",
+       "Juguetes prohibidos"
+      ]
+     },
+     "IAC-zs_s5Amg": {
+      "prompt": "¿Cómo puedes ayudar a la biodiversidad en el huerto de la escuela?",
+      "answer": "Con un prado de flores en lugar de césped",
+      "wrong": [
+       "Con mucho hormigón",
+       "Cortando la hierba cada semana",
+       "Con veneno contra los insectos"
+      ]
+     },
+     "3Zb64GqiyY_A": {
+      "prompt": "¿Para qué se construye un hotel de insectos?",
+      "answer": "Como lugar para anidar de las abejas silvestres",
+      "wrong": [
+       "Como comedero para pájaros",
+       "Como casa para erizos",
+       "Como trampa para mosquitos"
+      ]
+     },
+     "6K7cuYGYuF6o": {
+      "prompt": "¿Qué gran ave rapaz desapareció de Suiza y vuelve a vivir en los Alpes gracias a que la soltaron en libertad?",
+      "answer": "El quebrantahuesos",
+      "wrong": [
+       "El águila real",
+       "El milano real",
+       "El busardo ratonero"
+      ]
+     },
+     "808PyYnKs1P5": {
+      "prompt": "¿Cómo está adaptado un cactus al desierto seco?",
+      "answer": "Guarda agua en su tallo grueso",
+      "wrong": [
+       "Tiene hojas enormes y finas",
+       "Bebe agua de mar",
+       "Solo crece en la nieve"
+      ]
+     },
+     "K-KK29Z3yIOI": {
+      "prompt": "¿Qué es un parásito?",
+      "answer": "Un ser vivo que vive a costa de otro",
+      "wrong": [
+       "Un animal que solo come plantas",
+       "Un animal que hiberna",
+       "Una planta sin hojas"
+      ]
+     },
+     "ZGH-HYulLqAs": {
+      "prompt": "¿En qué unidad medimos cuántas veces vibra algo por segundo (lo agudo o grave que es un sonido)?",
+      "answer": "Hercio",
+      "wrong": [
+       "Decibelio",
+       "Voltio",
+       "Metro"
+      ]
+     },
+     "du4m7KcFVGkd": {
+      "prompt": "Cuentas 3 segundos entre el rayo y el trueno. ¿Más o menos a qué distancia está la tormenta?",
+      "answer": "1 km",
+      "wrong": [
+       "10 m",
+       "3 km",
+       "100 km"
+      ]
+     },
+     "jUGeDOS9ZBsh": {
+      "prompt": "¿Qué amortigua mejor el sonido en una habitación?",
+      "answer": "Alfombras y cortinas",
+      "wrong": [
+       "Paredes lisas de hormigón",
+       "Ventanas grandes",
+       "Un suelo de baldosas"
+      ]
+     },
+     "5nxw-abO9Z3Q": {
+      "prompt": "¿Qué animal se orienta de noche con ultrasonidos y su eco?",
+      "answer": "El murciélago",
+      "wrong": [
+       "El búho",
+       "El erizo",
+       "El gato"
+      ]
+     },
+     "xHiOH6YDVHeX": {
+      "prompt": "Cuanto más rápido vibra algo, más … es el sonido.",
+      "answer": "agudo",
+      "wrong": [
+       "grave",
+       "suave",
+       "corto"
+      ]
+     },
+     "FflyW_BmBCWh": {
+      "prompt": "¿En qué unidad se mide el volumen del sonido?",
+      "answer": "Decibelio",
+      "wrong": [
+       "Hercio",
+       "Voltio",
+       "Vatio"
+      ]
+     },
+     "EhAbrS5m7TrW": {
+      "prompt": "¿Qué material deja pasar la luz, pero no se ve claramente a través de él (es translúcido)?",
+      "answer": "Vidrio esmerilado",
+      "wrong": [
+       "Vidrio de ventana",
+       "Una tabla de madera",
+       "Papel de aluminio"
+      ]
+     },
+     "Swrjybar9150": {
+      "prompt": "¿Con qué tres colores de luz forma una pantalla todos sus colores?",
+      "answer": "Rojo, verde y azul",
+      "wrong": [
+       "Rojo, amarillo y azul",
+       "Negro, blanco y gris",
+       "Amarillo, naranja y violeta"
+      ]
+     },
+     "nDbhWpKlGnHc": {
+      "prompt": "¿Por qué una pajita en un vaso de agua parece quebrada?",
+      "answer": "La luz se desvía en la superficie del agua",
+      "wrong": [
+       "La pajita se ablanda",
+       "El agua la dobla",
+       "El agua está fría"
+      ]
+     },
+     "T4k7IUcyuChF": {
+      "prompt": "¿Qué significa ser miope?",
+      "answer": "Ves borroso lo que está lejos",
+      "wrong": [
+       "Ves borroso lo que está cerca",
+       "No ves los colores",
+       "Solo puedes ver poco tiempo"
+      ]
+     },
+     "rQQ4VZnQwTh8": {
+      "prompt": "¿Para qué nos sirven dos ojos en lugar de uno?",
+      "answer": "Para ver en 3D y calcular distancias",
+      "wrong": [
+       "Para que un ojo pueda dormir",
+       "Para ver los colores",
+       "Para ver en la oscuridad"
+      ]
+     },
+     "y8rnwIp7iz-f": {
+      "prompt": "¿Por qué vemos rojo un coche rojo?",
+      "answer": "Refleja sobre todo la luz roja",
+      "wrong": [
+       "Absorbe la luz roja",
+       "Brilla en rojo por sí mismo",
+       "Nuestros ojos son rojos"
+      ]
+     },
+     "ssWKH9IXw2VO": {
+      "prompt": "¿Qué significa comprar productos locales?",
+      "answer": "Comprar cosas de cerca",
+      "wrong": [
+       "Comprar solo en el extranjero",
+       "Pedir solo por internet",
+       "Comprar solo golosinas"
+      ]
+     },
+     "MPGjQNedB4hD": {
+      "prompt": "¿Qué haces durante un aprendizaje profesional?",
+      "answer": "Aprendes un oficio en una empresa y en la escuela profesional",
+      "wrong": [
+       "Estudias en la universidad",
+       "Solo te vas de vacaciones",
+       "Solo vas al instituto"
+      ]
+     },
+     "XryJxN27SCK7": {
+      "prompt": "¿Qué garantiza en los alimentos la etiqueta con el brote (Knospe)?",
+      "answer": "Agricultura ecológica",
+      "wrong": [
+       "El precio más bajo",
+       "Un origen de ultramar",
+       "Azúcar extra"
+      ]
+     },
+     "Te7PPKoDzJWa": {
+      "prompt": "Mucha gente quiere un producto, pero hay muy poco. ¿Qué suele pasar con el precio?",
+      "answer": "Sube",
+      "wrong": [
+       "Baja",
+       "Se queda siempre igual",
+       "El producto pasa a ser gratis"
+      ]
+     },
+     "0DoeH0U1eB-y": {
+      "prompt": "¿Qué pagan el municipio, el cantón y la Confederación con los impuestos?",
+      "answer": "Escuelas, carreteras y hospitales",
+      "wrong": [
+       "Tus propias vacaciones",
+       "La paga",
+       "Tu compra"
+      ]
+     },
+     "j6IDVFINt-xZ": {
+      "prompt": "¿Qué ayuda contra el desperdicio de comida?",
+      "answer": "Comer las sobras al día siguiente",
+      "wrong": [
+       "Comprar más de lo que necesitas",
+       "Tirar el pan de ayer",
+       "Comprar solo fruta perfecta"
+      ]
+     },
+     "sKR-oI0VBJ-X": {
+      "prompt": "¿Qué muestra la huella ecológica?",
+      "answer": "Cuánta naturaleza necesita una persona para su forma de vida",
+      "wrong": [
+       "La talla de zapato",
+       "Las huellas de animales en el bosque",
+       "Cuántos pasos das al día"
+      ]
+     },
+     "ORs1iimYbOjF": {
+      "prompt": "¿Cómo viaja una persona de Zurich a París con menos CO2?",
+      "answer": "En tren",
+      "wrong": [
+       "En avión",
+       "Sola en coche",
+       "En taxi"
+      ]
+     },
+     "Qr3PbYTvM78B": {
+      "prompt": "Alguien te insulta o te amenaza una y otra vez en un chat. ¿Qué haces?",
+      "answer": "Se lo cuento a un adulto de confianza",
+      "wrong": [
+       "Le insulto yo también",
+       "Lo guardo en secreto",
+       "Mando mi dirección a todo el mundo"
+      ]
+     },
+     "4NFhFhL8-Jt5": {
+      "prompt": "¿Cómo sabes que una publicación en internet es publicidad?",
+      "answer": "Está marcada como anuncio o patrocinada",
+      "wrong": [
+       "Tiene un título",
+       "Es larga",
+       "Tiene una foto"
+      ]
+     },
+     "8EXYAJdw04wo": {
+      "prompt": "¿Qué contraseña es la más segura?",
+      "answer": "T7#kL!9qzW",
+      "wrong": [
+       "123456",
+       "contraseña",
+       "minombre"
+      ]
+     },
+     "zpegWwtNAV5G": {
+      "prompt": "¿Qué no deberías publicar abiertamente en internet?",
+      "answer": "Tu dirección y tu número de teléfono",
+      "wrong": [
+       "La foto de una flor",
+       "Tu color favorito",
+       "Un chiste sobre gatos"
+      ]
+     },
+     "mKwO9Fzvx-Dn": {
+      "prompt": "¿Por qué hay fases de la Luna?",
+      "answer": "Vemos la parte iluminada de la Luna desde distintos ángulos",
+      "wrong": [
+       "La sombra de la Tierra cae sobre la Luna",
+       "La Luna se encoge y vuelve a crecer",
+       "Las nubes tapan la Luna"
+      ]
+     },
+     "BPjU6ejdW22L": {
+      "prompt": "¿Más o menos a qué distancia está la Luna de la Tierra?",
+      "answer": "Unos 384 000 km",
+      "wrong": [
+       "Unos 3800 km",
+       "Unos 38 km",
+       "Unos 150 millones de km"
+      ]
+     },
+     "ZvyeSkBdzSG3": {
+      "prompt": "¿En qué planeta hay una tormenta gigante que se ve como una mancha roja?",
+      "answer": "Júpiter",
+      "wrong": [
+       "Marte",
+       "Venus",
+       "Mercurio"
+      ]
+     },
+     "LeNXHG_hxROb": {
+      "prompt": "¿Cuál es el planeta más pequeño de nuestro sistema solar?",
+      "answer": "Mercurio",
+      "wrong": [
+       "Marte",
+       "Venus",
+       "La Tierra"
+      ]
+     },
+     "XrKn_TTxFysN": {
+      "prompt": "¿Qué planeta es rocoso como la Tierra?",
+      "answer": "Marte",
+      "wrong": [
+       "Júpiter",
+       "Saturno",
+       "Neptuno"
+      ]
+     },
+     "7Z8Ezk96IWxp": {
+      "prompt": "¿Qué es una estrella fugaz?",
+      "answer": "Un trocito de roca que se quema en el aire",
+      "wrong": [
+       "Una estrella que cae del cielo",
+       "Un rayo sin trueno",
+       "La luz de un avión"
+      ]
+     },
+     "BoQdtfhpI9kn": {
+      "prompt": "La «estrella de la tarde» no es una estrella. ¿Qué es?",
+      "answer": "El planeta Venus",
+      "wrong": [
+       "El planeta Marte",
+       "Un cometa",
+       "Un satélite"
+      ]
+     },
+     "1__OvHisjQBo": {
+      "prompt": "¿Qué gas del tráfico y la calefacción refuerza más el efecto invernadero?",
+      "answer": "Dióxido de carbono",
+      "wrong": [
+       "Oxígeno",
+       "Nitrógeno",
+       "Helio"
+      ]
+     },
+     "ra0e8ZC1oiJ-": {
+      "prompt": "¿Cuál es la diferencia entre el tiempo y el clima?",
+      "answer": "El clima es el tiempo de un lugar durante muchos años",
+      "wrong": [
+       "El clima es el tiempo de mañana",
+       "El clima solo existe en verano",
+       "El clima es otra palabra para el viento"
+      ]
+     },
+     "MmbWBO2Op1lJ": {
+      "prompt": "¿Qué capa del aire nos protege de los rayos UV del Sol?",
+      "answer": "La capa de ozono",
+      "wrong": [
+       "La capa de nubes",
+       "La corteza terrestre",
+       "La capa de hielo"
+      ]
+     },
+     "8BMdk0itqYsV": {
+      "prompt": "¿Qué tiempo suele traer una zona de altas presiones?",
+      "answer": "Buen tiempo y seco",
+      "wrong": [
+       "Lluvia fuerte",
+       "Una tormenta de nieve",
+       "Tormentas todos los días"
+      ]
+     },
+     "x5NMLuNSpBH5": {
+      "prompt": "¿Qué pasa con la cota de nieve cuando el clima se calienta?",
+      "answer": "Sube más arriba",
+      "wrong": [
+       "Baja hasta el valle",
+       "Se queda igual",
+       "Nieva más en todas partes"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 6 класс · Викторина 3",
+    "description": "60 вопросов для 6 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-6-3-quiz": "Викторина 3"
+    },
+    "cards": {
+     "-lqETu_n3y29": {
+      "prompt": "Почему на Земле есть разные часовые пояса?",
+      "answer": "Не везде одновременно день",
+      "wrong": [
+       "Часы идут с разной скоростью",
+       "Каждая страна выбирает любимое время",
+       "Луна сдвигает время"
+      ]
+     },
+     "3gj3fTNv8T_K": {
+      "prompt": "На сколько градусов Земля поворачивается за один час?",
+      "answer": "15°",
+      "wrong": [
+       "1°",
+       "60°",
+       "360°"
+      ]
+     },
+     "MIBezGT2PCri": {
+      "prompt": "В Цюрихе 12 часов дня. Сколько времени в Лондоне?",
+      "answer": "11 часов",
+      "wrong": [
+       "13 часов",
+       "12 часов",
+       "18 часов"
+      ]
+     },
+     "b0KsriYCRWBI": {
+      "prompt": "В каком из этих городов солнце встаёт раньше всего?",
+      "answer": "Вена",
+      "wrong": [
+       "Женева",
+       "Париж",
+       "Мадрид"
+      ]
+     },
+     "Il2sKs9A-5VE": {
+      "prompt": "Через какое место проходит нулевой меридиан?",
+      "answer": "Гринвич возле Лондона",
+      "wrong": [
+       "Цюрих",
+       "Париж",
+       "Рим"
+      ]
+     },
+     "jTO1oRBzB7bF": {
+      "prompt": "Почему бывают времена года?",
+      "answer": "Земная ось наклонена",
+      "wrong": [
+       "Летом Земля ближе к Солнцу",
+       "Зимой Луна закрывает Солнце",
+       "Летом Солнце становится горячее"
+      ]
+     },
+     "yajFiClWn6MC": {
+      "prompt": "Что бывает летом на Северном полюсе?",
+      "answer": "Солнце неделями не заходит",
+      "wrong": [
+       "Каждая ночь длится 12 часов",
+       "Растёт тропический лес",
+       "Жара как в пустыне"
+      ]
+     },
+     "2bPVBge0EjkA": {
+      "prompt": "Какая примерно температура в ядре Земли?",
+      "answer": "Несколько тысяч градусов Цельсия",
+      "wrong": [
+       "Около 40 градусов Цельсия",
+       "Около 100 градусов Цельсия",
+       "Ниже 0 градусов Цельсия"
+      ]
+     },
+     "UZg0pVTHrkqm": {
+      "prompt": "Как образовались Альпы?",
+      "answer": "Две плиты земной коры надвинулись друг на друга",
+      "wrong": [
+       "Извергся огромный вулкан",
+       "Упал метеорит",
+       "Ветер насыпал песок"
+      ]
+     },
+     "qpYvOOMEIPqa": {
+      "prompt": "Что измеряет сейсмограф?",
+      "answer": "Землетрясения",
+      "wrong": [
+       "Ветер",
+       "Дождь",
+       "Температуру"
+      ]
+     },
+     "ZtUuBal-fbGE": {
+      "prompt": "Как называется горячий источник, который снова и снова выбрасывает воду высоко в воздух, например в Исландии?",
+      "answer": "Гейзер",
+      "wrong": [
+       "Ледник",
+       "Водопад",
+       "Водохранилище"
+      ]
+     },
+     "dnNhzMmcmqoa": {
+      "prompt": "Как называются воображаемые линии на глобусе, которые идут от Северного полюса к Южному?",
+      "answer": "Линии долготы (меридианы)",
+      "wrong": [
+       "Линии широты",
+       "Горизонтали",
+       "Тропики"
+      ]
+     },
+     "V373S_Qx9pzc": {
+      "prompt": "Что есть у всех рептилий?",
+      "answer": "Сухая чешуйчатая кожа",
+      "wrong": [
+       "Перья",
+       "Мех",
+       "Жабры"
+      ]
+     },
+     "q84d3j-qT8Cg": {
+      "prompt": "Какое животное не насекомое?",
+      "answer": "Клещ",
+      "wrong": [
+       "Муравей",
+       "Жук",
+       "Стрекоза"
+      ]
+     },
+     "LL6NFFBTodGH": {
+      "prompt": "К какой группе животных относится мокрица, которая живёт под камнями и в опавшей листве?",
+      "answer": "Ракообразные",
+      "wrong": [
+       "Насекомые",
+       "Паукообразные",
+       "Черви"
+      ]
+     },
+     "RT9j-_NqgTzA": {
+      "prompt": "Какая часть гриба самая большая и спрятана в земле?",
+      "answer": "Сеть тонких нитей (мицелий)",
+      "wrong": [
+       "Толстый корень, как у дерева",
+       "Луковица",
+       "Большое семя"
+      ]
+     },
+     "k_298c02LmFW": {
+      "prompt": "Какое млекопитающее откладывает яйца?",
+      "answer": "Утконос",
+      "wrong": [
+       "Дельфин",
+       "Летучая мышь",
+       "Кенгуру"
+      ]
+     },
+     "lu0faJ1w2cT6": {
+      "prompt": "Сколько щупалец у спрута?",
+      "answer": "8",
+      "wrong": [
+       "4",
+       "6",
+       "12"
+      ]
+     },
+     "6rw_GQLQaZkN": {
+      "prompt": "Что входит в Красный список?",
+      "answer": "Виды животных и растений под угрозой исчезновения",
+      "wrong": [
+       "Ядовитые грибы",
+       "Дорогие продукты",
+       "Запрещённые игрушки"
+      ]
+     },
+     "IAC-zs_s5Amg": {
+      "prompt": "Как помочь биоразнообразию в школьном саду?",
+      "answer": "Цветочный луг вместо газона",
+      "wrong": [
+       "Много бетона",
+       "Стрижка травы каждую неделю",
+       "Яд против насекомых"
+      ]
+     },
+     "3Zb64GqiyY_A": {
+      "prompt": "Для чего строят «отель для насекомых»?",
+      "answer": "Как место для гнёзд диких пчёл",
+      "wrong": [
+       "Как кормушку для птиц",
+       "Как домик для ежей",
+       "Как ловушку для комаров"
+      ]
+     },
+     "6K7cuYGYuF6o": {
+      "prompt": "Какая большая хищная птица вымерла в Швейцарии и снова живёт в Альпах, потому что её выпустили на волю?",
+      "answer": "Бородач",
+      "wrong": [
+       "Беркут",
+       "Красный коршун",
+       "Канюк"
+      ]
+     },
+     "808PyYnKs1P5": {
+      "prompt": "Как кактус приспособлен к сухой пустыне?",
+      "answer": "Он запасает воду в толстом стебле",
+      "wrong": [
+       "У него огромные тонкие листья",
+       "Он пьёт морскую воду",
+       "Он растёт только в снегу"
+      ]
+     },
+     "K-KK29Z3yIOI": {
+      "prompt": "Что такое паразит?",
+      "answer": "Живое существо, которое живёт за счёт другого",
+      "wrong": [
+       "Животное, которое ест только растения",
+       "Животное в спячке",
+       "Растение без листьев"
+      ]
+     },
+     "ZGH-HYulLqAs": {
+      "prompt": "В каких единицах измеряют, сколько раз в секунду что-то колеблется (высоту звука)?",
+      "answer": "Герцы",
+      "wrong": [
+       "Децибелы",
+       "Вольты",
+       "Метры"
+      ]
+     },
+     "du4m7KcFVGkd": {
+      "prompt": "Между молнией и громом ты насчитал 3 секунды. Как далеко примерно гроза?",
+      "answer": "1 км",
+      "wrong": [
+       "10 м",
+       "3 км",
+       "100 км"
+      ]
+     },
+     "jUGeDOS9ZBsh": {
+      "prompt": "Что лучше всего заглушает звук в комнате?",
+      "answer": "Ковры и шторы",
+      "wrong": [
+       "Гладкие бетонные стены",
+       "Большие окна",
+       "Пол из плитки"
+      ]
+     },
+     "5nxw-abO9Z3Q": {
+      "prompt": "Какое животное ночью находит дорогу с помощью ультразвука и его эха?",
+      "answer": "Летучая мышь",
+      "wrong": [
+       "Сова",
+       "Ёж",
+       "Кошка"
+      ]
+     },
+     "xHiOH6YDVHeX": {
+      "prompt": "Чем быстрее что-то колеблется, тем … звук.",
+      "answer": "выше",
+      "wrong": [
+       "ниже",
+       "тише",
+       "короче"
+      ]
+     },
+     "FflyW_BmBCWh": {
+      "prompt": "В каких единицах измеряют громкость?",
+      "answer": "Децибел",
+      "wrong": [
+       "Герц",
+       "Вольт",
+       "Ватт"
+      ]
+     },
+     "EhAbrS5m7TrW": {
+      "prompt": "Какой материал пропускает свет, но сквозь него ничего чётко не видно (он полупрозрачный)?",
+      "answer": "Матовое стекло",
+      "wrong": [
+       "Оконное стекло",
+       "Деревянная доска",
+       "Алюминиевая фольга"
+      ]
+     },
+     "Swrjybar9150": {
+      "prompt": "Из каких трёх цветов света экран составляет все свои цвета?",
+      "answer": "Красный, зелёный и синий",
+      "wrong": [
+       "Красный, жёлтый и синий",
+       "Чёрный, белый и серый",
+       "Жёлтый, оранжевый и фиолетовый"
+      ]
+     },
+     "nDbhWpKlGnHc": {
+      "prompt": "Почему трубочка в стакане воды кажется кривой?",
+      "answer": "Свет преломляется на поверхности воды",
+      "wrong": [
+       "Трубочка размягчается",
+       "Вода сгибает её",
+       "Вода холодная"
+      ]
+     },
+     "T4k7IUcyuChF": {
+      "prompt": "Что значит быть близоруким?",
+      "answer": "Ты нечётко видишь то, что далеко",
+      "wrong": [
+       "Ты нечётко видишь то, что близко",
+       "Ты не видишь цветов",
+       "Ты видишь только короткое время"
+      ]
+     },
+     "rQQ4VZnQwTh8": {
+      "prompt": "В чём нам помогают два глаза вместо одного?",
+      "answer": "Видеть объёмно и оценивать расстояния",
+      "wrong": [
+       "Давать одному глазу поспать",
+       "Видеть цвета",
+       "Видеть в темноте"
+      ]
+     },
+     "y8rnwIp7iz-f": {
+      "prompt": "Почему мы видим красную машину красной?",
+      "answer": "Она в основном отражает красный свет",
+      "wrong": [
+       "Она поглощает красный свет",
+       "Она сама светится красным",
+       "Наши глаза красные"
+      ]
+     },
+     "ssWKH9IXw2VO": {
+      "prompt": "Что значит покупать местное?",
+      "answer": "Покупать продукты, сделанные неподалёку",
+      "wrong": [
+       "Покупать только за границей",
+       "Только заказывать онлайн",
+       "Покупать только сладости"
+      ]
+     },
+     "MPGjQNedB4hD": {
+      "prompt": "Что ты делаешь во время профессионального ученичества?",
+      "answer": "Осваиваешь дело на предприятии и в училище",
+      "wrong": [
+       "Учишься в университете",
+       "Только отдыхаешь на каникулах",
+       "Ходишь только в гимназию"
+      ]
+     },
+     "XryJxN27SCK7": {
+      "prompt": "Что гарантирует знак с бутоном (Knospe) на продуктах?",
+      "answer": "Органическое сельское хозяйство",
+      "wrong": [
+       "Самую низкую цену",
+       "Происхождение из-за океана",
+       "Много сахара"
+      ]
+     },
+     "Te7PPKoDzJWa": {
+      "prompt": "Многие хотят купить товар, но его очень мало. Что обычно происходит с ценой?",
+      "answer": "Она растёт",
+      "wrong": [
+       "Она падает",
+       "Она всегда остаётся прежней",
+       "Товар становится бесплатным"
+      ]
+     },
+     "0DoeH0U1eB-y": {
+      "prompt": "Что община, кантон и Конфедерация оплачивают из налогов?",
+      "answer": "Школы, дороги и больницы",
+      "wrong": [
+       "Твои собственные каникулы",
+       "Карманные деньги",
+       "Твои покупки в магазине"
+      ]
+     },
+     "j6IDVFINt-xZ": {
+      "prompt": "Что помогает бороться с пищевыми отходами?",
+      "answer": "Доедать остатки на следующий день",
+      "wrong": [
+       "Покупать больше, чем нужно",
+       "Выбрасывать вчерашний хлеб",
+       "Покупать только идеальные фрукты"
+      ]
+     },
+     "sKR-oI0VBJ-X": {
+      "prompt": "Что показывает экологический след?",
+      "answer": "Сколько природы нужно человеку для его образа жизни",
+      "wrong": [
+       "Размер обуви",
+       "Следы животных в лесу",
+       "Сколько шагов ты делаешь в день"
+      ]
+     },
+     "ORs1iimYbOjF": {
+      "prompt": "Как одному человеку доехать из Цюриха в Париж с наименьшим количеством CO2?",
+      "answer": "На поезде",
+      "wrong": [
+       "На самолёте",
+       "Одному на машине",
+       "На такси"
+      ]
+     },
+     "Qr3PbYTvM78B": {
+      "prompt": "Кто-то снова и снова оскорбляет тебя или угрожает тебе в чате. Что ты делаешь?",
+      "answer": "Рассказываю взрослому, которому доверяю",
+      "wrong": [
+       "Оскорбляю в ответ",
+       "Держу это в секрете",
+       "Отправляю всем свой адрес"
+      ]
+     },
+     "4NFhFhL8-Jt5": {
+      "prompt": "Как понять, что пост в интернете является рекламой?",
+      "answer": "Он помечен как спонсорский или промо",
+      "wrong": [
+       "У него есть заголовок",
+       "Он длинный",
+       "В нём есть фото"
+      ]
+     },
+     "8EXYAJdw04wo": {
+      "prompt": "Какой пароль самый надёжный?",
+      "answer": "T7#kL!9qzW",
+      "wrong": [
+       "123456",
+       "пароль",
+       "моёимя"
+      ]
+     },
+     "zpegWwtNAV5G": {
+      "prompt": "Что не стоит публиковать в интернете для всех?",
+      "answer": "Свой адрес и номер телефона",
+      "wrong": [
+       "Фото цветка",
+       "Свой любимый цвет",
+       "Шутку про кошек"
+      ]
+     },
+     "mKwO9Fzvx-Dn": {
+      "prompt": "Почему у Луны бывают фазы?",
+      "answer": "Мы видим освещённую часть Луны с разных сторон",
+      "wrong": [
+       "Тень Земли падает на Луну",
+       "Луна уменьшается и снова растёт",
+       "Облака закрывают Луну"
+      ]
+     },
+     "BPjU6ejdW22L": {
+      "prompt": "Как далеко примерно Луна от Земли?",
+      "answer": "Около 384 000 км",
+      "wrong": [
+       "Около 3800 км",
+       "Около 38 км",
+       "Около 150 миллионов км"
+      ]
+     },
+     "ZvyeSkBdzSG3": {
+      "prompt": "На какой планете бушует гигантская буря, которую видно как красное пятно?",
+      "answer": "Юпитер",
+      "wrong": [
+       "Марс",
+       "Венера",
+       "Меркурий"
+      ]
+     },
+     "LeNXHG_hxROb": {
+      "prompt": "Какая планета самая маленькая в нашей Солнечной системе?",
+      "answer": "Меркурий",
+      "wrong": [
+       "Марс",
+       "Венера",
+       "Земля"
+      ]
+     },
+     "XrKn_TTxFysN": {
+      "prompt": "Какая планета каменная, как Земля?",
+      "answer": "Марс",
+      "wrong": [
+       "Юпитер",
+       "Сатурн",
+       "Нептун"
+      ]
+     },
+     "7Z8Ezk96IWxp": {
+      "prompt": "Что такое падающая звезда?",
+      "answer": "Маленький кусочек камня, который сгорает в воздухе",
+      "wrong": [
+       "Звезда, которая падает с неба",
+       "Молния без грома",
+       "Свет от самолёта"
+      ]
+     },
+     "BoQdtfhpI9kn": {
+      "prompt": "«Вечерняя звезда» вовсе не звезда. Что это?",
+      "answer": "Планета Венера",
+      "wrong": [
+       "Планета Марс",
+       "Комета",
+       "Спутник"
+      ]
+     },
+     "1__OvHisjQBo": {
+      "prompt": "Какой газ от транспорта и отопления сильнее всего усиливает парниковый эффект?",
+      "answer": "Углекислый газ",
+      "wrong": [
+       "Кислород",
+       "Азот",
+       "Гелий"
+      ]
+     },
+     "ra0e8ZC1oiJ-": {
+      "prompt": "Чем отличается погода от климата?",
+      "answer": "Климат означает погоду в одном месте за много лет",
+      "wrong": [
+       "Климат означает погоду на завтра",
+       "Климат бывает только летом",
+       "Климат означает то же самое, что ветер"
+      ]
+     },
+     "MmbWBO2Op1lJ": {
+      "prompt": "Какой слой в воздухе защищает нас от УФ-лучей Солнца?",
+      "answer": "Озоновый слой",
+      "wrong": [
+       "Слой облаков",
+       "Земная кора",
+       "Слой льда"
+      ]
+     },
+     "8BMdk0itqYsV": {
+      "prompt": "Какую погоду обычно приносит область высокого давления?",
+      "answer": "Хорошую сухую погоду",
+      "wrong": [
+       "Сильный дождь",
+       "Снежную бурю",
+       "Грозы каждый день"
+      ]
+     },
+     "x5NMLuNSpBH5": {
+      "prompt": "Что происходит со снеговой границей, когда климат становится теплее?",
+      "answer": "Она поднимается выше",
+      "wrong": [
+       "Она опускается в долину",
+       "Она остаётся прежней",
+       "Везде идёт больше снега"
+      ]
+     }
+    }
    }
   }
  }

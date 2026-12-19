@@ -39,7 +39,7 @@ function fileName(title: string, extension: string): string {
 function languageLabel(code: string): string {
   try {
     const ui = language() === "hbs" ? "sr-Latn" : language();
-    return new Intl.DisplayNames([ui], { type: "language" }).of(code) ?? code;
+    return new Intl.DisplayNames([ui], { type: "language" }).of(code === "hbs" ? "sh" : code) ?? code;
   } catch {
     return code;
   }

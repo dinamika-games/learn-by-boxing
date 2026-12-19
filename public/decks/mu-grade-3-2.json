@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 3. razred · Kviz 2",
+    "description": "60 pitanja za 3. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-3-2-quiz": "Kviz 2"
+    },
+    "cards": {
+     "-XisiGxqc7_1": {
+      "prompt": "Koja je životinja glodavac?",
+      "answer": "Miš",
+      "wrong": [
+       "Jež",
+       "Krtica",
+       "Šišmiš"
+      ]
+     },
+     "43HwNCSvt-dU": {
+      "prompt": "Što mladunci sisavaca piju najprije?",
+      "answer": "Majčino mlijeko",
+      "wrong": [
+       "Vodu",
+       "Nektar",
+       "Sok"
+      ]
+     },
+     "SVqMA2nsgGpk": {
+      "prompt": "Što jede mesojed?",
+      "answer": "Druge životinje",
+      "wrong": [
+       "Samo travu",
+       "Samo voće",
+       "Samo sjemenke"
+      ]
+     },
+     "b7fzbJYy80Bz": {
+      "prompt": "Kojoj životinji zimi naraste bijelo krzno?",
+      "answer": "Planinskom zecu",
+      "wrong": [
+       "Lisici",
+       "Srni",
+       "Vjeverici"
+      ]
+     },
+     "FfB4dDnLFsTu": {
+      "prompt": "Koja planinska životinja glasno zviždi kad prijeti opasnost?",
+      "answer": "Mrmot",
+      "wrong": [
+       "Krava",
+       "Ovca",
+       "Jež"
+      ]
+     },
+     "T_O0yhXR0alB": {
+      "prompt": "Koja životinja dok raste skine cijelu svoju kožu?",
+      "answer": "Zmija",
+      "wrong": [
+       "Mačka",
+       "Kokoš",
+       "Pas"
+      ]
+     },
+     "RTc46-giuPkn": {
+      "prompt": "Koji kućni ljubimac svaki dan treba šetnju vani?",
+      "answer": "Pas",
+      "wrong": [
+       "Zlatna ribica",
+       "Hrčak",
+       "Papigica"
+      ]
+     },
+     "JL8eKYtoBHcA": {
+      "prompt": "Kako se zove kad krava vrati hranu u usta i ponovo je žvače?",
+      "answer": "Preživanje",
+      "wrong": [
+       "Zimski san",
+       "Linjanje",
+       "Ležanje na jajima"
+      ]
+     },
+     "p7azFGvOPF-t": {
+      "prompt": "Koliko želudaca ima krava?",
+      "answer": "4",
+      "wrong": [
+       "1",
+       "2",
+       "10"
+      ]
+     },
+     "dlY7SIsOPVQV": {
+      "prompt": "Kako se zove mužjak ovce?",
+      "answer": "Ovan",
+      "wrong": [
+       "Pastuh",
+       "Bik",
+       "Nerast"
+      ]
+     },
+     "I81Cw-PrUsNg": {
+      "prompt": "Kako šišmiš spava preko dana?",
+      "answer": "Visi naglavačke",
+      "wrong": [
+       "Pluta u vodi",
+       "U gnijezdu na tlu",
+       "U rupi u zemlji"
+      ]
+     },
+     "bsdHSIJ6xVXl": {
+      "prompt": "Koja je životinja kukac?",
+      "answer": "Mrav",
+      "wrong": [
+       "Pauk",
+       "Puž",
+       "Glista"
+      ]
+     },
+     "JubdIOaBQVqh": {
+      "prompt": "Koja hrana dolazi od biljke?",
+      "answer": "Riža",
+      "wrong": [
+       "Sir",
+       "Jaje",
+       "Riba"
+      ]
+     },
+     "p9gvcdtZQITk": {
+      "prompt": "Koja se hrana pravi od mlijeka?",
+      "answer": "Jogurt",
+      "wrong": [
+       "Kruh",
+       "Džem",
+       "Tjestenina"
+      ]
+     },
+     "Rb1bViGdvAct": {
+      "prompt": "Što je integralni kruh?",
+      "answer": "Kruh od cijelog zrna",
+      "wrong": [
+       "Kruh bez brašna",
+       "Kruh od krumpira",
+       "Kruh s čokoladom"
+      ]
+     },
+     "QhSSF6ris4EL": {
+      "prompt": "Od koje su žitarice obično pahuljice u Bircher muesliju?",
+      "answer": "Zob",
+      "wrong": [
+       "Riža",
+       "Kukuruz",
+       "Proso"
+      ]
+     },
+     "yCjBrKB7HeBJ": {
+      "prompt": "Što raste u mahuni?",
+      "answer": "Grašak",
+      "wrong": [
+       "Krumpir",
+       "Jabuke",
+       "Mrkva"
+      ]
+     },
+     "dUpaONlTki0W": {
+      "prompt": "Od čega se pravi rösti?",
+      "answer": "Od krumpira",
+      "wrong": [
+       "Od jabuka",
+       "Od riže",
+       "Od sira"
+      ]
+     },
+     "5i90-Sb1GyEH": {
+      "prompt": "Koji švicarski sir ima velike rupe?",
+      "answer": "Emmental",
+      "wrong": [
+       "Tête de Moine",
+       "Mozzarella",
+       "Svježi sir"
+      ]
+     },
+     "ROcrWrEQiSVi": {
+      "prompt": "Što čini da se tijesto za kruh digne?",
+      "answer": "Kvasac",
+      "wrong": [
+       "Sol",
+       "Šećer",
+       "Voda"
+      ]
+     },
+     "uEY3Ofnh6DSL": {
+      "prompt": "Od koje se biljke u Švicarskoj pravi šećer?",
+      "answer": "Repa",
+      "wrong": [
+       "Krumpir",
+       "Pšenica",
+       "Suncokret"
+      ]
+     },
+     "KnK7flTO_gL5": {
+      "prompt": "Zašto mlijeko držiš u hladnjaku?",
+      "answer": "Da se ne pokvari tako brzo",
+      "wrong": [
+       "Da postane slađe",
+       "Da postane sir",
+       "Da ostane bijelo"
+      ]
+     },
+     "XJHniFMft5F2": {
+      "prompt": "Koje se voće u Švicarskoj bere u jesen?",
+      "answer": "Jabuke",
+      "wrong": [
+       "Jagode",
+       "Trešnje",
+       "Banane"
+      ]
+     },
+     "OaRko7f81E6o": {
+      "prompt": "Što ti daje kalcij za jake kosti?",
+      "answer": "Mlijeko i sir",
+      "wrong": [
+       "Slatkiši",
+       "Kola",
+       "Čips"
+      ]
+     },
+     "Zy_TKlFG10Gu": {
+      "prompt": "Koji materijal dobro gori?",
+      "answer": "Drvo",
+      "wrong": [
+       "Kamen",
+       "Staklo",
+       "Pijesak"
+      ]
+     },
+     "z4EW2LBshOtP": {
+      "prompt": "Kojim alatom prerezuješ dasku?",
+      "answer": "Pilom",
+      "wrong": [
+       "Čekićem",
+       "Kliještima",
+       "Kistom"
+      ]
+     },
+     "-RDBM2AdZPyn": {
+      "prompt": "Od čega je obično kabanica?",
+      "answer": "Od nepromočive plastične tkanine",
+      "wrong": [
+       "Od papira",
+       "Od kartona",
+       "Od pamuka"
+      ]
+     },
+     "gT_RNMzdb-S0": {
+      "prompt": "Od čega je obično čavao?",
+      "answer": "Od metala",
+      "wrong": [
+       "Od drveta",
+       "Od stakla",
+       "Od gume"
+      ]
+     },
+     "MfgMrV3rN2tS": {
+      "prompt": "Čime zabijaš čavao?",
+      "answer": "Čekićem",
+      "wrong": [
+       "Pilom",
+       "Škarama",
+       "Odvijačem"
+      ]
+     },
+     "8SlhrCMB6Pf_": {
+      "prompt": "Što daje baterija?",
+      "answer": "Struju",
+      "wrong": [
+       "Vodu",
+       "Zrak",
+       "Pijesak"
+      ]
+     },
+     "Mx_CjULQM-Y2": {
+      "prompt": "Što olakšava da se teška kutija stavi na kamion?",
+      "answer": "Rampa",
+      "wrong": [
+       "Ogledalo",
+       "Magnet",
+       "Termometar"
+      ]
+     },
+     "TNti8ac75HfJ": {
+      "prompt": "Koji je izum davno olakšao nošenje teških tereta?",
+      "answer": "Kotač",
+      "wrong": [
+       "Žarulja",
+       "Telefon",
+       "Kompjuter"
+      ]
+     },
+     "LXU9J9nwqy9M": {
+      "prompt": "Što na biciklu prenosi snagu s pedala na stražnji kotač?",
+      "answer": "Lanac",
+      "wrong": [
+       "Zvonce",
+       "Sjedalo",
+       "Svjetlo"
+      ]
+     },
+     "6sN-PLR0WT4a": {
+      "prompt": "Što ti pomaže da bolje vidiš pticu koja je jako udaljena?",
+      "answer": "Dvogled",
+      "wrong": [
+       "Mikroskop",
+       "Ogledalo",
+       "Sunčane naočale"
+      ]
+     },
+     "DaydMX3h4-Bc": {
+      "prompt": "Čime uvrćeš vijak u drvo?",
+      "answer": "Odvijačem",
+      "wrong": [
+       "Pilom",
+       "Kistom",
+       "Škarama"
+      ]
+     },
+     "XTarnxszVNwm": {
+      "prompt": "Koji predmet sam stvara svjetlo?",
+      "answer": "Džepna lampa",
+      "wrong": [
+       "Ogledalo",
+       "Prozor",
+       "Knjiga"
+      ]
+     },
+     "sMq5tuGwtvF7": {
+      "prompt": "Što je dolina?",
+      "answer": "Nisko zemljište između planina",
+      "wrong": [
+       "Vrh planine",
+       "Veliko jezero",
+       "Gusta šuma"
+      ]
+     },
+     "BU-Hf6Vw5nBD": {
+      "prompt": "Koji je oblik reljefa posve bez uzvisina?",
+      "answer": "Ravnica",
+      "wrong": [
+       "Planina",
+       "Brdo",
+       "Vrh"
+      ]
+     },
+     "Zmr2m1qNVwnI": {
+      "prompt": "Kako se zove najviša točka planine?",
+      "answer": "Vrh",
+      "wrong": [
+       "Podnožje",
+       "Padina",
+       "Dolina"
+      ]
+     },
+     "0VtNYL43YbGL": {
+      "prompt": "Kako se zove jezero koje su ljudi napravili branom?",
+      "answer": "Akumulacija",
+      "wrong": [
+       "More",
+       "Lokva",
+       "Potok"
+      ]
+     },
+     "wsZq9YjlnNr_": {
+      "prompt": "Koje je boje šuma na švicarskim kartama?",
+      "answer": "Zelene",
+      "wrong": [
+       "Plave",
+       "Crvene",
+       "Crne"
+      ]
+     },
+     "8jMJTFDUReMi": {
+      "prompt": "U kojem smjeru zalazi sunce?",
+      "answer": "Na zapadu",
+      "wrong": [
+       "Na istoku",
+       "Na sjeveru",
+       "Na jugu"
+      ]
+     },
+     "rC8ckAHj9G9G": {
+      "prompt": "U kojem dijelu Švicarske je Zürich?",
+      "answer": "Na Švicarskoj visoravni",
+      "wrong": [
+       "U Alpama",
+       "U Juri",
+       "U Ticinu"
+      ]
+     },
+     "03zygaxBypqN": {
+      "prompt": "Koji planinski lanac leži na sjeverozapadu Švicarske?",
+      "answer": "Jura",
+      "wrong": [
+       "Alpe",
+       "Himalaja",
+       "Pireneji"
+      ]
+     },
+     "pwCNFL2uryY_": {
+      "prompt": "Kako se zove mjesto s jako puno kuća, trgovina i ljudi?",
+      "answer": "Grad",
+      "wrong": [
+       "Selo",
+       "Zaselak",
+       "Imanje"
+      ]
+     },
+     "lYR2hsJ5OHnH": {
+      "prompt": "Koja zemlja nije susjed Švicarske?",
+      "answer": "Španjolska",
+      "wrong": [
+       "Njemačka",
+       "Francuska",
+       "Italija"
+      ]
+     },
+     "3HhtfmiMFpn1": {
+      "prompt": "Što je Rajnski slap?",
+      "answer": "Veliki vodopad",
+      "wrong": [
+       "Planina",
+       "Dvorac",
+       "Jezero"
+      ]
+     },
+     "mUS9LVF-14Zi": {
+      "prompt": "Što pokazuje strelica sa slovom N na karti?",
+      "answer": "Gdje je sjever",
+      "wrong": [
+       "Gdje je najbliža trgovina",
+       "Koliko je daleko",
+       "Kamo teče rijeka"
+      ]
+     },
+     "udQAYDJfh2py": {
+      "prompt": "Od čega su ljudi u kamenom dobu pravili oruđe?",
+      "answer": "Od kamena, kosti i drveta",
+      "wrong": [
+       "Od plastike",
+       "Od čelika",
+       "Od aluminija"
+      ]
+     },
+     "XjlJk-OqQWYS": {
+      "prompt": "Od čega su sojeničari gradili zidove svojih kuća?",
+      "answer": "Od drveta i gline",
+      "wrong": [
+       "Od stakla",
+       "Od betona",
+       "Od čelika"
+      ]
+     },
+     "cHkup7SYCxWL": {
+      "prompt": "Kako su ljudi u kamenom dobu palili vatru?",
+      "answer": "Kremenom ili trljanjem drveta",
+      "wrong": [
+       "Šibicama",
+       "Upaljačem",
+       "Strujom"
+      ]
+     },
+     "w-3DkLpaDuzB": {
+      "prompt": "Što su jeli prvi lovci i sakupljači?",
+      "answer": "Divlje životinje, bobice i orašaste plodove",
+      "wrong": [
+       "Pizzu",
+       "Čokoladu",
+       "Pomfrit"
+      ]
+     },
+     "8idbtpS3a3Dn": {
+      "prompt": "Što su ljudi novo naučili u mlađem kamenom dobu?",
+      "answer": "Obrađivati polja i uzgajati životinje",
+      "wrong": [
+       "Voziti auta",
+       "Telefonirati",
+       "Letjeti"
+      ]
+     },
+     "3O_YGRkXvoNi": {
+      "prompt": "Od čega su sojeničari pravili lonce?",
+      "answer": "Od gline",
+      "wrong": [
+       "Od stakla",
+       "Od plastike",
+       "Od željeza"
+      ]
+     },
+     "_oU-A3_qB4Jq": {
+      "prompt": "Čime se bavi arheolog?",
+      "answer": "Iskopava i proučava stare ostatke",
+      "wrong": [
+       "Gradi kuće",
+       "Liječi bolesne životinje",
+       "Promatra zvijezde"
+      ]
+     },
+     "BTkqcNjYSyiw": {
+      "prompt": "Koju su životinju ljudi prvu pripitomili?",
+      "answer": "Psa",
+      "wrong": [
+       "Mačku",
+       "Konja",
+       "Kokoš"
+      ]
+     },
+     "8vszlvX6tfvF": {
+      "prompt": "Što su ljudi nosili u kamenom dobu?",
+      "answer": "Životinjske kože i tkaninu od biljnih vlakana",
+      "wrong": [
+       "Traperice",
+       "Najlonske jakne",
+       "Plastične kabanice"
+      ]
+     },
+     "xx9ouVY0AOX4": {
+      "prompt": "Koje je doba došlo nakon kamenog doba?",
+      "answer": "Brončano doba",
+      "wrong": [
+       "Srednji vijek",
+       "Novo doba",
+       "Svemirsko doba"
+      ]
+     },
+     "jHFvv3_vNhDN": {
+      "prompt": "Koliko godina ima jedna dekada?",
+      "answer": "10",
+      "wrong": [
+       "100",
+       "5",
+       "1000"
+      ]
+     },
+     "lfPnfTxd2qrs": {
+      "prompt": "Što je muzej?",
+      "answer": "Mjesto gdje se pokazuju stare i zanimljive stvari",
+      "wrong": [
+       "Trgovina",
+       "Škola",
+       "Bolnica"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 3-të · Kuiz 2",
+    "description": "60 pyetje për klasën e 3-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-3-2-quiz": "Kuiz 2"
+    },
+    "cards": {
+     "-XisiGxqc7_1": {
+      "prompt": "Cila kafshë është brejtës?",
+      "answer": "Miu",
+      "wrong": [
+       "Iriqi",
+       "Urithi",
+       "Lakuriqi i natës"
+      ]
+     },
+     "43HwNCSvt-dU": {
+      "prompt": "Çfarë pinë fillimisht të vegjlit e gjitarëve?",
+      "answer": "Qumështin e nënës",
+      "wrong": [
+       "Ujë",
+       "Nektar",
+       "Lëng frutash"
+      ]
+     },
+     "SVqMA2nsgGpk": {
+      "prompt": "Çfarë ha një mishngrënës?",
+      "answer": "Kafshë të tjera",
+      "wrong": [
+       "Vetëm bar",
+       "Vetëm fruta",
+       "Vetëm fara"
+      ]
+     },
+     "b7fzbJYy80Bz": {
+      "prompt": "Cilës kafshë i rritet gëzof i bardhë në dimër?",
+      "answer": "Lepurit të malit",
+      "wrong": [
+       "Dhelprës",
+       "Kaprollit",
+       "Ketrit"
+      ]
+     },
+     "FfB4dDnLFsTu": {
+      "prompt": "Cila kafshë malore fishkëllen fort kur ka rrezik?",
+      "answer": "Marmota",
+      "wrong": [
+       "Lopa",
+       "Delja",
+       "Iriqi"
+      ]
+     },
+     "T_O0yhXR0alB": {
+      "prompt": "Cila kafshë e ndërron gjithë lëkurën ndërsa rritet?",
+      "answer": "Gjarpri",
+      "wrong": [
+       "Macja",
+       "Pula",
+       "Qeni"
+      ]
+     },
+     "RTc46-giuPkn": {
+      "prompt": "Cila kafshë shtëpiake ka nevojë për shëtitje jashtë çdo ditë?",
+      "answer": "Qeni",
+      "wrong": [
+       "Peshku i kuq",
+       "Hamsteri",
+       "Papagalli i vogël"
+      ]
+     },
+     "JL8eKYtoBHcA": {
+      "prompt": "Si quhet kur lopa e kthen ushqimin në gojë për ta bluar sërish me dhëmbë?",
+      "answer": "Ripërtypja",
+      "wrong": [
+       "Gjumi dimëror",
+       "Ndërrimi i qimeve",
+       "Klloçitja"
+      ]
+     },
+     "p7azFGvOPF-t": {
+      "prompt": "Sa stomakë ka një lopë?",
+      "answer": "4",
+      "wrong": [
+       "1",
+       "2",
+       "10"
+      ]
+     },
+     "dlY7SIsOPVQV": {
+      "prompt": "Si quhet mashkulli i deles?",
+      "answer": "Dashi",
+      "wrong": [
+       "Hamshori",
+       "Demi",
+       "Verri"
+      ]
+     },
+     "I81Cw-PrUsNg": {
+      "prompt": "Si fle lakuriqi i natës gjatë ditës?",
+      "answer": "I varur me kokë poshtë",
+      "wrong": [
+       "Duke notuar mbi ujë",
+       "Në një fole në tokë",
+       "Në një vrimë në dhe"
+      ]
+     },
+     "bsdHSIJ6xVXl": {
+      "prompt": "Cila kafshë është insekt?",
+      "answer": "Milingona",
+      "wrong": [
+       "Merimanga",
+       "Kërmilli",
+       "Krimbi i tokës"
+      ]
+     },
+     "JubdIOaBQVqh": {
+      "prompt": "Cili ushqim vjen nga një bimë?",
+      "answer": "Orizi",
+      "wrong": [
+       "Djathi",
+       "Veza",
+       "Peshku"
+      ]
+     },
+     "p9gvcdtZQITk": {
+      "prompt": "Cili ushqim bëhet nga qumështi?",
+      "answer": "Kosi",
+      "wrong": [
+       "Buka",
+       "Reçeli",
+       "Makaronat"
+      ]
+     },
+     "Rb1bViGdvAct": {
+      "prompt": "Çfarë është buka integrale?",
+      "answer": "Bukë nga kokrra e plotë e drithit",
+      "wrong": [
+       "Bukë pa miell",
+       "Bukë nga patatet",
+       "Bukë me çokollatë"
+      ]
+     },
+     "QhSSF6ris4EL": {
+      "prompt": "Nga cili drithë bëhen zakonisht thekonet e Bircher muesli?",
+      "answer": "Tërshëra",
+      "wrong": [
+       "Orizi",
+       "Misri",
+       "Meli"
+      ]
+     },
+     "yCjBrKB7HeBJ": {
+      "prompt": "Çfarë rritet në një bishtajë?",
+      "answer": "Bizelet",
+      "wrong": [
+       "Patatet",
+       "Mollët",
+       "Karotat"
+      ]
+     },
+     "dUpaONlTki0W": {
+      "prompt": "Nga se bëhet rösti?",
+      "answer": "Nga patatet",
+      "wrong": [
+       "Nga mollët",
+       "Nga orizi",
+       "Nga djathi"
+      ]
+     },
+     "5i90-Sb1GyEH": {
+      "prompt": "Cili djathë zviceran ka vrima të mëdha?",
+      "answer": "Emmental",
+      "wrong": [
+       "Tête de Moine",
+       "Mozzarella",
+       "Gjiza"
+      ]
+     },
+     "ROcrWrEQiSVi": {
+      "prompt": "Çfarë e bën brumin e bukës të fryhet?",
+      "answer": "Majaja",
+      "wrong": [
+       "Kripa",
+       "Sheqeri",
+       "Uji"
+      ]
+     },
+     "uEY3Ofnh6DSL": {
+      "prompt": "Nga cila bimë bëhet sheqeri në Zvicër?",
+      "answer": "Panxhari",
+      "wrong": [
+       "Patatja",
+       "Gruri",
+       "Luledielli"
+      ]
+     },
+     "KnK7flTO_gL5": {
+      "prompt": "Pse e mban qumështin në frigorifer?",
+      "answer": "Që të mos prishet aq shpejt",
+      "wrong": [
+       "Që të bëhet më i ëmbël",
+       "Që të bëhet djathë",
+       "Që të mbetet i bardhë"
+      ]
+     },
+     "XJHniFMft5F2": {
+      "prompt": "Cilat fruta mblidhen në Zvicër në vjeshtë?",
+      "answer": "Mollët",
+      "wrong": [
+       "Luleshtrydhet",
+       "Qershitë",
+       "Bananet"
+      ]
+     },
+     "OaRko7f81E6o": {
+      "prompt": "Çfarë të jep kalcium për kocka të forta?",
+      "answer": "Qumështi dhe djathi",
+      "wrong": [
+       "Ëmbëlsirat",
+       "Kola",
+       "Çipsat"
+      ]
+     },
+     "Zy_TKlFG10Gu": {
+      "prompt": "Cili material digjet mirë?",
+      "answer": "Druri",
+      "wrong": [
+       "Guri",
+       "Xhami",
+       "Rëra"
+      ]
+     },
+     "z4EW2LBshOtP": {
+      "prompt": "Me cilin mjet e pret një dërrasë?",
+      "answer": "Me sharrë",
+      "wrong": [
+       "Me çekiç",
+       "Me pinca",
+       "Me penel"
+      ]
+     },
+     "-RDBM2AdZPyn": {
+      "prompt": "Nga se bëhet zakonisht një xhaketë shiu?",
+      "answer": "Nga pëlhurë plastike që nuk lë ujë",
+      "wrong": [
+       "Nga letra",
+       "Nga kartoni",
+       "Nga pambuku"
+      ]
+     },
+     "gT_RNMzdb-S0": {
+      "prompt": "Nga se bëhet zakonisht një gozhdë?",
+      "answer": "Nga metali",
+      "wrong": [
+       "Nga druri",
+       "Nga xhami",
+       "Nga goma"
+      ]
+     },
+     "MfgMrV3rN2tS": {
+      "prompt": "Me çfarë e ngul një gozhdë?",
+      "answer": "Me çekiç",
+      "wrong": [
+       "Me sharrë",
+       "Me gërshërë",
+       "Me kaçavidë"
+      ]
+     },
+     "8SlhrCMB6Pf_": {
+      "prompt": "Çfarë jep një bateri?",
+      "answer": "Rrymë elektrike",
+      "wrong": [
+       "Ujë",
+       "Ajër",
+       "Rërë"
+      ]
+     },
+     "Mx_CjULQM-Y2": {
+      "prompt": "Çfarë e bën më të lehtë ngarkimin e një kutie të rëndë në kamion?",
+      "answer": "Një rampë",
+      "wrong": [
+       "Një pasqyrë",
+       "Një magnet",
+       "Një termometër"
+      ]
+     },
+     "TNti8ac75HfJ": {
+      "prompt": "Cila shpikje e bëri shumë kohë më parë më të lehtë bartjen e ngarkesave të rënda?",
+      "answer": "Rrota",
+      "wrong": [
+       "Llamba",
+       "Telefoni",
+       "Kompjuteri"
+      ]
+     },
+     "LXU9J9nwqy9M": {
+      "prompt": "Te biçikleta, çfarë e çon forcën nga pedalet te rrota e pasme?",
+      "answer": "Zinxhiri",
+      "wrong": [
+       "Zilja",
+       "Sedilja",
+       "Drita"
+      ]
+     },
+     "6sN-PLR0WT4a": {
+      "prompt": "Çfarë të ndihmon të shohësh më mirë një zog larg?",
+      "answer": "Dylbia",
+      "wrong": [
+       "Mikroskopi",
+       "Pasqyra",
+       "Syzet e diellit"
+      ]
+     },
+     "DaydMX3h4-Bc": {
+      "prompt": "Me çfarë e fut një vidë në dru?",
+      "answer": "Me kaçavidë",
+      "wrong": [
+       "Me sharrë",
+       "Me penel",
+       "Me gërshërë"
+      ]
+     },
+     "XTarnxszVNwm": {
+      "prompt": "Cili send bën dritën e vet?",
+      "answer": "Elektrikja e dorës",
+      "wrong": [
+       "Pasqyra",
+       "Dritarja",
+       "Libri"
+      ]
+     },
+     "sMq5tuGwtvF7": {
+      "prompt": "Çfarë është një luginë?",
+      "answer": "Tokë e ulët midis maleve",
+      "wrong": [
+       "Maja e një mali",
+       "Një liqen i madh",
+       "Një pyll i dendur"
+      ]
+     },
+     "BU-Hf6Vw5nBD": {
+      "prompt": "Cila formë e relievit është krejt e sheshtë?",
+      "answer": "Fusha",
+      "wrong": [
+       "Mali",
+       "Kodra",
+       "Maja"
+      ]
+     },
+     "Zmr2m1qNVwnI": {
+      "prompt": "Si quhet pika më e lartë e një mali?",
+      "answer": "Maja",
+      "wrong": [
+       "Rrëza",
+       "Shpati",
+       "Lugina"
+      ]
+     },
+     "0VtNYL43YbGL": {
+      "prompt": "Si quhet një liqen që njerëzit e kanë bërë me një digë?",
+      "answer": "Rezervuari",
+      "wrong": [
+       "Deti",
+       "Pellgu",
+       "Përroi"
+      ]
+     },
+     "wsZq9YjlnNr_": {
+      "prompt": "Çfarë ngjyre ka pylli në hartat zvicerane?",
+      "answer": "Jeshile",
+      "wrong": [
+       "Blu",
+       "E kuqe",
+       "E zezë"
+      ]
+     },
+     "8jMJTFDUReMi": {
+      "prompt": "Në cilin drejtim perëndon dielli?",
+      "answer": "Në perëndim",
+      "wrong": [
+       "Në lindje",
+       "Në veri",
+       "Në jug"
+      ]
+     },
+     "rC8ckAHj9G9G": {
+      "prompt": "Në cilën pjesë të Zvicrës ndodhet Cyrihu?",
+      "answer": "Në Pllajën Zvicerane",
+      "wrong": [
+       "Në Alpe",
+       "Në Jura",
+       "Në Ticino"
+      ]
+     },
+     "03zygaxBypqN": {
+      "prompt": "Cili varg malor ndodhet në veriperëndim të Zvicrës?",
+      "answer": "Jura",
+      "wrong": [
+       "Alpet",
+       "Himalajet",
+       "Pirenejtë"
+      ]
+     },
+     "pwCNFL2uryY_": {
+      "prompt": "Si quhet një vend me shumë shtëpi, dyqane dhe njerëz?",
+      "answer": "Qytet",
+      "wrong": [
+       "Fshat",
+       "Fshatth",
+       "Fermë"
+      ]
+     },
+     "lYR2hsJ5OHnH": {
+      "prompt": "Cili shtet nuk është fqinj i Zvicrës?",
+      "answer": "Spanja",
+      "wrong": [
+       "Gjermania",
+       "Franca",
+       "Italia"
+      ]
+     },
+     "3HhtfmiMFpn1": {
+      "prompt": "Çfarë është Ujëvara e Rinit?",
+      "answer": "Ujë që bie nga lart me shumë forcë",
+      "wrong": [
+       "Një mal",
+       "Një kështjellë",
+       "Një liqen"
+      ]
+     },
+     "mUS9LVF-14Zi": {
+      "prompt": "Çfarë tregon shigjeta me një N në hartë?",
+      "answer": "Ku është veriu",
+      "wrong": [
+       "Ku është dyqani më i afërt",
+       "Sa larg është",
+       "Nga rrjedh lumi"
+      ]
+     },
+     "udQAYDJfh2py": {
+      "prompt": "Nga çfarë i bënin veglat njerëzit në epokën e gurit?",
+      "answer": "Nga guri, kocka dhe druri",
+      "wrong": [
+       "Nga plastika",
+       "Nga çeliku",
+       "Nga alumini"
+      ]
+     },
+     "XjlJk-OqQWYS": {
+      "prompt": "Nga çfarë i ndërtonin muret e shtëpive banorët e shtëpive mbi hunj?",
+      "answer": "Nga druri dhe argjila",
+      "wrong": [
+       "Nga xhami",
+       "Nga betoni",
+       "Nga çeliku"
+      ]
+     },
+     "cHkup7SYCxWL": {
+      "prompt": "Si e ndiznin zjarrin njerëzit në epokën e gurit?",
+      "answer": "Me strall ose duke fërkuar dru",
+      "wrong": [
+       "Me shkrepëse",
+       "Me çakmak",
+       "Me rrymë"
+      ]
+     },
+     "w-3DkLpaDuzB": {
+      "prompt": "Çfarë hanin gjahtarët dhe mbledhësit e parë?",
+      "answer": "Kafshë të egra, kokrra mali dhe arra",
+      "wrong": [
+       "Pica",
+       "Çokollatë",
+       "Patate të skuqura"
+      ]
+     },
+     "8idbtpS3a3Dn": {
+      "prompt": "Çfarë gjëje të re mësuan njerëzit në epokën e re të gurit?",
+      "answer": "Të punonin arat dhe të mbanin kafshë",
+      "wrong": [
+       "Të ngisnin makina",
+       "Të telefononin",
+       "Të fluturonin"
+      ]
+     },
+     "3O_YGRkXvoNi": {
+      "prompt": "Nga çfarë i bënin enët banorët e shtëpive mbi hunj?",
+      "answer": "Nga argjila",
+      "wrong": [
+       "Nga xhami",
+       "Nga plastika",
+       "Nga hekuri"
+      ]
+     },
+     "_oU-A3_qB4Jq": {
+      "prompt": "Çfarë bën një arkeolog?",
+      "answer": "Gërmon dhe studion mbetje të vjetra",
+      "wrong": [
+       "Ndërton shtëpi",
+       "Kujdeset për kafshë të sëmura",
+       "Vëzhgon yjet"
+      ]
+     },
+     "BTkqcNjYSyiw": {
+      "prompt": "Cilën kafshë e zbutën njerëzit të parën?",
+      "answer": "Qenin",
+      "wrong": [
+       "Macen",
+       "Kalin",
+       "Pulën"
+      ]
+     },
+     "8vszlvX6tfvF": {
+      "prompt": "Çfarë vishnin njerëzit në epokën e gurit?",
+      "answer": "Lëkurë kafshësh dhe pëlhurë nga fije bimësh",
+      "wrong": [
+       "Xhinse",
+       "Xhaketa najloni",
+       "Mushama plastike"
+      ]
+     },
+     "xx9ouVY0AOX4": {
+      "prompt": "Cila epokë erdhi pas epokës së gurit?",
+      "answer": "Epoka e bronzit",
+      "wrong": [
+       "Mesjeta",
+       "Koha e re",
+       "Epoka e hapësirës"
+      ]
+     },
+     "jHFvv3_vNhDN": {
+      "prompt": "Sa vjet ka një dekadë?",
+      "answer": "10",
+      "wrong": [
+       "100",
+       "5",
+       "1000"
+      ]
+     },
+     "lfPnfTxd2qrs": {
+      "prompt": "Çfarë është një muze?",
+      "answer": "Një vend ku tregohen gjëra të vjetra dhe interesante",
+      "wrong": [
+       "Një dyqan",
+       "Një shkollë",
+       "Një spital"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 3. sınıf · Test 2",
+    "description": "Zürih kantonunda 3. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-3-2-quiz": "Test 2"
+    },
+    "cards": {
+     "-XisiGxqc7_1": {
+      "prompt": "Hangi hayvan bir kemirgendir?",
+      "answer": "Fare",
+      "wrong": [
+       "Kirpi",
+       "Köstebek",
+       "Yarasa"
+      ]
+     },
+     "43HwNCSvt-dU": {
+      "prompt": "Memeli yavruları ilk önce ne içer?",
+      "answer": "Annelerinin sütünü",
+      "wrong": [
+       "Su",
+       "Nektar",
+       "Meyve suyu"
+      ]
+     },
+     "SVqMA2nsgGpk": {
+      "prompt": "Etobur bir hayvan ne yer?",
+      "answer": "Başka hayvanları",
+      "wrong": [
+       "Sadece ot",
+       "Sadece meyve",
+       "Sadece tohum"
+      ]
+     },
+     "b7fzbJYy80Bz": {
+      "prompt": "Hangi hayvanın kışın beyaz bir kürkü çıkar?",
+      "answer": "Dağ tavşanı",
+      "wrong": [
+       "Tilki",
+       "Karaca",
+       "Sincap"
+      ]
+     },
+     "FfB4dDnLFsTu": {
+      "prompt": "Hangi dağ hayvanı tehlike olunca yüksek sesle ıslık çalar?",
+      "answer": "Dağ sıçanı",
+      "wrong": [
+       "İnek",
+       "Koyun",
+       "Kirpi"
+      ]
+     },
+     "T_O0yhXR0alB": {
+      "prompt": "Hangi hayvan büyürken bütün derisini değiştirir?",
+      "answer": "Yılan",
+      "wrong": [
+       "Kedi",
+       "Tavuk",
+       "Köpek"
+      ]
+     },
+     "RTc46-giuPkn": {
+      "prompt": "Hangi evcil hayvanın her gün dışarıda yürüyüşe çıkması gerekir?",
+      "answer": "Köpek",
+      "wrong": [
+       "Japon balığı",
+       "Hamster",
+       "Muhabbet kuşu"
+      ]
+     },
+     "JL8eKYtoBHcA": {
+      "prompt": "İnek yediğini ağzına geri getirip tekrar çiğnediğinde buna ne denir?",
+      "answer": "Geviş getirme",
+      "wrong": [
+       "Kış uykusu",
+       "Tüy değiştirme",
+       "Kuluçkaya yatma"
+      ]
+     },
+     "p7azFGvOPF-t": {
+      "prompt": "Bir ineğin kaç midesi vardır?",
+      "answer": "4",
+      "wrong": [
+       "1",
+       "2",
+       "10"
+      ]
+     },
+     "dlY7SIsOPVQV": {
+      "prompt": "Erkek koyuna ne denir?",
+      "answer": "Koç",
+      "wrong": [
+       "Aygır",
+       "Boğa",
+       "Erkek domuz"
+      ]
+     },
+     "I81Cw-PrUsNg": {
+      "prompt": "Yarasa gündüz nasıl uyur?",
+      "answer": "Baş aşağı asılı olarak",
+      "wrong": [
+       "Suda yüzerek",
+       "Yerde bir yuvada",
+       "Toprakta bir delikte"
+      ]
+     },
+     "bsdHSIJ6xVXl": {
+      "prompt": "Hangi hayvan bir böcektir?",
+      "answer": "Karınca",
+      "wrong": [
+       "Örümcek",
+       "Salyangoz",
+       "Solucan"
+      ]
+     },
+     "JubdIOaBQVqh": {
+      "prompt": "Hangi yiyecek bir bitkiden gelir?",
+      "answer": "Pirinç",
+      "wrong": [
+       "Peynir",
+       "Yumurta",
+       "Balık"
+      ]
+     },
+     "p9gvcdtZQITk": {
+      "prompt": "Hangi yiyecek sütten yapılır?",
+      "answer": "Yoğurt",
+      "wrong": [
+       "Ekmek",
+       "Reçel",
+       "Makarna"
+      ]
+     },
+     "Rb1bViGdvAct": {
+      "prompt": "Tam buğday ekmeği nedir?",
+      "answer": "Tahılın bütün tanesinden yapılan ekmek",
+      "wrong": [
+       "Unsuz ekmek",
+       "Patatesten yapılan ekmek",
+       "Çikolatalı ekmek"
+      ]
+     },
+     "QhSSF6ris4EL": {
+      "prompt": "Bircher muesli içindeki gevrekler çoğunlukla hangi tahıldan yapılır?",
+      "answer": "Yulaf",
+      "wrong": [
+       "Pirinç",
+       "Mısır",
+       "Darı"
+      ]
+     },
+     "yCjBrKB7HeBJ": {
+      "prompt": "Hangisi uzun yeşil bir kabuğun içinde büyür?",
+      "answer": "Bezelye",
+      "wrong": [
+       "Patates",
+       "Elma",
+       "Havuç"
+      ]
+     },
+     "dUpaONlTki0W": {
+      "prompt": "Rösti neyden yapılır?",
+      "answer": "Patatesten",
+      "wrong": [
+       "Elmadan",
+       "Pirinçten",
+       "Peynirden"
+      ]
+     },
+     "5i90-Sb1GyEH": {
+      "prompt": "Hangi İsviçre peynirinin büyük delikleri vardır?",
+      "answer": "Emmental",
+      "wrong": [
+       "Tête de Moine",
+       "Mozzarella",
+       "Lor peyniri"
+      ]
+     },
+     "ROcrWrEQiSVi": {
+      "prompt": "Ekmek hamurunu ne kabartır?",
+      "answer": "Maya",
+      "wrong": [
+       "Tuz",
+       "Şeker",
+       "Su"
+      ]
+     },
+     "uEY3Ofnh6DSL": {
+      "prompt": "İsviçre'de şeker hangi bitkiden yapılır?",
+      "answer": "Pancar",
+      "wrong": [
+       "Patates",
+       "Buğday",
+       "Ayçiçeği"
+      ]
+     },
+     "KnK7flTO_gL5": {
+      "prompt": "Sütü neden buzdolabında saklarsın?",
+      "answer": "Çabuk bozulmasın diye",
+      "wrong": [
+       "Daha tatlı olsun diye",
+       "Peynire dönüşsün diye",
+       "Beyaz kalsın diye"
+      ]
+     },
+     "XJHniFMft5F2": {
+      "prompt": "İsviçre'de sonbaharda hangi meyve toplanır?",
+      "answer": "Elma",
+      "wrong": [
+       "Çilek",
+       "Kiraz",
+       "Muz"
+      ]
+     },
+     "OaRko7f81E6o": {
+      "prompt": "Güçlü kemikler için sana kalsiyumu ne verir?",
+      "answer": "Süt ve peynir",
+      "wrong": [
+       "Şekerlemeler",
+       "Kola",
+       "Cips"
+      ]
+     },
+     "Zy_TKlFG10Gu": {
+      "prompt": "Hangi malzeme iyi yanar?",
+      "answer": "Tahta",
+      "wrong": [
+       "Taş",
+       "Cam",
+       "Kum"
+      ]
+     },
+     "z4EW2LBshOtP": {
+      "prompt": "Bir tahtayı hangi aletle kesersin?",
+      "answer": "Testereyle",
+      "wrong": [
+       "Çekiçle",
+       "Penseyle",
+       "Fırçayla"
+      ]
+     },
+     "-RDBM2AdZPyn": {
+      "prompt": "Yağmurluk genellikle neden yapılır?",
+      "answer": "Su geçirmeyen plastik kumaştan",
+      "wrong": [
+       "Kâğıttan",
+       "Kartondan",
+       "Pamuktan"
+      ]
+     },
+     "gT_RNMzdb-S0": {
+      "prompt": "Çivi genellikle neden yapılır?",
+      "answer": "Metalden",
+      "wrong": [
+       "Tahtadan",
+       "Camdan",
+       "Lastikten"
+      ]
+     },
+     "MfgMrV3rN2tS": {
+      "prompt": "Çiviyi ne ile çakarsın?",
+      "answer": "Çekiçle",
+      "wrong": [
+       "Testereyle",
+       "Makasla",
+       "Tornavidayla"
+      ]
+     },
+     "8SlhrCMB6Pf_": {
+      "prompt": "Pil ne sağlar?",
+      "answer": "Elektrik",
+      "wrong": [
+       "Su",
+       "Hava",
+       "Kum"
+      ]
+     },
+     "Mx_CjULQM-Y2": {
+      "prompt": "Ağır bir kutuyu kamyona yüklemeyi ne kolaylaştırır?",
+      "answer": "Bir rampa",
+      "wrong": [
+       "Bir ayna",
+       "Bir mıknatıs",
+       "Bir termometre"
+      ]
+     },
+     "TNti8ac75HfJ": {
+      "prompt": "Çok eskiden ağır yükleri taşımayı hangi buluş kolaylaştırdı?",
+      "answer": "Tekerlek",
+      "wrong": [
+       "Ampul",
+       "Telefon",
+       "Bilgisayar"
+      ]
+     },
+     "LXU9J9nwqy9M": {
+      "prompt": "Bisiklette pedalların gücünü arka tekerleğe ne iletir?",
+      "answer": "Zincir",
+      "wrong": [
+       "Zil",
+       "Sele",
+       "Lamba"
+      ]
+     },
+     "6sN-PLR0WT4a": {
+      "prompt": "Uzaktaki bir kuşu daha iyi görmene ne yardım eder?",
+      "answer": "Dürbün",
+      "wrong": [
+       "Mikroskop",
+       "Ayna",
+       "Güneş gözlüğü"
+      ]
+     },
+     "DaydMX3h4-Bc": {
+      "prompt": "Vidayı tahtaya ne ile takarsın?",
+      "answer": "Tornavidayla",
+      "wrong": [
+       "Testereyle",
+       "Fırçayla",
+       "Makasla"
+      ]
+     },
+     "XTarnxszVNwm": {
+      "prompt": "Hangi eşya kendi ışığını üretir?",
+      "answer": "El feneri",
+      "wrong": [
+       "Ayna",
+       "Pencere",
+       "Kitap"
+      ]
+     },
+     "sMq5tuGwtvF7": {
+      "prompt": "Vadi nedir?",
+      "answer": "Dağların arasındaki alçak arazi",
+      "wrong": [
+       "Bir dağın tepesi",
+       "Büyük bir göl",
+       "Sık bir orman"
+      ]
+     },
+     "BU-Hf6Vw5nBD": {
+      "prompt": "Hangi yer şekli tamamen düzdür?",
+      "answer": "Ova",
+      "wrong": [
+       "Dağ",
+       "Tepe",
+       "Zirve"
+      ]
+     },
+     "Zmr2m1qNVwnI": {
+      "prompt": "Bir dağın en yüksek noktasına ne denir?",
+      "answer": "Zirve",
+      "wrong": [
+       "Etek",
+       "Yamaç",
+       "Vadi"
+      ]
+     },
+     "0VtNYL43YbGL": {
+      "prompt": "İnsanların bir set yaparak suyu biriktirdiği yere ne denir?",
+      "answer": "Baraj gölü",
+      "wrong": [
+       "Deniz",
+       "Su birikintisi",
+       "Dere"
+      ]
+     },
+     "wsZq9YjlnNr_": {
+      "prompt": "İsviçre haritalarında orman ne renktir?",
+      "answer": "Yeşil",
+      "wrong": [
+       "Mavi",
+       "Kırmızı",
+       "Siyah"
+      ]
+     },
+     "8jMJTFDUReMi": {
+      "prompt": "Güneş hangi yönde batar?",
+      "answer": "Batıda",
+      "wrong": [
+       "Doğuda",
+       "Kuzeyde",
+       "Güneyde"
+      ]
+     },
+     "rC8ckAHj9G9G": {
+      "prompt": "Zürih İsviçre'nin hangi bölgesindedir?",
+      "answer": "İsviçre Platosu'nda",
+      "wrong": [
+       "Alplerde",
+       "Jura'da",
+       "Ticino'da"
+      ]
+     },
+     "03zygaxBypqN": {
+      "prompt": "İsviçre'nin kuzeybatısında hangi sıradağlar vardır?",
+      "answer": "Jura",
+      "wrong": [
+       "Alpler",
+       "Himalayalar",
+       "Pireneler"
+      ]
+     },
+     "pwCNFL2uryY_": {
+      "prompt": "Çok sayıda ev, dükkân ve insanın olduğu yere ne denir?",
+      "answer": "Şehir",
+      "wrong": [
+       "Köy",
+       "Mezra",
+       "Çiftlik"
+      ]
+     },
+     "lYR2hsJ5OHnH": {
+      "prompt": "Hangi ülke İsviçre'nin komşusu değildir?",
+      "answer": "İspanya",
+      "wrong": [
+       "Almanya",
+       "Fransa",
+       "İtalya"
+      ]
+     },
+     "3HhtfmiMFpn1": {
+      "prompt": "Ren Şelalesi nedir?",
+      "answer": "Büyük bir çağlayan",
+      "wrong": [
+       "Bir dağ",
+       "Bir kale",
+       "Bir göl"
+      ]
+     },
+     "mUS9LVF-14Zi": {
+      "prompt": "Haritadaki N harfli ok neyi gösterir?",
+      "answer": "Kuzeyin nerede olduğunu",
+      "wrong": [
+       "En yakın dükkânın yerini",
+       "Ne kadar uzak olduğunu",
+       "Nehrin hangi yöne aktığını"
+      ]
+     },
+     "udQAYDJfh2py": {
+      "prompt": "Taş Devri'nde insanlar aletlerini neden yapardı?",
+      "answer": "Taştan, kemikten ve tahtadan",
+      "wrong": [
+       "Plastikten",
+       "Çelikten",
+       "Alüminyumdan"
+      ]
+     },
+     "XjlJk-OqQWYS": {
+      "prompt": "Göl kıyısındaki kazıklı evlerde yaşayanlar evlerinin duvarlarını neden yapardı?",
+      "answer": "Tahta ve kilden",
+      "wrong": [
+       "Camdan",
+       "Betondan",
+       "Çelikten"
+      ]
+     },
+     "cHkup7SYCxWL": {
+      "prompt": "Taş Devri'nde insanlar ateşi nasıl yakardı?",
+      "answer": "Çakmak taşıyla ya da tahta sürterek",
+      "wrong": [
+       "Kibritle",
+       "Çakmakla",
+       "Elektrikle"
+      ]
+     },
+     "w-3DkLpaDuzB": {
+      "prompt": "İlk avcı-toplayıcılar ne yerdi?",
+      "answer": "Yabani hayvanlar, yemişler ve cevizler",
+      "wrong": [
+       "Pizza",
+       "Çikolata",
+       "Patates kızartması"
+      ]
+     },
+     "8idbtpS3a3Dn": {
+      "prompt": "Yeni Taş Devri'nde insanlar hangi yeni şeyi öğrendi?",
+      "answer": "Tarla ekmeyi ve hayvan beslemeyi",
+      "wrong": [
+       "Araba sürmeyi",
+       "Telefonla konuşmayı",
+       "Uçmayı"
+      ]
+     },
+     "3O_YGRkXvoNi": {
+      "prompt": "Kazıklı evlerde yaşayanlar çömleklerini neden yapardı?",
+      "answer": "Kilden",
+      "wrong": [
+       "Camdan",
+       "Plastikten",
+       "Demirden"
+      ]
+     },
+     "_oU-A3_qB4Jq": {
+      "prompt": "Bir arkeolog ne yapar?",
+      "answer": "Eski kalıntıları kazıp çıkarır ve inceler",
+      "wrong": [
+       "Ev yapar",
+       "Hasta hayvanlara bakar",
+       "Yıldızları gözler"
+      ]
+     },
+     "BTkqcNjYSyiw": {
+      "prompt": "İnsanlar ilk önce hangi hayvanı evcilleştirdi?",
+      "answer": "Köpeği",
+      "wrong": [
+       "Kediyi",
+       "Atı",
+       "Tavuğu"
+      ]
+     },
+     "8vszlvX6tfvF": {
+      "prompt": "Taş Devri'nde insanlar ne giyerdi?",
+      "answer": "Hayvan postları ve bitki liflerinden kumaş",
+      "wrong": [
+       "Kot pantolon",
+       "Naylon ceket",
+       "Plastik yağmurluk"
+      ]
+     },
+     "xx9ouVY0AOX4": {
+      "prompt": "Taş Devri'nden sonra hangi çağ geldi?",
+      "answer": "Tunç Çağı",
+      "wrong": [
+       "Orta Çağ",
+       "Yeni Çağ",
+       "Uzay Çağı"
+      ]
+     },
+     "jHFvv3_vNhDN": {
+      "prompt": "2010'dan 2020'ye kadar kaç yıl geçer?",
+      "answer": "10",
+      "wrong": [
+       "100",
+       "5",
+       "1000"
+      ]
+     },
+     "lfPnfTxd2qrs": {
+      "prompt": "Müze nedir?",
+      "answer": "Eski ve ilginç şeylerin gösterildiği bir yer",
+      "wrong": [
+       "Bir dükkân",
+       "Bir okul",
+       "Bir hastane"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 3ª classe · Quiz 2",
+    "description": "60 domande per la 3ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-3-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "-XisiGxqc7_1": {
+      "prompt": "Quale animale è un roditore?",
+      "answer": "Il topo",
+      "wrong": [
+       "Il riccio",
+       "La talpa",
+       "Il pipistrello"
+      ]
+     },
+     "43HwNCSvt-dU": {
+      "prompt": "Che cosa bevono per primo i piccoli dei mammiferi?",
+      "answer": "Il latte della mamma",
+      "wrong": [
+       "Acqua",
+       "Nettare",
+       "Succo"
+      ]
+     },
+     "SVqMA2nsgGpk": {
+      "prompt": "Che cosa mangia un carnivoro?",
+      "answer": "Altri animali",
+      "wrong": [
+       "Solo erba",
+       "Solo frutta",
+       "Solo semi"
+      ]
+     },
+     "b7fzbJYy80Bz": {
+      "prompt": "A quale animale cresce una pelliccia bianca in inverno?",
+      "answer": "Alla lepre variabile",
+      "wrong": [
+       "Alla volpe",
+       "Al capriolo",
+       "Allo scoiattolo"
+      ]
+     },
+     "FfB4dDnLFsTu": {
+      "prompt": "Quale animale di montagna fischia forte quando c'è un pericolo?",
+      "answer": "La marmotta",
+      "wrong": [
+       "La mucca",
+       "La pecora",
+       "Il riccio"
+      ]
+     },
+     "T_O0yhXR0alB": {
+      "prompt": "Quale animale cambia tutta la pelle mentre cresce?",
+      "answer": "Il serpente",
+      "wrong": [
+       "Il gatto",
+       "La gallina",
+       "Il cane"
+      ]
+     },
+     "RTc46-giuPkn": {
+      "prompt": "Quale animale domestico ha bisogno di una passeggiata fuori ogni giorno?",
+      "answer": "Il cane",
+      "wrong": [
+       "Il pesce rosso",
+       "Il criceto",
+       "Il pappagallino"
+      ]
+     },
+     "JL8eKYtoBHcA": {
+      "prompt": "Come si chiama quando una mucca fa tornare in bocca il cibo e lo mastica di nuovo?",
+      "answer": "Ruminare",
+      "wrong": [
+       "Andare in letargo",
+       "Fare la muta",
+       "Covare"
+      ]
+     },
+     "p7azFGvOPF-t": {
+      "prompt": "Quanti stomaci ha una mucca?",
+      "answer": "4",
+      "wrong": [
+       "1",
+       "2",
+       "10"
+      ]
+     },
+     "dlY7SIsOPVQV": {
+      "prompt": "Come si chiama il maschio della pecora?",
+      "answer": "Il montone",
+      "wrong": [
+       "Lo stallone",
+       "Il toro",
+       "Il verro"
+      ]
+     },
+     "I81Cw-PrUsNg": {
+      "prompt": "Come dorme il pipistrello di giorno?",
+      "answer": "Appeso a testa in giù",
+      "wrong": [
+       "Galleggiando nell'acqua",
+       "In un nido per terra",
+       "In un buco nella terra"
+      ]
+     },
+     "bsdHSIJ6xVXl": {
+      "prompt": "Quale animale è un insetto?",
+      "answer": "La formica",
+      "wrong": [
+       "Il ragno",
+       "La lumaca",
+       "Il lombrico"
+      ]
+     },
+     "JubdIOaBQVqh": {
+      "prompt": "Quale cibo viene da una pianta?",
+      "answer": "Il riso",
+      "wrong": [
+       "Il formaggio",
+       "L'uovo",
+       "Il pesce"
+      ]
+     },
+     "p9gvcdtZQITk": {
+      "prompt": "Quale cibo si fa con il latte?",
+      "answer": "Lo yogurt",
+      "wrong": [
+       "Il pane",
+       "La marmellata",
+       "La pasta"
+      ]
+     },
+     "Rb1bViGdvAct": {
+      "prompt": "Che cos'è il pane integrale?",
+      "answer": "Pane fatto con il chicco intero",
+      "wrong": [
+       "Pane senza farina",
+       "Pane fatto con le patate",
+       "Pane al cioccolato"
+      ]
+     },
+     "QhSSF6ris4EL": {
+      "prompt": "Di quale cereale sono fatti di solito i fiocchi del Bircher muesli?",
+      "answer": "L'avena",
+      "wrong": [
+       "Il riso",
+       "Il mais",
+       "Il miglio"
+      ]
+     },
+     "yCjBrKB7HeBJ": {
+      "prompt": "Che cosa cresce in un baccello?",
+      "answer": "I piselli",
+      "wrong": [
+       "Le patate",
+       "Le mele",
+       "Le carote"
+      ]
+     },
+     "dUpaONlTki0W": {
+      "prompt": "Con che cosa si fa il rösti?",
+      "answer": "Con le patate",
+      "wrong": [
+       "Con le mele",
+       "Con il riso",
+       "Con il formaggio"
+      ]
+     },
+     "5i90-Sb1GyEH": {
+      "prompt": "Quale formaggio svizzero ha grandi buchi?",
+      "answer": "L'Emmental",
+      "wrong": [
+       "La Tête de Moine",
+       "La mozzarella",
+       "Il quark"
+      ]
+     },
+     "ROcrWrEQiSVi": {
+      "prompt": "Che cosa fa gonfiare la pasta del pane?",
+      "answer": "Il lievito",
+      "wrong": [
+       "Il sale",
+       "Lo zucchero",
+       "L'acqua"
+      ]
+     },
+     "uEY3Ofnh6DSL": {
+      "prompt": "Da quale pianta si ricava lo zucchero in Svizzera?",
+      "answer": "La barbabietola",
+      "wrong": [
+       "La patata",
+       "Il frumento",
+       "Il girasole"
+      ]
+     },
+     "KnK7flTO_gL5": {
+      "prompt": "Perché tieni il latte in frigorifero?",
+      "answer": "Perché non vada a male così in fretta",
+      "wrong": [
+       "Perché diventi più dolce",
+       "Perché diventi formaggio",
+       "Perché resti bianco"
+      ]
+     },
+     "XJHniFMft5F2": {
+      "prompt": "Quale frutta si raccoglie in Svizzera in autunno?",
+      "answer": "Le mele",
+      "wrong": [
+       "Le fragole",
+       "Le ciliegie",
+       "Le banane"
+      ]
+     },
+     "OaRko7f81E6o": {
+      "prompt": "Che cosa ti dà il calcio per avere ossa forti?",
+      "answer": "Latte e formaggio",
+      "wrong": [
+       "I dolciumi",
+       "La cola",
+       "Le patatine"
+      ]
+     },
+     "Zy_TKlFG10Gu": {
+      "prompt": "Quale materiale brucia bene?",
+      "answer": "Il legno",
+      "wrong": [
+       "La pietra",
+       "Il vetro",
+       "La sabbia"
+      ]
+     },
+     "z4EW2LBshOtP": {
+      "prompt": "Con quale attrezzo tagli un'asse?",
+      "answer": "Con la sega",
+      "wrong": [
+       "Con il martello",
+       "Con le pinze",
+       "Con il pennello"
+      ]
+     },
+     "-RDBM2AdZPyn": {
+      "prompt": "Di che cosa è fatta di solito una giacca impermeabile?",
+      "answer": "Di tessuto sintetico che non lascia passare l'acqua",
+      "wrong": [
+       "Di carta",
+       "Di cartone",
+       "Di cotone"
+      ]
+     },
+     "gT_RNMzdb-S0": {
+      "prompt": "Di che cosa è fatto di solito un chiodo?",
+      "answer": "Di metallo",
+      "wrong": [
+       "Di legno",
+       "Di vetro",
+       "Di gomma"
+      ]
+     },
+     "MfgMrV3rN2tS": {
+      "prompt": "Con che cosa pianti un chiodo?",
+      "answer": "Con un martello",
+      "wrong": [
+       "Con una sega",
+       "Con le forbici",
+       "Con un cacciavite"
+      ]
+     },
+     "8SlhrCMB6Pf_": {
+      "prompt": "Che cosa fornisce una pila?",
+      "answer": "Corrente elettrica",
+      "wrong": [
+       "Acqua",
+       "Aria",
+       "Sabbia"
+      ]
+     },
+     "Mx_CjULQM-Y2": {
+      "prompt": "Che cosa rende più facile caricare una cassa pesante su un camion?",
+      "answer": "Una rampa",
+      "wrong": [
+       "Uno specchio",
+       "Una calamita",
+       "Un termometro"
+      ]
+     },
+     "TNti8ac75HfJ": {
+      "prompt": "Quale invenzione, tantissimo tempo fa, ha reso più facile trasportare carichi pesanti?",
+      "answer": "La ruota",
+      "wrong": [
+       "La lampadina",
+       "Il telefono",
+       "Il computer"
+      ]
+     },
+     "LXU9J9nwqy9M": {
+      "prompt": "Sulla bicicletta, che cosa porta la forza dai pedali alla ruota posteriore?",
+      "answer": "La catena",
+      "wrong": [
+       "Il campanello",
+       "Il sellino",
+       "La luce"
+      ]
+     },
+     "6sN-PLR0WT4a": {
+      "prompt": "Che cosa ti aiuta a vedere meglio un uccello lontano?",
+      "answer": "Il binocolo",
+      "wrong": [
+       "Il microscopio",
+       "Lo specchio",
+       "Gli occhiali da sole"
+      ]
+     },
+     "DaydMX3h4-Bc": {
+      "prompt": "Con che cosa avviti una vite nel legno?",
+      "answer": "Con il cacciavite",
+      "wrong": [
+       "Con la sega",
+       "Con il pennello",
+       "Con le forbici"
+      ]
+     },
+     "XTarnxszVNwm": {
+      "prompt": "Quale oggetto produce la propria luce?",
+      "answer": "La torcia",
+      "wrong": [
+       "Lo specchio",
+       "La finestra",
+       "Il libro"
+      ]
+     },
+     "sMq5tuGwtvF7": {
+      "prompt": "Che cos'è una valle?",
+      "answer": "Un terreno basso tra le montagne",
+      "wrong": [
+       "La cima di una montagna",
+       "Un grande lago",
+       "Un bosco fitto"
+      ]
+     },
+     "BU-Hf6Vw5nBD": {
+      "prompt": "Quale forma del territorio è tutta piatta?",
+      "answer": "La pianura",
+      "wrong": [
+       "La montagna",
+       "La collina",
+       "La vetta"
+      ]
+     },
+     "Zmr2m1qNVwnI": {
+      "prompt": "Come si chiama il punto più alto di una montagna?",
+      "answer": "La vetta",
+      "wrong": [
+       "Il piede",
+       "Il pendio",
+       "La valle"
+      ]
+     },
+     "0VtNYL43YbGL": {
+      "prompt": "Come si chiama un lago creato dalle persone con una diga?",
+      "answer": "Un bacino artificiale",
+      "wrong": [
+       "Un mare",
+       "Una pozzanghera",
+       "Un ruscello"
+      ]
+     },
+     "wsZq9YjlnNr_": {
+      "prompt": "Di che colore è il bosco sulle carte svizzere?",
+      "answer": "Verde",
+      "wrong": [
+       "Blu",
+       "Rosso",
+       "Nero"
+      ]
+     },
+     "8jMJTFDUReMi": {
+      "prompt": "In quale direzione tramonta il sole?",
+      "answer": "A ovest",
+      "wrong": [
+       "A est",
+       "A nord",
+       "A sud"
+      ]
+     },
+     "rC8ckAHj9G9G": {
+      "prompt": "In quale parte della Svizzera si trova Zurigo?",
+      "answer": "Sull'Altopiano",
+      "wrong": [
+       "Nelle Alpi",
+       "Nel Giura",
+       "In Ticino"
+      ]
+     },
+     "03zygaxBypqN": {
+      "prompt": "Quale catena di montagne si trova nel nord-ovest della Svizzera?",
+      "answer": "Il Giura",
+      "wrong": [
+       "Le Alpi",
+       "L'Himalaya",
+       "I Pirenei"
+      ]
+     },
+     "pwCNFL2uryY_": {
+      "prompt": "Come si chiama un luogo con tantissime case, negozi e persone?",
+      "answer": "Una città",
+      "wrong": [
+       "Un villaggio",
+       "Una frazione",
+       "Una fattoria"
+      ]
+     },
+     "lYR2hsJ5OHnH": {
+      "prompt": "Quale paese non è un vicino della Svizzera?",
+      "answer": "La Spagna",
+      "wrong": [
+       "La Germania",
+       "La Francia",
+       "L'Italia"
+      ]
+     },
+     "3HhtfmiMFpn1": {
+      "prompt": "Che cosa sono le cascate del Reno?",
+      "answer": "Un grande salto d'acqua",
+      "wrong": [
+       "Una montagna",
+       "Un castello",
+       "Un lago"
+      ]
+     },
+     "mUS9LVF-14Zi": {
+      "prompt": "Che cosa mostra la freccia con una N su una carta?",
+      "answer": "Dove si trova il nord",
+      "wrong": [
+       "Dove si trova il negozio più vicino",
+       "Quanto è lontano",
+       "In che direzione scorre il fiume"
+      ]
+     },
+     "udQAYDJfh2py": {
+      "prompt": "Con che cosa facevano i loro attrezzi le persone dell'età della pietra?",
+      "answer": "Con pietra, osso e legno",
+      "wrong": [
+       "Con la plastica",
+       "Con l'acciaio",
+       "Con l'alluminio"
+      ]
+     },
+     "XjlJk-OqQWYS": {
+      "prompt": "Con che cosa costruivano i palafitticoli i muri delle loro case?",
+      "answer": "Con legno e argilla",
+      "wrong": [
+       "Con il vetro",
+       "Con il cemento",
+       "Con l'acciaio"
+      ]
+     },
+     "cHkup7SYCxWL": {
+      "prompt": "Come accendevano il fuoco le persone dell'età della pietra?",
+      "answer": "Con la selce o strofinando il legno",
+      "wrong": [
+       "Con i fiammiferi",
+       "Con un accendino",
+       "Con l'elettricità"
+      ]
+     },
+     "w-3DkLpaDuzB": {
+      "prompt": "Che cosa mangiavano i primi cacciatori-raccoglitori?",
+      "answer": "Animali selvatici, bacche e noci",
+      "wrong": [
+       "Pizza",
+       "Cioccolato",
+       "Patatine fritte"
+      ]
+     },
+     "8idbtpS3a3Dn": {
+      "prompt": "Che cosa di nuovo hanno imparato le persone nel Neolitico?",
+      "answer": "Coltivare i campi e allevare animali",
+      "wrong": [
+       "Guidare l'auto",
+       "Telefonare",
+       "Volare"
+      ]
+     },
+     "3O_YGRkXvoNi": {
+      "prompt": "Con che cosa facevano le loro pentole i palafitticoli?",
+      "answer": "Con l'argilla",
+      "wrong": [
+       "Con il vetro",
+       "Con la plastica",
+       "Con il ferro"
+      ]
+     },
+     "_oU-A3_qB4Jq": {
+      "prompt": "Che cosa fa un'archeologa o un archeologo?",
+      "answer": "Scava e studia resti antichi",
+      "wrong": [
+       "Costruisce case",
+       "Cura animali malati",
+       "Osserva le stelle"
+      ]
+     },
+     "BTkqcNjYSyiw": {
+      "prompt": "Quale animale hanno addomesticato per primo le persone?",
+      "answer": "Il cane",
+      "wrong": [
+       "Il gatto",
+       "Il cavallo",
+       "La gallina"
+      ]
+     },
+     "8vszlvX6tfvF": {
+      "prompt": "Che cosa indossavano le persone nell'età della pietra?",
+      "answer": "Pelli di animali e stoffa di fibre vegetali",
+      "wrong": [
+       "Jeans",
+       "Giacche di nylon",
+       "Impermeabili di plastica"
+      ]
+     },
+     "xx9ouVY0AOX4": {
+      "prompt": "Quale età è venuta dopo l'età della pietra?",
+      "answer": "L'età del bronzo",
+      "wrong": [
+       "Il Medioevo",
+       "L'età moderna",
+       "L'era spaziale"
+      ]
+     },
+     "jHFvv3_vNhDN": {
+      "prompt": "Quanti anni ci sono in un decennio?",
+      "answer": "10",
+      "wrong": [
+       "100",
+       "5",
+       "1000"
+      ]
+     },
+     "lfPnfTxd2qrs": {
+      "prompt": "Che cos'è un museo?",
+      "answer": "Un luogo dove si mostrano cose antiche e interessanti",
+      "wrong": [
+       "Un negozio",
+       "Una scuola",
+       "Un ospedale"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 3.º curso · Quiz 2",
+    "description": "60 preguntas para el 3.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-3-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "-XisiGxqc7_1": {
+      "prompt": "¿Qué animal es un roedor?",
+      "answer": "El ratón",
+      "wrong": [
+       "El erizo",
+       "El topo",
+       "El murciélago"
+      ]
+     },
+     "43HwNCSvt-dU": {
+      "prompt": "¿Qué beben primero las crías de los mamíferos?",
+      "answer": "La leche de su madre",
+      "wrong": [
+       "Agua",
+       "Néctar",
+       "Zumo"
+      ]
+     },
+     "SVqMA2nsgGpk": {
+      "prompt": "¿Qué come un carnívoro?",
+      "answer": "Otros animales",
+      "wrong": [
+       "Solo hierba",
+       "Solo fruta",
+       "Solo semillas"
+      ]
+     },
+     "b7fzbJYy80Bz": {
+      "prompt": "¿A qué animal le crece un pelaje blanco en invierno?",
+      "answer": "A la liebre de montaña",
+      "wrong": [
+       "Al zorro",
+       "Al corzo",
+       "A la ardilla"
+      ]
+     },
+     "FfB4dDnLFsTu": {
+      "prompt": "¿Qué animal de montaña silba fuerte cuando hay peligro?",
+      "answer": "La marmota",
+      "wrong": [
+       "La vaca",
+       "La oveja",
+       "El erizo"
+      ]
+     },
+     "T_O0yhXR0alB": {
+      "prompt": "¿Qué animal cambia toda su piel mientras crece?",
+      "answer": "La serpiente",
+      "wrong": [
+       "El gato",
+       "La gallina",
+       "El perro"
+      ]
+     },
+     "RTc46-giuPkn": {
+      "prompt": "¿Qué mascota necesita salir a pasear todos los días?",
+      "answer": "El perro",
+      "wrong": [
+       "El pez de colores",
+       "El hámster",
+       "El periquito"
+      ]
+     },
+     "JL8eKYtoBHcA": {
+      "prompt": "¿Cómo se llama cuando una vaca devuelve la comida a la boca y la mastica otra vez?",
+      "answer": "Rumiar",
+      "wrong": [
+       "Hibernar",
+       "Mudar",
+       "Empollar"
+      ]
+     },
+     "p7azFGvOPF-t": {
+      "prompt": "¿Cuántos estómagos tiene una vaca?",
+      "answer": "4",
+      "wrong": [
+       "1",
+       "2",
+       "10"
+      ]
+     },
+     "dlY7SIsOPVQV": {
+      "prompt": "¿Cómo se llama el macho de la oveja?",
+      "answer": "El carnero",
+      "wrong": [
+       "El semental",
+       "El toro",
+       "El verraco"
+      ]
+     },
+     "I81Cw-PrUsNg": {
+      "prompt": "¿Cómo duerme el murciélago durante el día?",
+      "answer": "Colgado boca abajo",
+      "wrong": [
+       "Flotando en el agua",
+       "En un nido en el suelo",
+       "En un agujero en la tierra"
+      ]
+     },
+     "bsdHSIJ6xVXl": {
+      "prompt": "¿Qué animal es un insecto?",
+      "answer": "La hormiga",
+      "wrong": [
+       "La araña",
+       "El caracol",
+       "La lombriz"
+      ]
+     },
+     "JubdIOaBQVqh": {
+      "prompt": "¿Qué alimento viene de una planta?",
+      "answer": "El arroz",
+      "wrong": [
+       "El queso",
+       "El huevo",
+       "El pescado"
+      ]
+     },
+     "p9gvcdtZQITk": {
+      "prompt": "¿Qué alimento se hace con leche?",
+      "answer": "El yogur",
+      "wrong": [
+       "El pan",
+       "La mermelada",
+       "La pasta"
+      ]
+     },
+     "Rb1bViGdvAct": {
+      "prompt": "¿Qué es el pan integral?",
+      "answer": "Pan hecho con el grano entero",
+      "wrong": [
+       "Pan sin harina",
+       "Pan hecho con patatas",
+       "Pan con chocolate"
+      ]
+     },
+     "QhSSF6ris4EL": {
+      "prompt": "¿De qué cereal suelen ser los copos del Bircher muesli?",
+      "answer": "De avena",
+      "wrong": [
+       "De arroz",
+       "De maíz",
+       "De mijo"
+      ]
+     },
+     "yCjBrKB7HeBJ": {
+      "prompt": "¿Qué crece dentro de una vaina?",
+      "answer": "Los guisantes",
+      "wrong": [
+       "Las patatas",
+       "Las manzanas",
+       "Las zanahorias"
+      ]
+     },
+     "dUpaONlTki0W": {
+      "prompt": "¿Con qué se hace el rösti?",
+      "answer": "Con patatas",
+      "wrong": [
+       "Con manzanas",
+       "Con arroz",
+       "Con queso"
+      ]
+     },
+     "5i90-Sb1GyEH": {
+      "prompt": "¿Qué queso suizo tiene agujeros grandes?",
+      "answer": "El Emmental",
+      "wrong": [
+       "El Tête de Moine",
+       "La mozzarella",
+       "El requesón"
+      ]
+     },
+     "ROcrWrEQiSVi": {
+      "prompt": "¿Qué hace que suba la masa del pan?",
+      "answer": "La levadura",
+      "wrong": [
+       "La sal",
+       "El azúcar",
+       "El agua"
+      ]
+     },
+     "uEY3Ofnh6DSL": {
+      "prompt": "¿De qué planta se hace el azúcar en Suiza?",
+      "answer": "De la remolacha",
+      "wrong": [
+       "De la patata",
+       "Del trigo",
+       "Del girasol"
+      ]
+     },
+     "KnK7flTO_gL5": {
+      "prompt": "¿Por qué guardas la leche en la nevera?",
+      "answer": "Para que no se estropee tan rápido",
+      "wrong": [
+       "Para que se vuelva más dulce",
+       "Para que se convierta en queso",
+       "Para que siga blanca"
+      ]
+     },
+     "XJHniFMft5F2": {
+      "prompt": "¿Qué fruta se cosecha en Suiza en otoño?",
+      "answer": "Las manzanas",
+      "wrong": [
+       "Las fresas",
+       "Las cerezas",
+       "Los plátanos"
+      ]
+     },
+     "OaRko7f81E6o": {
+      "prompt": "¿Qué te da calcio para tener huesos fuertes?",
+      "answer": "La leche y el queso",
+      "wrong": [
+       "Las golosinas",
+       "La cola",
+       "Las patatas fritas de bolsa"
+      ]
+     },
+     "Zy_TKlFG10Gu": {
+      "prompt": "¿Qué material arde bien?",
+      "answer": "La madera",
+      "wrong": [
+       "La piedra",
+       "El vidrio",
+       "La arena"
+      ]
+     },
+     "z4EW2LBshOtP": {
+      "prompt": "¿Con qué herramienta cortas una tabla?",
+      "answer": "Con una sierra",
+      "wrong": [
+       "Con un martillo",
+       "Con unos alicates",
+       "Con un pincel"
+      ]
+     },
+     "-RDBM2AdZPyn": {
+      "prompt": "¿De qué suele estar hecho un impermeable?",
+      "answer": "De tela de plástico que no deja pasar el agua",
+      "wrong": [
+       "De papel",
+       "De cartón",
+       "De algodón"
+      ]
+     },
+     "gT_RNMzdb-S0": {
+      "prompt": "¿De qué suele estar hecho un clavo?",
+      "answer": "De metal",
+      "wrong": [
+       "De madera",
+       "De vidrio",
+       "De goma"
+      ]
+     },
+     "MfgMrV3rN2tS": {
+      "prompt": "¿Con qué clavas un clavo?",
+      "answer": "Con un martillo",
+      "wrong": [
+       "Con una sierra",
+       "Con unas tijeras",
+       "Con un destornillador"
+      ]
+     },
+     "8SlhrCMB6Pf_": {
+      "prompt": "¿Qué da una pila?",
+      "answer": "Electricidad",
+      "wrong": [
+       "Agua",
+       "Aire",
+       "Arena"
+      ]
+     },
+     "Mx_CjULQM-Y2": {
+      "prompt": "¿Qué hace más fácil subir una caja pesada a un camión?",
+      "answer": "Una rampa",
+      "wrong": [
+       "Un espejo",
+       "Un imán",
+       "Un termómetro"
+      ]
+     },
+     "TNti8ac75HfJ": {
+      "prompt": "¿Qué invento hizo más fácil, hace muchísimo tiempo, llevar cargas pesadas?",
+      "answer": "La rueda",
+      "wrong": [
+       "La bombilla",
+       "El teléfono",
+       "El ordenador"
+      ]
+     },
+     "LXU9J9nwqy9M": {
+      "prompt": "En una bici, ¿qué lleva la fuerza de los pedales a la rueda de atrás?",
+      "answer": "La cadena",
+      "wrong": [
+       "El timbre",
+       "El sillín",
+       "La luz"
+      ]
+     },
+     "6sN-PLR0WT4a": {
+      "prompt": "¿Qué te ayuda a ver mejor un pájaro lejano?",
+      "answer": "Los prismáticos",
+      "wrong": [
+       "El microscopio",
+       "El espejo",
+       "Las gafas de sol"
+      ]
+     },
+     "DaydMX3h4-Bc": {
+      "prompt": "¿Con qué metes un tornillo en la madera?",
+      "answer": "Con un destornillador",
+      "wrong": [
+       "Con una sierra",
+       "Con un pincel",
+       "Con unas tijeras"
+      ]
+     },
+     "XTarnxszVNwm": {
+      "prompt": "¿Qué objeto da su propia luz?",
+      "answer": "La linterna",
+      "wrong": [
+       "El espejo",
+       "La ventana",
+       "El libro"
+      ]
+     },
+     "sMq5tuGwtvF7": {
+      "prompt": "¿Qué es un valle?",
+      "answer": "Tierra baja entre montañas",
+      "wrong": [
+       "La cima de una montaña",
+       "Un lago grande",
+       "Un bosque espeso"
+      ]
+     },
+     "BU-Hf6Vw5nBD": {
+      "prompt": "¿Qué forma del relieve es totalmente plana?",
+      "answer": "La llanura",
+      "wrong": [
+       "La montaña",
+       "La colina",
+       "El pico"
+      ]
+     },
+     "Zmr2m1qNVwnI": {
+      "prompt": "¿Cómo se llama el punto más alto de una montaña?",
+      "answer": "La cima",
+      "wrong": [
+       "El pie",
+       "La ladera",
+       "El valle"
+      ]
+     },
+     "0VtNYL43YbGL": {
+      "prompt": "¿Cómo se llama un lago que las personas hicieron con una presa?",
+      "answer": "Un embalse",
+      "wrong": [
+       "Un mar",
+       "Un charco",
+       "Un arroyo"
+      ]
+     },
+     "wsZq9YjlnNr_": {
+      "prompt": "¿De qué color es el bosque en los mapas suizos?",
+      "answer": "Verde",
+      "wrong": [
+       "Azul",
+       "Rojo",
+       "Negro"
+      ]
+     },
+     "8jMJTFDUReMi": {
+      "prompt": "¿Por qué dirección se pone el sol?",
+      "answer": "Por el oeste",
+      "wrong": [
+       "Por el este",
+       "Por el norte",
+       "Por el sur"
+      ]
+     },
+     "rC8ckAHj9G9G": {
+      "prompt": "¿En qué parte de Suiza está Zúrich?",
+      "answer": "En la Meseta suiza",
+      "wrong": [
+       "En los Alpes",
+       "En el Jura",
+       "En el Tesino"
+      ]
+     },
+     "03zygaxBypqN": {
+      "prompt": "¿Qué cordillera está en el noroeste de Suiza?",
+      "answer": "El Jura",
+      "wrong": [
+       "Los Alpes",
+       "El Himalaya",
+       "Los Pirineos"
+      ]
+     },
+     "pwCNFL2uryY_": {
+      "prompt": "¿Cómo se llama un lugar con muchísimas casas, tiendas y personas?",
+      "answer": "Una ciudad",
+      "wrong": [
+       "Un pueblo",
+       "Una aldea",
+       "Una granja"
+      ]
+     },
+     "lYR2hsJ5OHnH": {
+      "prompt": "¿Qué país no es vecino de Suiza?",
+      "answer": "España",
+      "wrong": [
+       "Alemania",
+       "Francia",
+       "Italia"
+      ]
+     },
+     "3HhtfmiMFpn1": {
+      "prompt": "¿Qué son las cataratas del Rin?",
+      "answer": "Una gran cascada",
+      "wrong": [
+       "Una montaña",
+       "Un castillo",
+       "Un lago"
+      ]
+     },
+     "mUS9LVF-14Zi": {
+      "prompt": "¿Qué muestra la flecha con una N en un mapa?",
+      "answer": "Dónde está el norte",
+      "wrong": [
+       "Dónde está la tienda más cercana",
+       "Qué tan lejos está",
+       "Hacia dónde corre el río"
+      ]
+     },
+     "udQAYDJfh2py": {
+      "prompt": "¿Con qué hacían sus herramientas las personas de la Edad de Piedra?",
+      "answer": "Con piedra, hueso y madera",
+      "wrong": [
+       "Con plástico",
+       "Con acero",
+       "Con aluminio"
+      ]
+     },
+     "XjlJk-OqQWYS": {
+      "prompt": "¿Con qué construían los habitantes de los palafitos las paredes de sus casas?",
+      "answer": "Con madera y barro",
+      "wrong": [
+       "Con vidrio",
+       "Con hormigón",
+       "Con acero"
+      ]
+     },
+     "cHkup7SYCxWL": {
+      "prompt": "¿Cómo hacían fuego las personas de la Edad de Piedra?",
+      "answer": "Con sílex o frotando madera",
+      "wrong": [
+       "Con cerillas",
+       "Con un mechero",
+       "Con electricidad"
+      ]
+     },
+     "w-3DkLpaDuzB": {
+      "prompt": "¿Qué comían los primeros cazadores-recolectores?",
+      "answer": "Animales salvajes, bayas y nueces",
+      "wrong": [
+       "Pizza",
+       "Chocolate",
+       "Patatas fritas"
+      ]
+     },
+     "8idbtpS3a3Dn": {
+      "prompt": "¿Qué aprendieron de nuevo las personas en el Neolítico?",
+      "answer": "A cultivar campos y criar animales",
+      "wrong": [
+       "A conducir coches",
+       "A llamar por teléfono",
+       "A volar"
+      ]
+     },
+     "3O_YGRkXvoNi": {
+      "prompt": "¿Con qué hacían sus ollas los habitantes de los palafitos?",
+      "answer": "Con arcilla",
+      "wrong": [
+       "Con vidrio",
+       "Con plástico",
+       "Con hierro"
+      ]
+     },
+     "_oU-A3_qB4Jq": {
+      "prompt": "¿Qué hace una arqueóloga o un arqueólogo?",
+      "answer": "Excava y estudia restos antiguos",
+      "wrong": [
+       "Construye casas",
+       "Cuida animales enfermos",
+       "Observa las estrellas"
+      ]
+     },
+     "BTkqcNjYSyiw": {
+      "prompt": "¿Qué animal domesticaron primero las personas?",
+      "answer": "El perro",
+      "wrong": [
+       "El gato",
+       "El caballo",
+       "La gallina"
+      ]
+     },
+     "8vszlvX6tfvF": {
+      "prompt": "¿Qué llevaban puesto las personas en la Edad de Piedra?",
+      "answer": "Pieles de animales y tela de fibras de plantas",
+      "wrong": [
+       "Vaqueros",
+       "Chaquetas de nailon",
+       "Impermeables de plástico"
+      ]
+     },
+     "xx9ouVY0AOX4": {
+      "prompt": "¿Qué edad vino después de la Edad de Piedra?",
+      "answer": "La Edad del Bronce",
+      "wrong": [
+       "La Edad Media",
+       "La Edad Moderna",
+       "La era espacial"
+      ]
+     },
+     "jHFvv3_vNhDN": {
+      "prompt": "¿Cuántos años tiene una década?",
+      "answer": "10",
+      "wrong": [
+       "100",
+       "5",
+       "1000"
+      ]
+     },
+     "lfPnfTxd2qrs": {
+      "prompt": "¿Qué es un museo?",
+      "answer": "Un lugar donde se muestran cosas antiguas e interesantes",
+      "wrong": [
+       "Una tienda",
+       "Una escuela",
+       "Un hospital"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 3 класс · Викторина 2",
+    "description": "60 вопросов для 3 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-3-2-quiz": "Викторина 2"
+    },
+    "cards": {
+     "-XisiGxqc7_1": {
+      "prompt": "Какое животное является грызуном?",
+      "answer": "Мышь",
+      "wrong": [
+       "Ёж",
+       "Крот",
+       "Летучая мышь"
+      ]
+     },
+     "43HwNCSvt-dU": {
+      "prompt": "Что сначала пьют детёныши млекопитающих?",
+      "answer": "Молоко своей мамы",
+      "wrong": [
+       "Воду",
+       "Нектар",
+       "Сок"
+      ]
+     },
+     "SVqMA2nsgGpk": {
+      "prompt": "Что ест хищник?",
+      "answer": "Других животных",
+      "wrong": [
+       "Только траву",
+       "Только фрукты",
+       "Только семена"
+      ]
+     },
+     "b7fzbJYy80Bz": {
+      "prompt": "Какое животное зимой становится цвета снега?",
+      "answer": "Заяц-беляк",
+      "wrong": [
+       "Лиса",
+       "Косуля",
+       "Белка"
+      ]
+     },
+     "FfB4dDnLFsTu": {
+      "prompt": "Какое горное животное громко свистит, когда грозит опасность?",
+      "answer": "Сурок",
+      "wrong": [
+       "Корова",
+       "Овца",
+       "Ёж"
+      ]
+     },
+     "T_O0yhXR0alB": {
+      "prompt": "Какое животное, когда растёт, сбрасывает всю свою кожу?",
+      "answer": "Змея",
+      "wrong": [
+       "Кошка",
+       "Курица",
+       "Собака"
+      ]
+     },
+     "RTc46-giuPkn": {
+      "prompt": "Какому домашнему питомцу нужно каждый день гулять на улице?",
+      "answer": "Собаке",
+      "wrong": [
+       "Золотой рыбке",
+       "Хомяку",
+       "Волнистому попугайчику"
+      ]
+     },
+     "JL8eKYtoBHcA": {
+      "prompt": "Как называется, когда корова возвращает съеденную пищу в рот, чтобы ещё раз её перемолоть?",
+      "answer": "Жевать жвачку",
+      "wrong": [
+       "Впадать в спячку",
+       "Линять",
+       "Высиживать яйца"
+      ]
+     },
+     "p7azFGvOPF-t": {
+      "prompt": "Сколько желудков у коровы?",
+      "answer": "4",
+      "wrong": [
+       "1",
+       "2",
+       "10"
+      ]
+     },
+     "dlY7SIsOPVQV": {
+      "prompt": "Как называется самец овцы?",
+      "answer": "Баран",
+      "wrong": [
+       "Жеребец",
+       "Бык",
+       "Хряк"
+      ]
+     },
+     "I81Cw-PrUsNg": {
+      "prompt": "Как летучая мышь спит днём?",
+      "answer": "Вися вниз головой",
+      "wrong": [
+       "Плавая в воде",
+       "В гнезде на земле",
+       "В норе в земле"
+      ]
+     },
+     "bsdHSIJ6xVXl": {
+      "prompt": "Какое животное является насекомым?",
+      "answer": "Муравей",
+      "wrong": [
+       "Паук",
+       "Улитка",
+       "Дождевой червь"
+      ]
+     },
+     "JubdIOaBQVqh": {
+      "prompt": "Какая еда получается из растения?",
+      "answer": "Рис",
+      "wrong": [
+       "Сыр",
+       "Яйцо",
+       "Рыба"
+      ]
+     },
+     "p9gvcdtZQITk": {
+      "prompt": "Какую еду делают из молока?",
+      "answer": "Йогурт",
+      "wrong": [
+       "Хлеб",
+       "Варенье",
+       "Макароны"
+      ]
+     },
+     "Rb1bViGdvAct": {
+      "prompt": "Что такое цельнозерновой хлеб?",
+      "answer": "Хлеб из целого зерна",
+      "wrong": [
+       "Хлеб без муки",
+       "Хлеб из картошки",
+       "Хлеб с шоколадом"
+      ]
+     },
+     "QhSSF6ris4EL": {
+      "prompt": "Из какого злака обычно делают хлопья для Bircher muesli?",
+      "answer": "Из овса",
+      "wrong": [
+       "Из риса",
+       "Из кукурузы",
+       "Из проса"
+      ]
+     },
+     "yCjBrKB7HeBJ": {
+      "prompt": "Что растёт в стручке?",
+      "answer": "Горох",
+      "wrong": [
+       "Картошка",
+       "Яблоки",
+       "Морковь"
+      ]
+     },
+     "dUpaONlTki0W": {
+      "prompt": "Из чего делают Rösti?",
+      "answer": "Из картошки",
+      "wrong": [
+       "Из яблок",
+       "Из риса",
+       "Из сыра"
+      ]
+     },
+     "5i90-Sb1GyEH": {
+      "prompt": "У какого швейцарского сыра большие дырки?",
+      "answer": "Emmental",
+      "wrong": [
+       "Tête de Moine",
+       "Моцарелла",
+       "Творог"
+      ]
+     },
+     "ROcrWrEQiSVi": {
+      "prompt": "Что заставляет тесто для хлеба подниматься?",
+      "answer": "Дрожжи",
+      "wrong": [
+       "Соль",
+       "Сахар",
+       "Вода"
+      ]
+     },
+     "uEY3Ofnh6DSL": {
+      "prompt": "Из какого растения делают сахар в Швейцарии?",
+      "answer": "Из свёклы",
+      "wrong": [
+       "Из картошки",
+       "Из пшеницы",
+       "Из подсолнечника"
+      ]
+     },
+     "KnK7flTO_gL5": {
+      "prompt": "Зачем молоко держат в холодильнике?",
+      "answer": "Чтобы оно не так быстро портилось",
+      "wrong": [
+       "Чтобы оно стало слаще",
+       "Чтобы оно превратилось в сыр",
+       "Чтобы оно осталось белым"
+      ]
+     },
+     "XJHniFMft5F2": {
+      "prompt": "Какие фрукты собирают в Швейцарии осенью?",
+      "answer": "Яблоки",
+      "wrong": [
+       "Клубнику",
+       "Вишню",
+       "Бананы"
+      ]
+     },
+     "OaRko7f81E6o": {
+      "prompt": "Что даёт тебе кальций для крепких костей?",
+      "answer": "Молоко и сыр",
+      "wrong": [
+       "Сладости",
+       "Кола",
+       "Чипсы"
+      ]
+     },
+     "Zy_TKlFG10Gu": {
+      "prompt": "Какой материал хорошо горит?",
+      "answer": "Дерево",
+      "wrong": [
+       "Камень",
+       "Стекло",
+       "Песок"
+      ]
+     },
+     "z4EW2LBshOtP": {
+      "prompt": "Каким инструментом разрезают доску?",
+      "answer": "Пилой",
+      "wrong": [
+       "Молотком",
+       "Плоскогубцами",
+       "Кисточкой"
+      ]
+     },
+     "-RDBM2AdZPyn": {
+      "prompt": "Из чего обычно делают дождевик?",
+      "answer": "Из непромокаемой синтетической ткани",
+      "wrong": [
+       "Из бумаги",
+       "Из картона",
+       "Из хлопка"
+      ]
+     },
+     "gT_RNMzdb-S0": {
+      "prompt": "Из чего обычно делают гвоздь?",
+      "answer": "Из металла",
+      "wrong": [
+       "Из дерева",
+       "Из стекла",
+       "Из резины"
+      ]
+     },
+     "MfgMrV3rN2tS": {
+      "prompt": "Чем забивают гвоздь?",
+      "answer": "Молотком",
+      "wrong": [
+       "Пилой",
+       "Ножницами",
+       "Отвёрткой"
+      ]
+     },
+     "8SlhrCMB6Pf_": {
+      "prompt": "Что даёт батарейка?",
+      "answer": "Электричество",
+      "wrong": [
+       "Воду",
+       "Воздух",
+       "Песок"
+      ]
+     },
+     "Mx_CjULQM-Y2": {
+      "prompt": "Что помогает легче погрузить тяжёлый ящик в грузовик?",
+      "answer": "Пандус",
+      "wrong": [
+       "Зеркало",
+       "Магнит",
+       "Термометр"
+      ]
+     },
+     "TNti8ac75HfJ": {
+      "prompt": "Какое изобретение очень давно облегчило перевозку тяжёлых грузов?",
+      "answer": "Колесо",
+      "wrong": [
+       "Лампочка",
+       "Телефон",
+       "Компьютер"
+      ]
+     },
+     "LXU9J9nwqy9M": {
+      "prompt": "Что на велосипеде передаёт силу от педалей к заднему колесу?",
+      "answer": "Цепь",
+      "wrong": [
+       "Звонок",
+       "Седло",
+       "Фара"
+      ]
+     },
+     "6sN-PLR0WT4a": {
+      "prompt": "Что помогает лучше увидеть птицу вдалеке?",
+      "answer": "Бинокль",
+      "wrong": [
+       "Микроскоп",
+       "Зеркало",
+       "Солнечные очки"
+      ]
+     },
+     "DaydMX3h4-Bc": {
+      "prompt": "Чем закручивают шуруп в дерево?",
+      "answer": "Отвёрткой",
+      "wrong": [
+       "Пилой",
+       "Кисточкой",
+       "Ножницами"
+      ]
+     },
+     "XTarnxszVNwm": {
+      "prompt": "Какой предмет сам даёт свет?",
+      "answer": "Фонарик",
+      "wrong": [
+       "Зеркало",
+       "Окно",
+       "Книга"
+      ]
+     },
+     "sMq5tuGwtvF7": {
+      "prompt": "Что такое долина?",
+      "answer": "Низкое место между горами",
+      "wrong": [
+       "Вершина горы",
+       "Большое озеро",
+       "Густой лес"
+      ]
+     },
+     "BU-Hf6Vw5nBD": {
+      "prompt": "Какая форма рельефа совсем плоская?",
+      "answer": "Равнина",
+      "wrong": [
+       "Гора",
+       "Холм",
+       "Пик"
+      ]
+     },
+     "Zmr2m1qNVwnI": {
+      "prompt": "Как называется самая высокая точка горы?",
+      "answer": "Вершина",
+      "wrong": [
+       "Подножие",
+       "Склон",
+       "Долина"
+      ]
+     },
+     "0VtNYL43YbGL": {
+      "prompt": "Как называется озеро, которое люди сделали с помощью плотины?",
+      "answer": "Водохранилище",
+      "wrong": [
+       "Море",
+       "Лужа",
+       "Ручей"
+      ]
+     },
+     "wsZq9YjlnNr_": {
+      "prompt": "Каким цветом обозначен лес на швейцарских картах?",
+      "answer": "Зелёным",
+      "wrong": [
+       "Синим",
+       "Красным",
+       "Чёрным"
+      ]
+     },
+     "8jMJTFDUReMi": {
+      "prompt": "В какой стороне заходит солнце?",
+      "answer": "На западе",
+      "wrong": [
+       "На востоке",
+       "На севере",
+       "На юге"
+      ]
+     },
+     "rC8ckAHj9G9G": {
+      "prompt": "В какой части Швейцарии находится Цюрих?",
+      "answer": "На Швейцарском плато",
+      "wrong": [
+       "В Альпах",
+       "В Юре",
+       "В Тичино"
+      ]
+     },
+     "03zygaxBypqN": {
+      "prompt": "Какие горы находятся на северо-западе Швейцарии?",
+      "answer": "Юра",
+      "wrong": [
+       "Альпы",
+       "Гималаи",
+       "Пиренеи"
+      ]
+     },
+     "pwCNFL2uryY_": {
+      "prompt": "Как называется место, где очень много домов, магазинов и людей?",
+      "answer": "Город",
+      "wrong": [
+       "Деревня",
+       "Хутор",
+       "Ферма"
+      ]
+     },
+     "lYR2hsJ5OHnH": {
+      "prompt": "Какая страна не соседствует со Швейцарией?",
+      "answer": "Испания",
+      "wrong": [
+       "Германия",
+       "Франция",
+       "Италия"
+      ]
+     },
+     "3HhtfmiMFpn1": {
+      "prompt": "Что такое Рейнский водопад?",
+      "answer": "Место, где река с шумом падает вниз",
+      "wrong": [
+       "Гора",
+       "Замок",
+       "Озеро"
+      ]
+     },
+     "mUS9LVF-14Zi": {
+      "prompt": "Что показывает стрелка с буквой N на карте?",
+      "answer": "Где север",
+      "wrong": [
+       "Где ближайший магазин",
+       "Как далеко идти",
+       "Куда течёт река"
+      ]
+     },
+     "udQAYDJfh2py": {
+      "prompt": "Из чего люди каменного века делали свои орудия?",
+      "answer": "Из камня, кости и дерева",
+      "wrong": [
+       "Из пластмассы",
+       "Из стали",
+       "Из алюминия"
+      ]
+     },
+     "XjlJk-OqQWYS": {
+      "prompt": "Из чего жители свайных построек строили стены своих домов?",
+      "answer": "Из дерева и глины",
+      "wrong": [
+       "Из стекла",
+       "Из бетона",
+       "Из стали"
+      ]
+     },
+     "cHkup7SYCxWL": {
+      "prompt": "Как люди каменного века добывали огонь?",
+      "answer": "Кремнём или трением дерева",
+      "wrong": [
+       "Спичками",
+       "Зажигалкой",
+       "Электричеством"
+      ]
+     },
+     "w-3DkLpaDuzB": {
+      "prompt": "Что ели первые охотники и собиратели?",
+      "answer": "Диких животных, ягоды и орехи",
+      "wrong": [
+       "Пиццу",
+       "Шоколад",
+       "Картошку фри"
+      ]
+     },
+     "8idbtpS3a3Dn": {
+      "prompt": "Чему новому научились люди в новом каменном веке?",
+      "answer": "Обрабатывать поля и разводить животных",
+      "wrong": [
+       "Водить машину",
+       "Звонить по телефону",
+       "Летать"
+      ]
+     },
+     "3O_YGRkXvoNi": {
+      "prompt": "Из чего жители свайных построек делали горшки?",
+      "answer": "Из глины",
+      "wrong": [
+       "Из стекла",
+       "Из пластмассы",
+       "Из железа"
+      ]
+     },
+     "_oU-A3_qB4Jq": {
+      "prompt": "Чем занимается археолог?",
+      "answer": "Раскапывает и изучает древние находки",
+      "wrong": [
+       "Строит дома",
+       "Лечит больных животных",
+       "Наблюдает за звёздами"
+      ]
+     },
+     "BTkqcNjYSyiw": {
+      "prompt": "Какое животное люди приручили первым?",
+      "answer": "Собаку",
+      "wrong": [
+       "Кошку",
+       "Лошадь",
+       "Курицу"
+      ]
+     },
+     "8vszlvX6tfvF": {
+      "prompt": "Что носили люди в каменном веке?",
+      "answer": "Шкуры животных и ткань из растительных волокон",
+      "wrong": [
+       "Джинсы",
+       "Нейлоновые куртки",
+       "Пластиковые дождевики"
+      ]
+     },
+     "xx9ouVY0AOX4": {
+      "prompt": "Какой век пришёл после каменного века?",
+      "answer": "Бронзовый век",
+      "wrong": [
+       "Средневековье",
+       "Новое время",
+       "Космическая эра"
+      ]
+     },
+     "jHFvv3_vNhDN": {
+      "prompt": "Сколько лет проходит с 2010 до 2020 года?",
+      "answer": "10",
+      "wrong": [
+       "100",
+       "5",
+       "1000"
+      ]
+     },
+     "lfPnfTxd2qrs": {
+      "prompt": "Что такое музей?",
+      "answer": "Место, где показывают старые и интересные вещи",
+      "wrong": [
+       "Магазин",
+       "Школа",
+       "Больница"
+      ]
+     }
+    }
    }
   }
  }

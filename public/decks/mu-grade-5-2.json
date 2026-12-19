@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 5. razred · Kviz 2",
+    "description": "60 pitanja za 5. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-5-2-quiz": "Kviz 2"
+    },
+    "cards": {
+     "9CiR0_Wz9g44": {
+      "prompt": "U koje more se ulijeva Rajna?",
+      "answer": "U Sjeverno more",
+      "wrong": [
+       "U Sredozemno more",
+       "U Crno more",
+       "U Baltičko more"
+      ]
+     },
+     "IDnZEO_YCB_p": {
+      "prompt": "U koje more se ulijeva Rona?",
+      "answer": "U Sredozemno more",
+      "wrong": [
+       "U Sjeverno more",
+       "U Crno more",
+       "U Baltičko more"
+      ]
+     },
+     "hBwNHBtBScrd": {
+      "prompt": "Kroz koje jezero teče Rona?",
+      "answer": "Ženevsko jezero",
+      "wrong": [
+       "Bodensko jezero",
+       "Ciriško jezero",
+       "Jezero Maggiore"
+      ]
+     },
+     "F5gSwSxZNpM0": {
+      "prompt": "U kojem kantonu izvire Rajna?",
+      "answer": "Graubünden",
+      "wrong": [
+       "Zürich",
+       "Ženeva",
+       "Jura"
+      ]
+     },
+     "_5eq_XdjYKrq": {
+      "prompt": "Kod kojeg grada su Rajnski slapovi?",
+      "answer": "Schaffhausen",
+      "wrong": [
+       "Ženeva",
+       "Lugano",
+       "Chur"
+      ]
+     },
+     "0A2eJdv2QqPe": {
+      "prompt": "Koje jezero graniči sa Švicarskom, Njemačkom i Austrijom?",
+      "answer": "Bodensko jezero",
+      "wrong": [
+       "Ciriško jezero",
+       "Jezero Thun",
+       "Jezero Zug"
+      ]
+     },
+     "mobXzeLYDu_9": {
+      "prompt": "Koje jezero je dijelom u Italiji?",
+      "answer": "Jezero Maggiore",
+      "wrong": [
+       "Jezero Brienz",
+       "Jezero Walen",
+       "Jezero Sempach"
+      ]
+     },
+     "Xx_c-KAV_BCr": {
+      "prompt": "Što je prijevoj?",
+      "answer": "Put preko planina",
+      "wrong": [
+       "Tunel ispod jezera",
+       "Rijeka u dolini",
+       "Ledenjak"
+      ]
+     },
+     "RrNEaKeLmNG0": {
+      "prompt": "Kako se zove najduži željeznički tunel na svijetu?",
+      "answer": "Bazni tunel Gotthard",
+      "wrong": [
+       "Bazni tunel Lötschberg",
+       "Tunel Simplon",
+       "Tunel Albula"
+      ]
+     },
+     "92TuaKdusjyn": {
+      "prompt": "Na karti 1:25.000, koliko je 1 cm dug u stvarnosti?",
+      "answer": "250 m",
+      "wrong": [
+       "25 m",
+       "2,5 km",
+       "25 km"
+      ]
+     },
+     "Td08Zp-7muwi": {
+      "prompt": "Koja karta pokazuje najviše pojedinosti?",
+      "answer": "1:25.000",
+      "wrong": [
+       "1:100.000",
+       "1:500.000",
+       "1:1.000.000"
+      ]
+     },
+     "VSs6C0qZZv0x": {
+      "prompt": "Koja rijeka teče kroz Bern?",
+      "answer": "Aare",
+      "wrong": [
+       "Limmat",
+       "Rona",
+       "Reuss"
+      ]
+     },
+     "EPnY2_LI0QYw": {
+      "prompt": "Kako se zovu krvne žile koje nose krv od srca?",
+      "answer": "Arterije",
+      "wrong": [
+       "Vene",
+       "Živci",
+       "Tetive"
+      ]
+     },
+     "WhYqYgqSe_w9": {
+      "prompt": "Koliko krvi otprilike ima odrasla osoba?",
+      "answer": "Oko 5 litara",
+      "wrong": [
+       "Oko 1 litre",
+       "Oko 20 litara",
+       "Oko 50 litara"
+      ]
+     },
+     "V-TsfzHRgKel": {
+      "prompt": "Što prenose crvena krvna zrnca?",
+      "answer": "Kisik",
+      "wrong": [
+       "Mokraću",
+       "Pljuvačku",
+       "Znoj"
+      ]
+     },
+     "ZA3pFUDc8EKX": {
+      "prompt": "U čemu pomažu krvne pločice?",
+      "answer": "U zatvaranju rana",
+      "wrong": [
+       "U probavi hrane",
+       "U rastu kose",
+       "U gledanju"
+      ]
+     },
+     "NdTUfCu5_TR6": {
+      "prompt": "Protiv čega se bore bijela krvna zrnca?",
+      "answer": "Protiv klica",
+      "wrong": [
+       "Protiv kisika",
+       "Protiv vitamina",
+       "Protiv vode"
+      ]
+     },
+     "lbHAnuP-r8Me": {
+      "prompt": "Gdje nastaju krvna zrnca?",
+      "answer": "U koštanoj srži",
+      "wrong": [
+       "U želucu",
+       "U koži",
+       "U kosi"
+      ]
+     },
+     "Vicf4koDbbac": {
+      "prompt": "Koliko šupljina (pretklijetke i klijetke) ima srce?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "6"
+      ]
+     },
+     "UdMD4ePAjG4x": {
+      "prompt": "Kako se zove sloj na stražnjem dijelu oka koji prima svjetlost?",
+      "answer": "Mrežnica",
+      "wrong": [
+       "Rožnica",
+       "Šarenica",
+       "Trepavica"
+      ]
+     },
+     "OCMBoT-eaq6E": {
+      "prompt": "Gdje se nalazi najmanja kost u ljudskom tijelu?",
+      "answer": "U uhu",
+      "wrong": [
+       "U stopalu",
+       "U nosu",
+       "U prstu"
+      ]
+     },
+     "AOgAdQRWuypG": {
+      "prompt": "Što nije okus koji jezik osjeća, nego bol?",
+      "answer": "Ljuto",
+      "wrong": [
+       "Slatko",
+       "Kiselo",
+       "Gorko"
+      ]
+     },
+     "DQnrksfHVm59": {
+      "prompt": "Što prenosi signale od osjetila do mozga?",
+      "answer": "Živci",
+      "wrong": [
+       "Krvne žile",
+       "Tetive",
+       "Kosti"
+      ]
+     },
+     "bOgZLoChNvI5": {
+      "prompt": "Zašto ne bi trebao slušati preglasnu muziku na slušalicama?",
+      "answer": "Može ti oštetiti sluh",
+      "wrong": [
+       "Umara ti oči",
+       "Od nje ti raste kosa",
+       "Od nje te bole zubi"
+      ]
+     },
+     "7fx0gqvTmnkj": {
+      "prompt": "Koja skupina životinja su kralježnjaci?",
+      "answer": "Ptice",
+      "wrong": [
+       "Insekti",
+       "Pauci",
+       "Puževi"
+      ]
+     },
+     "S1s0IzC_nR6Z": {
+      "prompt": "Koju osobinu imaju samo ptice?",
+      "answer": "Perje",
+      "wrong": [
+       "Jaja",
+       "Krila",
+       "Kandže"
+      ]
+     },
+     "kUhsJFhnQVHx": {
+      "prompt": "Kakvu kožu imaju vodozemci poput žaba i tritona?",
+      "answer": "Vlažnu, golu kožu",
+      "wrong": [
+       "Perje",
+       "Krzno",
+       "Suhe ljuske"
+      ]
+     },
+     "1dDUiQ7HNTvz": {
+      "prompt": "Kojoj skupini pripada kit?",
+      "answer": "Sisari",
+      "wrong": [
+       "Ribe",
+       "Vodozemci",
+       "Gmizavci"
+      ]
+     },
+     "MeFIcMHGfAV6": {
+      "prompt": "Kojoj skupini pripada pingvin?",
+      "answer": "Ptice",
+      "wrong": [
+       "Sisari",
+       "Ribe",
+       "Vodozemci"
+      ]
+     },
+     "eud3fKYrdW2a": {
+      "prompt": "Kod koje životinje toplina tijela ovisi o okolini (hladnokrvna je)?",
+      "answer": "Gušter",
+      "wrong": [
+       "Pas",
+       "Kos",
+       "Čovjek"
+      ]
+     },
+     "fGKeF6W1sORo": {
+      "prompt": "Od koliko se dijelova tijela sastoji insekt?",
+      "answer": "3",
+      "wrong": [
+       "2",
+       "4",
+       "6"
+      ]
+     },
+     "Cc0heRLKaP4H": {
+      "prompt": "Kojoj skupini pripada puž?",
+      "answer": "Mekušci",
+      "wrong": [
+       "Insekti",
+       "Crvi",
+       "Gmizavci"
+      ]
+     },
+     "gVAcJkBdDz64": {
+      "prompt": "Kako se zove kad pelud dospije na njušku cvijeta?",
+      "answer": "Oprašivanje",
+      "wrong": [
+       "Klijanje",
+       "Fotosinteza",
+       "Isparavanje"
+      ]
+     },
+     "JySCzDSpWYpK": {
+      "prompt": "Koje biljke nemaju cvjetove i razmnožavaju se sporama?",
+      "answer": "Paprati",
+      "wrong": [
+       "Ruže",
+       "Tulipani",
+       "Jabuke"
+      ]
+     },
+     "c1xo_b0Y7rrz": {
+      "prompt": "Što je gljiva?",
+      "answer": "Ni biljka ni životinja",
+      "wrong": [
+       "Biljka",
+       "Životinja",
+       "Kamen"
+      ]
+     },
+     "UfDGBevCMjNm": {
+      "prompt": "Kako se zove zelena boja u listovima?",
+      "answer": "Klorofil",
+      "wrong": [
+       "Melanin",
+       "Hemoglobin",
+       "Tinta"
+      ]
+     },
+     "bLpU69zEVKHS": {
+      "prompt": "Kako se zovu dva doma švicarskog parlamenta?",
+      "answer": "Nacionalno vijeće i Vijeće kantona",
+      "wrong": [
+       "Savezno vijeće i Općinsko vijeće",
+       "Kantonalno vijeće i Gradsko vijeće",
+       "Veliko vijeće i Malo vijeće"
+      ]
+     },
+     "ZSWNrds0vJ4h": {
+      "prompt": "Koliko članova ima Nacionalno vijeće?",
+      "answer": "200",
+      "wrong": [
+       "46",
+       "7",
+       "26"
+      ]
+     },
+     "pyy5nAr0c9V8": {
+      "prompt": "Koliko članova kanton Zürich šalje u Vijeće kantona?",
+      "answer": "2",
+      "wrong": [
+       "1",
+       "5",
+       "10"
+      ]
+     },
+     "Yw1-L0ji-8Mf": {
+      "prompt": "Kako se zove parlament kantona Zürich?",
+      "answer": "Kantonalno vijeće",
+      "wrong": [
+       "Nacionalno vijeće",
+       "Savezno vijeće",
+       "Vijeće kantona"
+      ]
+     },
+     "w4ykj2pOel04": {
+      "prompt": "Tko bira članove Saveznog vijeća?",
+      "answer": "Savezna skupština",
+      "wrong": [
+       "Narod izravno",
+       "Kantonalne vlade",
+       "Općine"
+      ]
+     },
+     "ivjizf1gl30h": {
+      "prompt": "Koliko često se bira Nacionalno vijeće?",
+      "answer": "Svake 4 godine",
+      "wrong": [
+       "Svake godine",
+       "Svakih 10 godina",
+       "Samo jednom"
+      ]
+     },
+     "kjzDCvNMWi5x": {
+      "prompt": "Koje su tri razine švicarske države?",
+      "answer": "Savez, kantoni, općine",
+      "wrong": [
+       "Savez, škole, porodice",
+       "Kantoni, klubovi, firme",
+       "Općine, četvrti, kuće"
+      ]
+     },
+     "e1q60U0KKQNN": {
+      "prompt": "Za što je u kantonu Zürich zadužena općina?",
+      "answer": "Za osnovnu školu",
+      "wrong": [
+       "Za vojsku",
+       "Za novac (franke)",
+       "Za autoceste"
+      ]
+     },
+     "vYpIoa1XSnOF": {
+      "prompt": "Što znači „CH” na autima i kovanicama?",
+      "answer": "Confoederatio Helvetica",
+      "wrong": [
+       "Confederation of Hills",
+       "Canton Helvetia",
+       "Chocolat Helvétique"
+      ]
+     },
+     "FHjLI7cf6RfX": {
+      "prompt": "Koja je životinja na grbu kantona Bern?",
+      "answer": "Medvjed",
+      "wrong": [
+       "Lav",
+       "Bik",
+       "Kozorog"
+      ]
+     },
+     "GgdGzZgSIv9t": {
+      "prompt": "Kako se zove valuta Švicarske?",
+      "answer": "Švicarski franak",
+      "wrong": [
+       "Euro",
+       "Dolar",
+       "Funta"
+      ]
+     },
+     "0qLeRsLxSuag": {
+      "prompt": "Što je u Švicarskoj potrebno za narodnu inicijativu?",
+      "answer": "100.000 potpisa",
+      "wrong": [
+       "100 potpisa",
+       "1.000 potpisa",
+       "Dozvola Saveznog vijeća"
+      ]
+     },
+     "vFOCF9vpvzGE": {
+      "prompt": "Kako se širi svjetlost?",
+      "answer": "Pravocrtno",
+      "wrong": [
+       "U krugovima",
+       "Cik-cak",
+       "Samo prema dolje"
+      ]
+     },
+     "xl1FhT7U8Fdk": {
+      "prompt": "Što ogledalo radi sa svjetlošću?",
+      "answer": "Odbija je natrag",
+      "wrong": [
+       "Guta je",
+       "Pretvara je u zvuk",
+       "Boji je"
+      ]
+     },
+     "9QEZB9Org_7K": {
+      "prompt": "Što prizma napravi od bijele svjetlosti?",
+      "answer": "Boje duge",
+      "wrong": [
+       "Samo crnu i bijelu",
+       "Zlatnu i srebrnu",
+       "Zvuk"
+      ]
+     },
+     "LMvz4Lt9WqkQ": {
+      "prompt": "Kakav je predmet koji guta svu svjetlost?",
+      "answer": "Crn",
+      "wrong": [
+       "Bijel",
+       "Crven",
+       "Proziran"
+      ]
+     },
+     "zkhNWrg3p5hv": {
+      "prompt": "U čemu se zvuk najbrže širi?",
+      "answer": "U čeliku",
+      "wrong": [
+       "U zraku",
+       "U svemiru",
+       "U vati"
+      ]
+     },
+     "HaZ74bu_JqwQ": {
+      "prompt": "Koliko je otprilike brz zvuk u zraku?",
+      "answer": "340 m u sekundi",
+      "wrong": [
+       "3 m u sekundi",
+       "300.000 km u sekundi",
+       "1 km na sat"
+      ]
+     },
+     "nQGN-h5BiWd6": {
+      "prompt": "Što je eho?",
+      "answer": "Zvuk koji se odbio natrag",
+      "wrong": [
+       "Lagani vjetar",
+       "Zraka svjetlosti",
+       "Mali potres"
+      ]
+     },
+     "th-nqREpY06M": {
+      "prompt": "Koji plin čini najveći dio zraka?",
+      "answer": "Dušik",
+      "wrong": [
+       "Kisik",
+       "Ugljični dioksid",
+       "Vodena para"
+      ]
+     },
+     "vvLuRigtOGu9": {
+      "prompt": "Kako najlakše odvojiti pijesak od vode?",
+      "answer": "Filterom",
+      "wrong": [
+       "Magnetom",
+       "Tresenjem",
+       "Miješanjem"
+      ]
+     },
+     "wcrtkpBnQvfZ": {
+      "prompt": "Čime izvlačiš željezne strugotine iz pijeska?",
+      "answer": "Magnetom",
+      "wrong": [
+       "Povećalom",
+       "Solju",
+       "Termometrom"
+      ]
+     },
+     "aGnDBpb7duv9": {
+      "prompt": "Što se događa s većinom tvari kad ih zagriješ?",
+      "answer": "Šire se",
+      "wrong": [
+       "Skupljaju se",
+       "Postaju teže",
+       "Postaju magnetne"
+      ]
+     },
+     "keJL8uV82ooC": {
+      "prompt": "Koja žlica najbrže postane vruća u vrućem čaju?",
+      "answer": "Metalna žlica",
+      "wrong": [
+       "Drvena žlica",
+       "Plastična žlica",
+       "Porculanska žlica"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 5-të · Kuiz 2",
+    "description": "60 pyetje për klasën e 5-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-5-2-quiz": "Kuiz 2"
+    },
+    "cards": {
+     "9CiR0_Wz9g44": {
+      "prompt": "Në cilin det derdhet Rini?",
+      "answer": "Në Detin e Veriut",
+      "wrong": [
+       "Në Detin Mesdhe",
+       "Në Detin e Zi",
+       "Në Detin Baltik"
+      ]
+     },
+     "IDnZEO_YCB_p": {
+      "prompt": "Në cilin det derdhet Rona?",
+      "answer": "Në Detin Mesdhe",
+      "wrong": [
+       "Në Detin e Veriut",
+       "Në Detin e Zi",
+       "Në Detin Baltik"
+      ]
+     },
+     "hBwNHBtBScrd": {
+      "prompt": "Nëpër cilin liqen kalon Rona?",
+      "answer": "Liqeni i Gjenevës",
+      "wrong": [
+       "Liqeni i Konstancës",
+       "Liqeni i Cyrihut",
+       "Liqeni Maxhore"
+      ]
+     },
+     "F5gSwSxZNpM0": {
+      "prompt": "Në cilin kanton buron Rini?",
+      "answer": "Graubünden",
+      "wrong": [
+       "Cyrih",
+       "Gjenevë",
+       "Jura"
+      ]
+     },
+     "_5eq_XdjYKrq": {
+      "prompt": "Pranë cilit qyteti ndodhet Ujëvara e Rinit?",
+      "answer": "Schaffhausen",
+      "wrong": [
+       "Gjenevë",
+       "Lugano",
+       "Chur"
+      ]
+     },
+     "0A2eJdv2QqPe": {
+      "prompt": "Cili liqen kufizohet me Zvicrën, Gjermaninë dhe Austrinë?",
+      "answer": "Liqeni i Konstancës",
+      "wrong": [
+       "Liqeni i Cyrihut",
+       "Liqeni i Thunit",
+       "Liqeni i Zugut"
+      ]
+     },
+     "mobXzeLYDu_9": {
+      "prompt": "Cili liqen ndodhet pjesërisht në Itali?",
+      "answer": "Liqeni Maxhore",
+      "wrong": [
+       "Liqeni i Brienzit",
+       "Liqeni i Walenit",
+       "Liqeni i Sempachut"
+      ]
+     },
+     "Xx_c-KAV_BCr": {
+      "prompt": "Çfarë është një qafë mali?",
+      "answer": "Një rrugë që kapërcen malet",
+      "wrong": [
+       "Një tunel nën një liqen",
+       "Një lumë në luginë",
+       "Një akullnajë"
+      ]
+     },
+     "RrNEaKeLmNG0": {
+      "prompt": "Si quhet tuneli hekurudhor më i gjatë në botë?",
+      "answer": "Tuneli bazë i Gotthardit",
+      "wrong": [
+       "Tuneli bazë i Lötschbergut",
+       "Tuneli i Simplonit",
+       "Tuneli i Albulës"
+      ]
+     },
+     "92TuaKdusjyn": {
+      "prompt": "Në një hartë 1:25 000, sa i gjatë është 1 cm në realitet?",
+      "answer": "250 m",
+      "wrong": [
+       "25 m",
+       "2,5 km",
+       "25 km"
+      ]
+     },
+     "Td08Zp-7muwi": {
+      "prompt": "Cila hartë tregon më shumë hollësi?",
+      "answer": "1:25 000",
+      "wrong": [
+       "1:100 000",
+       "1:500 000",
+       "1:1 000 000"
+      ]
+     },
+     "VSs6C0qZZv0x": {
+      "prompt": "Cili lumë kalon nëpër Bernë?",
+      "answer": "Aare",
+      "wrong": [
+       "Limmat",
+       "Rona",
+       "Reuss"
+      ]
+     },
+     "EPnY2_LI0QYw": {
+      "prompt": "Si quhen enët e gjakut që e çojnë gjakun larg zemrës?",
+      "answer": "Arteriet",
+      "wrong": [
+       "Venat",
+       "Nervat",
+       "Tejzat"
+      ]
+     },
+     "WhYqYgqSe_w9": {
+      "prompt": "Sa gjak ka afërsisht një i rritur?",
+      "answer": "Rreth 5 litra",
+      "wrong": [
+       "Rreth 1 litër",
+       "Rreth 20 litra",
+       "Rreth 50 litra"
+      ]
+     },
+     "V-TsfzHRgKel": {
+      "prompt": "Çfarë mbartin rruazat e kuqe të gjakut?",
+      "answer": "Oksigjen",
+      "wrong": [
+       "Urinë",
+       "Pështymë",
+       "Djersë"
+      ]
+     },
+     "ZA3pFUDc8EKX": {
+      "prompt": "Në çfarë ndihmojnë trombocitet?",
+      "answer": "Në mbylljen e plagëve",
+      "wrong": [
+       "Në tretjen e ushqimit",
+       "Në rritjen e flokëve",
+       "Në të parët"
+      ]
+     },
+     "NdTUfCu5_TR6": {
+      "prompt": "Kundër çfarë luftojnë rruazat e bardha të gjakut?",
+      "answer": "Kundër mikrobeve",
+      "wrong": [
+       "Kundër oksigjenit",
+       "Kundër vitaminave",
+       "Kundër ujit"
+      ]
+     },
+     "lbHAnuP-r8Me": {
+      "prompt": "Ku formohen rruazat e gjakut?",
+      "answer": "Në palcën e kockave",
+      "wrong": [
+       "Në stomak",
+       "Në lëkurë",
+       "Në flokë"
+      ]
+     },
+     "Vicf4koDbbac": {
+      "prompt": "Sa zgavra (paradhoma dhe barkushe) ka zemra?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "6"
+      ]
+     },
+     "UdMD4ePAjG4x": {
+      "prompt": "Si quhet shtresa në pjesën e pasme të syrit që merr dritën?",
+      "answer": "Retina",
+      "wrong": [
+       "Kornea",
+       "Irisi",
+       "Qerpiku"
+      ]
+     },
+     "OCMBoT-eaq6E": {
+      "prompt": "Ku ndodhet kocka më e vogël e trupit të njeriut?",
+      "answer": "Në vesh",
+      "wrong": [
+       "Në këmbë",
+       "Në hundë",
+       "Në gisht"
+      ]
+     },
+     "AOgAdQRWuypG": {
+      "prompt": "Cila nuk është shije që ndien gjuha, por një dhimbje?",
+      "answer": "Djegësja",
+      "wrong": [
+       "Ëmbëlsia",
+       "Thartira",
+       "Hidhësia"
+      ]
+     },
+     "DQnrksfHVm59": {
+      "prompt": "Çfarë i çon sinjalet nga organet e shqisave te truri?",
+      "answer": "Nervat",
+      "wrong": [
+       "Enët e gjakut",
+       "Tejzat",
+       "Kockat"
+      ]
+     },
+     "bOgZLoChNvI5": {
+      "prompt": "Pse nuk duhet të dëgjosh muzikë shumë me zë të lartë me kufje?",
+      "answer": "Mund të të dëmtojë dëgjimin",
+      "wrong": [
+       "Të lodh sytë",
+       "Të rriten flokët",
+       "Të dhembin dhëmbët"
+      ]
+     },
+     "7fx0gqvTmnkj": {
+      "prompt": "Cili grup kafshësh janë vertebrorë?",
+      "answer": "Zogjtë",
+      "wrong": [
+       "Insektet",
+       "Merimangat",
+       "Kërmijtë"
+      ]
+     },
+     "S1s0IzC_nR6Z": {
+      "prompt": "Cilën veçori e kanë vetëm zogjtë?",
+      "answer": "Pendët",
+      "wrong": [
+       "Vezët",
+       "Krahët",
+       "Kthetrat"
+      ]
+     },
+     "kUhsJFhnQVHx": {
+      "prompt": "Çfarë lëkure kanë amfibët si bretkosat dhe tritonët?",
+      "answer": "Lëkurë të lagësht e të zhveshur",
+      "wrong": [
+       "Pendë",
+       "Gëzof",
+       "Luspa të thata"
+      ]
+     },
+     "1dDUiQ7HNTvz": {
+      "prompt": "Në cilin grup bën pjesë balena?",
+      "answer": "Gjitarët",
+      "wrong": [
+       "Peshqit",
+       "Amfibët",
+       "Zvarranikët"
+      ]
+     },
+     "MeFIcMHGfAV6": {
+      "prompt": "Në cilin grup bën pjesë pinguini?",
+      "answer": "Zogjtë",
+      "wrong": [
+       "Gjitarët",
+       "Peshqit",
+       "Amfibët"
+      ]
+     },
+     "eud3fKYrdW2a": {
+      "prompt": "Te cila kafshë ngrohtësia e trupit varet nga mjedisi (me gjak të ftohtë)?",
+      "answer": "Hardhuca",
+      "wrong": [
+       "Qeni",
+       "Mëllenja",
+       "Njeriu"
+      ]
+     },
+     "fGKeF6W1sORo": {
+      "prompt": "Nga sa pjesë të trupit përbëhet një insekt?",
+      "answer": "3",
+      "wrong": [
+       "2",
+       "4",
+       "6"
+      ]
+     },
+     "Cc0heRLKaP4H": {
+      "prompt": "Në cilin grup bën pjesë kërmilli?",
+      "answer": "Molusqet",
+      "wrong": [
+       "Insektet",
+       "Krimbat",
+       "Zvarranikët"
+      ]
+     },
+     "gVAcJkBdDz64": {
+      "prompt": "Si quhet kur poleni bie mbi gojëzën e një luleje?",
+      "answer": "Pllenim",
+      "wrong": [
+       "Mbirje",
+       "Fotosintezë",
+       "Avullim"
+      ]
+     },
+     "JySCzDSpWYpK": {
+      "prompt": "Cilat bimë nuk kanë lule dhe shumohen me spore?",
+      "answer": "Fierët",
+      "wrong": [
+       "Trëndafilat",
+       "Tulipanët",
+       "Mollët"
+      ]
+     },
+     "c1xo_b0Y7rrz": {
+      "prompt": "Çfarë është një kërpudhë?",
+      "answer": "As bimë, as kafshë",
+      "wrong": [
+       "Një bimë",
+       "Një kafshë",
+       "Një gur"
+      ]
+     },
+     "UfDGBevCMjNm": {
+      "prompt": "Si quhet ngjyra e gjelbër në gjethe?",
+      "answer": "Klorofili",
+      "wrong": [
+       "Melanina",
+       "Hemoglobina",
+       "Boja e shkrimit"
+      ]
+     },
+     "bLpU69zEVKHS": {
+      "prompt": "Si quhen dy dhomat e Parlamentit zviceran?",
+      "answer": "Këshilli Kombëtar dhe Këshilli i Shteteve",
+      "wrong": [
+       "Këshilli Federal dhe Këshilli Komunal",
+       "Këshilli Kantonal dhe Këshilli i Qytetit",
+       "Këshilli i Madh dhe Këshilli i Vogël"
+      ]
+     },
+     "ZSWNrds0vJ4h": {
+      "prompt": "Sa anëtarë ka Këshilli Kombëtar?",
+      "answer": "200",
+      "wrong": [
+       "46",
+       "7",
+       "26"
+      ]
+     },
+     "pyy5nAr0c9V8": {
+      "prompt": "Sa anëtarë dërgon kantoni i Cyrihut në Këshillin e Shteteve?",
+      "answer": "2",
+      "wrong": [
+       "1",
+       "5",
+       "10"
+      ]
+     },
+     "Yw1-L0ji-8Mf": {
+      "prompt": "Si quhet parlamenti i kantonit të Cyrihut?",
+      "answer": "Këshilli Kantonal",
+      "wrong": [
+       "Këshilli Kombëtar",
+       "Këshilli Federal",
+       "Këshilli i Shteteve"
+      ]
+     },
+     "w4ykj2pOel04": {
+      "prompt": "Kush i zgjedh anëtarët e Këshillit Federal?",
+      "answer": "Kuvendi Federal",
+      "wrong": [
+       "Populli drejtpërdrejt",
+       "Qeveritë e kantoneve",
+       "Komunat"
+      ]
+     },
+     "ivjizf1gl30h": {
+      "prompt": "Sa shpesh zgjidhet Këshilli Kombëtar?",
+      "answer": "Çdo 4 vjet",
+      "wrong": [
+       "Çdo vit",
+       "Çdo 10 vjet",
+       "Vetëm një herë"
+      ]
+     },
+     "kjzDCvNMWi5x": {
+      "prompt": "Cilat janë tri nivelet e shtetit zviceran?",
+      "answer": "Konfederata, kantonet, komunat",
+      "wrong": [
+       "Konfederata, shkollat, familjet",
+       "Kantonet, klubet, firmat",
+       "Komunat, lagjet, shtëpitë"
+      ]
+     },
+     "e1q60U0KKQNN": {
+      "prompt": "Për çfarë kujdeset komuna në kantonin e Cyrihut?",
+      "answer": "Për shkollën fillore",
+      "wrong": [
+       "Për ushtrinë",
+       "Për paratë (frangat)",
+       "Për autostradat"
+      ]
+     },
+     "vYpIoa1XSnOF": {
+      "prompt": "Çfarë do të thotë «CH» në makina dhe monedha?",
+      "answer": "Confoederatio Helvetica",
+      "wrong": [
+       "Confederation of Hills",
+       "Canton Helvetia",
+       "Chocolat Helvétique"
+      ]
+     },
+     "FHjLI7cf6RfX": {
+      "prompt": "Cila kafshë është në stemën e kantonit të Bernës?",
+      "answer": "Një ari",
+      "wrong": [
+       "Një luan",
+       "Një dem",
+       "Një dhi e egër mali"
+      ]
+     },
+     "GgdGzZgSIv9t": {
+      "prompt": "Si quhet monedha e Zvicrës?",
+      "answer": "Franga zvicerane",
+      "wrong": [
+       "Euro",
+       "Dollari",
+       "Paundi"
+      ]
+     },
+     "0qLeRsLxSuag": {
+      "prompt": "Çfarë duhet në Zvicër për një nismë popullore?",
+      "answer": "100 000 nënshkrime",
+      "wrong": [
+       "100 nënshkrime",
+       "1000 nënshkrime",
+       "Leja e Këshillit Federal"
+      ]
+     },
+     "vFOCF9vpvzGE": {
+      "prompt": "Si përhapet drita?",
+      "answer": "Në vijë të drejtë",
+      "wrong": [
+       "Në rrathë",
+       "Në zigzag",
+       "Vetëm poshtë"
+      ]
+     },
+     "xl1FhT7U8Fdk": {
+      "prompt": "Çfarë bën pasqyra me dritën?",
+      "answer": "E kthen mbrapsht",
+      "wrong": [
+       "E gëlltit",
+       "E shndërron në tingull",
+       "E ngjyros"
+      ]
+     },
+     "9QEZB9Org_7K": {
+      "prompt": "Çfarë bën një prizëm nga drita e bardhë?",
+      "answer": "Ngjyrat e ylberit",
+      "wrong": [
+       "Vetëm të zezë e të bardhë",
+       "Ar dhe argjend",
+       "Tingull"
+      ]
+     },
+     "LMvz4Lt9WqkQ": {
+      "prompt": "Çfarë ngjyre ka një send që e gëlltit gjithë dritën?",
+      "answer": "E zezë",
+      "wrong": [
+       "E bardhë",
+       "E kuqe",
+       "E tejdukshme"
+      ]
+     },
+     "zkhNWrg3p5hv": {
+      "prompt": "Në çfarë përhapet tingulli më shpejt?",
+      "answer": "Në çelik",
+      "wrong": [
+       "Në ajër",
+       "Në hapësirën kozmike",
+       "Në pambuk"
+      ]
+     },
+     "HaZ74bu_JqwQ": {
+      "prompt": "Sa i shpejtë është afërsisht tingulli në ajër?",
+      "answer": "340 m në sekondë",
+      "wrong": [
+       "3 m në sekondë",
+       "300 000 km në sekondë",
+       "1 km në orë"
+      ]
+     },
+     "nQGN-h5BiWd6": {
+      "prompt": "Çfarë është jehona?",
+      "answer": "Tingull që kthehet mbrapsht",
+      "wrong": [
+       "Një erë e lehtë",
+       "Një rreze drite",
+       "Një tërmet i vogël"
+      ]
+     },
+     "th-nqREpY06M": {
+      "prompt": "Cili gaz përbën pjesën më të madhe të ajrit?",
+      "answer": "Azoti",
+      "wrong": [
+       "Oksigjeni",
+       "Dioksidi i karbonit",
+       "Avulli i ujit"
+      ]
+     },
+     "vvLuRigtOGu9": {
+      "prompt": "Cila është mënyra më e lehtë për të ndarë rërën nga uji?",
+      "answer": "Me një filtër",
+      "wrong": [
+       "Me një magnet",
+       "Duke e tundur",
+       "Duke e përzier"
+      ]
+     },
+     "wcrtkpBnQvfZ": {
+      "prompt": "Me çfarë i nxjerr ashklat e hekurit nga rëra?",
+      "answer": "Me një magnet",
+      "wrong": [
+       "Me një lupë",
+       "Me kripë",
+       "Me një termometër"
+      ]
+     },
+     "aGnDBpb7duv9": {
+      "prompt": "Çfarë ndodh me shumicën e lëndëve kur i ngroh?",
+      "answer": "Zgjerohen",
+      "wrong": [
+       "Tkurren",
+       "Bëhen më të rënda",
+       "Bëhen magnetike"
+      ]
+     },
+     "keJL8uV82ooC": {
+      "prompt": "Cila lugë nxehet më shpejt në çaj të nxehtë?",
+      "answer": "Një lugë metali",
+      "wrong": [
+       "Një lugë druri",
+       "Një lugë plastike",
+       "Një lugë porcelani"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 5. sınıf · Test 2",
+    "description": "Zürih kantonunda 5. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-5-2-quiz": "Test 2"
+    },
+    "cards": {
+     "9CiR0_Wz9g44": {
+      "prompt": "Ren Nehri hangi denize dökülür?",
+      "answer": "Kuzey Denizi'ne",
+      "wrong": [
+       "Akdeniz'e",
+       "Karadeniz'e",
+       "Baltık Denizi'ne"
+      ]
+     },
+     "IDnZEO_YCB_p": {
+      "prompt": "Rhône Nehri hangi denize dökülür?",
+      "answer": "Akdeniz'e",
+      "wrong": [
+       "Kuzey Denizi'ne",
+       "Karadeniz'e",
+       "Baltık Denizi'ne"
+      ]
+     },
+     "hBwNHBtBScrd": {
+      "prompt": "Rhône Nehri hangi gölden geçer?",
+      "answer": "Cenevre Gölü",
+      "wrong": [
+       "Konstanz Gölü",
+       "Zürih Gölü",
+       "Maggiore Gölü"
+      ]
+     },
+     "F5gSwSxZNpM0": {
+      "prompt": "Ren Nehri hangi kantonda doğar?",
+      "answer": "Graubünden",
+      "wrong": [
+       "Zürih",
+       "Cenevre",
+       "Jura"
+      ]
+     },
+     "_5eq_XdjYKrq": {
+      "prompt": "Ren Şelalesi hangi şehrin yakınındadır?",
+      "answer": "Schaffhausen",
+      "wrong": [
+       "Cenevre",
+       "Lugano",
+       "Chur"
+      ]
+     },
+     "0A2eJdv2QqPe": {
+      "prompt": "Hangi göl İsviçre, Almanya ve Avusturya'ya sınırdır?",
+      "answer": "Konstanz Gölü",
+      "wrong": [
+       "Zürih Gölü",
+       "Thun Gölü",
+       "Zug Gölü"
+      ]
+     },
+     "mobXzeLYDu_9": {
+      "prompt": "Hangi gölün bir kısmı İtalya'dadır?",
+      "answer": "Maggiore Gölü",
+      "wrong": [
+       "Brienz Gölü",
+       "Walen Gölü",
+       "Sempach Gölü"
+      ]
+     },
+     "Xx_c-KAV_BCr": {
+      "prompt": "Geçit nedir?",
+      "answer": "Dağları aşan bir yol",
+      "wrong": [
+       "Bir gölün altındaki tünel",
+       "Vadideki bir nehir",
+       "Bir buzul"
+      ]
+     },
+     "RrNEaKeLmNG0": {
+      "prompt": "Dünyanın en uzun demiryolu tünelinin adı nedir?",
+      "answer": "Gotthard Temel Tüneli",
+      "wrong": [
+       "Lötschberg Temel Tüneli",
+       "Simplon Tüneli",
+       "Albula Tüneli"
+      ]
+     },
+     "92TuaKdusjyn": {
+      "prompt": "1:25.000 ölçekli bir haritada 1 cm gerçekte ne kadardır?",
+      "answer": "250 m",
+      "wrong": [
+       "25 m",
+       "2,5 km",
+       "25 km"
+      ]
+     },
+     "Td08Zp-7muwi": {
+      "prompt": "Hangi harita en çok ayrıntıyı gösterir?",
+      "answer": "1:25.000",
+      "wrong": [
+       "1:100.000",
+       "1:500.000",
+       "1:1.000.000"
+      ]
+     },
+     "VSs6C0qZZv0x": {
+      "prompt": "Bern'den hangi nehir geçer?",
+      "answer": "Aare",
+      "wrong": [
+       "Limmat",
+       "Rhône",
+       "Reuss"
+      ]
+     },
+     "EPnY2_LI0QYw": {
+      "prompt": "Kanı kalpten uzağa taşıyan kan damarlarına ne denir?",
+      "answer": "Atardamarlar",
+      "wrong": [
+       "Toplardamarlar",
+       "Sinirler",
+       "Tendonlar"
+      ]
+     },
+     "WhYqYgqSe_w9": {
+      "prompt": "Bir yetişkinde yaklaşık ne kadar kan vardır?",
+      "answer": "Yaklaşık 5 litre",
+      "wrong": [
+       "Yaklaşık 1 litre",
+       "Yaklaşık 20 litre",
+       "Yaklaşık 50 litre"
+      ]
+     },
+     "V-TsfzHRgKel": {
+      "prompt": "Alyuvarlar ne taşır?",
+      "answer": "Oksijen",
+      "wrong": [
+       "İdrar",
+       "Tükürük",
+       "Ter"
+      ]
+     },
+     "ZA3pFUDc8EKX": {
+      "prompt": "Kan pulcukları neye yardım eder?",
+      "answer": "Yaraların kapanmasına",
+      "wrong": [
+       "Yemeğin sindirilmesine",
+       "Saçların uzamasına",
+       "Görmeye"
+      ]
+     },
+     "NdTUfCu5_TR6": {
+      "prompt": "Akyuvarlar neyle savaşır?",
+      "answer": "Mikroplarla",
+      "wrong": [
+       "Oksijenle",
+       "Vitaminlerle",
+       "Suyla"
+      ]
+     },
+     "lbHAnuP-r8Me": {
+      "prompt": "Kan hücreleri nerede yapılır?",
+      "answer": "Kemik iliğinde",
+      "wrong": [
+       "Midede",
+       "Deride",
+       "Saçlarda"
+      ]
+     },
+     "Vicf4koDbbac": {
+      "prompt": "Kalbin kaç odacığı (kulakçık ve karıncık) vardır?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "6"
+      ]
+     },
+     "UdMD4ePAjG4x": {
+      "prompt": "Gözün arkasında ışığı alan tabakanın adı nedir?",
+      "answer": "Retina",
+      "wrong": [
+       "Kornea",
+       "İris",
+       "Kirpik"
+      ]
+     },
+     "OCMBoT-eaq6E": {
+      "prompt": "İnsan vücudundaki en küçük kemik nerededir?",
+      "answer": "Kulakta",
+      "wrong": [
+       "Ayakta",
+       "Burunda",
+       "Parmakta"
+      ]
+     },
+     "AOgAdQRWuypG": {
+      "prompt": "Hangisi dilin aldığı bir tat değil, bir ağrıdır?",
+      "answer": "Yakıcılık",
+      "wrong": [
+       "Tatlı",
+       "Ekşi",
+       "Acı"
+      ]
+     },
+     "DQnrksfHVm59": {
+      "prompt": "Duyu organlarından beyne sinyalleri ne taşır?",
+      "answer": "Sinirler",
+      "wrong": [
+       "Kan damarları",
+       "Tendonlar",
+       "Kemikler"
+      ]
+     },
+     "bOgZLoChNvI5": {
+      "prompt": "Kulaklıkla neden çok yüksek sesle müzik dinlememelisin?",
+      "answer": "İşitmene zarar verebilir",
+      "wrong": [
+       "Gözlerini yorar",
+       "Saçlarını uzatır",
+       "Dişlerini ağrıtır"
+      ]
+     },
+     "7fx0gqvTmnkj": {
+      "prompt": "Hangi hayvan grubu omurgalıdır?",
+      "answer": "Kuşlar",
+      "wrong": [
+       "Böcekler",
+       "Örümcekler",
+       "Salyangozlar"
+      ]
+     },
+     "S1s0IzC_nR6Z": {
+      "prompt": "Hangi özellik yalnızca kuşlarda vardır?",
+      "answer": "Tüyler",
+      "wrong": [
+       "Yumurtalar",
+       "Kanatlar",
+       "Pençeler"
+      ]
+     },
+     "kUhsJFhnQVHx": {
+      "prompt": "Kurbağa ve semender gibi iki yaşamlıların derisi nasıldır?",
+      "answer": "Nemli ve çıplak deri",
+      "wrong": [
+       "Tüylü",
+       "Kürklü",
+       "Kuru pullu"
+      ]
+     },
+     "1dDUiQ7HNTvz": {
+      "prompt": "Balina hangi gruba girer?",
+      "answer": "Memeliler",
+      "wrong": [
+       "Balıklar",
+       "İki yaşamlılar",
+       "Sürüngenler"
+      ]
+     },
+     "MeFIcMHGfAV6": {
+      "prompt": "Penguen hangi gruba girer?",
+      "answer": "Kuşlar",
+      "wrong": [
+       "Memeliler",
+       "Balıklar",
+       "İki yaşamlılar"
+      ]
+     },
+     "eud3fKYrdW2a": {
+      "prompt": "Hangi hayvanın vücut sıcaklığı çevresine bağlıdır (soğukkanlı)?",
+      "answer": "Kertenkele",
+      "wrong": [
+       "Köpek",
+       "Karatavuk",
+       "İnsan"
+      ]
+     },
+     "fGKeF6W1sORo": {
+      "prompt": "Bir böceğin vücudu kaç bölümden oluşur?",
+      "answer": "3",
+      "wrong": [
+       "2",
+       "4",
+       "6"
+      ]
+     },
+     "Cc0heRLKaP4H": {
+      "prompt": "Salyangoz hangi gruba girer?",
+      "answer": "Yumuşakçalar",
+      "wrong": [
+       "Böcekler",
+       "Solucanlar",
+       "Sürüngenler"
+      ]
+     },
+     "gVAcJkBdDz64": {
+      "prompt": "Polenin bir çiçeğin tepeciğine ulaşmasına ne denir?",
+      "answer": "Tozlaşma",
+      "wrong": [
+       "Çimlenme",
+       "Fotosentez",
+       "Buharlaşma"
+      ]
+     },
+     "JySCzDSpWYpK": {
+      "prompt": "Hangi bitkilerin çiçeği yoktur ve sporlarla çoğalır?",
+      "answer": "Eğrelti otları",
+      "wrong": [
+       "Güller",
+       "Laleler",
+       "Elma ağaçları"
+      ]
+     },
+     "c1xo_b0Y7rrz": {
+      "prompt": "Mantar nedir?",
+      "answer": "Ne bitki ne hayvan",
+      "wrong": [
+       "Bir bitki",
+       "Bir hayvan",
+       "Bir taş"
+      ]
+     },
+     "UfDGBevCMjNm": {
+      "prompt": "Yapraklardaki yeşil boyanın adı nedir?",
+      "answer": "Klorofil",
+      "wrong": [
+       "Melanin",
+       "Hemoglobin",
+       "Mürekkep"
+      ]
+     },
+     "bLpU69zEVKHS": {
+      "prompt": "İsviçre Parlamentosu'nun iki meclisinin adı nedir?",
+      "answer": "Ulusal Konsey ve Kantonlar Konseyi",
+      "wrong": [
+       "Federal Konsey ve Belediye Meclisi",
+       "Kanton Meclisi ve Şehir Meclisi",
+       "Büyük Konsey ve Küçük Konsey"
+      ]
+     },
+     "ZSWNrds0vJ4h": {
+      "prompt": "Ulusal Konsey'in kaç üyesi vardır?",
+      "answer": "200",
+      "wrong": [
+       "46",
+       "7",
+       "26"
+      ]
+     },
+     "pyy5nAr0c9V8": {
+      "prompt": "Zürih kantonu Kantonlar Konseyi'ne kaç üye gönderir?",
+      "answer": "2",
+      "wrong": [
+       "1",
+       "5",
+       "10"
+      ]
+     },
+     "Yw1-L0ji-8Mf": {
+      "prompt": "Zürih kantonunun parlamentosunun adı nedir?",
+      "answer": "Kanton Meclisi",
+      "wrong": [
+       "Ulusal Konsey",
+       "Federal Konsey",
+       "Kantonlar Konseyi"
+      ]
+     },
+     "w4ykj2pOel04": {
+      "prompt": "Federal Konsey'in üyelerini kim seçer?",
+      "answer": "Federal Meclis",
+      "wrong": [
+       "Doğrudan halk",
+       "Kanton hükümetleri",
+       "Belediyeler"
+      ]
+     },
+     "ivjizf1gl30h": {
+      "prompt": "Ulusal Konsey ne sıklıkla seçilir?",
+      "answer": "4 yılda bir",
+      "wrong": [
+       "Her yıl",
+       "10 yılda bir",
+       "Yalnızca bir kez"
+      ]
+     },
+     "kjzDCvNMWi5x": {
+      "prompt": "İsviçre devletinin üç düzeyi nelerdir?",
+      "answer": "Federal devlet, kantonlar, belediyeler",
+      "wrong": [
+       "Federal devlet, okullar, aileler",
+       "Kantonlar, kulüpler, şirketler",
+       "Belediyeler, mahalleler, evler"
+      ]
+     },
+     "e1q60U0KKQNN": {
+      "prompt": "Zürih kantonunda belediye neden sorumludur?",
+      "answer": "İlkokuldan",
+      "wrong": [
+       "Ordudan",
+       "Paradan (frank)",
+       "Otoyollardan"
+      ]
+     },
+     "vYpIoa1XSnOF": {
+      "prompt": "Arabalarda ve madeni paralarda \"CH\" ne anlama gelir?",
+      "answer": "Confoederatio Helvetica",
+      "wrong": [
+       "Confederation of Hills",
+       "Canton Helvetia",
+       "Chocolat Helvétique"
+      ]
+     },
+     "FHjLI7cf6RfX": {
+      "prompt": "Bern kantonunun armasında hangi hayvan vardır?",
+      "answer": "Ayı",
+      "wrong": [
+       "Aslan",
+       "Boğa",
+       "Dağ keçisi"
+      ]
+     },
+     "GgdGzZgSIv9t": {
+      "prompt": "İsviçre'nin para biriminin adı nedir?",
+      "answer": "İsviçre frangı",
+      "wrong": [
+       "Euro",
+       "Dolar",
+       "Sterlin"
+      ]
+     },
+     "0qLeRsLxSuag": {
+      "prompt": "İsviçre'de bir halk girişimi için ne gerekir?",
+      "answer": "100.000 imza",
+      "wrong": [
+       "100 imza",
+       "1.000 imza",
+       "Federal Konsey'in izni"
+      ]
+     },
+     "vFOCF9vpvzGE": {
+      "prompt": "Işık nasıl yayılır?",
+      "answer": "Düz çizgiler hâlinde",
+      "wrong": [
+       "Daireler çizerek",
+       "Zikzak yaparak",
+       "Yalnızca aşağıya doğru"
+      ]
+     },
+     "xl1FhT7U8Fdk": {
+      "prompt": "Ayna ışığa ne yapar?",
+      "answer": "Onu geri yansıtır",
+      "wrong": [
+       "Onu yutar",
+       "Onu sese çevirir",
+       "Onu renklendirir"
+      ]
+     },
+     "9QEZB9Org_7K": {
+      "prompt": "Prizma beyaz ışıktan ne yapar?",
+      "answer": "Gökkuşağının renklerini",
+      "wrong": [
+       "Yalnızca siyah ve beyazı",
+       "Altın ve gümüşü",
+       "Sesi"
+      ]
+     },
+     "LMvz4Lt9WqkQ": {
+      "prompt": "Bütün ışığı yutan bir cisim ne renktir?",
+      "answer": "Siyah",
+      "wrong": [
+       "Beyaz",
+       "Kırmızı",
+       "Saydam"
+      ]
+     },
+     "zkhNWrg3p5hv": {
+      "prompt": "Ses en hızlı neyin içinde yayılır?",
+      "answer": "Çelikte",
+      "wrong": [
+       "Havada",
+       "Uzay boşluğunda",
+       "Pamukta"
+      ]
+     },
+     "HaZ74bu_JqwQ": {
+      "prompt": "Ses havada yaklaşık ne kadar hızlıdır?",
+      "answer": "Saniyede 340 m",
+      "wrong": [
+       "Saniyede 3 m",
+       "Saniyede 300.000 km",
+       "Saatte 1 km"
+      ]
+     },
+     "nQGN-h5BiWd6": {
+      "prompt": "Yankı nedir?",
+      "answer": "Geri dönen ses",
+      "wrong": [
+       "Hafif bir rüzgâr",
+       "Bir ışık ışını",
+       "Küçük bir deprem"
+      ]
+     },
+     "th-nqREpY06M": {
+      "prompt": "Havanın en büyük kısmını hangi gaz oluşturur?",
+      "answer": "Azot",
+      "wrong": [
+       "Oksijen",
+       "Karbondioksit",
+       "Su buharı"
+      ]
+     },
+     "vvLuRigtOGu9": {
+      "prompt": "Kumu sudan ayırmanın en kolay yolu nedir?",
+      "answer": "Bir süzgeç ile",
+      "wrong": [
+       "Bir mıknatıs ile",
+       "Sallayarak",
+       "Karıştırarak"
+      ]
+     },
+     "wcrtkpBnQvfZ": {
+      "prompt": "Kumun içinden demir tozlarını neyle çıkarırsın?",
+      "answer": "Mıknatısla",
+      "wrong": [
+       "Büyüteçle",
+       "Tuzla",
+       "Termometreyle"
+      ]
+     },
+     "aGnDBpb7duv9": {
+      "prompt": "Çoğu maddeyi ısıtınca ne olur?",
+      "answer": "Genleşir",
+      "wrong": [
+       "Büzülür",
+       "Ağırlaşır",
+       "Mıknatıslanır"
+      ]
+     },
+     "keJL8uV82ooC": {
+      "prompt": "Sıcak çayda hangi kaşık en çabuk ısınır?",
+      "answer": "Metal kaşık",
+      "wrong": [
+       "Tahta kaşık",
+       "Plastik kaşık",
+       "Porselen kaşık"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 5ª classe · Quiz 2",
+    "description": "60 domande per la 5ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-5-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "9CiR0_Wz9g44": {
+      "prompt": "In quale mare sfocia il Reno?",
+      "answer": "Nel Mare del Nord",
+      "wrong": [
+       "Nel Mar Mediterraneo",
+       "Nel Mar Nero",
+       "Nel Mar Baltico"
+      ]
+     },
+     "IDnZEO_YCB_p": {
+      "prompt": "In quale mare sfocia il Rodano?",
+      "answer": "Nel Mar Mediterraneo",
+      "wrong": [
+       "Nel Mare del Nord",
+       "Nel Mar Nero",
+       "Nel Mar Baltico"
+      ]
+     },
+     "hBwNHBtBScrd": {
+      "prompt": "Attraverso quale lago scorre il Rodano?",
+      "answer": "Lago Lemano",
+      "wrong": [
+       "Lago di Costanza",
+       "Lago di Zurigo",
+       "Lago Maggiore"
+      ]
+     },
+     "F5gSwSxZNpM0": {
+      "prompt": "In quale Cantone nasce il Reno?",
+      "answer": "Grigioni",
+      "wrong": [
+       "Zurigo",
+       "Ginevra",
+       "Giura"
+      ]
+     },
+     "_5eq_XdjYKrq": {
+      "prompt": "Vicino a quale città si trovano le Cascate del Reno?",
+      "answer": "Sciaffusa",
+      "wrong": [
+       "Ginevra",
+       "Lugano",
+       "Coira"
+      ]
+     },
+     "0A2eJdv2QqPe": {
+      "prompt": "Quale lago confina con la Svizzera, la Germania e l'Austria?",
+      "answer": "Lago di Costanza",
+      "wrong": [
+       "Lago di Zurigo",
+       "Lago di Thun",
+       "Lago di Zugo"
+      ]
+     },
+     "mobXzeLYDu_9": {
+      "prompt": "Quale lago si trova in parte in Italia?",
+      "answer": "Lago Maggiore",
+      "wrong": [
+       "Lago di Brienz",
+       "Lago di Walenstadt",
+       "Lago di Sempach"
+      ]
+     },
+     "Xx_c-KAV_BCr": {
+      "prompt": "Che cos'è un passo?",
+      "answer": "Una via per attraversare le montagne",
+      "wrong": [
+       "Un tunnel sotto un lago",
+       "Un fiume in una valle",
+       "Un ghiacciaio"
+      ]
+     },
+     "RrNEaKeLmNG0": {
+      "prompt": "Come si chiama la galleria ferroviaria più lunga del mondo?",
+      "answer": "Galleria di base del San Gottardo",
+      "wrong": [
+       "Galleria di base del Lötschberg",
+       "Galleria del Sempione",
+       "Galleria dell'Albula"
+      ]
+     },
+     "92TuaKdusjyn": {
+      "prompt": "Su una carta 1:25 000, quanto è lungo 1 cm nella realtà?",
+      "answer": "250 m",
+      "wrong": [
+       "25 m",
+       "2,5 km",
+       "25 km"
+      ]
+     },
+     "Td08Zp-7muwi": {
+      "prompt": "Quale carta mostra più dettagli?",
+      "answer": "1:25 000",
+      "wrong": [
+       "1:100 000",
+       "1:500 000",
+       "1:1 000 000"
+      ]
+     },
+     "VSs6C0qZZv0x": {
+      "prompt": "Quale fiume scorre attraverso Berna?",
+      "answer": "L'Aare",
+      "wrong": [
+       "La Limmat",
+       "Il Rodano",
+       "La Reuss"
+      ]
+     },
+     "EPnY2_LI0QYw": {
+      "prompt": "Come si chiamano i vasi sanguigni che portano il sangue via dal cuore?",
+      "answer": "Arterie",
+      "wrong": [
+       "Vene",
+       "Nervi",
+       "Tendini"
+      ]
+     },
+     "WhYqYgqSe_w9": {
+      "prompt": "Quanto sangue ha circa un adulto?",
+      "answer": "Circa 5 litri",
+      "wrong": [
+       "Circa 1 litro",
+       "Circa 20 litri",
+       "Circa 50 litri"
+      ]
+     },
+     "V-TsfzHRgKel": {
+      "prompt": "Che cosa trasportano i globuli rossi?",
+      "answer": "Ossigeno",
+      "wrong": [
+       "Urina",
+       "Saliva",
+       "Sudore"
+      ]
+     },
+     "ZA3pFUDc8EKX": {
+      "prompt": "In che cosa aiutano le piastrine?",
+      "answer": "A chiudere le ferite",
+      "wrong": [
+       "A digerire il cibo",
+       "A far crescere i capelli",
+       "A vedere"
+      ]
+     },
+     "NdTUfCu5_TR6": {
+      "prompt": "Contro che cosa combattono i globuli bianchi?",
+      "answer": "Contro i microbi",
+      "wrong": [
+       "Contro l'ossigeno",
+       "Contro le vitamine",
+       "Contro l'acqua"
+      ]
+     },
+     "lbHAnuP-r8Me": {
+      "prompt": "Dove si formano le cellule del sangue?",
+      "answer": "Nel midollo osseo",
+      "wrong": [
+       "Nello stomaco",
+       "Nella pelle",
+       "Nei capelli"
+      ]
+     },
+     "Vicf4koDbbac": {
+      "prompt": "Quante cavità (atri e ventricoli) ha il cuore?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "6"
+      ]
+     },
+     "UdMD4ePAjG4x": {
+      "prompt": "Come si chiama lo strato in fondo all'occhio che riceve la luce?",
+      "answer": "Retina",
+      "wrong": [
+       "Cornea",
+       "Iride",
+       "Ciglio"
+      ]
+     },
+     "OCMBoT-eaq6E": {
+      "prompt": "Dove si trova l'osso più piccolo del corpo umano?",
+      "answer": "Nell'orecchio",
+      "wrong": [
+       "Nel piede",
+       "Nel naso",
+       "Nel dito"
+      ]
+     },
+     "AOgAdQRWuypG": {
+      "prompt": "Quale non è un sapore che la lingua sente, ma un dolore?",
+      "answer": "Il piccante",
+      "wrong": [
+       "Il dolce",
+       "L'aspro",
+       "L'amaro"
+      ]
+     },
+     "DQnrksfHVm59": {
+      "prompt": "Che cosa porta i segnali dagli organi di senso al cervello?",
+      "answer": "I nervi",
+      "wrong": [
+       "I vasi sanguigni",
+       "I tendini",
+       "Le ossa"
+      ]
+     },
+     "bOgZLoChNvI5": {
+      "prompt": "Perché non dovresti ascoltare la musica troppo forte con le cuffie?",
+      "answer": "Può danneggiarti l'udito",
+      "wrong": [
+       "Ti stanca gli occhi",
+       "Ti fa crescere i capelli",
+       "Ti fa venire mal di denti"
+      ]
+     },
+     "7fx0gqvTmnkj": {
+      "prompt": "Quale gruppo di animali è formato da vertebrati?",
+      "answer": "Uccelli",
+      "wrong": [
+       "Insetti",
+       "Ragni",
+       "Lumache"
+      ]
+     },
+     "S1s0IzC_nR6Z": {
+      "prompt": "Quale caratteristica hanno solo gli uccelli?",
+      "answer": "Le piume",
+      "wrong": [
+       "Le uova",
+       "Le ali",
+       "Gli artigli"
+      ]
+     },
+     "kUhsJFhnQVHx": {
+      "prompt": "Che pelle hanno gli anfibi come rane e tritoni?",
+      "answer": "Pelle umida e nuda",
+      "wrong": [
+       "Piume",
+       "Pelliccia",
+       "Squame secche"
+      ]
+     },
+     "1dDUiQ7HNTvz": {
+      "prompt": "A quale gruppo appartiene la balena?",
+      "answer": "Mammiferi",
+      "wrong": [
+       "Pesci",
+       "Anfibi",
+       "Rettili"
+      ]
+     },
+     "MeFIcMHGfAV6": {
+      "prompt": "A quale gruppo appartiene il pinguino?",
+      "answer": "Uccelli",
+      "wrong": [
+       "Mammiferi",
+       "Pesci",
+       "Anfibi"
+      ]
+     },
+     "eud3fKYrdW2a": {
+      "prompt": "In quale animale il calore del corpo dipende dall'ambiente (a sangue freddo)?",
+      "answer": "Lucertola",
+      "wrong": [
+       "Cane",
+       "Merlo",
+       "Essere umano"
+      ]
+     },
+     "fGKeF6W1sORo": {
+      "prompt": "Da quante parti del corpo è formato un insetto?",
+      "answer": "3",
+      "wrong": [
+       "2",
+       "4",
+       "6"
+      ]
+     },
+     "Cc0heRLKaP4H": {
+      "prompt": "A quale gruppo appartiene la lumaca?",
+      "answer": "Molluschi",
+      "wrong": [
+       "Insetti",
+       "Vermi",
+       "Rettili"
+      ]
+     },
+     "gVAcJkBdDz64": {
+      "prompt": "Come si chiama quando i granelli degli stami arrivano sullo stigma di un fiore?",
+      "answer": "Impollinazione",
+      "wrong": [
+       "Germinazione",
+       "Fotosintesi",
+       "Evaporazione"
+      ]
+     },
+     "JySCzDSpWYpK": {
+      "prompt": "Quali piante non hanno fiori e si riproducono con le spore?",
+      "answer": "Felci",
+      "wrong": [
+       "Rose",
+       "Tulipani",
+       "Meli"
+      ]
+     },
+     "c1xo_b0Y7rrz": {
+      "prompt": "Che cos'è un fungo?",
+      "answer": "Né una pianta né un animale",
+      "wrong": [
+       "Una pianta",
+       "Un animale",
+       "Una pietra"
+      ]
+     },
+     "UfDGBevCMjNm": {
+      "prompt": "Come si chiama la sostanza verde nelle foglie?",
+      "answer": "Clorofilla",
+      "wrong": [
+       "Melanina",
+       "Emoglobina",
+       "Inchiostro"
+      ]
+     },
+     "bLpU69zEVKHS": {
+      "prompt": "Come si chiamano le due camere del Parlamento svizzero?",
+      "answer": "Consiglio nazionale e Consiglio degli Stati",
+      "wrong": [
+       "Consiglio federale e Consiglio comunale",
+       "Consiglio cantonale e Municipio",
+       "Gran Consiglio e Piccolo Consiglio"
+      ]
+     },
+     "ZSWNrds0vJ4h": {
+      "prompt": "Quanti membri ha il Consiglio nazionale?",
+      "answer": "200",
+      "wrong": [
+       "46",
+       "7",
+       "26"
+      ]
+     },
+     "pyy5nAr0c9V8": {
+      "prompt": "Quanti membri manda il Canton Zurigo al Consiglio degli Stati?",
+      "answer": "2",
+      "wrong": [
+       "1",
+       "5",
+       "10"
+      ]
+     },
+     "Yw1-L0ji-8Mf": {
+      "prompt": "Come si chiama il parlamento del Canton Zurigo?",
+      "answer": "Consiglio cantonale",
+      "wrong": [
+       "Consiglio nazionale",
+       "Consiglio federale",
+       "Consiglio degli Stati"
+      ]
+     },
+     "w4ykj2pOel04": {
+      "prompt": "Chi elegge i membri del Consiglio federale?",
+      "answer": "L'Assemblea federale",
+      "wrong": [
+       "Il popolo direttamente",
+       "I governi cantonali",
+       "I Comuni"
+      ]
+     },
+     "ivjizf1gl30h": {
+      "prompt": "Ogni quanto si elegge il Consiglio nazionale?",
+      "answer": "Ogni 4 anni",
+      "wrong": [
+       "Ogni anno",
+       "Ogni 10 anni",
+       "Solo una volta"
+      ]
+     },
+     "kjzDCvNMWi5x": {
+      "prompt": "Quali sono i tre livelli dello Stato svizzero?",
+      "answer": "Confederazione, Cantoni, Comuni",
+      "wrong": [
+       "Confederazione, scuole, famiglie",
+       "Cantoni, società, ditte",
+       "Comuni, quartieri, case"
+      ]
+     },
+     "e1q60U0KKQNN": {
+      "prompt": "Di che cosa si occupa il Comune nel Canton Zurigo?",
+      "answer": "Della scuola elementare",
+      "wrong": [
+       "Dell'esercito",
+       "Dei soldi (franchi)",
+       "Delle autostrade"
+      ]
+     },
+     "vYpIoa1XSnOF": {
+      "prompt": "Che cosa significa «CH» sulle auto e sulle monete?",
+      "answer": "Confoederatio Helvetica",
+      "wrong": [
+       "Confederation of Hills",
+       "Canton Helvetia",
+       "Chocolat Helvétique"
+      ]
+     },
+     "FHjLI7cf6RfX": {
+      "prompt": "Quale animale c'è sullo stemma del Canton Berna?",
+      "answer": "Un orso",
+      "wrong": [
+       "Un leone",
+       "Un toro",
+       "Uno stambecco"
+      ]
+     },
+     "GgdGzZgSIv9t": {
+      "prompt": "Come si chiama la moneta della Svizzera?",
+      "answer": "Franco svizzero",
+      "wrong": [
+       "Euro",
+       "Dollaro",
+       "Sterlina"
+      ]
+     },
+     "0qLeRsLxSuag": {
+      "prompt": "Che cosa serve in Svizzera per un'iniziativa popolare?",
+      "answer": "100 000 firme",
+      "wrong": [
+       "100 firme",
+       "1000 firme",
+       "Il permesso del Consiglio federale"
+      ]
+     },
+     "vFOCF9vpvzGE": {
+      "prompt": "Come si propaga la luce?",
+      "answer": "In linea retta",
+      "wrong": [
+       "In cerchio",
+       "A zigzag",
+       "Solo verso il basso"
+      ]
+     },
+     "xl1FhT7U8Fdk": {
+      "prompt": "Che cosa fa uno specchio con la luce?",
+      "answer": "La rimanda indietro",
+      "wrong": [
+       "La inghiotte",
+       "La trasforma in suono",
+       "La colora"
+      ]
+     },
+     "9QEZB9Org_7K": {
+      "prompt": "Che cosa fa un prisma con la luce bianca?",
+      "answer": "I colori dell'arcobaleno",
+      "wrong": [
+       "Solo bianco e nero",
+       "Oro e argento",
+       "Suono"
+      ]
+     },
+     "LMvz4Lt9WqkQ": {
+      "prompt": "Di che colore è un oggetto che inghiotte tutta la luce?",
+      "answer": "Nero",
+      "wrong": [
+       "Bianco",
+       "Rosso",
+       "Trasparente"
+      ]
+     },
+     "zkhNWrg3p5hv": {
+      "prompt": "In che cosa il suono si propaga più velocemente?",
+      "answer": "Nell'acciaio",
+      "wrong": [
+       "Nell'aria",
+       "Nello spazio",
+       "Nell'ovatta"
+      ]
+     },
+     "HaZ74bu_JqwQ": {
+      "prompt": "Quanto è veloce circa il suono nell'aria?",
+      "answer": "340 m al secondo",
+      "wrong": [
+       "3 m al secondo",
+       "300 000 km al secondo",
+       "1 km all'ora"
+      ]
+     },
+     "nQGN-h5BiWd6": {
+      "prompt": "Che cos'è un'eco?",
+      "answer": "Un suono che torna indietro",
+      "wrong": [
+       "Un vento leggero",
+       "Un raggio di luce",
+       "Un piccolo terremoto"
+      ]
+     },
+     "th-nqREpY06M": {
+      "prompt": "Quale gas forma la maggior parte dell'aria?",
+      "answer": "Azoto",
+      "wrong": [
+       "Ossigeno",
+       "Anidride carbonica",
+       "Vapore acqueo"
+      ]
+     },
+     "vvLuRigtOGu9": {
+      "prompt": "Qual è il modo più facile per separare la sabbia dall'acqua?",
+      "answer": "Con un filtro",
+      "wrong": [
+       "Con una calamita",
+       "Scuotendo",
+       "Mescolando"
+      ]
+     },
+     "wcrtkpBnQvfZ": {
+      "prompt": "Con che cosa togli la limatura di ferro dalla sabbia?",
+      "answer": "Con una calamita",
+      "wrong": [
+       "Con una lente d'ingrandimento",
+       "Con il sale",
+       "Con un termometro"
+      ]
+     },
+     "aGnDBpb7duv9": {
+      "prompt": "Che cosa succede alla maggior parte dei materiali quando li scaldi?",
+      "answer": "Si dilatano",
+      "wrong": [
+       "Si restringono",
+       "Diventano più pesanti",
+       "Diventano magnetici"
+      ]
+     },
+     "keJL8uV82ooC": {
+      "prompt": "Quale cucchiaio diventa caldo più in fretta nel tè bollente?",
+      "answer": "Un cucchiaio di metallo",
+      "wrong": [
+       "Un cucchiaio di legno",
+       "Un cucchiaio di plastica",
+       "Un cucchiaio di porcellana"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 5.º curso · Quiz 2",
+    "description": "60 preguntas para el 5.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-5-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "9CiR0_Wz9g44": {
+      "prompt": "¿En qué mar desemboca el Rin?",
+      "answer": "En el mar del Norte",
+      "wrong": [
+       "En el mar Mediterráneo",
+       "En el mar Negro",
+       "En el mar Báltico"
+      ]
+     },
+     "IDnZEO_YCB_p": {
+      "prompt": "¿En qué mar desemboca el Ródano?",
+      "answer": "En el mar Mediterráneo",
+      "wrong": [
+       "En el mar del Norte",
+       "En el mar Negro",
+       "En el mar Báltico"
+      ]
+     },
+     "hBwNHBtBScrd": {
+      "prompt": "¿Por qué lago pasa el Ródano?",
+      "answer": "El lago Lemán",
+      "wrong": [
+       "El lago de Constanza",
+       "El lago de Zúrich",
+       "El lago Mayor"
+      ]
+     },
+     "F5gSwSxZNpM0": {
+      "prompt": "¿En qué cantón nace el Rin?",
+      "answer": "Graubünden",
+      "wrong": [
+       "Zúrich",
+       "Ginebra",
+       "Jura"
+      ]
+     },
+     "_5eq_XdjYKrq": {
+      "prompt": "¿Cerca de qué ciudad están las cataratas del Rin?",
+      "answer": "Schaffhausen",
+      "wrong": [
+       "Ginebra",
+       "Lugano",
+       "Chur"
+      ]
+     },
+     "0A2eJdv2QqPe": {
+      "prompt": "¿Qué lago limita con Suiza, Alemania y Austria?",
+      "answer": "El lago de Constanza",
+      "wrong": [
+       "El lago de Zúrich",
+       "El lago de Thun",
+       "El lago de Zug"
+      ]
+     },
+     "mobXzeLYDu_9": {
+      "prompt": "¿Qué lago está en parte en Italia?",
+      "answer": "El lago Mayor",
+      "wrong": [
+       "El lago de Brienz",
+       "El lago de Walen",
+       "El lago de Sempach"
+      ]
+     },
+     "Xx_c-KAV_BCr": {
+      "prompt": "¿Qué es un puerto de montaña?",
+      "answer": "Un camino para cruzar las montañas",
+      "wrong": [
+       "Un túnel bajo un lago",
+       "Un río en un valle",
+       "Un glaciar"
+      ]
+     },
+     "RrNEaKeLmNG0": {
+      "prompt": "¿Cómo se llama el túnel de tren más largo del mundo?",
+      "answer": "Túnel de base de San Gotardo",
+      "wrong": [
+       "Túnel de base de Lötschberg",
+       "Túnel del Simplon",
+       "Túnel del Albula"
+      ]
+     },
+     "92TuaKdusjyn": {
+      "prompt": "En un mapa 1:25 000, ¿cuánto mide 1 cm en la realidad?",
+      "answer": "250 m",
+      "wrong": [
+       "25 m",
+       "2,5 km",
+       "25 km"
+      ]
+     },
+     "Td08Zp-7muwi": {
+      "prompt": "¿Qué mapa muestra más detalles?",
+      "answer": "1:25 000",
+      "wrong": [
+       "1:100 000",
+       "1:500 000",
+       "1:1 000 000"
+      ]
+     },
+     "VSs6C0qZZv0x": {
+      "prompt": "¿Qué río pasa por Berna?",
+      "answer": "El Aare",
+      "wrong": [
+       "El Limmat",
+       "El Ródano",
+       "El Reuss"
+      ]
+     },
+     "EPnY2_LI0QYw": {
+      "prompt": "¿Cómo se llaman los vasos sanguíneos que llevan la sangre lejos del corazón?",
+      "answer": "Arterias",
+      "wrong": [
+       "Venas",
+       "Nervios",
+       "Tendones"
+      ]
+     },
+     "WhYqYgqSe_w9": {
+      "prompt": "¿Cuánta sangre tiene más o menos un adulto?",
+      "answer": "Unos 5 litros",
+      "wrong": [
+       "Unos 1 litro",
+       "Unos 20 litros",
+       "Unos 50 litros"
+      ]
+     },
+     "V-TsfzHRgKel": {
+      "prompt": "¿Qué transportan los glóbulos rojos?",
+      "answer": "Oxígeno",
+      "wrong": [
+       "Orina",
+       "Saliva",
+       "Sudor"
+      ]
+     },
+     "ZA3pFUDc8EKX": {
+      "prompt": "¿En qué ayudan las plaquetas?",
+      "answer": "A cerrar las heridas",
+      "wrong": [
+       "A digerir la comida",
+       "A que crezca el pelo",
+       "A ver"
+      ]
+     },
+     "NdTUfCu5_TR6": {
+      "prompt": "¿Contra qué luchan los glóbulos blancos?",
+      "answer": "Contra los microbios",
+      "wrong": [
+       "Contra el oxígeno",
+       "Contra las vitaminas",
+       "Contra el agua"
+      ]
+     },
+     "lbHAnuP-r8Me": {
+      "prompt": "¿Dónde se forman las células de la sangre?",
+      "answer": "En la médula ósea",
+      "wrong": [
+       "En el estómago",
+       "En la piel",
+       "En el pelo"
+      ]
+     },
+     "Vicf4koDbbac": {
+      "prompt": "¿Cuántas cavidades (aurículas y ventrículos) tiene el corazón?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "6"
+      ]
+     },
+     "UdMD4ePAjG4x": {
+      "prompt": "¿Cómo se llama la capa del fondo del ojo que recibe la luz?",
+      "answer": "Retina",
+      "wrong": [
+       "Córnea",
+       "Iris",
+       "Pestaña"
+      ]
+     },
+     "OCMBoT-eaq6E": {
+      "prompt": "¿Dónde está el hueso más pequeño del cuerpo humano?",
+      "answer": "En el oído",
+      "wrong": [
+       "En el pie",
+       "En la nariz",
+       "En el dedo"
+      ]
+     },
+     "AOgAdQRWuypG": {
+      "prompt": "¿Cuál no es un sabor que nota la lengua, sino un dolor?",
+      "answer": "El picante",
+      "wrong": [
+       "El dulce",
+       "El ácido",
+       "El amargo"
+      ]
+     },
+     "DQnrksfHVm59": {
+      "prompt": "¿Qué lleva las señales de los órganos de los sentidos al cerebro?",
+      "answer": "Los nervios",
+      "wrong": [
+       "Los vasos sanguíneos",
+       "Los tendones",
+       "Los huesos"
+      ]
+     },
+     "bOgZLoChNvI5": {
+      "prompt": "¿Por qué no debes escuchar música muy alta con auriculares?",
+      "answer": "Puede dañar tu oído",
+      "wrong": [
+       "Te cansa los ojos",
+       "Te hace crecer el pelo",
+       "Te da dolor de muelas"
+      ]
+     },
+     "7fx0gqvTmnkj": {
+      "prompt": "¿Qué grupo de animales son vertebrados?",
+      "answer": "Las aves",
+      "wrong": [
+       "Los insectos",
+       "Las arañas",
+       "Los caracoles"
+      ]
+     },
+     "S1s0IzC_nR6Z": {
+      "prompt": "¿Qué rasgo tienen solo las aves?",
+      "answer": "Plumas",
+      "wrong": [
+       "Huevos",
+       "Alas",
+       "Garras"
+      ]
+     },
+     "kUhsJFhnQVHx": {
+      "prompt": "¿Qué piel tienen los anfibios como las ranas y los tritones?",
+      "answer": "Piel húmeda y desnuda",
+      "wrong": [
+       "Plumas",
+       "Pelaje",
+       "Escamas secas"
+      ]
+     },
+     "1dDUiQ7HNTvz": {
+      "prompt": "¿A qué grupo pertenece la ballena?",
+      "answer": "Mamíferos",
+      "wrong": [
+       "Peces",
+       "Anfibios",
+       "Reptiles"
+      ]
+     },
+     "MeFIcMHGfAV6": {
+      "prompt": "¿A qué grupo pertenece el pingüino?",
+      "answer": "Aves",
+      "wrong": [
+       "Mamíferos",
+       "Peces",
+       "Anfibios"
+      ]
+     },
+     "eud3fKYrdW2a": {
+      "prompt": "¿En qué animal el calor del cuerpo depende del entorno (de sangre fría)?",
+      "answer": "Lagartija",
+      "wrong": [
+       "Perro",
+       "Mirlo",
+       "Ser humano"
+      ]
+     },
+     "fGKeF6W1sORo": {
+      "prompt": "¿De cuántas partes del cuerpo está formado un insecto?",
+      "answer": "3",
+      "wrong": [
+       "2",
+       "4",
+       "6"
+      ]
+     },
+     "Cc0heRLKaP4H": {
+      "prompt": "¿A qué grupo pertenece el caracol?",
+      "answer": "Moluscos",
+      "wrong": [
+       "Insectos",
+       "Gusanos",
+       "Reptiles"
+      ]
+     },
+     "gVAcJkBdDz64": {
+      "prompt": "¿Cómo se llama cuando los granitos de los estambres llegan al estigma de una flor?",
+      "answer": "Polinización",
+      "wrong": [
+       "Germinación",
+       "Fotosíntesis",
+       "Evaporación"
+      ]
+     },
+     "JySCzDSpWYpK": {
+      "prompt": "¿Qué plantas no tienen flores y se reproducen con esporas?",
+      "answer": "Los helechos",
+      "wrong": [
+       "Las rosas",
+       "Los tulipanes",
+       "Los manzanos"
+      ]
+     },
+     "c1xo_b0Y7rrz": {
+      "prompt": "¿Qué es una seta (hongo)?",
+      "answer": "Ni planta ni animal",
+      "wrong": [
+       "Una planta",
+       "Un animal",
+       "Una piedra"
+      ]
+     },
+     "UfDGBevCMjNm": {
+      "prompt": "¿Cómo se llama la sustancia verde de las hojas?",
+      "answer": "Clorofila",
+      "wrong": [
+       "Melanina",
+       "Hemoglobina",
+       "Tinta"
+      ]
+     },
+     "bLpU69zEVKHS": {
+      "prompt": "¿Cómo se llaman las dos cámaras del Parlamento suizo?",
+      "answer": "Consejo Nacional y Consejo de los Estados",
+      "wrong": [
+       "Consejo Federal y Consejo Municipal",
+       "Consejo Cantonal y Ayuntamiento",
+       "Gran Consejo y Pequeño Consejo"
+      ]
+     },
+     "ZSWNrds0vJ4h": {
+      "prompt": "¿Cuántos miembros tiene el Consejo Nacional?",
+      "answer": "200",
+      "wrong": [
+       "46",
+       "7",
+       "26"
+      ]
+     },
+     "pyy5nAr0c9V8": {
+      "prompt": "¿Cuántos miembros envía el cantón de Zúrich al Consejo de los Estados?",
+      "answer": "2",
+      "wrong": [
+       "1",
+       "5",
+       "10"
+      ]
+     },
+     "Yw1-L0ji-8Mf": {
+      "prompt": "¿Cómo se llama el parlamento del cantón de Zúrich?",
+      "answer": "Consejo Cantonal",
+      "wrong": [
+       "Consejo Nacional",
+       "Consejo Federal",
+       "Consejo de los Estados"
+      ]
+     },
+     "w4ykj2pOel04": {
+      "prompt": "¿Quién elige a los miembros del Consejo Federal?",
+      "answer": "La Asamblea Federal",
+      "wrong": [
+       "El pueblo directamente",
+       "Los gobiernos cantonales",
+       "Los municipios"
+      ]
+     },
+     "ivjizf1gl30h": {
+      "prompt": "¿Cada cuánto se elige el Consejo Nacional?",
+      "answer": "Cada 4 años",
+      "wrong": [
+       "Cada año",
+       "Cada 10 años",
+       "Solo una vez"
+      ]
+     },
+     "kjzDCvNMWi5x": {
+      "prompt": "¿Cuáles son los tres niveles del Estado suizo?",
+      "answer": "Confederación, cantones, municipios",
+      "wrong": [
+       "Confederación, escuelas, familias",
+       "Cantones, clubes, empresas",
+       "Municipios, barrios, casas"
+      ]
+     },
+     "e1q60U0KKQNN": {
+      "prompt": "¿De qué se encarga el municipio en el cantón de Zúrich?",
+      "answer": "De la escuela primaria",
+      "wrong": [
+       "Del ejército",
+       "Del dinero (francos)",
+       "De las autopistas"
+      ]
+     },
+     "vYpIoa1XSnOF": {
+      "prompt": "¿Qué significa «CH» en los coches y las monedas?",
+      "answer": "Confoederatio Helvetica",
+      "wrong": [
+       "Confederation of Hills",
+       "Canton Helvetia",
+       "Chocolat Helvétique"
+      ]
+     },
+     "FHjLI7cf6RfX": {
+      "prompt": "¿Qué animal hay en el escudo del cantón de Berna?",
+      "answer": "Un oso",
+      "wrong": [
+       "Un león",
+       "Un toro",
+       "Un íbice"
+      ]
+     },
+     "GgdGzZgSIv9t": {
+      "prompt": "¿Cómo se llama la moneda de Suiza?",
+      "answer": "Franco suizo",
+      "wrong": [
+       "Euro",
+       "Dólar",
+       "Libra"
+      ]
+     },
+     "0qLeRsLxSuag": {
+      "prompt": "¿Qué hace falta en Suiza para una iniciativa popular?",
+      "answer": "100 000 firmas",
+      "wrong": [
+       "100 firmas",
+       "1000 firmas",
+       "El permiso del Consejo Federal"
+      ]
+     },
+     "vFOCF9vpvzGE": {
+      "prompt": "¿Cómo viaja la luz?",
+      "answer": "En línea recta",
+      "wrong": [
+       "En círculos",
+       "En zigzag",
+       "Solo hacia abajo"
+      ]
+     },
+     "xl1FhT7U8Fdk": {
+      "prompt": "¿Qué hace un espejo con la luz?",
+      "answer": "La devuelve",
+      "wrong": [
+       "Se la traga",
+       "La convierte en sonido",
+       "La colorea"
+      ]
+     },
+     "9QEZB9Org_7K": {
+      "prompt": "¿Qué hace un prisma con la luz blanca?",
+      "answer": "Los colores del arcoíris",
+      "wrong": [
+       "Solo blanco y negro",
+       "Oro y plata",
+       "Sonido"
+      ]
+     },
+     "LMvz4Lt9WqkQ": {
+      "prompt": "¿De qué color es un objeto que se traga toda la luz?",
+      "answer": "Negro",
+      "wrong": [
+       "Blanco",
+       "Rojo",
+       "Transparente"
+      ]
+     },
+     "zkhNWrg3p5hv": {
+      "prompt": "¿En qué viaja más rápido el sonido?",
+      "answer": "En el acero",
+      "wrong": [
+       "En el aire",
+       "En el espacio",
+       "En el algodón"
+      ]
+     },
+     "HaZ74bu_JqwQ": {
+      "prompt": "¿Más o menos a qué velocidad va el sonido en el aire?",
+      "answer": "340 m por segundo",
+      "wrong": [
+       "3 m por segundo",
+       "300 000 km por segundo",
+       "1 km por hora"
+      ]
+     },
+     "nQGN-h5BiWd6": {
+      "prompt": "¿Qué es un eco?",
+      "answer": "Un sonido que rebota",
+      "wrong": [
+       "Un viento suave",
+       "Un rayo de luz",
+       "Un pequeño terremoto"
+      ]
+     },
+     "th-nqREpY06M": {
+      "prompt": "¿Qué gas forma la mayor parte del aire?",
+      "answer": "Nitrógeno",
+      "wrong": [
+       "Oxígeno",
+       "Dióxido de carbono",
+       "Vapor de agua"
+      ]
+     },
+     "vvLuRigtOGu9": {
+      "prompt": "¿Cuál es la forma más fácil de separar la arena del agua?",
+      "answer": "Con un filtro",
+      "wrong": [
+       "Con un imán",
+       "Agitando",
+       "Removiendo"
+      ]
+     },
+     "wcrtkpBnQvfZ": {
+      "prompt": "¿Con qué sacas limaduras de hierro de la arena?",
+      "answer": "Con un imán",
+      "wrong": [
+       "Con una lupa",
+       "Con sal",
+       "Con un termómetro"
+      ]
+     },
+     "aGnDBpb7duv9": {
+      "prompt": "¿Qué les pasa a la mayoría de los materiales cuando los calientas?",
+      "answer": "Se dilatan",
+      "wrong": [
+       "Se encogen",
+       "Se vuelven más pesados",
+       "Se vuelven magnéticos"
+      ]
+     },
+     "keJL8uV82ooC": {
+      "prompt": "¿Qué cuchara se calienta más rápido en un té caliente?",
+      "answer": "Una cuchara de metal",
+      "wrong": [
+       "Una cuchara de madera",
+       "Una cuchara de plástico",
+       "Una cuchara de porcelana"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 5 класс · Викторина 2",
+    "description": "60 вопросов для 5 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-5-2-quiz": "Викторина 2"
+    },
+    "cards": {
+     "9CiR0_Wz9g44": {
+      "prompt": "В какое море впадает Рейн?",
+      "answer": "В Северное море",
+      "wrong": [
+       "В Средиземное море",
+       "В Чёрное море",
+       "В Балтийское море"
+      ]
+     },
+     "IDnZEO_YCB_p": {
+      "prompt": "В какое море впадает Рона?",
+      "answer": "В Средиземное море",
+      "wrong": [
+       "В Северное море",
+       "В Чёрное море",
+       "В Балтийское море"
+      ]
+     },
+     "hBwNHBtBScrd": {
+      "prompt": "Через какое озеро течёт Рона?",
+      "answer": "Женевское озеро",
+      "wrong": [
+       "Боденское озеро",
+       "Цюрихское озеро",
+       "Озеро Лаго-Маджоре"
+      ]
+     },
+     "F5gSwSxZNpM0": {
+      "prompt": "В каком кантоне начинается Рейн?",
+      "answer": "Граубюнден",
+      "wrong": [
+       "Цюрих",
+       "Женева",
+       "Юра"
+      ]
+     },
+     "_5eq_XdjYKrq": {
+      "prompt": "Возле какого города находится Рейнский водопад?",
+      "answer": "Шаффхаузен",
+      "wrong": [
+       "Женева",
+       "Лугано",
+       "Кур"
+      ]
+     },
+     "0A2eJdv2QqPe": {
+      "prompt": "Какое озеро граничит со Швейцарией, Германией и Австрией?",
+      "answer": "Боденское озеро",
+      "wrong": [
+       "Цюрихское озеро",
+       "Тунское озеро",
+       "Цугское озеро"
+      ]
+     },
+     "mobXzeLYDu_9": {
+      "prompt": "Какое озеро частично находится в Италии?",
+      "answer": "Озеро Лаго-Маджоре",
+      "wrong": [
+       "Бриенцское озеро",
+       "Валензее",
+       "Земпахское озеро"
+      ]
+     },
+     "Xx_c-KAV_BCr": {
+      "prompt": "Что такое перевал?",
+      "answer": "Дорога через горы",
+      "wrong": [
+       "Тоннель под озером",
+       "Река в долине",
+       "Ледник"
+      ]
+     },
+     "RrNEaKeLmNG0": {
+      "prompt": "Как называется самый длинный железнодорожный тоннель в мире?",
+      "answer": "Готардский базисный тоннель",
+      "wrong": [
+       "Лёчбергский базисный тоннель",
+       "Симплонский тоннель",
+       "Альбульский тоннель"
+      ]
+     },
+     "92TuaKdusjyn": {
+      "prompt": "На карте 1:25 000 сколько в реальности составляет 1 см?",
+      "answer": "250 м",
+      "wrong": [
+       "25 м",
+       "2,5 км",
+       "25 км"
+      ]
+     },
+     "Td08Zp-7muwi": {
+      "prompt": "Какая карта показывает больше всего подробностей?",
+      "answer": "1:25 000",
+      "wrong": [
+       "1:100 000",
+       "1:500 000",
+       "1:1 000 000"
+      ]
+     },
+     "VSs6C0qZZv0x": {
+      "prompt": "Какая река течёт через Берн?",
+      "answer": "Аре",
+      "wrong": [
+       "Лиммат",
+       "Рона",
+       "Ройс"
+      ]
+     },
+     "EPnY2_LI0QYw": {
+      "prompt": "Как называются кровеносные сосуды, которые несут кровь от сердца?",
+      "answer": "Артерии",
+      "wrong": [
+       "Вены",
+       "Нервы",
+       "Сухожилия"
+      ]
+     },
+     "WhYqYgqSe_w9": {
+      "prompt": "Сколько примерно крови у взрослого человека?",
+      "answer": "Около 5 литров",
+      "wrong": [
+       "Около 1 литра",
+       "Около 20 литров",
+       "Около 50 литров"
+      ]
+     },
+     "V-TsfzHRgKel": {
+      "prompt": "Что переносят красные кровяные клетки?",
+      "answer": "Кислород",
+      "wrong": [
+       "Мочу",
+       "Слюну",
+       "Пот"
+      ]
+     },
+     "ZA3pFUDc8EKX": {
+      "prompt": "В чём помогают тромбоциты?",
+      "answer": "Закрывать раны",
+      "wrong": [
+       "Переваривать еду",
+       "Расти волосам",
+       "Видеть"
+      ]
+     },
+     "NdTUfCu5_TR6": {
+      "prompt": "С чем борются белые кровяные клетки?",
+      "answer": "С микробами",
+      "wrong": [
+       "С кислородом",
+       "С витаминами",
+       "С водой"
+      ]
+     },
+     "lbHAnuP-r8Me": {
+      "prompt": "Где образуются клетки крови?",
+      "answer": "В костном мозге",
+      "wrong": [
+       "В желудке",
+       "В коже",
+       "В волосах"
+      ]
+     },
+     "Vicf4koDbbac": {
+      "prompt": "Сколько полостей (предсердий и желудочков) в сердце?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "6"
+      ]
+     },
+     "UdMD4ePAjG4x": {
+      "prompt": "Как называется слой в глубине глаза, который принимает свет?",
+      "answer": "Сетчатка",
+      "wrong": [
+       "Роговица",
+       "Радужка",
+       "Ресница"
+      ]
+     },
+     "OCMBoT-eaq6E": {
+      "prompt": "Где находится самая маленькая кость человека?",
+      "answer": "В ухе",
+      "wrong": [
+       "В стопе",
+       "В носу",
+       "В пальце"
+      ]
+     },
+     "AOgAdQRWuypG": {
+      "prompt": "Что из этого не вкус, который чувствует язык, а боль?",
+      "answer": "Острое",
+      "wrong": [
+       "Сладкое",
+       "Кислое",
+       "Горькое"
+      ]
+     },
+     "DQnrksfHVm59": {
+      "prompt": "Что передаёт сигналы от органов чувств в мозг?",
+      "answer": "Нервы",
+      "wrong": [
+       "Кровеносные сосуды",
+       "Сухожилия",
+       "Кости"
+      ]
+     },
+     "bOgZLoChNvI5": {
+      "prompt": "Почему нельзя слушать музыку в наушниках слишком громко?",
+      "answer": "Это может повредить слух",
+      "wrong": [
+       "От этого устают глаза",
+       "От этого растут волосы",
+       "От этого болят зубы"
+      ]
+     },
+     "7fx0gqvTmnkj": {
+      "prompt": "Какая группа животных относится к позвоночным?",
+      "answer": "Птицы",
+      "wrong": [
+       "Насекомые",
+       "Пауки",
+       "Улитки"
+      ]
+     },
+     "S1s0IzC_nR6Z": {
+      "prompt": "Какой признак есть только у птиц?",
+      "answer": "Перья",
+      "wrong": [
+       "Яйца",
+       "Крылья",
+       "Когти"
+      ]
+     },
+     "kUhsJFhnQVHx": {
+      "prompt": "Какая кожа у земноводных, например у лягушек и тритонов?",
+      "answer": "Влажная голая кожа",
+      "wrong": [
+       "Перья",
+       "Мех",
+       "Сухая чешуя"
+      ]
+     },
+     "1dDUiQ7HNTvz": {
+      "prompt": "К какой группе относится кит?",
+      "answer": "Млекопитающие",
+      "wrong": [
+       "Рыбы",
+       "Земноводные",
+       "Пресмыкающиеся"
+      ]
+     },
+     "MeFIcMHGfAV6": {
+      "prompt": "К какой группе относится пингвин?",
+      "answer": "Птицы",
+      "wrong": [
+       "Млекопитающие",
+       "Рыбы",
+       "Земноводные"
+      ]
+     },
+     "eud3fKYrdW2a": {
+      "prompt": "У какого животного тепло тела зависит от окружающей среды (холоднокровное)?",
+      "answer": "Ящерица",
+      "wrong": [
+       "Собака",
+       "Чёрный дрозд",
+       "Человек"
+      ]
+     },
+     "fGKeF6W1sORo": {
+      "prompt": "Из скольких отделов состоит тело насекомого?",
+      "answer": "3",
+      "wrong": [
+       "2",
+       "4",
+       "6"
+      ]
+     },
+     "Cc0heRLKaP4H": {
+      "prompt": "К какой группе относится улитка?",
+      "answer": "Моллюски",
+      "wrong": [
+       "Насекомые",
+       "Черви",
+       "Пресмыкающиеся"
+      ]
+     },
+     "gVAcJkBdDz64": {
+      "prompt": "Как называется, когда крошечные зёрнышки с тычинок попадают на рыльце цветка?",
+      "answer": "Опыление",
+      "wrong": [
+       "Прорастание",
+       "Фотосинтез",
+       "Испарение"
+      ]
+     },
+     "JySCzDSpWYpK": {
+      "prompt": "Какие растения не имеют цветков и размножаются спорами?",
+      "answer": "Папоротники",
+      "wrong": [
+       "Розы",
+       "Тюльпаны",
+       "Яблони"
+      ]
+     },
+     "c1xo_b0Y7rrz": {
+      "prompt": "Что такое гриб?",
+      "answer": "Ни растение, ни животное",
+      "wrong": [
+       "Растение",
+       "Животное",
+       "Камень"
+      ]
+     },
+     "UfDGBevCMjNm": {
+      "prompt": "Как называется зелёное вещество в листьях?",
+      "answer": "Хлорофилл",
+      "wrong": [
+       "Меланин",
+       "Гемоглобин",
+       "Чернила"
+      ]
+     },
+     "bLpU69zEVKHS": {
+      "prompt": "Как называются две палаты швейцарского парламента?",
+      "answer": "Национальный совет и Совет кантонов",
+      "wrong": [
+       "Федеральный совет и Муниципальный совет",
+       "Кантональный совет и Городской совет",
+       "Большой совет и Малый совет"
+      ]
+     },
+     "ZSWNrds0vJ4h": {
+      "prompt": "Сколько членов в Национальном совете?",
+      "answer": "200",
+      "wrong": [
+       "46",
+       "7",
+       "26"
+      ]
+     },
+     "pyy5nAr0c9V8": {
+      "prompt": "Сколько членов кантон Цюрих посылает в Совет кантонов?",
+      "answer": "2",
+      "wrong": [
+       "1",
+       "5",
+       "10"
+      ]
+     },
+     "Yw1-L0ji-8Mf": {
+      "prompt": "Как называется парламент кантона Цюрих?",
+      "answer": "Кантональный совет",
+      "wrong": [
+       "Национальный совет",
+       "Федеральный совет",
+       "Совет кантонов"
+      ]
+     },
+     "w4ykj2pOel04": {
+      "prompt": "Кто избирает членов Федерального совета?",
+      "answer": "Федеральное собрание",
+      "wrong": [
+       "Народ напрямую",
+       "Правительства кантонов",
+       "Общины"
+      ]
+     },
+     "ivjizf1gl30h": {
+      "prompt": "Как часто избирают Национальный совет?",
+      "answer": "Каждые 4 года",
+      "wrong": [
+       "Каждый год",
+       "Каждые 10 лет",
+       "Только один раз"
+      ]
+     },
+     "kjzDCvNMWi5x": {
+      "prompt": "Какие три уровня есть у швейцарского государства?",
+      "answer": "Конфедерация, кантоны, общины",
+      "wrong": [
+       "Конфедерация, школы, семьи",
+       "Кантоны, клубы, фирмы",
+       "Общины, районы, дома"
+      ]
+     },
+     "e1q60U0KKQNN": {
+      "prompt": "За что в кантоне Цюрих отвечает община?",
+      "answer": "За начальную школу",
+      "wrong": [
+       "За армию",
+       "За деньги (франки)",
+       "За автомагистрали"
+      ]
+     },
+     "vYpIoa1XSnOF": {
+      "prompt": "Что означает «CH» на машинах и монетах?",
+      "answer": "Confoederatio Helvetica",
+      "wrong": [
+       "Confederation of Hills",
+       "Canton Helvetia",
+       "Chocolat Helvétique"
+      ]
+     },
+     "FHjLI7cf6RfX": {
+      "prompt": "Какое животное изображено на гербе кантона Берн?",
+      "answer": "Медведь",
+      "wrong": [
+       "Лев",
+       "Бык",
+       "Козерог"
+      ]
+     },
+     "GgdGzZgSIv9t": {
+      "prompt": "Как называется валюта Швейцарии?",
+      "answer": "Швейцарский франк",
+      "wrong": [
+       "Евро",
+       "Доллар",
+       "Фунт"
+      ]
+     },
+     "0qLeRsLxSuag": {
+      "prompt": "Что нужно в Швейцарии для народной инициативы?",
+      "answer": "100 000 подписей",
+      "wrong": [
+       "100 подписей",
+       "1000 подписей",
+       "Разрешение Федерального совета"
+      ]
+     },
+     "vFOCF9vpvzGE": {
+      "prompt": "Как распространяется свет?",
+      "answer": "По прямой",
+      "wrong": [
+       "По кругу",
+       "Зигзагом",
+       "Только вниз"
+      ]
+     },
+     "xl1FhT7U8Fdk": {
+      "prompt": "Что зеркало делает со светом?",
+      "answer": "Отражает его",
+      "wrong": [
+       "Проглатывает его",
+       "Превращает его в звук",
+       "Окрашивает его"
+      ]
+     },
+     "9QEZB9Org_7K": {
+      "prompt": "Что получается у призмы из белого света?",
+      "answer": "Цвета радуги",
+      "wrong": [
+       "Только чёрный и белый",
+       "Золото и серебро",
+       "Звук"
+      ]
+     },
+     "LMvz4Lt9WqkQ": {
+      "prompt": "Какого цвета предмет, который поглощает весь свет?",
+      "answer": "Чёрного",
+      "wrong": [
+       "Белого",
+       "Красного",
+       "Прозрачный"
+      ]
+     },
+     "zkhNWrg3p5hv": {
+      "prompt": "В чём звук распространяется быстрее всего?",
+      "answer": "В стали",
+      "wrong": [
+       "В воздухе",
+       "В космосе",
+       "В вате"
+      ]
+     },
+     "HaZ74bu_JqwQ": {
+      "prompt": "С какой примерно скоростью звук идёт в воздухе?",
+      "answer": "340 м в секунду",
+      "wrong": [
+       "3 м в секунду",
+       "300 000 км в секунду",
+       "1 км в час"
+      ]
+     },
+     "nQGN-h5BiWd6": {
+      "prompt": "Что такое эхо?",
+      "answer": "Отражённый звук",
+      "wrong": [
+       "Лёгкий ветер",
+       "Луч света",
+       "Небольшое землетрясение"
+      ]
+     },
+     "th-nqREpY06M": {
+      "prompt": "Какой газ составляет большую часть воздуха?",
+      "answer": "Азот",
+      "wrong": [
+       "Кислород",
+       "Углекислый газ",
+       "Водяной пар"
+      ]
+     },
+     "vvLuRigtOGu9": {
+      "prompt": "Как проще всего отделить песок от воды?",
+      "answer": "Фильтром",
+      "wrong": [
+       "Магнитом",
+       "Встряхиванием",
+       "Помешиванием"
+      ]
+     },
+     "wcrtkpBnQvfZ": {
+      "prompt": "Чем достать железные опилки из песка?",
+      "answer": "Магнитом",
+      "wrong": [
+       "Лупой",
+       "Солью",
+       "Термометром"
+      ]
+     },
+     "aGnDBpb7duv9": {
+      "prompt": "Что происходит с большинством веществ, если их нагреть?",
+      "answer": "Они расширяются",
+      "wrong": [
+       "Они сжимаются",
+       "Они становятся тяжелее",
+       "Они становятся магнитными"
+      ]
+     },
+     "keJL8uV82ooC": {
+      "prompt": "Какая ложка быстрее всего нагреется в горячем чае?",
+      "answer": "Металлическая ложка",
+      "wrong": [
+       "Деревянная ложка",
+       "Пластиковая ложка",
+       "Фарфоровая ложка"
+      ]
+     }
+    }
    }
   }
  }

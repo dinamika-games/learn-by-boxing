@@ -43,6 +43,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 1re classe (3H) · Quiz 1",
         "description": "60 questions pour la 1re classe (3H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 1. razred · Kviz 1",
+        "description": "60 pitanja za 1. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 1-rë · Kuiz 1",
+        "description": "60 pyetje për klasën e 1-rë në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 1. sınıf · Test 1",
+        "description": "Zürih kantonunda 1. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 1ª classe · Quiz 1",
+        "description": "60 domande per la 1ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 1.º curso · Quiz 1",
+        "description": "60 preguntas para el 1.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 1 класс · Викторина 1",
+        "description": "60 вопросов для 1 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -60,6 +84,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 1re classe (3H) · Quiz 2",
         "description": "60 questions pour la 1re classe (3H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 1. razred · Kviz 2",
+        "description": "60 pitanja za 1. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 1-rë · Kuiz 2",
+        "description": "60 pyetje për klasën e 1-rë në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 1. sınıf · Test 2",
+        "description": "Zürih kantonunda 1. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 1ª classe · Quiz 2",
+        "description": "60 domande per la 1ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 1.º curso · Quiz 2",
+        "description": "60 preguntas para el 1.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 1 класс · Викторина 2",
+        "description": "60 вопросов для 1 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -77,6 +125,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 1re classe (3H) · Quiz 3",
         "description": "60 questions pour la 1re classe (3H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 1. razred · Kviz 3",
+        "description": "60 pitanja za 1. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 1-rë · Kuiz 3",
+        "description": "60 pyetje për klasën e 1-rë në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 1. sınıf · Test 3",
+        "description": "Zürih kantonunda 1. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 1ª classe · Quiz 3",
+        "description": "60 domande per la 1ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 1.º curso · Quiz 3",
+        "description": "60 preguntas para el 1.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 1 класс · Викторина 3",
+        "description": "60 вопросов для 1 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -94,6 +166,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 2e classe (4H) · Quiz 1",
         "description": "60 questions pour la 2e classe (4H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 2. razred · Kviz 1",
+        "description": "60 pitanja za 2. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 2-të · Kuiz 1",
+        "description": "60 pyetje për klasën e 2-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 2. sınıf · Test 1",
+        "description": "Zürih kantonunda 2. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 2ª classe · Quiz 1",
+        "description": "60 domande per la 2ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 2.º curso · Quiz 1",
+        "description": "60 preguntas para el 2.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 2 класс · Викторина 1",
+        "description": "60 вопросов для 2 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -111,6 +207,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 2e classe (4H) · Quiz 2",
         "description": "60 questions pour la 2e classe (4H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 2. razred · Kviz 2",
+        "description": "60 pitanja za 2. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 2-të · Kuiz 2",
+        "description": "60 pyetje për klasën e 2-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 2. sınıf · Test 2",
+        "description": "Zürih kantonunda 2. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 2ª classe · Quiz 2",
+        "description": "60 domande per la 2ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 2.º curso · Quiz 2",
+        "description": "60 preguntas para el 2.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 2 класс · Викторина 2",
+        "description": "60 вопросов для 2 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -128,6 +248,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 2e classe (4H) · Quiz 3",
         "description": "60 questions pour la 2e classe (4H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 2. razred · Kviz 3",
+        "description": "60 pitanja za 2. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 2-të · Kuiz 3",
+        "description": "60 pyetje për klasën e 2-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 2. sınıf · Test 3",
+        "description": "Zürih kantonunda 2. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 2ª classe · Quiz 3",
+        "description": "60 domande per la 2ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 2.º curso · Quiz 3",
+        "description": "60 preguntas para el 2.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 2 класс · Викторина 3",
+        "description": "60 вопросов для 2 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -145,6 +289,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 3e classe (5H) · Quiz 1",
         "description": "60 questions pour la 3e classe (5H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 3. razred · Kviz 1",
+        "description": "60 pitanja za 3. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 3-të · Kuiz 1",
+        "description": "60 pyetje për klasën e 3-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 3. sınıf · Test 1",
+        "description": "Zürih kantonunda 3. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 3ª classe · Quiz 1",
+        "description": "60 domande per la 3ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 3.º curso · Quiz 1",
+        "description": "60 preguntas para el 3.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 3 класс · Викторина 1",
+        "description": "60 вопросов для 3 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -162,6 +330,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 3e classe (5H) · Quiz 2",
         "description": "60 questions pour la 3e classe (5H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 3. razred · Kviz 2",
+        "description": "60 pitanja za 3. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 3-të · Kuiz 2",
+        "description": "60 pyetje për klasën e 3-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 3. sınıf · Test 2",
+        "description": "Zürih kantonunda 3. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 3ª classe · Quiz 2",
+        "description": "60 domande per la 3ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 3.º curso · Quiz 2",
+        "description": "60 preguntas para el 3.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 3 класс · Викторина 2",
+        "description": "60 вопросов для 3 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -179,6 +371,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 3e classe (5H) · Quiz 3",
         "description": "60 questions pour la 3e classe (5H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 3. razred · Kviz 3",
+        "description": "60 pitanja za 3. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 3-të · Kuiz 3",
+        "description": "60 pyetje për klasën e 3-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 3. sınıf · Test 3",
+        "description": "Zürih kantonunda 3. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 3ª classe · Quiz 3",
+        "description": "60 domande per la 3ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 3.º curso · Quiz 3",
+        "description": "60 preguntas para el 3.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 3 класс · Викторина 3",
+        "description": "60 вопросов для 3 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -196,6 +412,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 4e classe (6H) · Quiz 1",
         "description": "60 questions pour la 4e classe (6H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 4. razred · Kviz 1",
+        "description": "60 pitanja za 4. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 4-t · Kuiz 1",
+        "description": "60 pyetje për klasën e 4-t në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 4. sınıf · Test 1",
+        "description": "Zürih kantonunda 4. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 4ª classe · Quiz 1",
+        "description": "60 domande per la 4ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 4.º curso · Quiz 1",
+        "description": "60 preguntas para el 4.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 4 класс · Викторина 1",
+        "description": "60 вопросов для 4 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -213,6 +453,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 4e classe (6H) · Quiz 2",
         "description": "60 questions pour la 4e classe (6H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 4. razred · Kviz 2",
+        "description": "60 pitanja za 4. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 4-t · Kuiz 2",
+        "description": "60 pyetje për klasën e 4-t në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 4. sınıf · Test 2",
+        "description": "Zürih kantonunda 4. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 4ª classe · Quiz 2",
+        "description": "60 domande per la 4ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 4.º curso · Quiz 2",
+        "description": "60 preguntas para el 4.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 4 класс · Викторина 2",
+        "description": "60 вопросов для 4 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -230,6 +494,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 4e classe (6H) · Quiz 3",
         "description": "60 questions pour la 4e classe (6H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 4. razred · Kviz 3",
+        "description": "60 pitanja za 4. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 4-t · Kuiz 3",
+        "description": "60 pyetje për klasën e 4-t në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 4. sınıf · Test 3",
+        "description": "Zürih kantonunda 4. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 4ª classe · Quiz 3",
+        "description": "60 domande per la 4ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 4.º curso · Quiz 3",
+        "description": "60 preguntas para el 4.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 4 класс · Викторина 3",
+        "description": "60 вопросов для 4 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -247,6 +535,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 5e classe (7H) · Quiz 1",
         "description": "60 questions pour la 5e classe (7H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 5. razred · Kviz 1",
+        "description": "60 pitanja za 5. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 5-të · Kuiz 1",
+        "description": "60 pyetje për klasën e 5-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 5. sınıf · Test 1",
+        "description": "Zürih kantonunda 5. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 5ª classe · Quiz 1",
+        "description": "60 domande per la 5ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 5.º curso · Quiz 1",
+        "description": "60 preguntas para el 5.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 5 класс · Викторина 1",
+        "description": "60 вопросов для 5 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -264,6 +576,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 5e classe (7H) · Quiz 2",
         "description": "60 questions pour la 5e classe (7H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 5. razred · Kviz 2",
+        "description": "60 pitanja za 5. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 5-të · Kuiz 2",
+        "description": "60 pyetje për klasën e 5-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 5. sınıf · Test 2",
+        "description": "Zürih kantonunda 5. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 5ª classe · Quiz 2",
+        "description": "60 domande per la 5ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 5.º curso · Quiz 2",
+        "description": "60 preguntas para el 5.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 5 класс · Викторина 2",
+        "description": "60 вопросов для 5 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -281,6 +617,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 5e classe (7H) · Quiz 3",
         "description": "60 questions pour la 5e classe (7H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 5. razred · Kviz 3",
+        "description": "60 pitanja za 5. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 5-të · Kuiz 3",
+        "description": "60 pyetje për klasën e 5-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 5. sınıf · Test 3",
+        "description": "Zürih kantonunda 5. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 5ª classe · Quiz 3",
+        "description": "60 domande per la 5ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 5.º curso · Quiz 3",
+        "description": "60 preguntas para el 5.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 5 класс · Викторина 3",
+        "description": "60 вопросов для 5 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -298,6 +658,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 6e classe (8H) · Quiz 1",
         "description": "60 questions pour la 6e classe (8H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 6. razred · Kviz 1",
+        "description": "60 pitanja za 6. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 6-të · Kuiz 1",
+        "description": "60 pyetje për klasën e 6-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 6. sınıf · Test 1",
+        "description": "Zürih kantonunda 6. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 6ª classe · Quiz 1",
+        "description": "60 domande per la 6ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 6.º curso · Quiz 1",
+        "description": "60 preguntas para el 6.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 6 класс · Викторина 1",
+        "description": "60 вопросов для 6 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -315,6 +699,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 6e classe (8H) · Quiz 2",
         "description": "60 questions pour la 6e classe (8H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 6. razred · Kviz 2",
+        "description": "60 pitanja za 6. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 6-të · Kuiz 2",
+        "description": "60 pyetje për klasën e 6-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 6. sınıf · Test 2",
+        "description": "Zürih kantonunda 6. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 6ª classe · Quiz 2",
+        "description": "60 domande per la 6ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 6.º curso · Quiz 2",
+        "description": "60 preguntas para el 6.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 6 класс · Викторина 2",
+        "description": "60 вопросов для 6 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   },
@@ -332,6 +740,30 @@
       "fr": {
         "title": "L'homme et l'environnement · 6e classe (8H) · Quiz 3",
         "description": "60 questions pour la 6e classe (8H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring."
+      },
+      "hbs": {
+        "title": "Čovjek i okolina · 6. razred · Kviz 3",
+        "description": "60 pitanja za 6. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing."
+      },
+      "sq": {
+        "title": "Njeriu dhe mjedisi · Klasa e 6-të · Kuiz 3",
+        "description": "60 pyetje për klasën e 6-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore."
+      },
+      "tr": {
+        "title": "İnsan ve çevre · 6. sınıf · Test 3",
+        "description": "Zürih kantonunda 6. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için."
+      },
+      "it": {
+        "title": "L'uomo e l'ambiente · 6ª classe · Quiz 3",
+        "description": "60 domande per la 6ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring."
+      },
+      "es": {
+        "title": "Las personas y el entorno · 6.º curso · Quiz 3",
+        "description": "60 preguntas para el 6.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring."
+      },
+      "ru": {
+        "title": "Человек и окружающая среда · 6 класс · Викторина 3",
+        "description": "60 вопросов для 6 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга."
       }
     }
   }

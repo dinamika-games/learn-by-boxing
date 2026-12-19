@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 4. razred · Kviz 1",
+    "description": "60 pitanja za 4. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-4-1-quiz": "Kviz 1"
+    },
+    "cards": {
+     "DZ1CIaETNvXb": {
+      "prompt": "Koja životinja zaista spava zimski san?",
+      "answer": "Jež",
+      "wrong": [
+       "Vjeverica",
+       "Lisica",
+       "Srna"
+      ]
+     },
+     "f1W3BH-58Hw9": {
+      "prompt": "Biljke uz pomoć sunčeve svjetlosti prave plin koji nam treba za disanje. Koji?",
+      "answer": "Kisik",
+      "wrong": [
+       "Ugljen-dioksid",
+       "Dim",
+       "Prašina"
+      ]
+     },
+     "foAPe7Nf7V0J": {
+      "prompt": "Koliko nogu ima insekt?",
+      "answer": "6",
+      "wrong": [
+       "4",
+       "8",
+       "10"
+      ]
+     },
+     "shvCnnsUXn0V": {
+      "prompt": "Koja je životinja sisar?",
+      "answer": "Šišmiš",
+      "wrong": [
+       "Žaba",
+       "Kos",
+       "Pastrmka"
+      ]
+     },
+     "a8TQFLY3oubP": {
+      "prompt": "Kako se zove mlada žaba koja još živi u vodi i ima rep?",
+      "answer": "Punoglavac",
+      "wrong": [
+       "Gusjenica",
+       "Kukuljica",
+       "Pile"
+      ]
+     },
+     "mH3BHmq3xaC9": {
+      "prompt": "Koje četinarsko drvo u jesen gubi iglice?",
+      "answer": "Ariš",
+      "wrong": [
+       "Smrča",
+       "Jela",
+       "Bor"
+      ]
+     },
+     "p6HO18nC2rP_": {
+      "prompt": "List → gusjenica → sjenica → ? Tko jede sjenicu?",
+      "answer": "Kobac",
+      "wrong": [
+       "Kišna glista",
+       "Puž",
+       "Bubamara"
+      ]
+     },
+     "4OQS38NUhgx1": {
+      "prompt": "Koja je ptica budna noću?",
+      "answer": "Šumska sova",
+      "wrong": [
+       "Kos",
+       "Vrabac",
+       "Djetlić"
+      ]
+     },
+     "0CDAClnh6em0": {
+      "prompt": "Koji dio biljke uzima vodu iz tla?",
+      "answer": "Korijen",
+      "wrong": [
+       "Cvijet",
+       "List",
+       "Stabljika"
+      ]
+     },
+     "TsDOwSkpA0rW": {
+      "prompt": "Što rade lastavice u jesen?",
+      "answer": "Odlete u Afriku",
+      "wrong": [
+       "Spavaju zimski san",
+       "Zakopaju se u zemlju",
+       "Postanu bijele"
+      ]
+     },
+     "eKA08RFgxHwQ": {
+      "prompt": "Koliko čula ima čovjek?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "7",
+       "10"
+      ]
+     },
+     "9o5bBJXGnimI": {
+      "prompt": "Koji organ pumpa krv kroz tijelo?",
+      "answer": "Srce",
+      "wrong": [
+       "Pluća",
+       "Želudac",
+       "Jetra"
+      ]
+     },
+     "rTr1jnAqoGi8": {
+      "prompt": "Kojim organom dišemo?",
+      "answer": "Pluća",
+      "wrong": [
+       "Srce",
+       "Želudac",
+       "Bubrezi"
+      ]
+     },
+     "w2bRNGJOAWJM": {
+      "prompt": "Koliko mliječnih zuba ima dijete?",
+      "answer": "20",
+      "wrong": [
+       "10",
+       "28",
+       "32"
+      ]
+     },
+     "VayJPUt727N4": {
+      "prompt": "Koliko zuba ima odrasla osoba, zajedno s umnjacima?",
+      "answer": "32",
+      "wrong": [
+       "20",
+       "24",
+       "40"
+      ]
+     },
+     "md5mRflxPKlu": {
+      "prompt": "Što štiti mozak?",
+      "answer": "Lobanja",
+      "wrong": [
+       "Rebra",
+       "Karlica",
+       "Čašica koljena"
+      ]
+     },
+     "ZsDTCO-1ahet": {
+      "prompt": "Koji je najveći organ ljudskog tijela?",
+      "answer": "Koža",
+      "wrong": [
+       "Srce",
+       "Pluća",
+       "Želudac"
+      ]
+     },
+     "PvJmmB4vaZ7f": {
+      "prompt": "Koliko dugo trebaš prati zube?",
+      "answer": "2 minute",
+      "wrong": [
+       "10 sekundi",
+       "30 sekundi",
+       "20 minuta"
+      ]
+     },
+     "AT8JBqnAAFGC": {
+      "prompt": "Prema piramidi ishrane, što trebaš najviše piti?",
+      "answer": "Vodu",
+      "wrong": [
+       "Voćni sirup",
+       "Kolu",
+       "Ledeni čaj"
+      ]
+     },
+     "FXWC4dsyYJP6": {
+      "prompt": "Što spaja dvije kosti tako da se mogu pomicati?",
+      "answer": "Zglob",
+      "wrong": [
+       "Živac",
+       "Vena",
+       "Dlaka"
+      ]
+     },
+     "u8wF2hsmjxfJ": {
+      "prompt": "Na kojoj se temperaturi voda smrzava?",
+      "answer": "0 °C",
+      "wrong": [
+       "10 °C",
+       "−10 °C",
+       "100 °C"
+      ]
+     },
+     "pOY2XAZ8XlXf": {
+      "prompt": "Na kojoj temperaturi voda ključa na nivou mora?",
+      "answer": "100 °C",
+      "wrong": [
+       "50 °C",
+       "0 °C",
+       "200 °C"
+      ]
+     },
+     "6eDXMaXvvECD": {
+      "prompt": "Voda može biti čvrsta, tekuća ili …?",
+      "answer": "plinovita",
+      "wrong": [
+       "drvena",
+       "magnetska",
+       "električna"
+      ]
+     },
+     "4mB3Ktzmotll": {
+      "prompt": "Što nastaje kada se vodena para ohladi visoko u zraku?",
+      "answer": "Oblaci",
+      "wrong": [
+       "Vjetar",
+       "Munje",
+       "Duge"
+      ]
+     },
+     "QzKEvA_lVQeP": {
+      "prompt": "Što privlači magnet?",
+      "answer": "Željezni ekser",
+      "wrong": [
+       "Drvenu perlu",
+       "Plastičnu kašiku",
+       "List papira"
+      ]
+     },
+     "aeyzsUZ4CZF6": {
+      "prompt": "Kada svijetli lampica u strujnom krugu?",
+      "answer": "Kada je strujni krug zatvoren",
+      "wrong": [
+       "Kada je strujni krug otvoren",
+       "Kada je baterija prazna",
+       "Kada je između komad drveta"
+      ]
+     },
+     "URpHRn7athm4": {
+      "prompt": "Koji materijal provodi struju?",
+      "answer": "Bakar",
+      "wrong": [
+       "Guma",
+       "Drvo",
+       "Staklo"
+      ]
+     },
+     "qWBxJ5XzGMHH": {
+      "prompt": "Čime se mjeri temperatura?",
+      "answer": "Termometrom",
+      "wrong": [
+       "Barometrom",
+       "Kompasom",
+       "Vagom"
+      ]
+     },
+     "nDF6khfhgMvt": {
+      "prompt": "Na kojoj strani svijeta izlazi sunce?",
+      "answer": "Na istoku",
+      "wrong": [
+       "Na zapadu",
+       "Na sjeveru",
+       "Na jugu"
+      ]
+     },
+     "C7jdueqlj1xO": {
+      "prompt": "Koliko vremena treba Zemlji da jednom obiđe oko sunca?",
+      "answer": "1 godina",
+      "wrong": [
+       "1 dan",
+       "1 sedmica",
+       "1 mjesec"
+      ]
+     },
+     "9Ita2XbZT6l2": {
+      "prompt": "Koja rijeka u gradu Zürichu istječe iz Ciriškog jezera?",
+      "answer": "Limmat",
+      "wrong": [
+       "Rajna",
+       "Aare",
+       "Reuss"
+      ]
+     },
+     "fvsiTY1noXLg": {
+      "prompt": "Kako se zove gradsko brdo Züricha?",
+      "answer": "Uetliberg",
+      "wrong": [
+       "Pilatus",
+       "Säntis",
+       "Rigi"
+      ]
+     },
+     "HC3v-OGm_G2Z": {
+      "prompt": "Što se spaljuje na festivalu Sechseläuten?",
+      "answer": "Böögg, snjegović",
+      "wrong": [
+       "Božićno drvce",
+       "Drveni zmaj",
+       "Stari čamac"
+      ]
+     },
+     "KvxJ7aKM2yuy": {
+      "prompt": "Kako su Rimljani zvali Zürich?",
+      "answer": "Turicum",
+      "wrong": [
+       "Vindonissa",
+       "Aventicum",
+       "Augusta Raurica"
+      ]
+     },
+     "CiNVb_UUKynB": {
+      "prompt": "Tko je prije oko 5000 godina živio uz Ciriško jezero, u kućama na stupovima?",
+      "answer": "Stanovnici sojenica",
+      "wrong": [
+       "Rimljani",
+       "Vitezovi",
+       "Dinosauri"
+      ]
+     },
+     "LisUbta6QKxn": {
+      "prompt": "Koliko kantona ima Švicarska?",
+      "answer": "26",
+      "wrong": [
+       "20",
+       "23",
+       "30"
+      ]
+     },
+     "021J7e5bIBjI": {
+      "prompt": "U kojem se kantonu nalazi Winterthur?",
+      "answer": "Zürich",
+      "wrong": [
+       "Thurgau",
+       "St. Gallen",
+       "Schaffhausen"
+      ]
+     },
+     "oqW-merLMmdy": {
+      "prompt": "Koji jezik nije nacionalni jezik Švicarske?",
+      "answer": "Engleski",
+      "wrong": [
+       "Retoromanski",
+       "Italijanski",
+       "Francuski"
+      ]
+     },
+     "r2gWyD7ti0Wn": {
+      "prompt": "Kamo ide prazna PET boca?",
+      "answer": "U sabirno mjesto za PET",
+      "wrong": [
+       "U kompost",
+       "U kontejner za staklo",
+       "U šumu"
+      ]
+     },
+     "gdx2_xjsTB5O": {
+      "prompt": "Što Švicarska slavi 1. augusta?",
+      "answer": "Svoj nacionalni praznik",
+      "wrong": [
+       "Novu godinu",
+       "Početak proljeća",
+       "Kraj škole"
+      ]
+     },
+     "3IusRKw572VI": {
+      "prompt": "Što možeš razdvojiti sitom?",
+      "answer": "Pijesak i kamenčiće",
+      "wrong": [
+       "So i vodu",
+       "Šećer i čaj",
+       "Sirup i vodu"
+      ]
+     },
+     "qTxgWOk2Pbiv": {
+      "prompt": "Kako ćeš dobiti so natrag iz slane vode?",
+      "answer": "Pustiš da voda ispari",
+      "wrong": [
+       "Protreseš je",
+       "Miješaš je magnetom",
+       "Procijediš je kroz sito"
+      ]
+     },
+     "xsvgQAyy7KOb": {
+      "prompt": "Zašto žica na gitari proizvodi zvuk?",
+      "answer": "Titra",
+      "wrong": [
+       "Zagrije se",
+       "Postane magnetska",
+       "Svijetli"
+      ]
+     },
+     "ZAfyW2XEFWK4": {
+      "prompt": "Kako nastaje sjena?",
+      "answer": "Predmet zaustavlja svjetlost",
+      "wrong": [
+       "Svjetlost promijeni boju",
+       "Zrak postane taman",
+       "Tlo postane hladno"
+      ]
+     },
+     "Ix5Fbpb02zSC": {
+      "prompt": "Koja biljka raste u jezercu?",
+      "answer": "Lokvanj",
+      "wrong": [
+       "Kaktus",
+       "Runolist",
+       "Suncokret"
+      ]
+     },
+     "Fh2uJDQOLxpe": {
+      "prompt": "Koja životinja rahli tlo i čini ga plodnim?",
+      "answer": "Kišna glista",
+      "wrong": [
+       "Komarac",
+       "Muha",
+       "Osa"
+      ]
+     },
+     "kOWRek7P3LZa": {
+      "prompt": "Koji materijal dolazi iz prirode?",
+      "answer": "Vuna",
+      "wrong": [
+       "Plastika",
+       "Najlon",
+       "Stiropor"
+      ]
+     },
+     "bR6jAavYXXnT": {
+      "prompt": "Kako se zove kada se led pretvara u vodu?",
+      "answer": "Topljenje",
+      "wrong": [
+       "Smrzavanje",
+       "Isparavanje",
+       "Kondenzacija"
+      ]
+     },
+     "_yEvQ-b9XBUv": {
+      "prompt": "Zašto se lopta koja se kotrlja po travi uspori i zaustavi?",
+      "answer": "Zbog trenja",
+      "wrong": [
+       "Zbog magnetizma",
+       "Jer se umori",
+       "Jer je sunce koči"
+      ]
+     },
+     "KzGVJRypM8xi": {
+      "prompt": "Što pčele nose od cvijeta do cvijeta?",
+      "answer": "Polen",
+      "wrong": [
+       "Vodu",
+       "Sjemenke",
+       "Lišće"
+      ]
+     },
+     "uDkp-ygHMcRq": {
+      "prompt": "Koja je planeta najbliža suncu?",
+      "answer": "Merkur",
+      "wrong": [
+       "Zemlja",
+       "Mars",
+       "Jupiter"
+      ]
+     },
+     "rhY1ZnxH4flv": {
+      "prompt": "Koja je planeta najveća?",
+      "answer": "Jupiter",
+      "wrong": [
+       "Zemlja",
+       "Mars",
+       "Venera"
+      ]
+     },
+     "exsVyTtJGx7I": {
+      "prompt": "Što je sunce?",
+      "answer": "Zvijezda",
+      "wrong": [
+       "Planeta",
+       "Mjesec",
+       "Kometa"
+      ]
+     },
+     "jaKCSrQ1EYpx": {
+      "prompt": "Zašto mjesec svijetli noću?",
+      "answer": "Odbija sunčevu svjetlost",
+      "wrong": [
+       "Gori",
+       "Na njemu su lampe",
+       "On je zvijezda"
+      ]
+     },
+     "Z31BlZ8HSJv5": {
+      "prompt": "Zašto postoje dan i noć?",
+      "answer": "Zemlja se okreće oko sebe",
+      "wrong": [
+       "Sunce se ugasi",
+       "Oblaci prekriju sunce",
+       "Mjesec prekrije sunce"
+      ]
+     },
+     "3aojQ5GcJsJD": {
+      "prompt": "Što treba vatri da gori?",
+      "answer": "Zrak",
+      "wrong": [
+       "Voda",
+       "Pijesak",
+       "Led"
+      ]
+     },
+     "mlte1H5gUfS8": {
+      "prompt": "Tko pretvara otpalo lišće u novu zemlju?",
+      "answer": "Male životinje u tlu, gljive i bakterije",
+      "wrong": [
+       "Vjetar",
+       "Snijeg",
+       "Mjesec"
+      ]
+     },
+     "2avJQJsaHziL": {
+      "prompt": "Što je od ovoga stijena?",
+      "answer": "Granit",
+      "wrong": [
+       "Drvo",
+       "Plastika",
+       "Papir"
+      ]
+     },
+     "ZLccHlDE3szX": {
+      "prompt": "Na koju stranu pokazuje igla kompasa?",
+      "answer": "Na sjever",
+      "wrong": [
+       "Prema suncu",
+       "Prema dolje",
+       "Prema najbližoj kući"
+      ]
+     },
+     "786hOtbCBxnE": {
+      "prompt": "Kako se zove kada se voda pretvara u nevidljivi plin u zraku?",
+      "answer": "Isparavanje",
+      "wrong": [
+       "Smrzavanje",
+       "Topljenje",
+       "Kondenzacija"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 4-t · Kuiz 1",
+    "description": "60 pyetje për klasën e 4-t në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-4-1-quiz": "Kuiz 1"
+    },
+    "cards": {
+     "DZ1CIaETNvXb": {
+      "prompt": "Cila kafshë bie vërtet në gjumë dimëror?",
+      "answer": "Iriqi",
+      "wrong": [
+       "Ketri",
+       "Dhelpra",
+       "Kaprolli"
+      ]
+     },
+     "f1W3BH-58Hw9": {
+      "prompt": "Bimët me dritën e diellit prodhojnë një gaz që na duhet për të marrë frymë. Cilin?",
+      "answer": "Oksigjenin",
+      "wrong": [
+       "Dioksidin e karbonit",
+       "Tymin",
+       "Pluhurin"
+      ]
+     },
+     "foAPe7Nf7V0J": {
+      "prompt": "Sa këmbë ka një insekt?",
+      "answer": "6",
+      "wrong": [
+       "4",
+       "8",
+       "10"
+      ]
+     },
+     "shvCnnsUXn0V": {
+      "prompt": "Cila kafshë është gjitar?",
+      "answer": "Lakuriqi i natës",
+      "wrong": [
+       "Bretkosa",
+       "Mëllenja",
+       "Trofta"
+      ]
+     },
+     "a8TQFLY3oubP": {
+      "prompt": "Si quhet bretkosa e vogël që ende jeton në ujë dhe ka bisht?",
+      "answer": "Fulterëza",
+      "wrong": [
+       "Vemja",
+       "Krizalida",
+       "Zogu i pulës"
+      ]
+     },
+     "mH3BHmq3xaC9": {
+      "prompt": "Cila pemë halore i humb gjilpërat në vjeshtë?",
+      "answer": "Larshi",
+      "wrong": [
+       "Hormoqi",
+       "Bredhi",
+       "Pisha"
+      ]
+     },
+     "p6HO18nC2rP_": {
+      "prompt": "Gjethe → vemje → trishtil → ? Kush e ha trishtilin?",
+      "answer": "Gjeraqina",
+      "wrong": [
+       "Krimbi i tokës",
+       "Kërmilli",
+       "Mollëkuqja"
+      ]
+     },
+     "4OQS38NUhgx1": {
+      "prompt": "Cili zog del natën?",
+      "answer": "Huti i pyllit",
+      "wrong": [
+       "Mëllenja",
+       "Harabeli",
+       "Qukapiku"
+      ]
+     },
+     "0CDAClnh6em0": {
+      "prompt": "Cila pjesë e bimës e merr ujin nga toka?",
+      "answer": "Rrënja",
+      "wrong": [
+       "Lulja",
+       "Gjethja",
+       "Kërcelli"
+      ]
+     },
+     "TsDOwSkpA0rW": {
+      "prompt": "Çfarë bëjnë dallëndyshet në vjeshtë?",
+      "answer": "Fluturojnë për në Afrikë",
+      "wrong": [
+       "Bien në gjumë dimëror",
+       "Futen nën tokë",
+       "Bëhen të bardha"
+      ]
+     },
+     "eKA08RFgxHwQ": {
+      "prompt": "Sa shqisa ka njeriu?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "7",
+       "10"
+      ]
+     },
+     "9o5bBJXGnimI": {
+      "prompt": "Cili organ e pompon gjakun në gjithë trupin?",
+      "answer": "Zemra",
+      "wrong": [
+       "Mushkëritë",
+       "Stomaku",
+       "Mëlçia"
+      ]
+     },
+     "rTr1jnAqoGi8": {
+      "prompt": "Me cilin organ marrim frymë?",
+      "answer": "Mushkëritë",
+      "wrong": [
+       "Zemra",
+       "Stomaku",
+       "Veshkat"
+      ]
+     },
+     "w2bRNGJOAWJM": {
+      "prompt": "Sa dhëmbë qumështi ka një fëmijë?",
+      "answer": "20",
+      "wrong": [
+       "10",
+       "28",
+       "32"
+      ]
+     },
+     "VayJPUt727N4": {
+      "prompt": "Sa dhëmbë ka një i rritur, bashkë me dhëmbët e pjekurisë?",
+      "answer": "32",
+      "wrong": [
+       "20",
+       "24",
+       "40"
+      ]
+     },
+     "md5mRflxPKlu": {
+      "prompt": "Çfarë e mbron trurin?",
+      "answer": "Kafka",
+      "wrong": [
+       "Brinjët",
+       "Legeni",
+       "Kupa e gjurit"
+      ]
+     },
+     "ZsDTCO-1ahet": {
+      "prompt": "Cili është organi më i madh i trupit të njeriut?",
+      "answer": "Lëkura",
+      "wrong": [
+       "Zemra",
+       "Mushkëritë",
+       "Stomaku"
+      ]
+     },
+     "PvJmmB4vaZ7f": {
+      "prompt": "Sa gjatë duhet t'i lash dhëmbët?",
+      "answer": "2 minuta",
+      "wrong": [
+       "10 sekonda",
+       "30 sekonda",
+       "20 minuta"
+      ]
+     },
+     "AT8JBqnAAFGC": {
+      "prompt": "Sipas piramidës ushqimore, çfarë duhet të pish më shumë?",
+      "answer": "Ujë",
+      "wrong": [
+       "Shurup frutash",
+       "Kola",
+       "Çaj të ftohtë"
+      ]
+     },
+     "FXWC4dsyYJP6": {
+      "prompt": "Çfarë i lidh dy kocka që të mund të lëvizin?",
+      "answer": "Nyja",
+      "wrong": [
+       "Nervi",
+       "Vena",
+       "Qimja"
+      ]
+     },
+     "u8wF2hsmjxfJ": {
+      "prompt": "Në çfarë temperature ngrin uji?",
+      "answer": "0 °C",
+      "wrong": [
+       "10 °C",
+       "−10 °C",
+       "100 °C"
+      ]
+     },
+     "pOY2XAZ8XlXf": {
+      "prompt": "Në çfarë temperature vlon uji në nivelin e detit?",
+      "answer": "100 °C",
+      "wrong": [
+       "50 °C",
+       "0 °C",
+       "200 °C"
+      ]
+     },
+     "6eDXMaXvvECD": {
+      "prompt": "Uji mund të jetë i ngurtë, i lëngët ose …?",
+      "answer": "i gaztë",
+      "wrong": [
+       "prej druri",
+       "magnetik",
+       "elektrik"
+      ]
+     },
+     "4mB3Ktzmotll": {
+      "prompt": "Çfarë formohet kur avulli i ujit ftohet lart në ajër?",
+      "answer": "Retë",
+      "wrong": [
+       "Era",
+       "Vetëtimat",
+       "Ylberët"
+      ]
+     },
+     "QzKEvA_lVQeP": {
+      "prompt": "Çfarë tërheq magneti?",
+      "answer": "Një gozhdë hekuri",
+      "wrong": [
+       "Një rruazë druri",
+       "Një lugë plastike",
+       "Një fletë letre"
+      ]
+     },
+     "aeyzsUZ4CZF6": {
+      "prompt": "Kur ndizet llamba në një qark elektrik?",
+      "answer": "Kur qarku është i mbyllur",
+      "wrong": [
+       "Kur qarku është i hapur",
+       "Kur bateria është bosh",
+       "Kur në mes ka një copë dru"
+      ]
+     },
+     "URpHRn7athm4": {
+      "prompt": "Cili material e përçon rrymën?",
+      "answer": "Bakri",
+      "wrong": [
+       "Goma",
+       "Druri",
+       "Qelqi"
+      ]
+     },
+     "qWBxJ5XzGMHH": {
+      "prompt": "Me çfarë matet temperatura?",
+      "answer": "Me termometër",
+      "wrong": [
+       "Me barometër",
+       "Me busull",
+       "Me peshore"
+      ]
+     },
+     "nDF6khfhgMvt": {
+      "prompt": "Nga cila anë del dielli në mëngjes?",
+      "answer": "Nga lindja",
+      "wrong": [
+       "Nga perëndimi",
+       "Nga veriu",
+       "Nga jugu"
+      ]
+     },
+     "C7jdueqlj1xO": {
+      "prompt": "Sa kohë i duhet Tokës për të bërë një xhiro rreth diellit?",
+      "answer": "1 vit",
+      "wrong": [
+       "1 ditë",
+       "1 javë",
+       "1 muaj"
+      ]
+     },
+     "9Ita2XbZT6l2": {
+      "prompt": "Cili lumë del nga Liqeni i Cyrihut në qytetin e Cyrihut?",
+      "answer": "Limmat",
+      "wrong": [
+       "Rini",
+       "Aare",
+       "Reuss"
+      ]
+     },
+     "fvsiTY1noXLg": {
+      "prompt": "Si quhet mali pranë qytetit të Cyrihut?",
+      "answer": "Uetliberg",
+      "wrong": [
+       "Pilatus",
+       "Säntis",
+       "Rigi"
+      ]
+     },
+     "HC3v-OGm_G2Z": {
+      "prompt": "Çfarë digjet në festën Sechseläuten?",
+      "answer": "Böögg, një njeri prej bore",
+      "wrong": [
+       "Një pemë Krishtlindjesh",
+       "Një dragua prej druri",
+       "Një varkë e vjetër"
+      ]
+     },
+     "KvxJ7aKM2yuy": {
+      "prompt": "Si e quanin romakët Cyrihun?",
+      "answer": "Turicum",
+      "wrong": [
+       "Vindonissa",
+       "Aventicum",
+       "Augusta Raurica"
+      ]
+     },
+     "CiNVb_UUKynB": {
+      "prompt": "Kush jetonte buzë Liqenit të Cyrihut rreth 5000 vjet më parë, në shtëpi të ngritura mbi shtylla?",
+      "answer": "Banorët e palafiteve",
+      "wrong": [
+       "Romakët",
+       "Kalorësit",
+       "Dinosaurët"
+      ]
+     },
+     "LisUbta6QKxn": {
+      "prompt": "Sa kantone ka Zvicra?",
+      "answer": "26",
+      "wrong": [
+       "20",
+       "23",
+       "30"
+      ]
+     },
+     "021J7e5bIBjI": {
+      "prompt": "Në cilin kanton ndodhet Winterthur?",
+      "answer": "Cyrih",
+      "wrong": [
+       "Thurgau",
+       "St. Gallen",
+       "Schaffhausen"
+      ]
+     },
+     "oqW-merLMmdy": {
+      "prompt": "Cila gjuhë nuk është gjuhë kombëtare e Zvicrës?",
+      "answer": "Anglishtja",
+      "wrong": [
+       "Retoromanishtja",
+       "Italishtja",
+       "Frëngjishtja"
+      ]
+     },
+     "r2gWyD7ti0Wn": {
+      "prompt": "Ku duhet hedhur një shishe bosh PET?",
+      "answer": "Në grumbullimin e PET-it",
+      "wrong": [
+       "Në kompost",
+       "Në kontejnerin e qelqit",
+       "Në pyll"
+      ]
+     },
+     "gdx2_xjsTB5O": {
+      "prompt": "Çfarë feston Zvicra më 1 gusht?",
+      "answer": "Festën kombëtare",
+      "wrong": [
+       "Vitin e Ri",
+       "Fillimin e pranverës",
+       "Mbarimin e shkollës"
+      ]
+     },
+     "3IusRKw572VI": {
+      "prompt": "Çfarë mund të ndash me një sitë?",
+      "answer": "Rërën dhe guralecët",
+      "wrong": [
+       "Kripën dhe ujin",
+       "Sheqerin dhe çajin",
+       "Shurupin dhe ujin"
+      ]
+     },
+     "qTxgWOk2Pbiv": {
+      "prompt": "Si e merr përsëri kripën nga uji i kripur?",
+      "answer": "E lë ujin të avullojë",
+      "wrong": [
+       "E tund",
+       "E përzien me magnet",
+       "E derdh në sitë"
+      ]
+     },
+     "xsvgQAyy7KOb": {
+      "prompt": "Pse një tel kitare nxjerr tingull?",
+      "answer": "Dridhet",
+      "wrong": [
+       "Ngrohet",
+       "Bëhet magnetik",
+       "Shkëlqen"
+      ]
+     },
+     "ZAfyW2XEFWK4": {
+      "prompt": "Si krijohet hija?",
+      "answer": "Një send pengon dritën",
+      "wrong": [
+       "Drita ndryshon ngjyrë",
+       "Ajri errësohet",
+       "Toka ftohet"
+      ]
+     },
+     "Ix5Fbpb02zSC": {
+      "prompt": "Cila bimë rritet në një pellg?",
+      "answer": "Zambaku i ujit",
+      "wrong": [
+       "Kaktusi",
+       "Edelvajsi",
+       "Luledielli"
+      ]
+     },
+     "Fh2uJDQOLxpe": {
+      "prompt": "Cila kafshë e shkrifëron tokën dhe e bën pjellore?",
+      "answer": "Krimbi i tokës",
+      "wrong": [
+       "Mushkonja",
+       "Miza",
+       "Grerëza"
+      ]
+     },
+     "kOWRek7P3LZa": {
+      "prompt": "Cili material vjen nga natyra?",
+      "answer": "Leshi",
+      "wrong": [
+       "Plastika",
+       "Najloni",
+       "Polistireni"
+      ]
+     },
+     "bR6jAavYXXnT": {
+      "prompt": "Si quhet kur akulli bëhet ujë?",
+      "answer": "Shkrirje",
+      "wrong": [
+       "Ngrirje",
+       "Avullim",
+       "Kondensim"
+      ]
+     },
+     "_yEvQ-b9XBUv": {
+      "prompt": "Pse një top që rrokulliset në bar ngadalësohet dhe ndalon?",
+      "answer": "Për shkak të fërkimit",
+      "wrong": [
+       "Për shkak të magnetizmit",
+       "Sepse lodhet",
+       "Sepse dielli e frenon"
+      ]
+     },
+     "KzGVJRypM8xi": {
+      "prompt": "Çfarë mbartin bletët nga lulja në lule?",
+      "answer": "Polen",
+      "wrong": [
+       "Ujë",
+       "Fara",
+       "Gjethe"
+      ]
+     },
+     "uDkp-ygHMcRq": {
+      "prompt": "Cili planet është më afër diellit?",
+      "answer": "Merkuri",
+      "wrong": [
+       "Toka",
+       "Marsi",
+       "Jupiteri"
+      ]
+     },
+     "rhY1ZnxH4flv": {
+      "prompt": "Cili është planeti më i madh?",
+      "answer": "Jupiteri",
+      "wrong": [
+       "Toka",
+       "Marsi",
+       "Venusi"
+      ]
+     },
+     "exsVyTtJGx7I": {
+      "prompt": "Çfarë është dielli?",
+      "answer": "Një yll",
+      "wrong": [
+       "Një planet",
+       "Një hënë",
+       "Një kometë"
+      ]
+     },
+     "jaKCSrQ1EYpx": {
+      "prompt": "Pse ndriçon hëna natën?",
+      "answer": "Ajo kthen dritën e diellit",
+      "wrong": [
+       "Ajo digjet",
+       "Mbi të ka llamba",
+       "Ajo është yll"
+      ]
+     },
+     "Z31BlZ8HSJv5": {
+      "prompt": "Pse ka ditë dhe natë?",
+      "answer": "Toka rrotullohet rreth vetes",
+      "wrong": [
+       "Dielli fiket",
+       "Retë e mbulojnë diellin",
+       "Hëna e mbulon diellin"
+      ]
+     },
+     "3aojQ5GcJsJD": {
+      "prompt": "Çfarë i duhet zjarrit për të djegur?",
+      "answer": "Ajër",
+      "wrong": [
+       "Ujë",
+       "Rërë",
+       "Akull"
+      ]
+     },
+     "mlte1H5gUfS8": {
+      "prompt": "Kush i kthen gjethet e rëna në dhé të ri?",
+      "answer": "Kafshët e vogla të tokës, kërpudhat dhe bakteret",
+      "wrong": [
+       "Era",
+       "Bora",
+       "Hëna"
+      ]
+     },
+     "2avJQJsaHziL": {
+      "prompt": "Cili nga këto është shkëmb?",
+      "answer": "Graniti",
+      "wrong": [
+       "Druri",
+       "Plastika",
+       "Letra"
+      ]
+     },
+     "ZLccHlDE3szX": {
+      "prompt": "Nga tregon gjilpëra e busullës?",
+      "answer": "Nga veriu",
+      "wrong": [
+       "Nga dielli",
+       "Poshtë",
+       "Nga shtëpia më e afërt"
+      ]
+     },
+     "786hOtbCBxnE": {
+      "prompt": "Si quhet kur uji bëhet gaz?",
+      "answer": "Avullim",
+      "wrong": [
+       "Ngrirje",
+       "Shkrirje",
+       "Kondensim"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 4. sınıf · Test 1",
+    "description": "Zürih kantonunda 4. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-4-1-quiz": "Test 1"
+    },
+    "cards": {
+     "DZ1CIaETNvXb": {
+      "prompt": "Hangi hayvan gerçekten kış uykusuna yatar?",
+      "answer": "Kirpi",
+      "wrong": [
+       "Sincap",
+       "Tilki",
+       "Karaca"
+      ]
+     },
+     "f1W3BH-58Hw9": {
+      "prompt": "Bitkiler güneş ışığıyla, nefes almak için ihtiyacımız olan bir gaz üretir. Hangisi?",
+      "answer": "Oksijen",
+      "wrong": [
+       "Karbondioksit",
+       "Duman",
+       "Toz"
+      ]
+     },
+     "foAPe7Nf7V0J": {
+      "prompt": "Bir böceğin kaç bacağı vardır?",
+      "answer": "6",
+      "wrong": [
+       "4",
+       "8",
+       "10"
+      ]
+     },
+     "shvCnnsUXn0V": {
+      "prompt": "Hangi hayvan memelidir?",
+      "answer": "Yarasa",
+      "wrong": [
+       "Kurbağa",
+       "Karatavuk",
+       "Alabalık"
+      ]
+     },
+     "a8TQFLY3oubP": {
+      "prompt": "Henüz suda yaşayan ve kuyruğu olan yavru kurbağaya ne denir?",
+      "answer": "İribaş",
+      "wrong": [
+       "Tırtıl",
+       "Pupa",
+       "Civciv"
+      ]
+     },
+     "mH3BHmq3xaC9": {
+      "prompt": "Hangi iğne yapraklı ağaç sonbaharda iğnelerini döker?",
+      "answer": "Melez",
+      "wrong": [
+       "Ladin",
+       "Köknar",
+       "Çam"
+      ]
+     },
+     "p6HO18nC2rP_": {
+      "prompt": "Yaprak → tırtıl → baştankara → ? Baştankarayı kim yer?",
+      "answer": "Atmaca",
+      "wrong": [
+       "Solucan",
+       "Salyangoz",
+       "Uğur böceği"
+      ]
+     },
+     "4OQS38NUhgx1": {
+      "prompt": "Hangi kuş geceleri dolaşır?",
+      "answer": "Alaca baykuş",
+      "wrong": [
+       "Karatavuk",
+       "Serçe",
+       "Ağaçkakan"
+      ]
+     },
+     "0CDAClnh6em0": {
+      "prompt": "Bitkinin hangi kısmı topraktan suyu alır?",
+      "answer": "Kök",
+      "wrong": [
+       "Çiçek",
+       "Yaprak",
+       "Gövde"
+      ]
+     },
+     "TsDOwSkpA0rW": {
+      "prompt": "Kırlangıçlar sonbaharda ne yapar?",
+      "answer": "Afrika'ya uçarlar",
+      "wrong": [
+       "Kış uykusuna yatarlar",
+       "Toprağa gömülürler",
+       "Beyazlaşırlar"
+      ]
+     },
+     "eKA08RFgxHwQ": {
+      "prompt": "İnsanın kaç duyusu vardır?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "7",
+       "10"
+      ]
+     },
+     "9o5bBJXGnimI": {
+      "prompt": "Hangi organ kanı bütün vücuda pompalar?",
+      "answer": "Kalp",
+      "wrong": [
+       "Akciğerler",
+       "Mide",
+       "Karaciğer"
+      ]
+     },
+     "rTr1jnAqoGi8": {
+      "prompt": "Hangi organla nefes alırız?",
+      "answer": "Akciğerler",
+      "wrong": [
+       "Kalp",
+       "Mide",
+       "Böbrekler"
+      ]
+     },
+     "w2bRNGJOAWJM": {
+      "prompt": "Bir çocuğun kaç süt dişi vardır?",
+      "answer": "20",
+      "wrong": [
+       "10",
+       "28",
+       "32"
+      ]
+     },
+     "VayJPUt727N4": {
+      "prompt": "Bir yetişkinin akıl dişleri dahil kaç dişi vardır?",
+      "answer": "32",
+      "wrong": [
+       "20",
+       "24",
+       "40"
+      ]
+     },
+     "md5mRflxPKlu": {
+      "prompt": "Beyni ne korur?",
+      "answer": "Kafatası",
+      "wrong": [
+       "Kaburgalar",
+       "Leğen kemiği",
+       "Diz kapağı"
+      ]
+     },
+     "ZsDTCO-1ahet": {
+      "prompt": "İnsan vücudunun en büyük organı hangisidir?",
+      "answer": "Deri",
+      "wrong": [
+       "Kalp",
+       "Akciğerler",
+       "Mide"
+      ]
+     },
+     "PvJmmB4vaZ7f": {
+      "prompt": "Dişlerini ne kadar süre fırçalamalısın?",
+      "answer": "2 dakika",
+      "wrong": [
+       "10 saniye",
+       "30 saniye",
+       "20 dakika"
+      ]
+     },
+     "AT8JBqnAAFGC": {
+      "prompt": "Besin piramidine göre en çok ne içmelisin?",
+      "answer": "Su",
+      "wrong": [
+       "Meyve şurubu",
+       "Kola",
+       "Buzlu çay"
+      ]
+     },
+     "FXWC4dsyYJP6": {
+      "prompt": "İki kemiği hareket edebilecekleri şekilde ne birleştirir?",
+      "answer": "Eklem",
+      "wrong": [
+       "Sinir",
+       "Damar",
+       "Kıl"
+      ]
+     },
+     "u8wF2hsmjxfJ": {
+      "prompt": "Su kaç derecede donar?",
+      "answer": "0 °C",
+      "wrong": [
+       "10 °C",
+       "−10 °C",
+       "100 °C"
+      ]
+     },
+     "pOY2XAZ8XlXf": {
+      "prompt": "Su deniz seviyesinde kaç derecede kaynar?",
+      "answer": "100 °C",
+      "wrong": [
+       "50 °C",
+       "0 °C",
+       "200 °C"
+      ]
+     },
+     "6eDXMaXvvECD": {
+      "prompt": "Su katı, sıvı ya da … olabilir?",
+      "answer": "gaz",
+      "wrong": [
+       "tahta",
+       "mıknatıslı",
+       "elektrikli"
+      ]
+     },
+     "4mB3Ktzmotll": {
+      "prompt": "Su buharı havada yükseklerde soğuyunca ne oluşur?",
+      "answer": "Bulutlar",
+      "wrong": [
+       "Rüzgâr",
+       "Şimşekler",
+       "Gökkuşakları"
+      ]
+     },
+     "QzKEvA_lVQeP": {
+      "prompt": "Mıknatıs neyi çeker?",
+      "answer": "Demir bir çiviyi",
+      "wrong": [
+       "Tahta bir boncuğu",
+       "Plastik bir kaşığı",
+       "Bir kâğıt yaprağını"
+      ]
+     },
+     "aeyzsUZ4CZF6": {
+      "prompt": "Bir devredeki ampul ne zaman yanar?",
+      "answer": "Devre kapalıyken",
+      "wrong": [
+       "Devre açıkken",
+       "Pil bitmişken",
+       "Arada bir tahta parçası varken"
+      ]
+     },
+     "URpHRn7athm4": {
+      "prompt": "Hangi malzeme elektriği iletir?",
+      "answer": "Bakır",
+      "wrong": [
+       "Lastik",
+       "Tahta",
+       "Cam"
+      ]
+     },
+     "qWBxJ5XzGMHH": {
+      "prompt": "Sıcaklık neyle ölçülür?",
+      "answer": "Termometreyle",
+      "wrong": [
+       "Barometreyle",
+       "Pusulayla",
+       "Teraziyle"
+      ]
+     },
+     "nDF6khfhgMvt": {
+      "prompt": "Güneş sabah hangi yönden çıkar?",
+      "answer": "Doğudan",
+      "wrong": [
+       "Batıdan",
+       "Kuzeyden",
+       "Güneyden"
+      ]
+     },
+     "C7jdueqlj1xO": {
+      "prompt": "Dünya, Güneş'in etrafında bir tur atmak için ne kadar zamana ihtiyaç duyar?",
+      "answer": "1 yıl",
+      "wrong": [
+       "1 gün",
+       "1 hafta",
+       "1 ay"
+      ]
+     },
+     "9Ita2XbZT6l2": {
+      "prompt": "Zürih şehrinde Zürih Gölü'nden hangi nehir çıkar?",
+      "answer": "Limmat",
+      "wrong": [
+       "Ren",
+       "Aare",
+       "Reuss"
+      ]
+     },
+     "fvsiTY1noXLg": {
+      "prompt": "Zürih'in hemen yanındaki dağın adı nedir?",
+      "answer": "Uetliberg",
+      "wrong": [
+       "Pilatus",
+       "Säntis",
+       "Rigi"
+      ]
+     },
+     "HC3v-OGm_G2Z": {
+      "prompt": "Sechseläuten bayramında ne yakılır?",
+      "answer": "Böögg, bir kardan adam",
+      "wrong": [
+       "Bir Noel ağacı",
+       "Tahtadan bir ejderha",
+       "Eski bir tekne"
+      ]
+     },
+     "KvxJ7aKM2yuy": {
+      "prompt": "Romalılar Zürih'e ne derdi?",
+      "answer": "Turicum",
+      "wrong": [
+       "Vindonissa",
+       "Aventicum",
+       "Augusta Raurica"
+      ]
+     },
+     "CiNVb_UUKynB": {
+      "prompt": "Yaklaşık 5000 yıl önce Zürih Gölü kıyısında, direkler üzerine kurulmuş evlerde kim yaşardı?",
+      "answer": "Kazıklı köy halkı",
+      "wrong": [
+       "Romalılar",
+       "Şövalyeler",
+       "Dinozorlar"
+      ]
+     },
+     "LisUbta6QKxn": {
+      "prompt": "İsviçre'nin kaç kantonu vardır?",
+      "answer": "26",
+      "wrong": [
+       "20",
+       "23",
+       "30"
+      ]
+     },
+     "021J7e5bIBjI": {
+      "prompt": "Winterthur hangi kantondadır?",
+      "answer": "Zürih",
+      "wrong": [
+       "Thurgau",
+       "St. Gallen",
+       "Schaffhausen"
+      ]
+     },
+     "oqW-merLMmdy": {
+      "prompt": "Hangi dil İsviçre'nin ulusal dillerinden biri değildir?",
+      "answer": "İngilizce",
+      "wrong": [
+       "Romanşça",
+       "İtalyanca",
+       "Fransızca"
+      ]
+     },
+     "r2gWyD7ti0Wn": {
+      "prompt": "Boş bir PET şişe nereye atılır?",
+      "answer": "PET toplama kutusuna",
+      "wrong": [
+       "Komposta",
+       "Cam kumbarasına",
+       "Ormana"
+      ]
+     },
+     "gdx2_xjsTB5O": {
+      "prompt": "İsviçre 1 Ağustos'ta neyi kutlar?",
+      "answer": "Ulusal bayramını",
+      "wrong": [
+       "Yılbaşını",
+       "Baharın başlangıcını",
+       "Okulun bitişini"
+      ]
+     },
+     "3IusRKw572VI": {
+      "prompt": "Elekle neyi ayırabilirsin?",
+      "answer": "Kum ve çakıl taşlarını",
+      "wrong": [
+       "Tuz ve suyu",
+       "Şeker ve çayı",
+       "Şurup ve suyu"
+      ]
+     },
+     "qTxgWOk2Pbiv": {
+      "prompt": "Tuzlu sudan tuzu nasıl geri alırsın?",
+      "answer": "Suyun buharlaşmasını beklersin",
+      "wrong": [
+       "Sallarsın",
+       "Mıknatısla karıştırırsın",
+       "Elekten dökersin"
+      ]
+     },
+     "xsvgQAyy7KOb": {
+      "prompt": "Gitar teli neden ses çıkarır?",
+      "answer": "Titreşir",
+      "wrong": [
+       "Isınır",
+       "Mıknatıslanır",
+       "Parlar"
+      ]
+     },
+     "ZAfyW2XEFWK4": {
+      "prompt": "Gölge nasıl oluşur?",
+      "answer": "Bir cisim ışığı engeller",
+      "wrong": [
+       "Işık renk değiştirir",
+       "Hava kararır",
+       "Yer soğur"
+      ]
+     },
+     "Ix5Fbpb02zSC": {
+      "prompt": "Gölette hangi bitki yetişir?",
+      "answer": "Nilüfer",
+      "wrong": [
+       "Kaktüs",
+       "Edelweiss",
+       "Ayçiçeği"
+      ]
+     },
+     "Fh2uJDQOLxpe": {
+      "prompt": "Hangi hayvan toprağı gevşetir ve verimli yapar?",
+      "answer": "Solucan",
+      "wrong": [
+       "Sivrisinek",
+       "Sinek",
+       "Eşek arısı"
+      ]
+     },
+     "kOWRek7P3LZa": {
+      "prompt": "Hangi malzeme doğadan gelir?",
+      "answer": "Yün",
+      "wrong": [
+       "Plastik",
+       "Naylon",
+       "Strafor"
+      ]
+     },
+     "bR6jAavYXXnT": {
+      "prompt": "Buzun suya dönüşmesine ne denir?",
+      "answer": "Erime",
+      "wrong": [
+       "Donma",
+       "Buharlaşma",
+       "Yoğuşma"
+      ]
+     },
+     "_yEvQ-b9XBUv": {
+      "prompt": "Çimde yuvarlanan top neden yavaşlar ve durur?",
+      "answer": "Sürtünme yüzünden",
+      "wrong": [
+       "Manyetizma yüzünden",
+       "Yorulduğu için",
+       "Güneş onu frenlediği için"
+      ]
+     },
+     "KzGVJRypM8xi": {
+      "prompt": "Arılar çiçekten çiçeğe ne taşır?",
+      "answer": "Polen",
+      "wrong": [
+       "Su",
+       "Tohum",
+       "Yaprak"
+      ]
+     },
+     "uDkp-ygHMcRq": {
+      "prompt": "Güneş'e en yakın gezegen hangisidir?",
+      "answer": "Merkür",
+      "wrong": [
+       "Dünya",
+       "Mars",
+       "Jüpiter"
+      ]
+     },
+     "rhY1ZnxH4flv": {
+      "prompt": "En büyük gezegen hangisidir?",
+      "answer": "Jüpiter",
+      "wrong": [
+       "Dünya",
+       "Mars",
+       "Venüs"
+      ]
+     },
+     "exsVyTtJGx7I": {
+      "prompt": "Güneş nedir?",
+      "answer": "Bir yıldız",
+      "wrong": [
+       "Bir gezegen",
+       "Bir uydu",
+       "Bir kuyruklu yıldız"
+      ]
+     },
+     "jaKCSrQ1EYpx": {
+      "prompt": "Ay geceleri neden parlar?",
+      "answer": "Güneş ışığını yansıtır",
+      "wrong": [
+       "Yanmaktadır",
+       "Üzerinde lambalar vardır",
+       "O bir yıldızdır"
+      ]
+     },
+     "Z31BlZ8HSJv5": {
+      "prompt": "Neden gece ve gündüz vardır?",
+      "answer": "Dünya kendi etrafında döner",
+      "wrong": [
+       "Güneş söner",
+       "Bulutlar Güneş'i örter",
+       "Ay Güneş'i örter"
+      ]
+     },
+     "3aojQ5GcJsJD": {
+      "prompt": "Ateşin yanmak için neye ihtiyacı vardır?",
+      "answer": "Havaya",
+      "wrong": [
+       "Suya",
+       "Kuma",
+       "Buza"
+      ]
+     },
+     "mlte1H5gUfS8": {
+      "prompt": "Dökülen yaprakları yeni toprağa kim dönüştürür?",
+      "answer": "Küçük hayvanlar, mantarlar ve bakteriler",
+      "wrong": [
+       "Rüzgâr",
+       "Kar",
+       "Ay"
+      ]
+     },
+     "2avJQJsaHziL": {
+      "prompt": "Bunlardan hangisi bir kayaçtır?",
+      "answer": "Granit",
+      "wrong": [
+       "Tahta",
+       "Plastik",
+       "Kâğıt"
+      ]
+     },
+     "ZLccHlDE3szX": {
+      "prompt": "Pusula iğnesi nereyi gösterir?",
+      "answer": "Kuzeyi",
+      "wrong": [
+       "Güneşi",
+       "Aşağıyı",
+       "En yakın evi"
+      ]
+     },
+     "786hOtbCBxnE": {
+      "prompt": "Suyun gaza dönüşmesine ne denir?",
+      "answer": "Buharlaşma",
+      "wrong": [
+       "Donma",
+       "Erime",
+       "Yoğuşma"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 4ª classe · Quiz 1",
+    "description": "60 domande per la 4ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-4-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "DZ1CIaETNvXb": {
+      "prompt": "Quale animale va davvero in letargo d'inverno?",
+      "answer": "Il riccio",
+      "wrong": [
+       "Lo scoiattolo",
+       "La volpe",
+       "Il capriolo"
+      ]
+     },
+     "f1W3BH-58Hw9": {
+      "prompt": "Con la luce del sole le piante producono un gas che ci serve per respirare. Quale?",
+      "answer": "L'ossigeno",
+      "wrong": [
+       "L'anidride carbonica",
+       "Il fumo",
+       "La polvere"
+      ]
+     },
+     "foAPe7Nf7V0J": {
+      "prompt": "Quante zampe ha un insetto?",
+      "answer": "6",
+      "wrong": [
+       "4",
+       "8",
+       "10"
+      ]
+     },
+     "shvCnnsUXn0V": {
+      "prompt": "Quale animale è un mammifero?",
+      "answer": "Il pipistrello",
+      "wrong": [
+       "La rana",
+       "Il merlo",
+       "La trota"
+      ]
+     },
+     "a8TQFLY3oubP": {
+      "prompt": "Come si chiama la piccola rana che vive ancora nell'acqua e ha la coda?",
+      "answer": "Il girino",
+      "wrong": [
+       "Il bruco",
+       "La crisalide",
+       "Il pulcino"
+      ]
+     },
+     "mH3BHmq3xaC9": {
+      "prompt": "Quale conifera perde gli aghi in autunno?",
+      "answer": "Il larice",
+      "wrong": [
+       "L'abete rosso",
+       "L'abete bianco",
+       "Il pino"
+      ]
+     },
+     "p6HO18nC2rP_": {
+      "prompt": "Foglia → bruco → cinciallegra → ? Chi mangia la cinciallegra?",
+      "answer": "Lo sparviero",
+      "wrong": [
+       "Il lombrico",
+       "La lumaca",
+       "La coccinella"
+      ]
+     },
+     "4OQS38NUhgx1": {
+      "prompt": "Quale uccello va in giro di notte?",
+      "answer": "L'allocco",
+      "wrong": [
+       "Il merlo",
+       "Il passero",
+       "Il picchio"
+      ]
+     },
+     "0CDAClnh6em0": {
+      "prompt": "Quale parte della pianta prende l'acqua dal terreno?",
+      "answer": "La radice",
+      "wrong": [
+       "Il fiore",
+       "La foglia",
+       "Il fusto"
+      ]
+     },
+     "TsDOwSkpA0rW": {
+      "prompt": "Che cosa fanno le rondini in autunno?",
+      "answer": "Volano in Africa",
+      "wrong": [
+       "Vanno in letargo",
+       "Si infilano sottoterra",
+       "Diventano bianche"
+      ]
+     },
+     "eKA08RFgxHwQ": {
+      "prompt": "Quanti sensi ha l'essere umano?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "7",
+       "10"
+      ]
+     },
+     "9o5bBJXGnimI": {
+      "prompt": "Quale organo pompa il sangue in tutto il corpo?",
+      "answer": "Il cuore",
+      "wrong": [
+       "I polmoni",
+       "Lo stomaco",
+       "Il fegato"
+      ]
+     },
+     "rTr1jnAqoGi8": {
+      "prompt": "Con quale organo respiriamo?",
+      "answer": "I polmoni",
+      "wrong": [
+       "Il cuore",
+       "Lo stomaco",
+       "I reni"
+      ]
+     },
+     "w2bRNGJOAWJM": {
+      "prompt": "Quanti denti da latte ha un bambino?",
+      "answer": "20",
+      "wrong": [
+       "10",
+       "28",
+       "32"
+      ]
+     },
+     "VayJPUt727N4": {
+      "prompt": "Quanti denti ha un adulto, compresi i denti del giudizio?",
+      "answer": "32",
+      "wrong": [
+       "20",
+       "24",
+       "40"
+      ]
+     },
+     "md5mRflxPKlu": {
+      "prompt": "Che cosa protegge il cervello?",
+      "answer": "Il cranio",
+      "wrong": [
+       "Le costole",
+       "Il bacino",
+       "La rotula"
+      ]
+     },
+     "ZsDTCO-1ahet": {
+      "prompt": "Qual è l'organo più grande del corpo umano?",
+      "answer": "La pelle",
+      "wrong": [
+       "Il cuore",
+       "I polmoni",
+       "Lo stomaco"
+      ]
+     },
+     "PvJmmB4vaZ7f": {
+      "prompt": "Per quanto tempo devi lavarti i denti?",
+      "answer": "2 minuti",
+      "wrong": [
+       "10 secondi",
+       "30 secondi",
+       "20 minuti"
+      ]
+     },
+     "AT8JBqnAAFGC": {
+      "prompt": "Secondo la piramide alimentare, che cosa devi bere di più?",
+      "answer": "Acqua",
+      "wrong": [
+       "Sciroppo",
+       "Cola",
+       "Tè freddo"
+      ]
+     },
+     "FXWC4dsyYJP6": {
+      "prompt": "Che cosa unisce due ossa in modo che possano muoversi?",
+      "answer": "L'articolazione",
+      "wrong": [
+       "Il nervo",
+       "La vena",
+       "Il capello"
+      ]
+     },
+     "u8wF2hsmjxfJ": {
+      "prompt": "A che temperatura gela l'acqua?",
+      "answer": "0 °C",
+      "wrong": [
+       "10 °C",
+       "−10 °C",
+       "100 °C"
+      ]
+     },
+     "pOY2XAZ8XlXf": {
+      "prompt": "A che temperatura bolle l'acqua al livello del mare?",
+      "answer": "100 °C",
+      "wrong": [
+       "50 °C",
+       "0 °C",
+       "200 °C"
+      ]
+     },
+     "6eDXMaXvvECD": {
+      "prompt": "L'acqua può essere solida, liquida o …?",
+      "answer": "gassosa",
+      "wrong": [
+       "di legno",
+       "magnetica",
+       "elettrica"
+      ]
+     },
+     "4mB3Ktzmotll": {
+      "prompt": "Che cosa si forma quando il vapore acqueo si raffredda in alto nel cielo?",
+      "answer": "Le nuvole",
+      "wrong": [
+       "Il vento",
+       "I fulmini",
+       "Gli arcobaleni"
+      ]
+     },
+     "QzKEvA_lVQeP": {
+      "prompt": "Che cosa attira una calamita?",
+      "answer": "Un chiodo di ferro",
+      "wrong": [
+       "Una perlina di legno",
+       "Un cucchiaio di plastica",
+       "Un foglio di carta"
+      ]
+     },
+     "aeyzsUZ4CZF6": {
+      "prompt": "Quando si accende la lampadina in un circuito?",
+      "answer": "Quando il circuito è chiuso",
+      "wrong": [
+       "Quando il circuito è aperto",
+       "Quando la pila è scarica",
+       "Quando in mezzo c'è un pezzo di legno"
+      ]
+     },
+     "URpHRn7athm4": {
+      "prompt": "Quale materiale conduce la corrente?",
+      "answer": "Il rame",
+      "wrong": [
+       "La gomma",
+       "Il legno",
+       "Il vetro"
+      ]
+     },
+     "qWBxJ5XzGMHH": {
+      "prompt": "Con che cosa si misura la temperatura?",
+      "answer": "Con il termometro",
+      "wrong": [
+       "Con il barometro",
+       "Con la bussola",
+       "Con la bilancia"
+      ]
+     },
+     "nDF6khfhgMvt": {
+      "prompt": "Da che parte sorge il sole?",
+      "answer": "A est",
+      "wrong": [
+       "A ovest",
+       "A nord",
+       "A sud"
+      ]
+     },
+     "C7jdueqlj1xO": {
+      "prompt": "Quanto tempo impiega la Terra a fare un giro intorno al sole?",
+      "answer": "1 anno",
+      "wrong": [
+       "1 giorno",
+       "1 settimana",
+       "1 mese"
+      ]
+     },
+     "9Ita2XbZT6l2": {
+      "prompt": "Quale fiume esce dal lago di Zurigo, nella città di Zurigo?",
+      "answer": "La Limmat",
+      "wrong": [
+       "Il Reno",
+       "L'Aar",
+       "La Reuss"
+      ]
+     },
+     "fvsiTY1noXLg": {
+      "prompt": "Come si chiama la montagna di casa di Zurigo?",
+      "answer": "L'Uetliberg",
+      "wrong": [
+       "Il Pilatus",
+       "Il Säntis",
+       "Il Rigi"
+      ]
+     },
+     "HC3v-OGm_G2Z": {
+      "prompt": "Che cosa si brucia alla festa del Sechseläuten?",
+      "answer": "Il Böögg, un pupazzo di neve",
+      "wrong": [
+       "Un albero di Natale",
+       "Un drago di legno",
+       "Una vecchia barca"
+      ]
+     },
+     "KvxJ7aKM2yuy": {
+      "prompt": "Come chiamavano Zurigo i Romani?",
+      "answer": "Turicum",
+      "wrong": [
+       "Vindonissa",
+       "Aventicum",
+       "Augusta Raurica"
+      ]
+     },
+     "CiNVb_UUKynB": {
+      "prompt": "Chi viveva sul lago di Zurigo circa 5000 anni fa, in case rialzate su tronchi piantati nel fondo?",
+      "answer": "Gli abitanti delle palafitte",
+      "wrong": [
+       "I Romani",
+       "I cavalieri",
+       "I dinosauri"
+      ]
+     },
+     "LisUbta6QKxn": {
+      "prompt": "Quanti cantoni ha la Svizzera?",
+      "answer": "26",
+      "wrong": [
+       "20",
+       "23",
+       "30"
+      ]
+     },
+     "021J7e5bIBjI": {
+      "prompt": "In quale cantone si trova Winterthur?",
+      "answer": "Zurigo",
+      "wrong": [
+       "Turgovia",
+       "San Gallo",
+       "Sciaffusa"
+      ]
+     },
+     "oqW-merLMmdy": {
+      "prompt": "Quale lingua non è una lingua nazionale della Svizzera?",
+      "answer": "L'inglese",
+      "wrong": [
+       "Il romancio",
+       "L'italiano",
+       "Il francese"
+      ]
+     },
+     "r2gWyD7ti0Wn": {
+      "prompt": "Dove va una bottiglia di PET vuota?",
+      "answer": "Nella raccolta del PET",
+      "wrong": [
+       "Nel compost",
+       "Nel contenitore del vetro",
+       "Nel bosco"
+      ]
+     },
+     "gdx2_xjsTB5O": {
+      "prompt": "Che cosa festeggia la Svizzera il 1° agosto?",
+      "answer": "La festa nazionale",
+      "wrong": [
+       "Il Capodanno",
+       "L'inizio della primavera",
+       "La fine della scuola"
+      ]
+     },
+     "3IusRKw572VI": {
+      "prompt": "Che cosa puoi separare con un setaccio?",
+      "answer": "Sabbia e sassolini",
+      "wrong": [
+       "Sale e acqua",
+       "Zucchero e tè",
+       "Sciroppo e acqua"
+      ]
+     },
+     "qTxgWOk2Pbiv": {
+      "prompt": "Come riprendi il sale dall'acqua salata?",
+      "answer": "Lasci evaporare l'acqua",
+      "wrong": [
+       "La scuoti",
+       "La mescoli con una calamita",
+       "La versi in un setaccio"
+      ]
+     },
+     "xsvgQAyy7KOb": {
+      "prompt": "Perché la corda di una chitarra fa un suono?",
+      "answer": "Vibra",
+      "wrong": [
+       "Si scalda",
+       "Diventa magnetica",
+       "Si illumina"
+      ]
+     },
+     "ZAfyW2XEFWK4": {
+      "prompt": "Come si forma un'ombra?",
+      "answer": "Un oggetto ferma la luce",
+      "wrong": [
+       "La luce cambia colore",
+       "L'aria diventa scura",
+       "Il suolo diventa freddo"
+      ]
+     },
+     "Ix5Fbpb02zSC": {
+      "prompt": "Quale pianta cresce in uno stagno?",
+      "answer": "La ninfea",
+      "wrong": [
+       "Il cactus",
+       "La stella alpina",
+       "Il girasole"
+      ]
+     },
+     "Fh2uJDQOLxpe": {
+      "prompt": "Quale animale smuove il terreno e lo rende fertile?",
+      "answer": "Il lombrico",
+      "wrong": [
+       "La zanzara",
+       "La mosca",
+       "La vespa"
+      ]
+     },
+     "kOWRek7P3LZa": {
+      "prompt": "Quale materiale viene dalla natura?",
+      "answer": "La lana",
+      "wrong": [
+       "La plastica",
+       "Il nylon",
+       "Il polistirolo"
+      ]
+     },
+     "bR6jAavYXXnT": {
+      "prompt": "Come si chiama quando il ghiaccio diventa acqua?",
+      "answer": "Fusione",
+      "wrong": [
+       "Congelamento",
+       "Evaporazione",
+       "Condensazione"
+      ]
+     },
+     "_yEvQ-b9XBUv": {
+      "prompt": "Perché una palla che rotola sull'erba rallenta e si ferma?",
+      "answer": "Per via dell'attrito",
+      "wrong": [
+       "Per via del magnetismo",
+       "Perché si stanca",
+       "Perché il sole la frena"
+      ]
+     },
+     "KzGVJRypM8xi": {
+      "prompt": "Che cosa portano le api da un fiore all'altro?",
+      "answer": "Il polline",
+      "wrong": [
+       "Acqua",
+       "Semi",
+       "Foglie"
+      ]
+     },
+     "uDkp-ygHMcRq": {
+      "prompt": "Quale pianeta è il più vicino al sole?",
+      "answer": "Mercurio",
+      "wrong": [
+       "La Terra",
+       "Marte",
+       "Giove"
+      ]
+     },
+     "rhY1ZnxH4flv": {
+      "prompt": "Qual è il pianeta più grande?",
+      "answer": "Giove",
+      "wrong": [
+       "La Terra",
+       "Marte",
+       "Venere"
+      ]
+     },
+     "exsVyTtJGx7I": {
+      "prompt": "Che cos'è il sole?",
+      "answer": "Una stella",
+      "wrong": [
+       "Un pianeta",
+       "Una luna",
+       "Una cometa"
+      ]
+     },
+     "jaKCSrQ1EYpx": {
+      "prompt": "Perché la luna brilla di notte?",
+      "answer": "Rimanda la luce del sole",
+      "wrong": [
+       "Brucia",
+       "Ci sono delle lampade sopra",
+       "È una stella"
+      ]
+     },
+     "Z31BlZ8HSJv5": {
+      "prompt": "Perché ci sono il giorno e la notte?",
+      "answer": "La Terra gira su sé stessa",
+      "wrong": [
+       "Il sole si spegne",
+       "Le nuvole coprono il sole",
+       "La luna copre il sole"
+      ]
+     },
+     "3aojQ5GcJsJD": {
+      "prompt": "Di che cosa ha bisogno un fuoco per bruciare?",
+      "answer": "Aria",
+      "wrong": [
+       "Acqua",
+       "Sabbia",
+       "Ghiaccio"
+      ]
+     },
+     "mlte1H5gUfS8": {
+      "prompt": "Chi trasforma le foglie cadute in nuova terra?",
+      "answer": "Piccoli animali del suolo, funghi e batteri",
+      "wrong": [
+       "Il vento",
+       "La neve",
+       "La luna"
+      ]
+     },
+     "2avJQJsaHziL": {
+      "prompt": "Quale di questi è una roccia?",
+      "answer": "Il granito",
+      "wrong": [
+       "Il legno",
+       "La plastica",
+       "La carta"
+      ]
+     },
+     "ZLccHlDE3szX": {
+      "prompt": "Dove punta l'ago della bussola?",
+      "answer": "A nord",
+      "wrong": [
+       "Verso il sole",
+       "In basso",
+       "Verso la casa più vicina"
+      ]
+     },
+     "786hOtbCBxnE": {
+      "prompt": "Come si chiama quando l'acqua diventa gas?",
+      "answer": "Evaporazione",
+      "wrong": [
+       "Congelamento",
+       "Fusione",
+       "Condensazione"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 4.º curso · Quiz 1",
+    "description": "60 preguntas para el 4.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-4-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "DZ1CIaETNvXb": {
+      "prompt": "¿Qué animal hiberna de verdad en invierno?",
+      "answer": "El erizo",
+      "wrong": [
+       "La ardilla",
+       "El zorro",
+       "El corzo"
+      ]
+     },
+     "f1W3BH-58Hw9": {
+      "prompt": "Con la luz del sol, las plantas producen un gas que necesitamos para respirar. ¿Cuál?",
+      "answer": "El oxígeno",
+      "wrong": [
+       "El dióxido de carbono",
+       "El humo",
+       "El polvo"
+      ]
+     },
+     "foAPe7Nf7V0J": {
+      "prompt": "¿Cuántas patas tiene un insecto?",
+      "answer": "6",
+      "wrong": [
+       "4",
+       "8",
+       "10"
+      ]
+     },
+     "shvCnnsUXn0V": {
+      "prompt": "¿Qué animal es un mamífero?",
+      "answer": "El murciélago",
+      "wrong": [
+       "La rana",
+       "El mirlo",
+       "La trucha"
+      ]
+     },
+     "a8TQFLY3oubP": {
+      "prompt": "¿Cómo se llama la rana joven que todavía vive en el agua y tiene cola?",
+      "answer": "El renacuajo",
+      "wrong": [
+       "La oruga",
+       "La crisálida",
+       "El pollito"
+      ]
+     },
+     "mH3BHmq3xaC9": {
+      "prompt": "¿Qué conífera pierde sus agujas en otoño?",
+      "answer": "El alerce",
+      "wrong": [
+       "La pícea",
+       "El abeto",
+       "El pino"
+      ]
+     },
+     "p6HO18nC2rP_": {
+      "prompt": "Hoja → oruga → carbonero → ? ¿Quién se come al carbonero?",
+      "answer": "El gavilán",
+      "wrong": [
+       "La lombriz",
+       "El caracol",
+       "La mariquita"
+      ]
+     },
+     "4OQS38NUhgx1": {
+      "prompt": "¿Qué pájaro sale de noche?",
+      "answer": "El cárabo",
+      "wrong": [
+       "El mirlo",
+       "El gorrión",
+       "El pájaro carpintero"
+      ]
+     },
+     "0CDAClnh6em0": {
+      "prompt": "¿Qué parte de la planta toma el agua del suelo?",
+      "answer": "La raíz",
+      "wrong": [
+       "La flor",
+       "La hoja",
+       "El tallo"
+      ]
+     },
+     "TsDOwSkpA0rW": {
+      "prompt": "¿Qué hacen las golondrinas en otoño?",
+      "answer": "Vuelan a África",
+      "wrong": [
+       "Hibernan",
+       "Se entierran en el suelo",
+       "Se vuelven blancas"
+      ]
+     },
+     "eKA08RFgxHwQ": {
+      "prompt": "¿Cuántos sentidos tienen las personas?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "7",
+       "10"
+      ]
+     },
+     "9o5bBJXGnimI": {
+      "prompt": "¿Qué órgano bombea la sangre por todo el cuerpo?",
+      "answer": "El corazón",
+      "wrong": [
+       "Los pulmones",
+       "El estómago",
+       "El hígado"
+      ]
+     },
+     "rTr1jnAqoGi8": {
+      "prompt": "¿Con qué órgano respiramos?",
+      "answer": "Los pulmones",
+      "wrong": [
+       "El corazón",
+       "El estómago",
+       "Los riñones"
+      ]
+     },
+     "w2bRNGJOAWJM": {
+      "prompt": "¿Cuántos dientes de leche tiene un niño?",
+      "answer": "20",
+      "wrong": [
+       "10",
+       "28",
+       "32"
+      ]
+     },
+     "VayJPUt727N4": {
+      "prompt": "¿Cuántos dientes tiene un adulto, contando las muelas del juicio?",
+      "answer": "32",
+      "wrong": [
+       "20",
+       "24",
+       "40"
+      ]
+     },
+     "md5mRflxPKlu": {
+      "prompt": "¿Qué protege el cerebro?",
+      "answer": "El cráneo",
+      "wrong": [
+       "Las costillas",
+       "La pelvis",
+       "La rótula"
+      ]
+     },
+     "ZsDTCO-1ahet": {
+      "prompt": "¿Cuál es el órgano más grande del cuerpo humano?",
+      "answer": "La piel",
+      "wrong": [
+       "El corazón",
+       "Los pulmones",
+       "El estómago"
+      ]
+     },
+     "PvJmmB4vaZ7f": {
+      "prompt": "¿Cuánto tiempo debes cepillarte los dientes?",
+      "answer": "2 minutos",
+      "wrong": [
+       "10 segundos",
+       "30 segundos",
+       "20 minutos"
+      ]
+     },
+     "AT8JBqnAAFGC": {
+      "prompt": "Según la pirámide alimentaria, ¿qué debes beber más?",
+      "answer": "Agua",
+      "wrong": [
+       "Jarabe de frutas",
+       "Refresco de cola",
+       "Té helado"
+      ]
+     },
+     "FXWC4dsyYJP6": {
+      "prompt": "¿Qué une dos huesos para que puedan moverse?",
+      "answer": "La articulación",
+      "wrong": [
+       "El nervio",
+       "La vena",
+       "El pelo"
+      ]
+     },
+     "u8wF2hsmjxfJ": {
+      "prompt": "¿A qué temperatura se congela el agua?",
+      "answer": "0 °C",
+      "wrong": [
+       "10 °C",
+       "−10 °C",
+       "100 °C"
+      ]
+     },
+     "pOY2XAZ8XlXf": {
+      "prompt": "¿A qué temperatura hierve el agua al nivel del mar?",
+      "answer": "100 °C",
+      "wrong": [
+       "50 °C",
+       "0 °C",
+       "200 °C"
+      ]
+     },
+     "6eDXMaXvvECD": {
+      "prompt": "¿El agua puede ser sólida, líquida o …?",
+      "answer": "gaseosa",
+      "wrong": [
+       "de madera",
+       "magnética",
+       "eléctrica"
+      ]
+     },
+     "4mB3Ktzmotll": {
+      "prompt": "¿Qué se forma cuando el vapor de agua se enfría en lo alto del cielo?",
+      "answer": "Las nubes",
+      "wrong": [
+       "El viento",
+       "Los rayos",
+       "Los arcoíris"
+      ]
+     },
+     "QzKEvA_lVQeP": {
+      "prompt": "¿Qué atrae un imán?",
+      "answer": "Un clavo de hierro",
+      "wrong": [
+       "Una cuenta de madera",
+       "Una cuchara de plástico",
+       "Una hoja de papel"
+      ]
+     },
+     "aeyzsUZ4CZF6": {
+      "prompt": "¿Cuándo se enciende la bombilla de un circuito?",
+      "answer": "Cuando el circuito está cerrado",
+      "wrong": [
+       "Cuando el circuito está abierto",
+       "Cuando la pila está gastada",
+       "Cuando hay un trozo de madera en medio"
+      ]
+     },
+     "URpHRn7athm4": {
+      "prompt": "¿Qué material conduce la electricidad?",
+      "answer": "El cobre",
+      "wrong": [
+       "La goma",
+       "La madera",
+       "El vidrio"
+      ]
+     },
+     "qWBxJ5XzGMHH": {
+      "prompt": "¿Con qué se mide la temperatura?",
+      "answer": "Con un termómetro",
+      "wrong": [
+       "Con un barómetro",
+       "Con una brújula",
+       "Con una balanza"
+      ]
+     },
+     "nDF6khfhgMvt": {
+      "prompt": "¿Por dónde sale el sol?",
+      "answer": "Por el este",
+      "wrong": [
+       "Por el oeste",
+       "Por el norte",
+       "Por el sur"
+      ]
+     },
+     "C7jdueqlj1xO": {
+      "prompt": "¿Cuánto tarda la Tierra en dar una vuelta alrededor del sol?",
+      "answer": "1 año",
+      "wrong": [
+       "1 día",
+       "1 semana",
+       "1 mes"
+      ]
+     },
+     "9Ita2XbZT6l2": {
+      "prompt": "¿Qué río sale del lago de Zúrich en la ciudad de Zúrich?",
+      "answer": "El Limmat",
+      "wrong": [
+       "El Rin",
+       "El Aar",
+       "El Reuss"
+      ]
+     },
+     "fvsiTY1noXLg": {
+      "prompt": "¿Cómo se llama la montaña de la ciudad de Zúrich?",
+      "answer": "El Uetliberg",
+      "wrong": [
+       "El Pilatus",
+       "El Säntis",
+       "El Rigi"
+      ]
+     },
+     "HC3v-OGm_G2Z": {
+      "prompt": "¿Qué se quema en la fiesta del Sechseläuten?",
+      "answer": "El Böögg, un muñeco de nieve",
+      "wrong": [
+       "Un árbol de Navidad",
+       "Un dragón de madera",
+       "Un barco viejo"
+      ]
+     },
+     "KvxJ7aKM2yuy": {
+      "prompt": "¿Cómo llamaban los romanos a Zúrich?",
+      "answer": "Turicum",
+      "wrong": [
+       "Vindonissa",
+       "Aventicum",
+       "Augusta Raurica"
+      ]
+     },
+     "CiNVb_UUKynB": {
+      "prompt": "¿Quién vivía junto al lago de Zúrich hace unos 5000 años, en casas sobre pilotes?",
+      "answer": "Los habitantes de los palafitos",
+      "wrong": [
+       "Los romanos",
+       "Los caballeros",
+       "Los dinosaurios"
+      ]
+     },
+     "LisUbta6QKxn": {
+      "prompt": "¿Cuántos cantones tiene Suiza?",
+      "answer": "26",
+      "wrong": [
+       "20",
+       "23",
+       "30"
+      ]
+     },
+     "021J7e5bIBjI": {
+      "prompt": "¿En qué cantón está Winterthur?",
+      "answer": "Zúrich",
+      "wrong": [
+       "Turgovia",
+       "San Galo",
+       "Schaffhausen"
+      ]
+     },
+     "oqW-merLMmdy": {
+      "prompt": "¿Qué idioma no es una lengua nacional de Suiza?",
+      "answer": "El inglés",
+      "wrong": [
+       "El romanche",
+       "El italiano",
+       "El francés"
+      ]
+     },
+     "r2gWyD7ti0Wn": {
+      "prompt": "¿Adónde va una botella de PET vacía?",
+      "answer": "Al punto de recogida de PET",
+      "wrong": [
+       "Al compost",
+       "Al contenedor de vidrio",
+       "Al bosque"
+      ]
+     },
+     "gdx2_xjsTB5O": {
+      "prompt": "¿Qué celebra Suiza el 1 de agosto?",
+      "answer": "Su fiesta nacional",
+      "wrong": [
+       "El Año Nuevo",
+       "El comienzo de la primavera",
+       "El fin de las clases"
+      ]
+     },
+     "3IusRKw572VI": {
+      "prompt": "¿Qué puedes separar con un colador?",
+      "answer": "Arena y guijarros",
+      "wrong": [
+       "Sal y agua",
+       "Azúcar y té",
+       "Jarabe y agua"
+      ]
+     },
+     "qTxgWOk2Pbiv": {
+      "prompt": "¿Cómo recuperas la sal del agua salada?",
+      "answer": "Dejas que el agua se evapore",
+      "wrong": [
+       "La agitas",
+       "La remueves con un imán",
+       "La pasas por un colador"
+      ]
+     },
+     "xsvgQAyy7KOb": {
+      "prompt": "¿Por qué una cuerda de guitarra hace un sonido?",
+      "answer": "Vibra",
+      "wrong": [
+       "Se calienta",
+       "Se vuelve magnética",
+       "Brilla"
+      ]
+     },
+     "ZAfyW2XEFWK4": {
+      "prompt": "¿Cómo se forma una sombra?",
+      "answer": "Un objeto bloquea la luz",
+      "wrong": [
+       "La luz cambia de color",
+       "El aire se oscurece",
+       "El suelo se enfría"
+      ]
+     },
+     "Ix5Fbpb02zSC": {
+      "prompt": "¿Qué planta crece en un estanque?",
+      "answer": "El nenúfar",
+      "wrong": [
+       "El cactus",
+       "El edelweiss",
+       "El girasol"
+      ]
+     },
+     "Fh2uJDQOLxpe": {
+      "prompt": "¿Qué animal afloja la tierra y la hace fértil?",
+      "answer": "La lombriz",
+      "wrong": [
+       "El mosquito",
+       "La mosca",
+       "La avispa"
+      ]
+     },
+     "kOWRek7P3LZa": {
+      "prompt": "¿Qué material viene de la naturaleza?",
+      "answer": "La lana",
+      "wrong": [
+       "El plástico",
+       "El nailon",
+       "El poliestireno"
+      ]
+     },
+     "bR6jAavYXXnT": {
+      "prompt": "¿Cómo se llama cuando el hielo se convierte en agua?",
+      "answer": "Fusión",
+      "wrong": [
+       "Congelación",
+       "Evaporación",
+       "Condensación"
+      ]
+     },
+     "_yEvQ-b9XBUv": {
+      "prompt": "¿Por qué una pelota que rueda por el césped va más despacio y se para?",
+      "answer": "Por el rozamiento",
+      "wrong": [
+       "Por el magnetismo",
+       "Porque se cansa",
+       "Porque el sol la frena"
+      ]
+     },
+     "KzGVJRypM8xi": {
+      "prompt": "¿Qué llevan las abejas de flor en flor?",
+      "answer": "Polen",
+      "wrong": [
+       "Agua",
+       "Semillas",
+       "Hojas"
+      ]
+     },
+     "uDkp-ygHMcRq": {
+      "prompt": "¿Qué planeta está más cerca del sol?",
+      "answer": "Mercurio",
+      "wrong": [
+       "La Tierra",
+       "Marte",
+       "Júpiter"
+      ]
+     },
+     "rhY1ZnxH4flv": {
+      "prompt": "¿Cuál es el planeta más grande?",
+      "answer": "Júpiter",
+      "wrong": [
+       "La Tierra",
+       "Marte",
+       "Venus"
+      ]
+     },
+     "exsVyTtJGx7I": {
+      "prompt": "¿Qué es el sol?",
+      "answer": "Una estrella",
+      "wrong": [
+       "Un planeta",
+       "Una luna",
+       "Un cometa"
+      ]
+     },
+     "jaKCSrQ1EYpx": {
+      "prompt": "¿Por qué brilla la luna por la noche?",
+      "answer": "Refleja la luz del sol",
+      "wrong": [
+       "Está ardiendo",
+       "Tiene lámparas encima",
+       "Es una estrella"
+      ]
+     },
+     "Z31BlZ8HSJv5": {
+      "prompt": "¿Por qué hay día y noche?",
+      "answer": "La Tierra gira sobre sí misma",
+      "wrong": [
+       "El sol se apaga",
+       "Las nubes tapan el sol",
+       "La luna tapa el sol"
+      ]
+     },
+     "3aojQ5GcJsJD": {
+      "prompt": "¿Qué necesita un fuego para arder?",
+      "answer": "Aire",
+      "wrong": [
+       "Agua",
+       "Arena",
+       "Hielo"
+      ]
+     },
+     "mlte1H5gUfS8": {
+      "prompt": "¿Quién convierte las hojas caídas en tierra nueva?",
+      "answer": "Pequeños animales del suelo, hongos y bacterias",
+      "wrong": [
+       "El viento",
+       "La nieve",
+       "La luna"
+      ]
+     },
+     "2avJQJsaHziL": {
+      "prompt": "¿Cuál de estos es una roca?",
+      "answer": "El granito",
+      "wrong": [
+       "La madera",
+       "El plástico",
+       "El papel"
+      ]
+     },
+     "ZLccHlDE3szX": {
+      "prompt": "¿Hacia dónde apunta la aguja de una brújula?",
+      "answer": "Hacia el norte",
+      "wrong": [
+       "Hacia el sol",
+       "Hacia abajo",
+       "Hacia la casa más cercana"
+      ]
+     },
+     "786hOtbCBxnE": {
+      "prompt": "¿Cómo se llama cuando el agua se convierte en gas?",
+      "answer": "Evaporación",
+      "wrong": [
+       "Congelación",
+       "Fusión",
+       "Condensación"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 4 класс · Викторина 1",
+    "description": "60 вопросов для 4 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-4-1-quiz": "Викторина 1"
+    },
+    "cards": {
+     "DZ1CIaETNvXb": {
+      "prompt": "Какое животное по-настоящему впадает в зимнюю спячку?",
+      "answer": "Ёж",
+      "wrong": [
+       "Белка",
+       "Лиса",
+       "Косуля"
+      ]
+     },
+     "f1W3BH-58Hw9": {
+      "prompt": "С помощью солнечного света растения делают газ, который нужен нам для дыхания. Какой?",
+      "answer": "Кислород",
+      "wrong": [
+       "Углекислый газ",
+       "Дым",
+       "Пыль"
+      ]
+     },
+     "foAPe7Nf7V0J": {
+      "prompt": "Сколько ног у насекомого?",
+      "answer": "6",
+      "wrong": [
+       "4",
+       "8",
+       "10"
+      ]
+     },
+     "shvCnnsUXn0V": {
+      "prompt": "Какое животное относится к млекопитающим?",
+      "answer": "Летучая мышь",
+      "wrong": [
+       "Лягушка",
+       "Чёрный дрозд",
+       "Форель"
+      ]
+     },
+     "a8TQFLY3oubP": {
+      "prompt": "Как называется молодая лягушка, которая ещё живёт в воде и имеет хвост?",
+      "answer": "Головастик",
+      "wrong": [
+       "Гусеница",
+       "Куколка",
+       "Цыплёнок"
+      ]
+     },
+     "mH3BHmq3xaC9": {
+      "prompt": "Какое хвойное дерево осенью сбрасывает хвою?",
+      "answer": "Лиственница",
+      "wrong": [
+       "Ель",
+       "Пихта",
+       "Сосна"
+      ]
+     },
+     "p6HO18nC2rP_": {
+      "prompt": "Лист → гусеница → синица → ? Кто ест синицу?",
+      "answer": "Ястреб-перепелятник",
+      "wrong": [
+       "Дождевой червь",
+       "Улитка",
+       "Божья коровка"
+      ]
+     },
+     "4OQS38NUhgx1": {
+      "prompt": "Какая птица активна ночью?",
+      "answer": "Серая неясыть",
+      "wrong": [
+       "Чёрный дрозд",
+       "Воробей",
+       "Дятел"
+      ]
+     },
+     "0CDAClnh6em0": {
+      "prompt": "Какая часть растения берёт воду из почвы?",
+      "answer": "Корень",
+      "wrong": [
+       "Цветок",
+       "Лист",
+       "Стебель"
+      ]
+     },
+     "TsDOwSkpA0rW": {
+      "prompt": "Что делают ласточки осенью?",
+      "answer": "Улетают в Африку",
+      "wrong": [
+       "Впадают в спячку",
+       "Зарываются в землю",
+       "Становятся белыми"
+      ]
+     },
+     "eKA08RFgxHwQ": {
+      "prompt": "Сколько чувств у человека?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "7",
+       "10"
+      ]
+     },
+     "9o5bBJXGnimI": {
+      "prompt": "Какой орган качает кровь по всему телу?",
+      "answer": "Сердце",
+      "wrong": [
+       "Лёгкие",
+       "Желудок",
+       "Печень"
+      ]
+     },
+     "rTr1jnAqoGi8": {
+      "prompt": "Каким органом мы дышим?",
+      "answer": "Лёгкими",
+      "wrong": [
+       "Сердцем",
+       "Желудком",
+       "Почками"
+      ]
+     },
+     "w2bRNGJOAWJM": {
+      "prompt": "Сколько молочных зубов у ребёнка?",
+      "answer": "20",
+      "wrong": [
+       "10",
+       "28",
+       "32"
+      ]
+     },
+     "VayJPUt727N4": {
+      "prompt": "Сколько зубов у взрослого вместе с зубами мудрости?",
+      "answer": "32",
+      "wrong": [
+       "20",
+       "24",
+       "40"
+      ]
+     },
+     "md5mRflxPKlu": {
+      "prompt": "Что защищает мозг?",
+      "answer": "Череп",
+      "wrong": [
+       "Рёбра",
+       "Таз",
+       "Коленная чашечка"
+      ]
+     },
+     "ZsDTCO-1ahet": {
+      "prompt": "Какой орган самый большой в теле человека?",
+      "answer": "Кожа",
+      "wrong": [
+       "Сердце",
+       "Лёгкие",
+       "Желудок"
+      ]
+     },
+     "PvJmmB4vaZ7f": {
+      "prompt": "Сколько времени нужно чистить зубы?",
+      "answer": "2 минуты",
+      "wrong": [
+       "10 секунд",
+       "30 секунд",
+       "20 минут"
+      ]
+     },
+     "AT8JBqnAAFGC": {
+      "prompt": "Что, согласно пищевой пирамиде, нужно пить больше всего?",
+      "answer": "Воду",
+      "wrong": [
+       "Фруктовый сироп",
+       "Колу",
+       "Холодный чай"
+      ]
+     },
+     "FXWC4dsyYJP6": {
+      "prompt": "Что соединяет две кости так, чтобы они могли двигаться?",
+      "answer": "Сустав",
+      "wrong": [
+       "Нерв",
+       "Вена",
+       "Волос"
+      ]
+     },
+     "u8wF2hsmjxfJ": {
+      "prompt": "При какой температуре замерзает вода?",
+      "answer": "0 °C",
+      "wrong": [
+       "10 °C",
+       "−10 °C",
+       "100 °C"
+      ]
+     },
+     "pOY2XAZ8XlXf": {
+      "prompt": "При какой температуре кипит вода на уровне моря?",
+      "answer": "100 °C",
+      "wrong": [
+       "50 °C",
+       "0 °C",
+       "200 °C"
+      ]
+     },
+     "6eDXMaXvvECD": {
+      "prompt": "Вода может быть твёрдой, жидкой или …?",
+      "answer": "газообразной",
+      "wrong": [
+       "деревянной",
+       "магнитной",
+       "электрической"
+      ]
+     },
+     "4mB3Ktzmotll": {
+      "prompt": "Что образуется, когда водяной пар остывает высоко в воздухе?",
+      "answer": "Облака",
+      "wrong": [
+       "Ветер",
+       "Молнии",
+       "Радуги"
+      ]
+     },
+     "QzKEvA_lVQeP": {
+      "prompt": "Что притягивает магнит?",
+      "answer": "Железный гвоздь",
+      "wrong": [
+       "Деревянную бусину",
+       "Пластиковую ложку",
+       "Лист бумаги"
+      ]
+     },
+     "aeyzsUZ4CZF6": {
+      "prompt": "Когда загорается лампочка в электрической цепи?",
+      "answer": "Когда цепь замкнута",
+      "wrong": [
+       "Когда цепь разомкнута",
+       "Когда батарейка разряжена",
+       "Когда посередине кусок дерева"
+      ]
+     },
+     "URpHRn7athm4": {
+      "prompt": "Какой материал проводит ток?",
+      "answer": "Медь",
+      "wrong": [
+       "Резина",
+       "Дерево",
+       "Стекло"
+      ]
+     },
+     "qWBxJ5XzGMHH": {
+      "prompt": "Чем измеряют температуру?",
+      "answer": "Термометром",
+      "wrong": [
+       "Барометром",
+       "Компасом",
+       "Весами"
+      ]
+     },
+     "nDF6khfhgMvt": {
+      "prompt": "С какой стороны солнце появляется утром?",
+      "answer": "С востока",
+      "wrong": [
+       "С запада",
+       "С севера",
+       "С юга"
+      ]
+     },
+     "C7jdueqlj1xO": {
+      "prompt": "Сколько времени нужно Земле, чтобы один раз обойти вокруг Солнца?",
+      "answer": "1 год",
+      "wrong": [
+       "1 день",
+       "1 неделя",
+       "1 месяц"
+      ]
+     },
+     "9Ita2XbZT6l2": {
+      "prompt": "Какая река вытекает из Цюрихского озера в городе Цюрихе?",
+      "answer": "Лиммат",
+      "wrong": [
+       "Рейн",
+       "Аре",
+       "Ройс"
+      ]
+     },
+     "fvsiTY1noXLg": {
+      "prompt": "Как называется гора у самого Цюриха?",
+      "answer": "Ютлиберг",
+      "wrong": [
+       "Пилатус",
+       "Сентис",
+       "Риги"
+      ]
+     },
+     "HC3v-OGm_G2Z": {
+      "prompt": "Что сжигают на празднике Sechseläuten?",
+      "answer": "Снеговика Böögg",
+      "wrong": [
+       "Рождественскую ёлку",
+       "Деревянного дракона",
+       "Старую лодку"
+      ]
+     },
+     "KvxJ7aKM2yuy": {
+      "prompt": "Как римляне называли Цюрих?",
+      "answer": "Турикум",
+      "wrong": [
+       "Виндонисса",
+       "Авентикум",
+       "Августа Раурика"
+      ]
+     },
+     "CiNVb_UUKynB": {
+      "prompt": "Кто жил у Цюрихского озера около 5000 лет назад в домах на высоких столбах?",
+      "answer": "Жители свайных поселений",
+      "wrong": [
+       "Римляне",
+       "Рыцари",
+       "Динозавры"
+      ]
+     },
+     "LisUbta6QKxn": {
+      "prompt": "Сколько кантонов в Швейцарии?",
+      "answer": "26",
+      "wrong": [
+       "20",
+       "23",
+       "30"
+      ]
+     },
+     "021J7e5bIBjI": {
+      "prompt": "В каком кантоне находится Винтертур?",
+      "answer": "Цюрих",
+      "wrong": [
+       "Тургау",
+       "Санкт-Галлен",
+       "Шаффхаузен"
+      ]
+     },
+     "oqW-merLMmdy": {
+      "prompt": "Какой язык не является государственным языком Швейцарии?",
+      "answer": "Английский",
+      "wrong": [
+       "Ретороманский",
+       "Итальянский",
+       "Французский"
+      ]
+     },
+     "r2gWyD7ti0Wn": {
+      "prompt": "Куда выбрасывают пустую ПЭТ-бутылку?",
+      "answer": "В пункт сбора ПЭТ",
+      "wrong": [
+       "В компост",
+       "В контейнер для стекла",
+       "В лес"
+      ]
+     },
+     "gdx2_xjsTB5O": {
+      "prompt": "Что празднует Швейцария 1 августа?",
+      "answer": "Национальный праздник",
+      "wrong": [
+       "Новый год",
+       "Начало весны",
+       "Конец учебного года"
+      ]
+     },
+     "3IusRKw572VI": {
+      "prompt": "Что можно разделить с помощью сита?",
+      "answer": "Песок и камешки",
+      "wrong": [
+       "Соль и воду",
+       "Сахар и чай",
+       "Сироп и воду"
+      ]
+     },
+     "qTxgWOk2Pbiv": {
+      "prompt": "Как получить соль обратно из солёной воды?",
+      "answer": "Дать воде испариться",
+      "wrong": [
+       "Потрясти её",
+       "Помешать её магнитом",
+       "Процедить через сито"
+      ]
+     },
+     "xsvgQAyy7KOb": {
+      "prompt": "Почему гитарная струна издаёт звук?",
+      "answer": "Она колеблется",
+      "wrong": [
+       "Она нагревается",
+       "Она становится магнитной",
+       "Она светится"
+      ]
+     },
+     "ZAfyW2XEFWK4": {
+      "prompt": "Как появляется тень?",
+      "answer": "Предмет загораживает свет",
+      "wrong": [
+       "Свет меняет цвет",
+       "Воздух темнеет",
+       "Земля остывает"
+      ]
+     },
+     "Ix5Fbpb02zSC": {
+      "prompt": "Какое растение растёт в пруду?",
+      "answer": "Кувшинка",
+      "wrong": [
+       "Кактус",
+       "Эдельвейс",
+       "Подсолнух"
+      ]
+     },
+     "Fh2uJDQOLxpe": {
+      "prompt": "Какое животное рыхлит почву и делает её плодородной?",
+      "answer": "Дождевой червь",
+      "wrong": [
+       "Комар",
+       "Муха",
+       "Оса"
+      ]
+     },
+     "kOWRek7P3LZa": {
+      "prompt": "Какой материал дала нам природа?",
+      "answer": "Шерсть",
+      "wrong": [
+       "Пластик",
+       "Нейлон",
+       "Пенопласт"
+      ]
+     },
+     "bR6jAavYXXnT": {
+      "prompt": "Как называется превращение льда в воду?",
+      "answer": "Таяние",
+      "wrong": [
+       "Замерзание",
+       "Испарение",
+       "Конденсация"
+      ]
+     },
+     "_yEvQ-b9XBUv": {
+      "prompt": "Почему мяч, который катится по траве, замедляется и останавливается?",
+      "answer": "Из-за трения",
+      "wrong": [
+       "Из-за магнетизма",
+       "Потому что устаёт",
+       "Потому что солнце его тормозит"
+      ]
+     },
+     "KzGVJRypM8xi": {
+      "prompt": "Что пчёлы переносят с цветка на цветок?",
+      "answer": "Пыльцу",
+      "wrong": [
+       "Воду",
+       "Семена",
+       "Листья"
+      ]
+     },
+     "uDkp-ygHMcRq": {
+      "prompt": "Какая планета ближе всего к Солнцу?",
+      "answer": "Меркурий",
+      "wrong": [
+       "Земля",
+       "Марс",
+       "Юпитер"
+      ]
+     },
+     "rhY1ZnxH4flv": {
+      "prompt": "Какая планета самая большая?",
+      "answer": "Юпитер",
+      "wrong": [
+       "Земля",
+       "Марс",
+       "Венера"
+      ]
+     },
+     "exsVyTtJGx7I": {
+      "prompt": "Что такое Солнце?",
+      "answer": "Звезда",
+      "wrong": [
+       "Планета",
+       "Луна",
+       "Комета"
+      ]
+     },
+     "jaKCSrQ1EYpx": {
+      "prompt": "Почему Луна светит ночью?",
+      "answer": "Она отражает солнечный свет",
+      "wrong": [
+       "Она горит",
+       "На ней стоят лампы",
+       "Она звезда"
+      ]
+     },
+     "Z31BlZ8HSJv5": {
+      "prompt": "Почему бывают день и ночь?",
+      "answer": "Земля вращается вокруг своей оси",
+      "wrong": [
+       "Солнце выключается",
+       "Облака закрывают Солнце",
+       "Луна закрывает Солнце"
+      ]
+     },
+     "3aojQ5GcJsJD": {
+      "prompt": "Что нужно огню, чтобы гореть?",
+      "answer": "Воздух",
+      "wrong": [
+       "Вода",
+       "Песок",
+       "Лёд"
+      ]
+     },
+     "mlte1H5gUfS8": {
+      "prompt": "Кто превращает опавшие листья в новую землю?",
+      "answer": "Маленькие почвенные животные, грибы и бактерии",
+      "wrong": [
+       "Ветер",
+       "Снег",
+       "Луна"
+      ]
+     },
+     "2avJQJsaHziL": {
+      "prompt": "Что из этого горная порода?",
+      "answer": "Гранит",
+      "wrong": [
+       "Дерево",
+       "Пластик",
+       "Бумага"
+      ]
+     },
+     "ZLccHlDE3szX": {
+      "prompt": "Куда показывает стрелка компаса?",
+      "answer": "На север",
+      "wrong": [
+       "На солнце",
+       "Вниз",
+       "На ближайший дом"
+      ]
+     },
+     "786hOtbCBxnE": {
+      "prompt": "Как называется превращение воды в газ?",
+      "answer": "Испарение",
+      "wrong": [
+       "Замерзание",
+       "Таяние",
+       "Конденсация"
+      ]
+     }
+    }
    }
   }
  }

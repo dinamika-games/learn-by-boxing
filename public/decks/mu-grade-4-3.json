@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 4. razred · Kviz 3",
+    "description": "60 pitanja za 4. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-4-3-quiz": "Kviz 3"
+    },
+    "cards": {
+     "Ns_IHPGutO5S": {
+      "prompt": "Koja ptica polaže jaja u tuđa gnijezda?",
+      "answer": "Kukavica",
+      "wrong": [
+       "Kos",
+       "Vrabac",
+       "Golub"
+      ]
+     },
+     "DrjK_kmJ2ENC": {
+      "prompt": "Kako se zove mladunče srne?",
+      "answer": "Lane",
+      "wrong": [
+       "Ždrijebe",
+       "Tele",
+       "Prasić"
+      ]
+     },
+     "GB50KTphre_7": {
+      "prompt": "Što gradi dabar?",
+      "answer": "Brane od grana",
+      "wrong": [
+       "Gnijezda u krošnjama",
+       "Pećine od snijega",
+       "Mreže od niti"
+      ]
+     },
+     "dlRfOVCSOoEK": {
+      "prompt": "Kako se zove zimsko stanje žaba i guštera, kada se nikako ne mogu pomaknuti?",
+      "answer": "Zimska ukočenost",
+      "wrong": [
+       "Zimski san",
+       "Zimsko mirovanje",
+       "Ljetni san"
+      ]
+     },
+     "_Ge1-oVf8EYg": {
+      "prompt": "Koja životinja zimi miruje i s vremena na vrijeme se probudi da jede?",
+      "answer": "Vjeverica",
+      "wrong": [
+       "Jež",
+       "Žaba",
+       "Lastavica"
+      ]
+     },
+     "l0Ai3vpGvgOV": {
+      "prompt": "Zašto lišće u jesen postaje žuto i crveno?",
+      "answer": "Drvo povlači zelenu boju natrag iz listova",
+      "wrong": [
+       "Kiša ga oboji",
+       "Ptice ga obojaju",
+       "Sunce ga spali"
+      ]
+     },
+     "Szuut5W8NVFP": {
+      "prompt": "Koja je biljka otrovna?",
+      "answer": "Naprstak",
+      "wrong": [
+       "Maslačak",
+       "Tratinčica",
+       "Kopriva"
+      ]
+     },
+     "lk5BoLFzbP31": {
+      "prompt": "Kako maslačak raznosi svoje sjemenke?",
+      "answer": "Vjetrom",
+      "wrong": [
+       "Kišom",
+       "Praskom",
+       "Nikako"
+      ]
+     },
+     "T0v0W3Mwqx0d": {
+      "prompt": "Koliko krila ima pčela?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     "JWqTS1TqnN9S": {
+      "prompt": "Što proizvode pčele?",
+      "answer": "Med i vosak",
+      "wrong": [
+       "Mlijeko",
+       "Svilu",
+       "Šećer"
+      ]
+     },
+     "-tYvtPrCZt0I": {
+      "prompt": "Kako se zovu životinje bez kostiju u leđima, poput puža?",
+      "answer": "Beskralješnjaci",
+      "wrong": [
+       "Kralješnjaci",
+       "Sisari",
+       "Ptice"
+      ]
+     },
+     "YnPKkBRoW7YV": {
+      "prompt": "Koja životinja jede lisne uši i zato je korisna u vrtu?",
+      "answer": "Bubamara",
+      "wrong": [
+       "Puž golać",
+       "Miš",
+       "Koloradska zlatica"
+      ]
+     },
+     "cW_jyq0tyrhD": {
+      "prompt": "Kako se zove niz kostiju u našim leđima?",
+      "answer": "Kralježnica",
+      "wrong": [
+       "Grudni koš",
+       "Karlica",
+       "Ključna kost"
+      ]
+     },
+     "6WRu51hJQIzV": {
+      "prompt": "Što štite rebra?",
+      "answer": "Srce i pluća",
+      "wrong": [
+       "Mozak",
+       "Koljena",
+       "Oči"
+      ]
+     },
+     "FuxfOUDapmrV": {
+      "prompt": "Što pokreće naše kosti?",
+      "answer": "Mišići",
+      "wrong": [
+       "Koža",
+       "Kosa",
+       "Nokti"
+      ]
+     },
+     "V7pxaRFC2hpd": {
+      "prompt": "Kako se zove obojeni dio oka?",
+      "answer": "Šarenica",
+      "wrong": [
+       "Zjenica",
+       "Leća",
+       "Trepavica"
+      ]
+     },
+     "EEnbzHHf7rmG": {
+      "prompt": "Gdje možeš dobro osjetiti puls?",
+      "answer": "Na ručnom zglobu",
+      "wrong": [
+       "U kosi",
+       "Na noktima",
+       "Na vrhu nosa"
+      ]
+     },
+     "OoPlZEcf5Xc0": {
+      "prompt": "Koja namirnica sadrži mnogo proteina?",
+      "answer": "Jaja",
+      "wrong": [
+       "Jabuke",
+       "Krastavci",
+       "Šećer"
+      ]
+     },
+     "YRdGxt7Nmvm2": {
+      "prompt": "Što sadrži mnogo vitamina C?",
+      "answer": "Narandža",
+      "wrong": [
+       "Kruh",
+       "Maslac",
+       "Šećer"
+      ]
+     },
+     "kEeGHh6mUhXK": {
+      "prompt": "Što te ljeti najbolje štiti od opeklina od sunca?",
+      "answer": "Krema za sunčanje, šešir i hlad",
+      "wrong": [
+       "Jesti puno sladoleda",
+       "Skinuti majicu",
+       "Spavati na podnevnom suncu"
+      ]
+     },
+     "Ov6NKKW4-7xw": {
+      "prompt": "Koji broj zoveš u Švicarskoj za hitnu pomoć?",
+      "answer": "144",
+      "wrong": [
+       "117",
+       "118",
+       "911"
+      ]
+     },
+     "4TRcc3SOW8C0": {
+      "prompt": "Koji broj zoveš u Švicarskoj kada gori?",
+      "answer": "118",
+      "wrong": [
+       "117",
+       "144",
+       "911"
+      ]
+     },
+     "vVsd3zHzFt9v": {
+      "prompt": "Što se otapa u vodi?",
+      "answer": "Šećer",
+      "wrong": [
+       "Pijesak",
+       "Ulje",
+       "Kamenčići"
+      ]
+     },
+     "oUAJzeDVr9ZL": {
+      "prompt": "Što se dogodi kada uliješ ulje u vodu?",
+      "answer": "Ulje pluta na vrhu",
+      "wrong": [
+       "Ulje potone na dno",
+       "Ulje postane voda",
+       "Ulje postane čvrsto"
+      ]
+     },
+     "GQvWm6F6OSE5": {
+      "prompt": "Što je plin na sobnoj temperaturi?",
+      "answer": "Zrak",
+      "wrong": [
+       "Mlijeko",
+       "Drvo",
+       "Maslac"
+      ]
+     },
+     "JEvOEDlZfZUA": {
+      "prompt": "Koji je predmet elastičan?",
+      "answer": "Gumica",
+      "wrong": [
+       "Prozorsko staklo",
+       "Kamen",
+       "Kreda"
+      ]
+     },
+     "t0n-B2OXw4HR": {
+      "prompt": "Koji pol privlači sjeverni pol drugog magneta?",
+      "answer": "Južni pol",
+      "wrong": [
+       "Sjeverni pol",
+       "Sredina",
+       "Nijedan"
+      ]
+     },
+     "cfibgPSiUJf5": {
+      "prompt": "Koji uređaj pretvara struju u kretanje?",
+      "answer": "Elektromotor",
+      "wrong": [
+       "Baterija",
+       "Lampa",
+       "Solarna ćelija"
+      ]
+     },
+     "ignfvKLvIixj": {
+      "prompt": "Što radi solarna ćelija?",
+      "answer": "Pretvara sunčevu svjetlost u struju",
+      "wrong": [
+       "Pretvara vodu u led",
+       "Skuplja kišnicu",
+       "Pravi vjetar"
+      ]
+     },
+     "a_7bUIu3HVf9": {
+      "prompt": "Kako se zove jednostavna mašina s kotačićima i užetom, kojom se teške stvari lakše dižu?",
+      "answer": "Koloturnik",
+      "wrong": [
+       "Poluga",
+       "Vijak",
+       "Klin"
+      ]
+     },
+     "GXrV4aThy8V-": {
+      "prompt": "Zašto čaj u termosici dugo ostaje topao?",
+      "answer": "Jedva propušta toplotu van",
+      "wrong": [
+       "Grije čaj",
+       "Iznutra je od drveta",
+       "Magnetska je"
+      ]
+     },
+     "9Y0lEZA5xHn1": {
+      "prompt": "Zašto nas više slojeva odjeće zimi grije?",
+      "answer": "Zrak između slojeva zadržava toplotu",
+      "wrong": [
+       "Teški su",
+       "Šareni su",
+       "Provode struju"
+      ]
+     },
+     "AKWRqu9l1pbW": {
+      "prompt": "Od čega se pravi papir?",
+      "answer": "Od drveta",
+      "wrong": [
+       "Od pijeska",
+       "Od nafte",
+       "Od kamena"
+      ]
+     },
+     "3ukwE_Rij3sn": {
+      "prompt": "Od čega se plastika najčešće pravi?",
+      "answer": "Od nafte",
+      "wrong": [
+       "Od drveta",
+       "Od pijeska",
+       "Od vune"
+      ]
+     },
+     "HZ7HtMiDNmsF": {
+      "prompt": "Što mjeri barometar?",
+      "answer": "Pritisak zraka",
+      "wrong": [
+       "Temperaturu",
+       "Jačinu vjetra",
+       "Količinu kiše"
+      ]
+     },
+     "bR_5IPGjIhiK": {
+      "prompt": "Čime mjeriš koliko je vode palo s neba?",
+      "answer": "Kišomjerom",
+      "wrong": [
+       "Termometrom",
+       "Vjetrokazom",
+       "Kompasom"
+      ]
+     },
+     "9sXhM7a-A07_": {
+      "prompt": "Što pokazuje vjetrokaz?",
+      "answer": "Odakle puše",
+      "wrong": [
+       "Koliko je toplo",
+       "Koliko je sati",
+       "Hoće li uskoro padati kiša"
+      ]
+     },
+     "Camidn27NhRx": {
+      "prompt": "Što je Föhn u Švicarskoj?",
+      "answer": "Topao, suh vjetar iz Alpa",
+      "wrong": [
+       "Hladna kiša",
+       "Gusta magla",
+       "Snježna oluja"
+      ]
+     },
+     "EOe7pQz4awUV": {
+      "prompt": "Kada je kod nas najkraći dan u godini?",
+      "answer": "Oko 21. decembra",
+      "wrong": [
+       "Oko 21. juna",
+       "1. januara",
+       "Oko 21. marta"
+      ]
+     },
+     "zplcJnU9FQ2v": {
+      "prompt": "Zašto je kod nas ljeti toplije nego zimi?",
+      "answer": "Sunce je više i duže sija",
+      "wrong": [
+       "Zemlja je bliže suncu",
+       "Sunce je ljeti veće",
+       "Ljeti nema vjetra"
+      ]
+     },
+     "iuw0p-F6mXX9": {
+      "prompt": "Što je magla?",
+      "answer": "Oblak pri tlu",
+      "wrong": [
+       "Dim",
+       "Prašina",
+       "Sitan snijeg"
+      ]
+     },
+     "3n997kKU7VAm": {
+      "prompt": "Kako se zove kada mjesec nikako ne vidiš?",
+      "answer": "Mlađak",
+      "wrong": [
+       "Pun mjesec",
+       "Polumjesec",
+       "Srp mjeseca"
+      ]
+     },
+     "MufIkoFMcr7Z": {
+      "prompt": "Što pokazuje razmjer karte?",
+      "answer": "Koliko je sve umanjeno",
+      "wrong": [
+       "Koliko je karta stara",
+       "Koliko je tamo toplo",
+       "Koliko ljudi tamo živi"
+      ]
+     },
+     "GJPo3RF4kwTM": {
+      "prompt": "Koje su boje jezera i rijeke na karti?",
+      "answer": "Plave",
+      "wrong": [
+       "Zelene",
+       "Smeđe",
+       "Crvene"
+      ]
+     },
+     "mr2qwZEcmZhp": {
+      "prompt": "Što pokazuju izohipse na karti?",
+      "answer": "Koliko je teren visok",
+      "wrong": [
+       "Gdje su putevi",
+       "Gdje su granice",
+       "Kuda prolazi željeznica"
+      ]
+     },
+     "tamJMzYH-WCl": {
+      "prompt": "Gdje je obično sjever na karti?",
+      "answer": "Gore",
+      "wrong": [
+       "Dolje",
+       "Lijevo",
+       "Desno"
+      ]
+     },
+     "4PRaEgc5rLd-": {
+      "prompt": "Koje su boje putokazi za pješačke staze u Švicarskoj?",
+      "answer": "Žute",
+      "wrong": [
+       "Crvene",
+       "Zelene",
+       "Ljubičaste"
+      ]
+     },
+     "HOFvqaH2es6q": {
+      "prompt": "Koje je najveće jezero koje se cijelo nalazi u Švicarskoj?",
+      "answer": "Neuchâtelsko jezero",
+      "wrong": [
+       "Ciriško jezero",
+       "Ženevsko jezero",
+       "Vierwaldstättersko jezero"
+      ]
+     },
+     "aQdsRB3nJYvl": {
+      "prompt": "Što se događa s ledenjacima u Alpama jer je sve toplije?",
+      "answer": "Tope se i smanjuju",
+      "wrong": [
+       "Rastu",
+       "Ostaju isti",
+       "Postaju zeleni"
+      ]
+     },
+     "PbYWjo12DRYc": {
+      "prompt": "Kako se zovu velike stijene koje su ledenjaci iz ledenog doba donijeli na Središnju visoravan?",
+      "answer": "Eratični blokovi",
+      "wrong": [
+       "Oblutci",
+       "Meteoriti",
+       "Vulkansko kamenje"
+      ]
+     },
+     "-fTmvCou6wn0": {
+      "prompt": "Što je bio ceh u starom Zürichu?",
+      "answer": "Udruženje zanatlija",
+      "wrong": [
+       "Crkvena pjesma",
+       "Dvorac",
+       "Brod"
+      ]
+     },
+     "Qyx6qHSxEn8U": {
+      "prompt": "Što su Rimljani donijeli u Švicarsku?",
+      "answer": "Kamene ceste i kupališta",
+      "wrong": [
+       "Željeznicu",
+       "Struju",
+       "Telefon"
+      ]
+     },
+     "6H1gQAKcf72-": {
+      "prompt": "Čime su djeca nekada pisala u školi?",
+      "answer": "Pisaljkom na kamenoj pločici",
+      "wrong": [
+       "Tabletom",
+       "Laptopom",
+       "Mobitelom"
+      ]
+     },
+     "ledQZm8b-bcQ": {
+      "prompt": "Kojim putem ide mlijeko prije nego što ga kupiš?",
+      "answer": "Krava → mljekara → trgovina",
+      "wrong": [
+       "Trgovina → krava → mljekara",
+       "Mljekara → trgovina → krava",
+       "Krava → trgovina → mljekara"
+      ]
+     },
+     "x1YsBLOdOt5D": {
+      "prompt": "Od koje se žitarice peče najviše našeg kruha?",
+      "answer": "Pšenica",
+      "wrong": [
+       "Riža",
+       "Kukuruz",
+       "Zob"
+      ]
+     },
+     "-HIW-a7SHNx-": {
+      "prompt": "Koje povrće raste pod zemljom?",
+      "answer": "Mrkva",
+      "wrong": [
+       "Paradajz",
+       "Krastavac",
+       "Zelena salata"
+      ]
+     },
+     "BOCA26tgv3mJ": {
+      "prompt": "Koje voće ljeti možeš ubrati svježe sa švicarskih stabala?",
+      "answer": "Trešnje",
+      "wrong": [
+       "Banane",
+       "Ananase",
+       "Manga"
+      ]
+     },
+     "WftRAwtcnlpi": {
+      "prompt": "Tko odlučuje na općinskoj skupštini u mnogim općinama?",
+      "answer": "Građani s pravom glasa",
+      "wrong": [
+       "Kralj",
+       "Školska djeca",
+       "Policija"
+      ]
+     },
+     "pC1V3EfnnA6b": {
+      "prompt": "U kojem gradu rade Savezno vijeće i parlament?",
+      "answer": "Bern",
+      "wrong": [
+       "Zürich",
+       "Ženeva",
+       "Bazel"
+      ]
+     },
+     "Xo4loFtREXyE": {
+      "prompt": "Kakvog je oblika švicarska zastava?",
+      "answer": "Kvadratna",
+      "wrong": [
+       "Pravokutna",
+       "Trokutasta",
+       "Okrugla"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 4-t · Kuiz 3",
+    "description": "60 pyetje për klasën e 4-t në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-4-3-quiz": "Kuiz 3"
+    },
+    "cards": {
+     "Ns_IHPGutO5S": {
+      "prompt": "Cili zog i lë vezët në folezat e zogjve të tjerë?",
+      "answer": "Qyqja",
+      "wrong": [
+       "Mëllenja",
+       "Harabeli",
+       "Pëllumbi"
+      ]
+     },
+     "DrjK_kmJ2ENC": {
+      "prompt": "Si quhet i vogli i kaprollit?",
+      "answer": "Drenusha",
+      "wrong": [
+       "Mëzi",
+       "Viçi",
+       "Gici"
+      ]
+     },
+     "GB50KTphre_7": {
+      "prompt": "Çfarë ndërton kastori?",
+      "answer": "Diga me degë",
+      "wrong": [
+       "Fole në majë të pemëve",
+       "Shpella prej bore",
+       "Rrjeta me fije"
+      ]
+     },
+     "dlRfOVCSOoEK": {
+      "prompt": "Si quhet gjendja dimërore e bretkosave dhe e hardhucave, kur nuk lëvizin fare?",
+      "answer": "Ngurtësimi dimëror",
+      "wrong": [
+       "Gjumi dimëror",
+       "Pushimi dimëror",
+       "Gjumi veror"
+      ]
+     },
+     "_Ge1-oVf8EYg": {
+      "prompt": "Cila kafshë bën pushim dimëror dhe zgjohet herë pas here për të ngrënë?",
+      "answer": "Ketri",
+      "wrong": [
+       "Iriqi",
+       "Bretkosa",
+       "Dallëndyshja"
+      ]
+     },
+     "l0Ai3vpGvgOV": {
+      "prompt": "Pse gjethet bëhen të verdha e të kuqe në vjeshtë?",
+      "answer": "Pema e merr mbrapsht të gjelbrën nga gjethet",
+      "wrong": [
+       "Shiu i ngjyros",
+       "Zogjtë i lyejnë",
+       "Dielli i djeg"
+      ]
+     },
+     "Szuut5W8NVFP": {
+      "prompt": "Cila bimë është helmuese?",
+      "answer": "Dixhitalja",
+      "wrong": [
+       "Luleradhiqja",
+       "Margarita",
+       "Hithra"
+      ]
+     },
+     "lk5BoLFzbP31": {
+      "prompt": "Si i përhap luleradhiqja farat e saj?",
+      "answer": "Me erën",
+      "wrong": [
+       "Me shiun",
+       "Me një shpërthim",
+       "Nuk i përhap fare"
+      ]
+     },
+     "T0v0W3Mwqx0d": {
+      "prompt": "Sa krahë ka një bletë?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     "JWqTS1TqnN9S": {
+      "prompt": "Çfarë prodhojnë bletët?",
+      "answer": "Mjaltë dhe dyll",
+      "wrong": [
+       "Qumësht",
+       "Mëndafsh",
+       "Sheqer"
+      ]
+     },
+     "-tYvtPrCZt0I": {
+      "prompt": "Si quhen kafshët pa shtyllë kurrizore, si kërmilli?",
+      "answer": "Jovertebrorët",
+      "wrong": [
+       "Vertebrorët",
+       "Gjitarët",
+       "Zogjtë"
+      ]
+     },
+     "YnPKkBRoW7YV": {
+      "prompt": "Cila kafshë ha morrat e bimëve dhe prandaj është e dobishme në kopsht?",
+      "answer": "Mollëkuqja",
+      "wrong": [
+       "Kërmilli pa guaskë",
+       "Miu",
+       "Brumbulli i patates"
+      ]
+     },
+     "cW_jyq0tyrhD": {
+      "prompt": "Si quhet rreshti i kockave në shpinën tonë?",
+      "answer": "Shtylla kurrizore",
+      "wrong": [
+       "Kafazi i kraharorit",
+       "Legeni",
+       "Klavikula"
+      ]
+     },
+     "6WRu51hJQIzV": {
+      "prompt": "Çfarë mbrojnë brinjët?",
+      "answer": "Zemrën dhe mushkëritë",
+      "wrong": [
+       "Trurin",
+       "Gjunjët",
+       "Sytë"
+      ]
+     },
+     "FuxfOUDapmrV": {
+      "prompt": "Çfarë i lëviz kockat tona?",
+      "answer": "Muskujt",
+      "wrong": [
+       "Lëkura",
+       "Flokët",
+       "Thonjtë"
+      ]
+     },
+     "V7pxaRFC2hpd": {
+      "prompt": "Si quhet pjesa me ngjyrë e syrit?",
+      "answer": "Irisi",
+      "wrong": [
+       "Bebëza",
+       "Thjerrëza",
+       "Qerpiku"
+      ]
+     },
+     "EEnbzHHf7rmG": {
+      "prompt": "Ku e ndjen mirë pulsin?",
+      "answer": "Te kyçi i dorës",
+      "wrong": [
+       "Te flokët",
+       "Te thonjtë",
+       "Te maja e hundës"
+      ]
+     },
+     "OoPlZEcf5Xc0": {
+      "prompt": "Cili ushqim ka shumë proteina?",
+      "answer": "Vezët",
+      "wrong": [
+       "Mollët",
+       "Kastravecët",
+       "Sheqeri"
+      ]
+     },
+     "YRdGxt7Nmvm2": {
+      "prompt": "Çfarë ka shumë vitaminë C?",
+      "answer": "Një portokall",
+      "wrong": [
+       "Buka",
+       "Gjalpi",
+       "Sheqeri"
+      ]
+     },
+     "kEeGHh6mUhXK": {
+      "prompt": "Çfarë të mbron më mirë nga djegiet e diellit në verë?",
+      "answer": "Krema mbrojtëse, kapela dhe hija",
+      "wrong": [
+       "Të hash shumë akullore",
+       "Të heqësh bluzën",
+       "Të flesh në diellin e mesditës"
+      ]
+     },
+     "Ov6NKKW4-7xw": {
+      "prompt": "Cilin numër telefonon në Zvicër për ambulancën?",
+      "answer": "144",
+      "wrong": [
+       "117",
+       "118",
+       "911"
+      ]
+     },
+     "4TRcc3SOW8C0": {
+      "prompt": "Cilin numër telefonon në Zvicër kur ka zjarr?",
+      "answer": "118",
+      "wrong": [
+       "117",
+       "144",
+       "911"
+      ]
+     },
+     "vVsd3zHzFt9v": {
+      "prompt": "Çfarë tretet në ujë?",
+      "answer": "Sheqeri",
+      "wrong": [
+       "Rëra",
+       "Vaji",
+       "Guralecët"
+      ]
+     },
+     "oUAJzeDVr9ZL": {
+      "prompt": "Çfarë ndodh kur hedh vaj në ujë?",
+      "answer": "Vaji qëndron sipër",
+      "wrong": [
+       "Vaji fundoset poshtë",
+       "Vaji bëhet ujë",
+       "Vaji ngurtësohet"
+      ]
+     },
+     "GQvWm6F6OSE5": {
+      "prompt": "Çfarë është gaz në temperaturën e dhomës?",
+      "answer": "Ajri",
+      "wrong": [
+       "Qumështi",
+       "Druri",
+       "Gjalpi"
+      ]
+     },
+     "JEvOEDlZfZUA": {
+      "prompt": "Cili send zgjatet kur e tërheq dhe pastaj kthehet si më parë?",
+      "answer": "Një llastik",
+      "wrong": [
+       "Një xham dritareje",
+       "Një gur",
+       "Një shkumës"
+      ]
+     },
+     "t0n-B2OXw4HR": {
+      "prompt": "Cili pol e tërheq polin verior të një magneti tjetër?",
+      "answer": "Poli jugor",
+      "wrong": [
+       "Poli verior",
+       "Mesi",
+       "Asnjëri"
+      ]
+     },
+     "cfibgPSiUJf5": {
+      "prompt": "Cila pajisje e kthen rrymën në lëvizje?",
+      "answer": "Një motor elektrik",
+      "wrong": [
+       "Një bateri",
+       "Një llambë",
+       "Një qelizë diellore"
+      ]
+     },
+     "ignfvKLvIixj": {
+      "prompt": "Çfarë bën një qelizë diellore?",
+      "answer": "E kthen dritën e diellit në rrymë",
+      "wrong": [
+       "E kthen ujin në akull",
+       "Ruan ujin e shiut",
+       "Bën erë"
+      ]
+     },
+     "a_7bUIu3HVf9": {
+      "prompt": "Si quhet një mjet i thjeshtë me rrota dhe litar, që i ngre më lehtë gjërat e rënda?",
+      "answer": "Makaraja",
+      "wrong": [
+       "Leva",
+       "Vida",
+       "Pyka"
+      ]
+     },
+     "GXrV4aThy8V-": {
+      "prompt": "Pse çaji qëndron gjatë i ngrohtë në një termos?",
+      "answer": "Ai mezi e lë nxehtësinë të dalë",
+      "wrong": [
+       "E ngroh çajin",
+       "Brenda është prej druri",
+       "Është magnetik"
+      ]
+     },
+     "9Y0lEZA5xHn1": {
+      "prompt": "Pse disa shtresa rrobash të mbajnë ngrohtë në dimër?",
+      "answer": "Ajri mes shtresave e mban nxehtësinë",
+      "wrong": [
+       "Janë të rënda",
+       "Janë shumëngjyrëshe",
+       "Përçojnë rrymë"
+      ]
+     },
+     "AKWRqu9l1pbW": {
+      "prompt": "Prej çfarë bëhet letra?",
+      "answer": "Prej druri",
+      "wrong": [
+       "Prej rëre",
+       "Prej nafte",
+       "Prej guri"
+      ]
+     },
+     "3ukwE_Rij3sn": {
+      "prompt": "Prej çfarë bëhet zakonisht plastika?",
+      "answer": "Prej nafte",
+      "wrong": [
+       "Prej druri",
+       "Prej rëre",
+       "Prej leshi"
+      ]
+     },
+     "HZ7HtMiDNmsF": {
+      "prompt": "Çfarë mat barometri?",
+      "answer": "Shtypjen e ajrit",
+      "wrong": [
+       "Temperaturën",
+       "Forcën e erës",
+       "Sasinë e shiut"
+      ]
+     },
+     "bR_5IPGjIhiK": {
+      "prompt": "Me çfarë mat sa ujë ka rënë nga qielli?",
+      "answer": "Me shimatës",
+      "wrong": [
+       "Me termometër",
+       "Me fluger",
+       "Me busull"
+      ]
+     },
+     "9sXhM7a-A07_": {
+      "prompt": "Çfarë tregon një fluger?",
+      "answer": "Nga vjen era",
+      "wrong": [
+       "Sa ngrohtë është",
+       "Sa është ora",
+       "Nëse do të bjerë shi së shpejti"
+      ]
+     },
+     "Camidn27NhRx": {
+      "prompt": "Çfarë është Föhn në Zvicër?",
+      "answer": "Një erë e ngrohtë dhe e thatë nga Alpet",
+      "wrong": [
+       "Një shi i ftohtë",
+       "Mjegull e dendur",
+       "Një stuhi bore"
+      ]
+     },
+     "EOe7pQz4awUV": {
+      "prompt": "Kur është te ne dita më e shkurtër e vitit?",
+      "answer": "Rreth 21 dhjetorit",
+      "wrong": [
+       "Rreth 21 qershorit",
+       "Më 1 janar",
+       "Rreth 21 marsit"
+      ]
+     },
+     "zplcJnU9FQ2v": {
+      "prompt": "Pse te ne është më ngrohtë në verë se në dimër?",
+      "answer": "Dielli është më lart dhe ndriçon më gjatë",
+      "wrong": [
+       "Toka është më afër diellit",
+       "Dielli është më i madh në verë",
+       "Në verë nuk ka erë"
+      ]
+     },
+     "iuw0p-F6mXX9": {
+      "prompt": "Çfarë është mjegulla?",
+      "answer": "Një re pranë tokës",
+      "wrong": [
+       "Tym",
+       "Pluhur",
+       "Borë e imët"
+      ]
+     },
+     "3n997kKU7VAm": {
+      "prompt": "Si quhet kur nuk e sheh fare hënën?",
+      "answer": "Hëna e re",
+      "wrong": [
+       "Hëna e plotë",
+       "Gjysmëhëna",
+       "Drapri i hënës"
+      ]
+     },
+     "MufIkoFMcr7Z": {
+      "prompt": "Çfarë tregon shkalla e një harte?",
+      "answer": "Sa është zvogëluar gjithçka",
+      "wrong": [
+       "Sa e vjetër është harta",
+       "Sa ngrohtë është atje",
+       "Sa njerëz jetojnë atje"
+      ]
+     },
+     "GJPo3RF4kwTM": {
+      "prompt": "Çfarë ngjyre kanë liqenet dhe lumenjtë në hartë?",
+      "answer": "Blu",
+      "wrong": [
+       "Jeshile",
+       "Kafe",
+       "E kuqe"
+      ]
+     },
+     "mr2qwZEcmZhp": {
+      "prompt": "Çfarë tregojnë izohipset në një hartë?",
+      "answer": "Sa i lartë është terreni",
+      "wrong": [
+       "Ku janë rrugët",
+       "Ku janë kufijtë",
+       "Ku kalon treni"
+      ]
+     },
+     "tamJMzYH-WCl": {
+      "prompt": "Ku është zakonisht veriu në hartë?",
+      "answer": "Lart",
+      "wrong": [
+       "Poshtë",
+       "Majtas",
+       "Djathtas"
+      ]
+     },
+     "4PRaEgc5rLd-": {
+      "prompt": "Çfarë ngjyre kanë shenjat e shtigjeve të ecjes në Zvicër?",
+      "answer": "Të verdha",
+      "wrong": [
+       "Të kuqe",
+       "Jeshile",
+       "Vjollcë"
+      ]
+     },
+     "HOFvqaH2es6q": {
+      "prompt": "Cili është liqeni më i madh që ndodhet i tëri në Zvicër?",
+      "answer": "Liqeni i Neuchâtelit",
+      "wrong": [
+       "Liqeni i Cyrihut",
+       "Liqeni i Gjenevës",
+       "Liqeni i Lucernës"
+      ]
+     },
+     "aQdsRB3nJYvl": {
+      "prompt": "Çfarë po ndodh me akullnajat e Alpeve, ndërsa po bëhet më ngrohtë?",
+      "answer": "Shkrihen dhe zvogëlohen",
+      "wrong": [
+       "Rriten",
+       "Mbeten njësoj",
+       "Bëhen jeshile"
+      ]
+     },
+     "PbYWjo12DRYc": {
+      "prompt": "Si quhen shkëmbinjtë e mëdhenj që akullnajat e epokës së akullit i sollën në Rrafshnaltën Zvicerane?",
+      "answer": "Blloqet erratike",
+      "wrong": [
+       "Guralecët",
+       "Meteoritët",
+       "Gurët vullkanikë"
+      ]
+     },
+     "-fTmvCou6wn0": {
+      "prompt": "Çfarë ishte një esnaf në Cyrihun e vjetër?",
+      "answer": "Një shoqatë zejtarësh",
+      "wrong": [
+       "Një këngë kishe",
+       "Një kështjellë",
+       "Një anije"
+      ]
+     },
+     "Qyx6qHSxEn8U": {
+      "prompt": "Çfarë sollën romakët në Zvicër?",
+      "answer": "Rrugë prej guri dhe banja",
+      "wrong": [
+       "Hekurudhën",
+       "Rrymën elektrike",
+       "Telefonin"
+      ]
+     },
+     "6H1gQAKcf72-": {
+      "prompt": "Me çfarë shkruanin dikur fëmijët në shkollë?",
+      "answer": "Me kalem guri mbi një pllakë rrase",
+      "wrong": [
+       "Me tablet",
+       "Me laptop",
+       "Me celular"
+      ]
+     },
+     "ledQZm8b-bcQ": {
+      "prompt": "Çfarë rruge bën qumështi para se ta blesh?",
+      "answer": "Lopë → bulmetore → dyqan",
+      "wrong": [
+       "Dyqan → lopë → bulmetore",
+       "Bulmetore → dyqan → lopë",
+       "Lopë → dyqan → bulmetore"
+      ]
+     },
+     "x1YsBLOdOt5D": {
+      "prompt": "Nga cili drithë piqet pjesa më e madhe e bukës sonë?",
+      "answer": "Gruri",
+      "wrong": [
+       "Orizi",
+       "Misri",
+       "Tërshëra"
+      ]
+     },
+     "-HIW-a7SHNx-": {
+      "prompt": "Cila perime rritet nën tokë?",
+      "answer": "Karota",
+      "wrong": [
+       "Domatja",
+       "Kastraveci",
+       "Sallata"
+      ]
+     },
+     "BOCA26tgv3mJ": {
+      "prompt": "Cilat fruta mund t'i këputësh të freskëta nga pemët në Zvicër gjatë verës?",
+      "answer": "Qershitë",
+      "wrong": [
+       "Bananet",
+       "Ananasët",
+       "Mangot"
+      ]
+     },
+     "WftRAwtcnlpi": {
+      "prompt": "Kush vendos në mbledhjen e komunës në shumë komuna?",
+      "answer": "Qytetarët me të drejtë vote",
+      "wrong": [
+       "Një mbret",
+       "Nxënësit e shkollës",
+       "Policia"
+      ]
+     },
+     "pC1V3EfnnA6b": {
+      "prompt": "Në cilin qytet punojnë Këshilli Federal dhe Parlamenti?",
+      "answer": "Berna",
+      "wrong": [
+       "Cyrihu",
+       "Gjeneva",
+       "Bazeli"
+      ]
+     },
+     "Xo4loFtREXyE": {
+      "prompt": "Çfarë forme ka flamuri zviceran?",
+      "answer": "Katror",
+      "wrong": [
+       "Drejtkëndësh",
+       "Trekëndësh",
+       "I rrumbullakët"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 4. sınıf · Test 3",
+    "description": "Zürih kantonunda 4. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-4-3-quiz": "Test 3"
+    },
+    "cards": {
+     "Ns_IHPGutO5S": {
+      "prompt": "Hangi kuş yumurtalarını başka kuşların yuvalarına bırakır?",
+      "answer": "Guguk kuşu",
+      "wrong": [
+       "Karatavuk",
+       "Serçe",
+       "Güvercin"
+      ]
+     },
+     "DrjK_kmJ2ENC": {
+      "prompt": "Karacanın yavrusuna ne denir?",
+      "answer": "Geyik yavrusu",
+      "wrong": [
+       "Tay",
+       "Buzağı",
+       "Domuz yavrusu"
+      ]
+     },
+     "GB50KTphre_7": {
+      "prompt": "Kunduz ne inşa eder?",
+      "answer": "Dallardan barajlar",
+      "wrong": [
+       "Ağaç tepelerinde yuvalar",
+       "Kardan mağaralar",
+       "İplikten ağlar"
+      ]
+     },
+     "dlRfOVCSOoEK": {
+      "prompt": "Kurbağaların ve kertenkelelerin kışın kaskatı kesildikleri duruma ne denir?",
+      "answer": "Kış uyuşukluğu",
+      "wrong": [
+       "Kış uykusu",
+       "Kış dinlenmesi",
+       "Yaz uykusu"
+      ]
+     },
+     "_Ge1-oVf8EYg": {
+      "prompt": "Hangi hayvan kış dinlenmesi yapar ve ara sıra yemek için uyanır?",
+      "answer": "Sincap",
+      "wrong": [
+       "Kirpi",
+       "Kurbağa",
+       "Kırlangıç"
+      ]
+     },
+     "l0Ai3vpGvgOV": {
+      "prompt": "Yapraklar sonbaharda neden sarı ve kırmızı olur?",
+      "answer": "Ağaç yeşil rengi yapraklardan geri alır",
+      "wrong": [
+       "Yağmur onları renklendirir",
+       "Kuşlar onları boyar",
+       "Güneş onları yakar"
+      ]
+     },
+     "Szuut5W8NVFP": {
+      "prompt": "Hangi bitki zehirlidir?",
+      "answer": "Yüksük otu",
+      "wrong": [
+       "Karahindiba",
+       "Papatya",
+       "Isırgan otu"
+      ]
+     },
+     "lk5BoLFzbP31": {
+      "prompt": "Karahindiba tohumlarını nasıl yayar?",
+      "answer": "Rüzgârla",
+      "wrong": [
+       "Yağmurla",
+       "Bir patlamayla",
+       "Hiç yaymaz"
+      ]
+     },
+     "T0v0W3Mwqx0d": {
+      "prompt": "Bir arının kaç kanadı vardır?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     "JWqTS1TqnN9S": {
+      "prompt": "Arılar ne üretir?",
+      "answer": "Bal ve balmumu",
+      "wrong": [
+       "Süt",
+       "İpek",
+       "Şeker"
+      ]
+     },
+     "-tYvtPrCZt0I": {
+      "prompt": "Salyangoz gibi, sırtında kemik dizisi olmayan hayvanlara ne denir?",
+      "answer": "Omurgasızlar",
+      "wrong": [
+       "Omurgalılar",
+       "Memeliler",
+       "Kuşlar"
+      ]
+     },
+     "YnPKkBRoW7YV": {
+      "prompt": "Hangi hayvan yaprak bitlerini yer ve bu yüzden bahçede faydalıdır?",
+      "answer": "Uğur böceği",
+      "wrong": [
+       "Sümüklü böcek",
+       "Fare",
+       "Patates böceği"
+      ]
+     },
+     "cW_jyq0tyrhD": {
+      "prompt": "Sırtımızdaki kemik dizisine ne denir?",
+      "answer": "Omurga",
+      "wrong": [
+       "Göğüs kafesi",
+       "Leğen kemiği",
+       "Köprücük kemiği"
+      ]
+     },
+     "6WRu51hJQIzV": {
+      "prompt": "Kaburgalar neyi korur?",
+      "answer": "Kalbi ve akciğerleri",
+      "wrong": [
+       "Beyni",
+       "Dizleri",
+       "Gözleri"
+      ]
+     },
+     "FuxfOUDapmrV": {
+      "prompt": "Kemiklerimizi ne hareket ettirir?",
+      "answer": "Kaslar",
+      "wrong": [
+       "Deri",
+       "Saçlar",
+       "Tırnaklar"
+      ]
+     },
+     "V7pxaRFC2hpd": {
+      "prompt": "Gözün renkli kısmına ne denir?",
+      "answer": "İris",
+      "wrong": [
+       "Göz bebeği",
+       "Mercek",
+       "Kirpik"
+      ]
+     },
+     "EEnbzHHf7rmG": {
+      "prompt": "Nabzını nerede iyi hissedersin?",
+      "answer": "Bilekte",
+      "wrong": [
+       "Saçlarda",
+       "Tırnaklarda",
+       "Burnun ucunda"
+      ]
+     },
+     "OoPlZEcf5Xc0": {
+      "prompt": "Hangi besinde çok protein vardır?",
+      "answer": "Yumurta",
+      "wrong": [
+       "Elma",
+       "Salatalık",
+       "Şeker"
+      ]
+     },
+     "YRdGxt7Nmvm2": {
+      "prompt": "Hangisinde çok C vitamini vardır?",
+      "answer": "Portakalda",
+      "wrong": [
+       "Ekmekte",
+       "Tereyağında",
+       "Şekerde"
+      ]
+     },
+     "kEeGHh6mUhXK": {
+      "prompt": "Yazın seni güneş yanığından en iyi ne korur?",
+      "answer": "Güneş kremi, şapka ve gölge",
+      "wrong": [
+       "Çok dondurma yemek",
+       "Tişörtünü çıkarmak",
+       "Öğle güneşinde uyumak"
+      ]
+     },
+     "Ov6NKKW4-7xw": {
+      "prompt": "İsviçre'de ambulans için hangi numarayı ararsın?",
+      "answer": "144",
+      "wrong": [
+       "117",
+       "118",
+       "911"
+      ]
+     },
+     "4TRcc3SOW8C0": {
+      "prompt": "İsviçre'de yangın olduğunda hangi numarayı ararsın?",
+      "answer": "118",
+      "wrong": [
+       "117",
+       "144",
+       "911"
+      ]
+     },
+     "vVsd3zHzFt9v": {
+      "prompt": "Hangisi suda çözünür?",
+      "answer": "Şeker",
+      "wrong": [
+       "Kum",
+       "Yağ",
+       "Çakıl taşları"
+      ]
+     },
+     "oUAJzeDVr9ZL": {
+      "prompt": "Suya yağ dökünce ne olur?",
+      "answer": "Yağ üstte yüzer",
+      "wrong": [
+       "Yağ dibe çöker",
+       "Yağ suya dönüşür",
+       "Yağ katılaşır"
+      ]
+     },
+     "GQvWm6F6OSE5": {
+      "prompt": "Oda sıcaklığında hangisi gazdır?",
+      "answer": "Hava",
+      "wrong": [
+       "Süt",
+       "Tahta",
+       "Tereyağı"
+      ]
+     },
+     "JEvOEDlZfZUA": {
+      "prompt": "Hangi nesne esnektir?",
+      "answer": "Lastik bant",
+      "wrong": [
+       "Pencere camı",
+       "Taş",
+       "Tebeşir"
+      ]
+     },
+     "t0n-B2OXw4HR": {
+      "prompt": "Başka bir mıknatısın kuzey kutbunu hangi kutup çeker?",
+      "answer": "Güney kutbu",
+      "wrong": [
+       "Kuzey kutbu",
+       "Orta kısım",
+       "Hiçbiri"
+      ]
+     },
+     "cfibgPSiUJf5": {
+      "prompt": "Hangi alet akımı harekete dönüştürür?",
+      "answer": "Elektrik motoru",
+      "wrong": [
+       "Pil",
+       "Lamba",
+       "Güneş hücresi"
+      ]
+     },
+     "ignfvKLvIixj": {
+      "prompt": "Güneş hücresi ne yapar?",
+      "answer": "Güneş ışığını elektriğe dönüştürür",
+      "wrong": [
+       "Suyu buza dönüştürür",
+       "Yağmur suyunu depolar",
+       "Rüzgâr yapar"
+      ]
+     },
+     "a_7bUIu3HVf9": {
+      "prompt": "Tekerlekli ve ipli, ağır şeyleri daha kolay kaldırmaya yarayan basit alete ne denir?",
+      "answer": "Makara",
+      "wrong": [
+       "Kaldıraç",
+       "Vida",
+       "Kama"
+      ]
+     },
+     "GXrV4aThy8V-": {
+      "prompt": "Termosta çay neden uzun süre sıcak kalır?",
+      "answer": "Termos ısıyı neredeyse hiç dışarı bırakmaz",
+      "wrong": [
+       "Termos çayı ısıtır",
+       "Termosun içi tahtadandır",
+       "Termos mıknatıslıdır"
+      ]
+     },
+     "9Y0lEZA5xHn1": {
+      "prompt": "Kışın birkaç kat giysi neden sıcak tutar?",
+      "answer": "Katların arasındaki hava ısıyı tutar",
+      "wrong": [
+       "Ağırdırlar",
+       "Renklidirler",
+       "Elektrik iletirler"
+      ]
+     },
+     "AKWRqu9l1pbW": {
+      "prompt": "Kâğıt neyden yapılır?",
+      "answer": "Ağaçtan",
+      "wrong": [
+       "Kumdan",
+       "Petrolden",
+       "Taştan"
+      ]
+     },
+     "3ukwE_Rij3sn": {
+      "prompt": "Plastik çoğunlukla neyden yapılır?",
+      "answer": "Petrolden",
+      "wrong": [
+       "Ağaçtan",
+       "Kumdan",
+       "Yünden"
+      ]
+     },
+     "HZ7HtMiDNmsF": {
+      "prompt": "Barometre neyi ölçer?",
+      "answer": "Hava basıncını",
+      "wrong": [
+       "Sıcaklığı",
+       "Rüzgârın gücünü",
+       "Yağmur miktarını"
+      ]
+     },
+     "bR_5IPGjIhiK": {
+      "prompt": "Gökten ne kadar su düştüğünü neyle ölçersin?",
+      "answer": "Yağmur ölçerle",
+      "wrong": [
+       "Termometreyle",
+       "Rüzgârgülüyle",
+       "Pusulayla"
+      ]
+     },
+     "9sXhM7a-A07_": {
+      "prompt": "Rüzgârgülü neyi gösterir?",
+      "answer": "Nereden estiğini",
+      "wrong": [
+       "Havanın ne kadar sıcak olduğunu",
+       "Saatin kaç olduğunu",
+       "Yakında yağmur yağıp yağmayacağını"
+      ]
+     },
+     "Camidn27NhRx": {
+      "prompt": "İsviçre'de Föhn nedir?",
+      "answer": "Alplerden gelen sıcak ve kuru bir rüzgâr",
+      "wrong": [
+       "Soğuk bir yağmur",
+       "Yoğun sis",
+       "Kar fırtınası"
+      ]
+     },
+     "EOe7pQz4awUV": {
+      "prompt": "Bizde yılın en kısa günü ne zamandır?",
+      "answer": "21 Aralık civarında",
+      "wrong": [
+       "21 Haziran civarında",
+       "1 Ocak'ta",
+       "21 Mart civarında"
+      ]
+     },
+     "zplcJnU9FQ2v": {
+      "prompt": "Bizde yazın hava neden kıştan daha sıcaktır?",
+      "answer": "Güneş daha yüksekte durur ve daha uzun parlar",
+      "wrong": [
+       "Dünya Güneş'e daha yakındır",
+       "Güneş yazın daha büyüktür",
+       "Yazın rüzgâr olmaz"
+      ]
+     },
+     "iuw0p-F6mXX9": {
+      "prompt": "Sis nedir?",
+      "answer": "Yere yakın bir bulut",
+      "wrong": [
+       "Duman",
+       "Toz",
+       "İnce kar"
+      ]
+     },
+     "3n997kKU7VAm": {
+      "prompt": "Ay'ı hiç göremediğin zamana ne denir?",
+      "answer": "Yeni ay",
+      "wrong": [
+       "Dolunay",
+       "Yarım ay",
+       "Hilal"
+      ]
+     },
+     "MufIkoFMcr7Z": {
+      "prompt": "Bir haritanın ölçeği neyi gösterir?",
+      "answer": "Her şeyin ne kadar küçültüldüğünü",
+      "wrong": [
+       "Haritanın kaç yaşında olduğunu",
+       "Oranın ne kadar sıcak olduğunu",
+       "Orada kaç kişi yaşadığını"
+      ]
+     },
+     "GJPo3RF4kwTM": {
+      "prompt": "Haritada göller ve nehirler ne renktir?",
+      "answer": "Mavi",
+      "wrong": [
+       "Yeşil",
+       "Kahverengi",
+       "Kırmızı"
+      ]
+     },
+     "mr2qwZEcmZhp": {
+      "prompt": "Haritadaki kıvrımlı kahverengi çizgiler neyi gösterir?",
+      "answer": "Arazinin ne kadar yüksek olduğunu",
+      "wrong": [
+       "Yolların nerede olduğunu",
+       "Sınırların nerede olduğunu",
+       "Trenin nereden geçtiğini"
+      ]
+     },
+     "tamJMzYH-WCl": {
+      "prompt": "Haritada kuzey genellikle nerededir?",
+      "answer": "Yukarıda",
+      "wrong": [
+       "Aşağıda",
+       "Solda",
+       "Sağda"
+      ]
+     },
+     "4PRaEgc5rLd-": {
+      "prompt": "İsviçre'de yürüyüş yolu tabelaları ne renktir?",
+      "answer": "Sarı",
+      "wrong": [
+       "Kırmızı",
+       "Yeşil",
+       "Mor"
+      ]
+     },
+     "HOFvqaH2es6q": {
+      "prompt": "Tamamen İsviçre'de bulunan en büyük göl hangisidir?",
+      "answer": "Neuchâtel Gölü",
+      "wrong": [
+       "Zürih Gölü",
+       "Cenevre Gölü",
+       "Dört Kanton Gölü"
+      ]
+     },
+     "aQdsRB3nJYvl": {
+      "prompt": "Hava ısındıkça Alplerdeki buzullara ne oluyor?",
+      "answer": "Eriyip küçülüyorlar",
+      "wrong": [
+       "Büyüyorlar",
+       "Aynı kalıyorlar",
+       "Yeşile dönüyorlar"
+      ]
+     },
+     "PbYWjo12DRYc": {
+      "prompt": "Buzul Çağı'nda buzulların İsviçre Platosu'na taşıdığı büyük kayalara ne denir?",
+      "answer": "Eratik bloklar",
+      "wrong": [
+       "Çakıl taşları",
+       "Göktaşları",
+       "Volkanik taşlar"
+      ]
+     },
+     "-fTmvCou6wn0": {
+      "prompt": "Eski Zürih'te lonca neydi?",
+      "answer": "Zanaatkârların birliği",
+      "wrong": [
+       "Bir kilise şarkısı",
+       "Bir kale",
+       "Bir gemi"
+      ]
+     },
+     "Qyx6qHSxEn8U": {
+      "prompt": "Romalılar İsviçre'ye ne getirdi?",
+      "answer": "Taş yolları ve hamamları",
+      "wrong": [
+       "Demiryolunu",
+       "Elektriği",
+       "Telefonu"
+      ]
+     },
+     "6H1gQAKcf72-": {
+      "prompt": "Eskiden çocuklar okulda neyle yazardı?",
+      "answer": "Taş tahtaya taş kalemle",
+      "wrong": [
+       "Tabletle",
+       "Dizüstü bilgisayarla",
+       "Cep telefonuyla"
+      ]
+     },
+     "ledQZm8b-bcQ": {
+      "prompt": "Süt, sen satın almadan önce hangi yolu izler?",
+      "answer": "İnek → mandıra → market",
+      "wrong": [
+       "Market → inek → mandıra",
+       "Mandıra → market → inek",
+       "İnek → market → mandıra"
+      ]
+     },
+     "x1YsBLOdOt5D": {
+      "prompt": "Bizde ekmeğin çoğu hangi tahıldan yapılır?",
+      "answer": "Buğday",
+      "wrong": [
+       "Pirinç",
+       "Mısır",
+       "Yulaf"
+      ]
+     },
+     "-HIW-a7SHNx-": {
+      "prompt": "Hangi sebze toprağın altında büyür?",
+      "answer": "Havuç",
+      "wrong": [
+       "Domates",
+       "Salatalık",
+       "Marul"
+      ]
+     },
+     "BOCA26tgv3mJ": {
+      "prompt": "Yazın İsviçre'deki ağaçlardan hangi meyveyi taze toplayabilirsin?",
+      "answer": "Kiraz",
+      "wrong": [
+       "Muz",
+       "Ananas",
+       "Mango"
+      ]
+     },
+     "WftRAwtcnlpi": {
+      "prompt": "Birçok belediyede, belediye halk toplantısında kim karar verir?",
+      "answer": "Oy hakkı olan vatandaşlar",
+      "wrong": [
+       "Bir kral",
+       "Okul çocukları",
+       "Polis"
+      ]
+     },
+     "pC1V3EfnnA6b": {
+      "prompt": "Federal Konsey ve Parlamento hangi şehirde çalışır?",
+      "answer": "Bern",
+      "wrong": [
+       "Zürih",
+       "Cenevre",
+       "Basel"
+      ]
+     },
+     "Xo4loFtREXyE": {
+      "prompt": "İsviçre bayrağı ne şekildedir?",
+      "answer": "Kare",
+      "wrong": [
+       "Dikdörtgen",
+       "Üçgen",
+       "Yuvarlak"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 4ª classe · Quiz 3",
+    "description": "60 domande per la 4ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-4-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "Ns_IHPGutO5S": {
+      "prompt": "Quale uccello depone le uova nei nidi degli altri uccelli?",
+      "answer": "Il cuculo",
+      "wrong": [
+       "Il merlo",
+       "Il passero",
+       "Il piccione"
+      ]
+     },
+     "DrjK_kmJ2ENC": {
+      "prompt": "Come si chiama il piccolo del capriolo?",
+      "answer": "Il cerbiatto",
+      "wrong": [
+       "Il puledro",
+       "Il vitello",
+       "Il maialino"
+      ]
+     },
+     "GB50KTphre_7": {
+      "prompt": "Che cosa costruisce il castoro?",
+      "answer": "Dighe di rami",
+      "wrong": [
+       "Nidi in cima agli alberi",
+       "Grotte di neve",
+       "Reti di fili"
+      ]
+     },
+     "dlRfOVCSOoEK": {
+      "prompt": "Come si chiama lo stato invernale di rane e lucertole, quando diventano tutte rigide?",
+      "answer": "Il torpore invernale",
+      "wrong": [
+       "Il letargo",
+       "Il riposo invernale",
+       "Il sonno estivo"
+      ]
+     },
+     "_Ge1-oVf8EYg": {
+      "prompt": "Quale animale fa un riposo invernale e ogni tanto si sveglia per mangiare?",
+      "answer": "Lo scoiattolo",
+      "wrong": [
+       "Il riccio",
+       "La rana",
+       "La rondine"
+      ]
+     },
+     "l0Ai3vpGvgOV": {
+      "prompt": "Perché in autunno le foglie diventano gialle e rosse?",
+      "answer": "L'albero si riprende il verde dalle foglie",
+      "wrong": [
+       "La pioggia le colora",
+       "Gli uccelli le dipingono",
+       "Il sole le brucia"
+      ]
+     },
+     "Szuut5W8NVFP": {
+      "prompt": "Quale pianta è velenosa?",
+      "answer": "La digitale",
+      "wrong": [
+       "Il dente di leone",
+       "La margheritina",
+       "L'ortica"
+      ]
+     },
+     "lk5BoLFzbP31": {
+      "prompt": "Come sparge i suoi semi il dente di leone?",
+      "answer": "Con il vento",
+      "wrong": [
+       "Con la pioggia",
+       "Con uno scoppio",
+       "Non li sparge"
+      ]
+     },
+     "T0v0W3Mwqx0d": {
+      "prompt": "Quante ali ha un'ape?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     "JWqTS1TqnN9S": {
+      "prompt": "Che cosa producono le api?",
+      "answer": "Miele e cera",
+      "wrong": [
+       "Latte",
+       "Seta",
+       "Zucchero"
+      ]
+     },
+     "-tYvtPrCZt0I": {
+      "prompt": "Come si chiamano gli animali senza ossa nella schiena, come la lumaca?",
+      "answer": "Gli invertebrati",
+      "wrong": [
+       "I vertebrati",
+       "I mammiferi",
+       "Gli uccelli"
+      ]
+     },
+     "YnPKkBRoW7YV": {
+      "prompt": "Quale animale mangia gli afidi ed è quindi utile in giardino?",
+      "answer": "La coccinella",
+      "wrong": [
+       "Il lumacone",
+       "Il topo",
+       "La dorifora"
+      ]
+     },
+     "cW_jyq0tyrhD": {
+      "prompt": "Come si chiama la fila di ossa nella nostra schiena?",
+      "answer": "La colonna vertebrale",
+      "wrong": [
+       "La gabbia toracica",
+       "Il bacino",
+       "La clavicola"
+      ]
+     },
+     "6WRu51hJQIzV": {
+      "prompt": "Che cosa proteggono le costole?",
+      "answer": "Il cuore e i polmoni",
+      "wrong": [
+       "Il cervello",
+       "Le ginocchia",
+       "Gli occhi"
+      ]
+     },
+     "FuxfOUDapmrV": {
+      "prompt": "Che cosa muove le nostre ossa?",
+      "answer": "I muscoli",
+      "wrong": [
+       "La pelle",
+       "I capelli",
+       "Le unghie"
+      ]
+     },
+     "V7pxaRFC2hpd": {
+      "prompt": "Come si chiama la parte colorata dell'occhio?",
+      "answer": "L'iride",
+      "wrong": [
+       "La pupilla",
+       "Il cristallino",
+       "Il ciglio"
+      ]
+     },
+     "EEnbzHHf7rmG": {
+      "prompt": "Dove senti bene il battito del cuore con le dita?",
+      "answer": "Al polso",
+      "wrong": [
+       "Nei capelli",
+       "Sulle unghie",
+       "Sulla punta del naso"
+      ]
+     },
+     "OoPlZEcf5Xc0": {
+      "prompt": "Quale alimento contiene molte proteine?",
+      "answer": "Le uova",
+      "wrong": [
+       "Le mele",
+       "I cetrioli",
+       "Lo zucchero"
+      ]
+     },
+     "YRdGxt7Nmvm2": {
+      "prompt": "Che cosa contiene molta vitamina C?",
+      "answer": "Un'arancia",
+      "wrong": [
+       "Il pane",
+       "Il burro",
+       "Lo zucchero"
+      ]
+     },
+     "kEeGHh6mUhXK": {
+      "prompt": "Che cosa ti protegge meglio dalle scottature in estate?",
+      "answer": "Crema solare, cappello e ombra",
+      "wrong": [
+       "Mangiare tanti gelati",
+       "Toglierti la maglietta",
+       "Dormire al sole di mezzogiorno"
+      ]
+     },
+     "Ov6NKKW4-7xw": {
+      "prompt": "Quale numero chiami in Svizzera per un'ambulanza?",
+      "answer": "144",
+      "wrong": [
+       "117",
+       "118",
+       "911"
+      ]
+     },
+     "4TRcc3SOW8C0": {
+      "prompt": "Quale numero chiami in Svizzera quando c'è un incendio?",
+      "answer": "118",
+      "wrong": [
+       "117",
+       "144",
+       "911"
+      ]
+     },
+     "vVsd3zHzFt9v": {
+      "prompt": "Che cosa si scioglie nell'acqua?",
+      "answer": "Lo zucchero",
+      "wrong": [
+       "La sabbia",
+       "L'olio",
+       "I sassolini"
+      ]
+     },
+     "oUAJzeDVr9ZL": {
+      "prompt": "Che cosa succede quando versi dell'olio nell'acqua?",
+      "answer": "L'olio galleggia sopra",
+      "wrong": [
+       "L'olio va a fondo",
+       "L'olio diventa acqua",
+       "L'olio diventa solido"
+      ]
+     },
+     "GQvWm6F6OSE5": {
+      "prompt": "Che cosa è un gas a temperatura ambiente?",
+      "answer": "L'aria",
+      "wrong": [
+       "Il latte",
+       "Il legno",
+       "Il burro"
+      ]
+     },
+     "JEvOEDlZfZUA": {
+      "prompt": "Quale oggetto si può tirare e poi torna com'era?",
+      "answer": "Un elastico",
+      "wrong": [
+       "Un vetro della finestra",
+       "Un sasso",
+       "Un gesso"
+      ]
+     },
+     "t0n-B2OXw4HR": {
+      "prompt": "Quale polo attira il polo nord di un'altra calamita?",
+      "answer": "Il polo sud",
+      "wrong": [
+       "Il polo nord",
+       "Il centro",
+       "Nessuno"
+      ]
+     },
+     "cfibgPSiUJf5": {
+      "prompt": "Quale apparecchio trasforma la corrente in movimento?",
+      "answer": "Un motore elettrico",
+      "wrong": [
+       "Una pila",
+       "Una lampada",
+       "Una cella solare"
+      ]
+     },
+     "ignfvKLvIixj": {
+      "prompt": "Che cosa fa una cella solare?",
+      "answer": "Trasforma la luce del sole in corrente",
+      "wrong": [
+       "Trasforma l'acqua in ghiaccio",
+       "Raccoglie l'acqua piovana",
+       "Fa il vento"
+      ]
+     },
+     "a_7bUIu3HVf9": {
+      "prompt": "Come si chiama una macchina semplice con ruote e una corda che aiuta a sollevare cose pesanti?",
+      "answer": "Il paranco",
+      "wrong": [
+       "La leva",
+       "La vite",
+       "Il cuneo"
+      ]
+     },
+     "GXrV4aThy8V-": {
+      "prompt": "Perché il tè resta caldo a lungo in un thermos?",
+      "answer": "Lascia uscire pochissimo calore",
+      "wrong": [
+       "Riscalda il tè",
+       "Dentro è di legno",
+       "È magnetico"
+      ]
+     },
+     "9Y0lEZA5xHn1": {
+      "prompt": "Perché più strati di vestiti tengono caldo d'inverno?",
+      "answer": "L'aria tra gli strati trattiene il calore",
+      "wrong": [
+       "Sono pesanti",
+       "Sono colorati",
+       "Conducono la corrente"
+      ]
+     },
+     "AKWRqu9l1pbW": {
+      "prompt": "Da che cosa si fa la carta?",
+      "answer": "Dal legno",
+      "wrong": [
+       "Dalla sabbia",
+       "Dal petrolio",
+       "Dalla pietra"
+      ]
+     },
+     "3ukwE_Rij3sn": {
+      "prompt": "Da che cosa si fa di solito la plastica?",
+      "answer": "Dal petrolio",
+      "wrong": [
+       "Dal legno",
+       "Dalla sabbia",
+       "Dalla lana"
+      ]
+     },
+     "HZ7HtMiDNmsF": {
+      "prompt": "Che cosa misura un barometro?",
+      "answer": "La pressione dell'aria",
+      "wrong": [
+       "La temperatura",
+       "La forza del vento",
+       "La quantità di pioggia"
+      ]
+     },
+     "bR_5IPGjIhiK": {
+      "prompt": "Con che cosa misuri quanta acqua è caduta dal cielo?",
+      "answer": "Con un pluviometro",
+      "wrong": [
+       "Con un termometro",
+       "Con una banderuola",
+       "Con una bussola"
+      ]
+     },
+     "9sXhM7a-A07_": {
+      "prompt": "Che cosa mostra una banderuola?",
+      "answer": "Da dove soffia il vento",
+      "wrong": [
+       "Quanto fa caldo",
+       "Che ore sono",
+       "Se pioverà presto"
+      ]
+     },
+     "Camidn27NhRx": {
+      "prompt": "Che cos'è il Föhn in Svizzera?",
+      "answer": "Un vento caldo e secco che viene dalle Alpi",
+      "wrong": [
+       "Una pioggia fredda",
+       "Una nebbia fitta",
+       "Una tempesta di neve"
+      ]
+     },
+     "EOe7pQz4awUV": {
+      "prompt": "Quando è da noi il giorno più corto dell'anno?",
+      "answer": "Verso il 21 dicembre",
+      "wrong": [
+       "Verso il 21 giugno",
+       "Il 1° gennaio",
+       "Verso il 21 marzo"
+      ]
+     },
+     "zplcJnU9FQ2v": {
+      "prompt": "Perché da noi fa più caldo d'estate che d'inverno?",
+      "answer": "Il sole è più alto e splende più a lungo",
+      "wrong": [
+       "La Terra è più vicina al sole",
+       "D'estate il sole è più grande",
+       "D'estate non c'è vento"
+      ]
+     },
+     "iuw0p-F6mXX9": {
+      "prompt": "Che cos'è la nebbia?",
+      "answer": "Una nuvola vicino al suolo",
+      "wrong": [
+       "Fumo",
+       "Polvere",
+       "Neve fine"
+      ]
+     },
+     "3n997kKU7VAm": {
+      "prompt": "Come si chiama quando non vedi per niente la luna?",
+      "answer": "Luna nuova",
+      "wrong": [
+       "Luna piena",
+       "Mezza luna",
+       "Falce di luna"
+      ]
+     },
+     "MufIkoFMcr7Z": {
+      "prompt": "Che cosa mostra la scala di una carta?",
+      "answer": "Quanto è rimpicciolito tutto",
+      "wrong": [
+       "Quanto è vecchia la carta",
+       "Quanto fa caldo lì",
+       "Quante persone ci abitano"
+      ]
+     },
+     "GJPo3RF4kwTM": {
+      "prompt": "Di che colore sono laghi e fiumi sulla carta geografica?",
+      "answer": "Blu",
+      "wrong": [
+       "Verdi",
+       "Marroni",
+       "Rossi"
+      ]
+     },
+     "mr2qwZEcmZhp": {
+      "prompt": "Che cosa mostrano le curve di livello su una carta?",
+      "answer": "Quanto è alto il terreno",
+      "wrong": [
+       "Dove sono le strade",
+       "Dove sono i confini",
+       "Dove passa il treno"
+      ]
+     },
+     "tamJMzYH-WCl": {
+      "prompt": "Dove si trova di solito il nord su una carta?",
+      "answer": "In alto",
+      "wrong": [
+       "In basso",
+       "A sinistra",
+       "A destra"
+      ]
+     },
+     "4PRaEgc5rLd-": {
+      "prompt": "Di che colore sono i cartelli dei sentieri escursionistici in Svizzera?",
+      "answer": "Gialli",
+      "wrong": [
+       "Rossi",
+       "Verdi",
+       "Viola"
+      ]
+     },
+     "HOFvqaH2es6q": {
+      "prompt": "Qual è il lago più grande che si trova interamente in Svizzera?",
+      "answer": "Il lago di Neuchâtel",
+      "wrong": [
+       "Il lago di Zurigo",
+       "Il lago di Ginevra",
+       "Il lago dei Quattro Cantoni"
+      ]
+     },
+     "aQdsRB3nJYvl": {
+      "prompt": "Che cosa succede ai ghiacciai delle Alpi perché fa sempre più caldo?",
+      "answer": "Si sciolgono e si rimpiccioliscono",
+      "wrong": [
+       "Diventano più grandi",
+       "Restano uguali",
+       "Diventano verdi"
+      ]
+     },
+     "PbYWjo12DRYc": {
+      "prompt": "Come si chiamano le grandi pietre che i ghiacciai dell'era glaciale hanno portato sull'Altopiano svizzero?",
+      "answer": "I massi erratici",
+      "wrong": [
+       "I ciottoli",
+       "I meteoriti",
+       "Le rocce vulcaniche"
+      ]
+     },
+     "-fTmvCou6wn0": {
+      "prompt": "Che cos'era una corporazione nella Zurigo di una volta?",
+      "answer": "Un'associazione di artigiani",
+      "wrong": [
+       "Un canto di chiesa",
+       "Un castello",
+       "Una nave"
+      ]
+     },
+     "Qyx6qHSxEn8U": {
+      "prompt": "Che cosa hanno portato i Romani in Svizzera?",
+      "answer": "Strade di pietra e terme",
+      "wrong": [
+       "La ferrovia",
+       "La corrente elettrica",
+       "Il telefono"
+      ]
+     },
+     "6H1gQAKcf72-": {
+      "prompt": "Con che cosa scrivevano un tempo i bambini a scuola?",
+      "answer": "Con una matita d'ardesia su una lavagnetta",
+      "wrong": [
+       "Con un tablet",
+       "Con un portatile",
+       "Con un cellulare"
+      ]
+     },
+     "ledQZm8b-bcQ": {
+      "prompt": "Che percorso fa il latte prima che tu lo compri?",
+      "answer": "Mucca → caseificio → negozio",
+      "wrong": [
+       "Negozio → mucca → caseificio",
+       "Caseificio → negozio → mucca",
+       "Mucca → negozio → caseificio"
+      ]
+     },
+     "x1YsBLOdOt5D": {
+      "prompt": "Con quale cereale si fa la maggior parte del nostro pane?",
+      "answer": "Il frumento",
+      "wrong": [
+       "Il riso",
+       "Il mais",
+       "L'avena"
+      ]
+     },
+     "-HIW-a7SHNx-": {
+      "prompt": "Quale verdura cresce sotto terra?",
+      "answer": "La carota",
+      "wrong": [
+       "Il pomodoro",
+       "Il cetriolo",
+       "L'insalata"
+      ]
+     },
+     "BOCA26tgv3mJ": {
+      "prompt": "Quale frutta puoi raccogliere fresca dagli alberi svizzeri in estate?",
+      "answer": "Le ciliegie",
+      "wrong": [
+       "Le banane",
+       "Gli ananas",
+       "I manghi"
+      ]
+     },
+     "WftRAwtcnlpi": {
+      "prompt": "Chi decide all'assemblea comunale in molti Comuni?",
+      "answer": "I cittadini con diritto di voto",
+      "wrong": [
+       "Un re",
+       "Gli scolari",
+       "La polizia"
+      ]
+     },
+     "pC1V3EfnnA6b": {
+      "prompt": "In quale città lavorano il Consiglio federale e il Parlamento?",
+      "answer": "Berna",
+      "wrong": [
+       "Zurigo",
+       "Ginevra",
+       "Basilea"
+      ]
+     },
+     "Xo4loFtREXyE": {
+      "prompt": "Che forma ha la bandiera svizzera?",
+      "answer": "Quadrata",
+      "wrong": [
+       "Rettangolare",
+       "Triangolare",
+       "Rotonda"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 4.º curso · Quiz 3",
+    "description": "60 preguntas para el 4.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-4-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "Ns_IHPGutO5S": {
+      "prompt": "¿Qué pájaro pone sus huevos en los nidos de otros pájaros?",
+      "answer": "El cuco",
+      "wrong": [
+       "El mirlo",
+       "El gorrión",
+       "La paloma"
+      ]
+     },
+     "DrjK_kmJ2ENC": {
+      "prompt": "¿Cómo se llama la cría del corzo?",
+      "answer": "El cervatillo",
+      "wrong": [
+       "El potro",
+       "El ternero",
+       "El lechón"
+      ]
+     },
+     "GB50KTphre_7": {
+      "prompt": "¿Qué construye el castor?",
+      "answer": "Presas de ramas",
+      "wrong": [
+       "Nidos en las copas de los árboles",
+       "Cuevas de nieve",
+       "Redes de hilos"
+      ]
+     },
+     "dlRfOVCSOoEK": {
+      "prompt": "¿Cómo se llama el estado de invierno de ranas y lagartijas, cuando se quedan totalmente rígidas?",
+      "answer": "El sopor invernal",
+      "wrong": [
+       "La hibernación",
+       "El reposo invernal",
+       "El sueño de verano"
+      ]
+     },
+     "_Ge1-oVf8EYg": {
+      "prompt": "¿Qué animal hace un reposo invernal y se despierta de vez en cuando para comer?",
+      "answer": "La ardilla",
+      "wrong": [
+       "El erizo",
+       "La rana",
+       "La golondrina"
+      ]
+     },
+     "l0Ai3vpGvgOV": {
+      "prompt": "¿Por qué las hojas se vuelven amarillas y rojas en otoño?",
+      "answer": "El árbol recupera el verde de las hojas",
+      "wrong": [
+       "La lluvia las colorea",
+       "Los pájaros las pintan",
+       "El sol las quema"
+      ]
+     },
+     "Szuut5W8NVFP": {
+      "prompt": "¿Qué planta es venenosa?",
+      "answer": "La dedalera",
+      "wrong": [
+       "El diente de león",
+       "La margarita",
+       "La ortiga"
+      ]
+     },
+     "lk5BoLFzbP31": {
+      "prompt": "¿Cómo esparce el diente de león sus semillas?",
+      "answer": "Con el viento",
+      "wrong": [
+       "Con la lluvia",
+       "Con una explosión",
+       "De ninguna manera"
+      ]
+     },
+     "T0v0W3Mwqx0d": {
+      "prompt": "¿Cuántas alas tiene una abeja?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     "JWqTS1TqnN9S": {
+      "prompt": "¿Qué producen las abejas?",
+      "answer": "Miel y cera",
+      "wrong": [
+       "Leche",
+       "Seda",
+       "Azúcar"
+      ]
+     },
+     "-tYvtPrCZt0I": {
+      "prompt": "¿Cómo se llaman los animales sin huesos en la espalda, como el caracol?",
+      "answer": "Invertebrados",
+      "wrong": [
+       "Vertebrados",
+       "Mamíferos",
+       "Aves"
+      ]
+     },
+     "YnPKkBRoW7YV": {
+      "prompt": "¿Qué animal come pulgones y por eso es útil en el jardín?",
+      "answer": "La mariquita",
+      "wrong": [
+       "La babosa",
+       "El ratón",
+       "El escarabajo de Colorado"
+      ]
+     },
+     "cW_jyq0tyrhD": {
+      "prompt": "¿Cómo se llama la fila de huesos de nuestra espalda?",
+      "answer": "La columna vertebral",
+      "wrong": [
+       "La caja torácica",
+       "La pelvis",
+       "La clavícula"
+      ]
+     },
+     "6WRu51hJQIzV": {
+      "prompt": "¿Qué protegen las costillas?",
+      "answer": "El corazón y los pulmones",
+      "wrong": [
+       "El cerebro",
+       "Las rodillas",
+       "Los ojos"
+      ]
+     },
+     "FuxfOUDapmrV": {
+      "prompt": "¿Qué mueve nuestros huesos?",
+      "answer": "Los músculos",
+      "wrong": [
+       "La piel",
+       "El pelo",
+       "Las uñas"
+      ]
+     },
+     "V7pxaRFC2hpd": {
+      "prompt": "¿Cómo se llama la parte de color del ojo?",
+      "answer": "El iris",
+      "wrong": [
+       "La pupila",
+       "El cristalino",
+       "La pestaña"
+      ]
+     },
+     "EEnbzHHf7rmG": {
+      "prompt": "¿Dónde puedes sentir bien el pulso?",
+      "answer": "En la muñeca",
+      "wrong": [
+       "En el pelo",
+       "En las uñas",
+       "En la punta de la nariz"
+      ]
+     },
+     "OoPlZEcf5Xc0": {
+      "prompt": "¿Qué alimento tiene muchas proteínas?",
+      "answer": "Los huevos",
+      "wrong": [
+       "Las manzanas",
+       "Los pepinos",
+       "El azúcar"
+      ]
+     },
+     "YRdGxt7Nmvm2": {
+      "prompt": "¿Qué tiene mucha vitamina C?",
+      "answer": "Una naranja",
+      "wrong": [
+       "El pan",
+       "La mantequilla",
+       "El azúcar"
+      ]
+     },
+     "kEeGHh6mUhXK": {
+      "prompt": "¿Qué te protege mejor de las quemaduras de sol en verano?",
+      "answer": "Crema solar, sombrero y sombra",
+      "wrong": [
+       "Comer muchos helados",
+       "Quitarte la camiseta",
+       "Dormir al sol del mediodía"
+      ]
+     },
+     "Ov6NKKW4-7xw": {
+      "prompt": "¿A qué número llamas en Suiza para pedir una ambulancia?",
+      "answer": "144",
+      "wrong": [
+       "117",
+       "118",
+       "911"
+      ]
+     },
+     "4TRcc3SOW8C0": {
+      "prompt": "¿A qué número llamas en Suiza cuando hay un incendio?",
+      "answer": "118",
+      "wrong": [
+       "117",
+       "144",
+       "911"
+      ]
+     },
+     "vVsd3zHzFt9v": {
+      "prompt": "¿Qué se disuelve en el agua?",
+      "answer": "El azúcar",
+      "wrong": [
+       "La arena",
+       "El aceite",
+       "Los guijarros"
+      ]
+     },
+     "oUAJzeDVr9ZL": {
+      "prompt": "¿Qué pasa cuando echas aceite en el agua?",
+      "answer": "El aceite flota encima",
+      "wrong": [
+       "El aceite se hunde hasta el fondo",
+       "El aceite se convierte en agua",
+       "El aceite se vuelve sólido"
+      ]
+     },
+     "GQvWm6F6OSE5": {
+      "prompt": "¿Qué es un gas a temperatura ambiente?",
+      "answer": "El aire",
+      "wrong": [
+       "La leche",
+       "La madera",
+       "La mantequilla"
+      ]
+     },
+     "JEvOEDlZfZUA": {
+      "prompt": "¿Qué objeto se puede estirar y luego vuelve a su forma?",
+      "answer": "Una goma elástica",
+      "wrong": [
+       "Un vidrio de ventana",
+       "Una piedra",
+       "Una tiza"
+      ]
+     },
+     "t0n-B2OXw4HR": {
+      "prompt": "¿Qué polo atrae el polo norte de otro imán?",
+      "answer": "El polo sur",
+      "wrong": [
+       "El polo norte",
+       "El centro",
+       "Ninguno"
+      ]
+     },
+     "cfibgPSiUJf5": {
+      "prompt": "¿Qué aparato convierte la corriente en movimiento?",
+      "answer": "Un motor eléctrico",
+      "wrong": [
+       "Una pila",
+       "Una lámpara",
+       "Una célula solar"
+      ]
+     },
+     "ignfvKLvIixj": {
+      "prompt": "¿Qué hace una célula solar?",
+      "answer": "Convierte la luz del sol en electricidad",
+      "wrong": [
+       "Convierte el agua en hielo",
+       "Guarda agua de lluvia",
+       "Hace viento"
+      ]
+     },
+     "a_7bUIu3HVf9": {
+      "prompt": "¿Cómo se llama una máquina simple con ruedas y una cuerda que ayuda a levantar cosas pesadas?",
+      "answer": "La polea",
+      "wrong": [
+       "La palanca",
+       "El tornillo",
+       "La cuña"
+      ]
+     },
+     "GXrV4aThy8V-": {
+      "prompt": "¿Por qué el té se mantiene caliente mucho tiempo en un termo?",
+      "answer": "Casi no deja salir el calor",
+      "wrong": [
+       "Calienta el té",
+       "Por dentro es de madera",
+       "Es magnético"
+      ]
+     },
+     "9Y0lEZA5xHn1": {
+      "prompt": "¿Por qué varias capas de ropa te mantienen caliente en invierno?",
+      "answer": "El aire entre las capas guarda el calor",
+      "wrong": [
+       "Son pesadas",
+       "Son de colores",
+       "Conducen la electricidad"
+      ]
+     },
+     "AKWRqu9l1pbW": {
+      "prompt": "¿De qué se hace el papel?",
+      "answer": "De madera",
+      "wrong": [
+       "De arena",
+       "De petróleo",
+       "De piedra"
+      ]
+     },
+     "3ukwE_Rij3sn": {
+      "prompt": "¿De qué se hace casi siempre el plástico?",
+      "answer": "De petróleo",
+      "wrong": [
+       "De madera",
+       "De arena",
+       "De lana"
+      ]
+     },
+     "HZ7HtMiDNmsF": {
+      "prompt": "¿Qué mide un barómetro?",
+      "answer": "La presión del aire",
+      "wrong": [
+       "La temperatura",
+       "La fuerza del viento",
+       "La cantidad de lluvia"
+      ]
+     },
+     "bR_5IPGjIhiK": {
+      "prompt": "¿Con qué mides cuánta agua ha caído del cielo?",
+      "answer": "Con un pluviómetro",
+      "wrong": [
+       "Con un termómetro",
+       "Con una veleta",
+       "Con una brújula"
+      ]
+     },
+     "9sXhM7a-A07_": {
+      "prompt": "¿Qué indica una veleta?",
+      "answer": "De dónde viene el viento",
+      "wrong": [
+       "Cuánto calor hace",
+       "Qué hora es",
+       "Si va a llover pronto"
+      ]
+     },
+     "Camidn27NhRx": {
+      "prompt": "¿Qué es el Föhn en Suiza?",
+      "answer": "Un viento cálido y seco que viene de los Alpes",
+      "wrong": [
+       "Una lluvia fría",
+       "Una niebla espesa",
+       "Una tormenta de nieve"
+      ]
+     },
+     "EOe7pQz4awUV": {
+      "prompt": "¿Cuándo es aquí el día más corto del año?",
+      "answer": "Hacia el 21 de diciembre",
+      "wrong": [
+       "Hacia el 21 de junio",
+       "El 1 de enero",
+       "Hacia el 21 de marzo"
+      ]
+     },
+     "zplcJnU9FQ2v": {
+      "prompt": "¿Por qué aquí hace más calor en verano que en invierno?",
+      "answer": "El sol está más alto y brilla durante más tiempo",
+      "wrong": [
+       "La Tierra está más cerca del sol",
+       "El sol es más grande en verano",
+       "En verano no hay viento"
+      ]
+     },
+     "iuw0p-F6mXX9": {
+      "prompt": "¿Qué es la niebla?",
+      "answer": "Una nube a ras del suelo",
+      "wrong": [
+       "Humo",
+       "Polvo",
+       "Nieve fina"
+      ]
+     },
+     "3n997kKU7VAm": {
+      "prompt": "¿Cómo se llama cuando no puedes ver la luna en absoluto?",
+      "answer": "Luna nueva",
+      "wrong": [
+       "Luna llena",
+       "Media luna",
+       "Luna creciente"
+      ]
+     },
+     "MufIkoFMcr7Z": {
+      "prompt": "¿Qué indica la escala de un mapa?",
+      "answer": "Cuánto se ha reducido todo",
+      "wrong": [
+       "Cuántos años tiene el mapa",
+       "Qué temperatura hace allí",
+       "Cuánta gente vive allí"
+      ]
+     },
+     "GJPo3RF4kwTM": {
+      "prompt": "¿De qué color son los lagos y los ríos en un mapa?",
+      "answer": "Azules",
+      "wrong": [
+       "Verdes",
+       "Marrones",
+       "Rojos"
+      ]
+     },
+     "mr2qwZEcmZhp": {
+      "prompt": "¿Qué indican las curvas de nivel en un mapa?",
+      "answer": "Qué altura tiene el terreno",
+      "wrong": [
+       "Dónde están las carreteras",
+       "Dónde están las fronteras",
+       "Por dónde pasa el tren"
+      ]
+     },
+     "tamJMzYH-WCl": {
+      "prompt": "¿Dónde está normalmente el norte en un mapa?",
+      "answer": "Arriba",
+      "wrong": [
+       "Abajo",
+       "A la izquierda",
+       "A la derecha"
+      ]
+     },
+     "4PRaEgc5rLd-": {
+      "prompt": "¿De qué color son las señales de los senderos en Suiza?",
+      "answer": "Amarillas",
+      "wrong": [
+       "Rojas",
+       "Verdes",
+       "Moradas"
+      ]
+     },
+     "HOFvqaH2es6q": {
+      "prompt": "¿Cuál es el lago más grande que está entero en Suiza?",
+      "answer": "El lago de Neuchâtel",
+      "wrong": [
+       "El lago de Zúrich",
+       "El lago de Ginebra",
+       "El lago de los Cuatro Cantones"
+      ]
+     },
+     "aQdsRB3nJYvl": {
+      "prompt": "¿Qué les pasa a los glaciares de los Alpes porque hace cada vez más calor?",
+      "answer": "Se derriten y se hacen más pequeños",
+      "wrong": [
+       "Crecen",
+       "Se quedan igual",
+       "Se vuelven verdes"
+      ]
+     },
+     "PbYWjo12DRYc": {
+      "prompt": "¿Cómo se llaman las grandes piedras que los glaciares de la era glacial llevaron a la Meseta suiza?",
+      "answer": "Bloques erráticos",
+      "wrong": [
+       "Guijarros",
+       "Meteoritos",
+       "Rocas volcánicas"
+      ]
+     },
+     "-fTmvCou6wn0": {
+      "prompt": "¿Qué era un gremio en el Zúrich de antes?",
+      "answer": "Una asociación de artesanos",
+      "wrong": [
+       "Un canto de iglesia",
+       "Un castillo",
+       "Un barco"
+      ]
+     },
+     "Qyx6qHSxEn8U": {
+      "prompt": "¿Qué trajeron los romanos a Suiza?",
+      "answer": "Calzadas de piedra y termas",
+      "wrong": [
+       "El ferrocarril",
+       "La electricidad",
+       "El teléfono"
+      ]
+     },
+     "6H1gQAKcf72-": {
+      "prompt": "¿Con qué escribían antes los niños en la escuela?",
+      "answer": "Con un pizarrín sobre una pizarra",
+      "wrong": [
+       "Con una tableta",
+       "Con un portátil",
+       "Con un teléfono móvil"
+      ]
+     },
+     "ledQZm8b-bcQ": {
+      "prompt": "¿Qué camino recorre la leche antes de que la compres?",
+      "answer": "Vaca → lechería → tienda",
+      "wrong": [
+       "Tienda → vaca → lechería",
+       "Lechería → tienda → vaca",
+       "Vaca → tienda → lechería"
+      ]
+     },
+     "x1YsBLOdOt5D": {
+      "prompt": "¿Con qué cereal se hace la mayor parte de nuestro pan?",
+      "answer": "El trigo",
+      "wrong": [
+       "El arroz",
+       "El maíz",
+       "La avena"
+      ]
+     },
+     "-HIW-a7SHNx-": {
+      "prompt": "¿Qué verdura crece bajo tierra?",
+      "answer": "La zanahoria",
+      "wrong": [
+       "El tomate",
+       "El pepino",
+       "La lechuga"
+      ]
+     },
+     "BOCA26tgv3mJ": {
+      "prompt": "¿Qué fruta puedes recoger fresca de los árboles suizos en verano?",
+      "answer": "Cerezas",
+      "wrong": [
+       "Plátanos",
+       "Piñas",
+       "Mangos"
+      ]
+     },
+     "WftRAwtcnlpi": {
+      "prompt": "¿Quién decide en la asamblea municipal en muchos municipios?",
+      "answer": "Los ciudadanos con derecho a voto",
+      "wrong": [
+       "Un rey",
+       "Los escolares",
+       "La policía"
+      ]
+     },
+     "pC1V3EfnnA6b": {
+      "prompt": "¿En qué ciudad trabajan el Consejo Federal y el Parlamento?",
+      "answer": "Berna",
+      "wrong": [
+       "Zúrich",
+       "Ginebra",
+       "Basilea"
+      ]
+     },
+     "Xo4loFtREXyE": {
+      "prompt": "¿Qué forma tiene la bandera suiza?",
+      "answer": "Cuadrada",
+      "wrong": [
+       "Rectangular",
+       "Triangular",
+       "Redonda"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 4 класс · Викторина 3",
+    "description": "60 вопросов для 4 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-4-3-quiz": "Викторина 3"
+    },
+    "cards": {
+     "Ns_IHPGutO5S": {
+      "prompt": "Какая птица откладывает яйца в чужие гнёзда?",
+      "answer": "Кукушка",
+      "wrong": [
+       "Чёрный дрозд",
+       "Воробей",
+       "Голубь"
+      ]
+     },
+     "DrjK_kmJ2ENC": {
+      "prompt": "Как называется детёныш косули?",
+      "answer": "Оленёнок",
+      "wrong": [
+       "Жеребёнок",
+       "Телёнок",
+       "Поросёнок"
+      ]
+     },
+     "GB50KTphre_7": {
+      "prompt": "Что строит бобр?",
+      "answer": "Плотины из веток",
+      "wrong": [
+       "Гнёзда на верхушках деревьев",
+       "Пещеры из снега",
+       "Сети из ниток"
+      ]
+     },
+     "dlRfOVCSOoEK": {
+      "prompt": "Как называется зимнее состояние лягушек и ящериц, когда они совсем застывают?",
+      "answer": "Зимнее оцепенение",
+      "wrong": [
+       "Зимняя спячка",
+       "Зимний покой",
+       "Летняя спячка"
+      ]
+     },
+     "_Ge1-oVf8EYg": {
+      "prompt": "Какое животное проводит зиму в зимнем покое и иногда просыпается, чтобы поесть?",
+      "answer": "Белка",
+      "wrong": [
+       "Ёж",
+       "Лягушка",
+       "Ласточка"
+      ]
+     },
+     "l0Ai3vpGvgOV": {
+      "prompt": "Почему осенью листья становятся жёлтыми и красными?",
+      "answer": "Дерево забирает зелёный цвет из листьев",
+      "wrong": [
+       "Дождь их красит",
+       "Птицы их раскрашивают",
+       "Солнце их сжигает"
+      ]
+     },
+     "Szuut5W8NVFP": {
+      "prompt": "Какое растение ядовито?",
+      "answer": "Наперстянка",
+      "wrong": [
+       "Одуванчик",
+       "Маргаритка",
+       "Крапива"
+      ]
+     },
+     "lk5BoLFzbP31": {
+      "prompt": "Как одуванчик распространяет свои семена?",
+      "answer": "С помощью ветра",
+      "wrong": [
+       "С помощью дождя",
+       "Взрывом",
+       "Никак"
+      ]
+     },
+     "T0v0W3Mwqx0d": {
+      "prompt": "Сколько крыльев у пчелы?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     "JWqTS1TqnN9S": {
+      "prompt": "Что производят пчёлы?",
+      "answer": "Мёд и воск",
+      "wrong": [
+       "Молоко",
+       "Шёлк",
+       "Сахар"
+      ]
+     },
+     "-tYvtPrCZt0I": {
+      "prompt": "Как называются животные без костей в спине, например улитка?",
+      "answer": "Беспозвоночные",
+      "wrong": [
+       "Позвоночные",
+       "Млекопитающие",
+       "Птицы"
+      ]
+     },
+     "YnPKkBRoW7YV": {
+      "prompt": "Какое животное ест тлю и поэтому полезно в саду?",
+      "answer": "Божья коровка",
+      "wrong": [
+       "Слизень",
+       "Мышь",
+       "Колорадский жук"
+      ]
+     },
+     "cW_jyq0tyrhD": {
+      "prompt": "Как называется ряд костей у нас в спине?",
+      "answer": "Позвоночник",
+      "wrong": [
+       "Грудная клетка",
+       "Таз",
+       "Ключица"
+      ]
+     },
+     "6WRu51hJQIzV": {
+      "prompt": "Что защищают рёбра?",
+      "answer": "Сердце и лёгкие",
+      "wrong": [
+       "Мозг",
+       "Колени",
+       "Глаза"
+      ]
+     },
+     "FuxfOUDapmrV": {
+      "prompt": "Что двигает наши кости?",
+      "answer": "Мышцы",
+      "wrong": [
+       "Кожа",
+       "Волосы",
+       "Ногти"
+      ]
+     },
+     "V7pxaRFC2hpd": {
+      "prompt": "Как называется цветная часть глаза?",
+      "answer": "Радужка",
+      "wrong": [
+       "Зрачок",
+       "Хрусталик",
+       "Ресница"
+      ]
+     },
+     "EEnbzHHf7rmG": {
+      "prompt": "Где хорошо прощупывается пульс?",
+      "answer": "На запястье",
+      "wrong": [
+       "В волосах",
+       "На ногтях",
+       "На кончике носа"
+      ]
+     },
+     "OoPlZEcf5Xc0": {
+      "prompt": "В каком продукте много белка?",
+      "answer": "В яйцах",
+      "wrong": [
+       "В яблоках",
+       "В огурцах",
+       "В сахаре"
+      ]
+     },
+     "YRdGxt7Nmvm2": {
+      "prompt": "В чём много витамина C?",
+      "answer": "В апельсине",
+      "wrong": [
+       "В хлебе",
+       "В масле",
+       "В сахаре"
+      ]
+     },
+     "kEeGHh6mUhXK": {
+      "prompt": "Что лучше всего защищает тебя летом от солнечных ожогов?",
+      "answer": "Крем от загара, шляпа и тень",
+      "wrong": [
+       "Есть много мороженого",
+       "Снять футболку",
+       "Спать на полуденном солнце"
+      ]
+     },
+     "Ov6NKKW4-7xw": {
+      "prompt": "По какому номеру в Швейцарии вызывают скорую помощь?",
+      "answer": "144",
+      "wrong": [
+       "117",
+       "118",
+       "911"
+      ]
+     },
+     "4TRcc3SOW8C0": {
+      "prompt": "По какому номеру звонят в Швейцарии при пожаре?",
+      "answer": "118",
+      "wrong": [
+       "117",
+       "144",
+       "911"
+      ]
+     },
+     "vVsd3zHzFt9v": {
+      "prompt": "Что растворяется в воде?",
+      "answer": "Сахар",
+      "wrong": [
+       "Песок",
+       "Масло",
+       "Камешки"
+      ]
+     },
+     "oUAJzeDVr9ZL": {
+      "prompt": "Что происходит, если налить масло в воду?",
+      "answer": "Масло плавает сверху",
+      "wrong": [
+       "Масло опускается на дно",
+       "Масло превращается в воду",
+       "Масло твердеет"
+      ]
+     },
+     "GQvWm6F6OSE5": {
+      "prompt": "Что при комнатной температуре является газом?",
+      "answer": "Воздух",
+      "wrong": [
+       "Молоко",
+       "Дерево",
+       "Сливочное масло"
+      ]
+     },
+     "JEvOEDlZfZUA": {
+      "prompt": "Какой предмет упругий?",
+      "answer": "Резинка",
+      "wrong": [
+       "Оконное стекло",
+       "Камень",
+       "Мелок"
+      ]
+     },
+     "t0n-B2OXw4HR": {
+      "prompt": "Какой полюс притягивает северный полюс другого магнита?",
+      "answer": "Южный полюс",
+      "wrong": [
+       "Северный полюс",
+       "Середина",
+       "Никакой"
+      ]
+     },
+     "cfibgPSiUJf5": {
+      "prompt": "Какой прибор превращает ток в движение?",
+      "answer": "Электромотор",
+      "wrong": [
+       "Батарейка",
+       "Лампа",
+       "Солнечный элемент"
+      ]
+     },
+     "ignfvKLvIixj": {
+      "prompt": "Что делает солнечный элемент?",
+      "answer": "Превращает солнечный свет в электричество",
+      "wrong": [
+       "Превращает воду в лёд",
+       "Собирает дождевую воду",
+       "Делает ветер"
+      ]
+     },
+     "a_7bUIu3HVf9": {
+      "prompt": "Как называется простой механизм с колёсиками и верёвкой, который помогает легче поднимать тяжёлые вещи?",
+      "answer": "Подъёмный блок",
+      "wrong": [
+       "Рычаг",
+       "Винт",
+       "Клин"
+      ]
+     },
+     "GXrV4aThy8V-": {
+      "prompt": "Почему чай в термосе долго остаётся горячим?",
+      "answer": "Он почти не выпускает тепло",
+      "wrong": [
+       "Он нагревает чай",
+       "Он внутри деревянный",
+       "Он магнитный"
+      ]
+     },
+     "9Y0lEZA5xHn1": {
+      "prompt": "Почему несколько слоёв одежды зимой греют?",
+      "answer": "Воздух между слоями держит тепло",
+      "wrong": [
+       "Они тяжёлые",
+       "Они разноцветные",
+       "Они проводят ток"
+      ]
+     },
+     "AKWRqu9l1pbW": {
+      "prompt": "Из чего делают бумагу?",
+      "answer": "Из дерева",
+      "wrong": [
+       "Из песка",
+       "Из нефти",
+       "Из камня"
+      ]
+     },
+     "3ukwE_Rij3sn": {
+      "prompt": "Из чего чаще всего делают пластик?",
+      "answer": "Из нефти",
+      "wrong": [
+       "Из дерева",
+       "Из песка",
+       "Из шерсти"
+      ]
+     },
+     "HZ7HtMiDNmsF": {
+      "prompt": "Что измеряет барометр?",
+      "answer": "Давление воздуха",
+      "wrong": [
+       "Температуру",
+       "Силу ветра",
+       "Количество дождя"
+      ]
+     },
+     "bR_5IPGjIhiK": {
+      "prompt": "Чем измеряют, сколько воды выпало с неба?",
+      "answer": "Осадкомером",
+      "wrong": [
+       "Термометром",
+       "Флюгером",
+       "Компасом"
+      ]
+     },
+     "9sXhM7a-A07_": {
+      "prompt": "Что показывает флюгер?",
+      "answer": "Откуда дует ветер",
+      "wrong": [
+       "Насколько тепло",
+       "Который час",
+       "Пойдёт ли скоро дождь"
+      ]
+     },
+     "Camidn27NhRx": {
+      "prompt": "Что такое фён в Швейцарии?",
+      "answer": "Тёплый сухой ветер с Альп",
+      "wrong": [
+       "Холодный дождь",
+       "Густой туман",
+       "Снежная буря"
+      ]
+     },
+     "EOe7pQz4awUV": {
+      "prompt": "Когда у нас самый короткий день в году?",
+      "answer": "Около 21 декабря",
+      "wrong": [
+       "Около 21 июня",
+       "1 января",
+       "Около 21 марта"
+      ]
+     },
+     "zplcJnU9FQ2v": {
+      "prompt": "Почему у нас летом теплее, чем зимой?",
+      "answer": "Солнце стоит выше и светит дольше",
+      "wrong": [
+       "Земля ближе к Солнцу",
+       "Летом Солнце больше",
+       "Летом нет ветра"
+      ]
+     },
+     "iuw0p-F6mXX9": {
+      "prompt": "Что такое туман?",
+      "answer": "Облако у самой земли",
+      "wrong": [
+       "Дым",
+       "Пыль",
+       "Мелкий снег"
+      ]
+     },
+     "3n997kKU7VAm": {
+      "prompt": "Как называется время, когда Луну совсем не видно?",
+      "answer": "Новолуние",
+      "wrong": [
+       "Полнолуние",
+       "Половинка Луны",
+       "Тонкий серп"
+      ]
+     },
+     "MufIkoFMcr7Z": {
+      "prompt": "Что показывает масштаб карты?",
+      "answer": "Во сколько раз всё уменьшено",
+      "wrong": [
+       "Сколько лет карте",
+       "Насколько там тепло",
+       "Сколько людей там живёт"
+      ]
+     },
+     "GJPo3RF4kwTM": {
+      "prompt": "Каким цветом обозначают озёра и реки на карте?",
+      "answer": "Синим",
+      "wrong": [
+       "Зелёным",
+       "Коричневым",
+       "Красным"
+      ]
+     },
+     "mr2qwZEcmZhp": {
+      "prompt": "Что показывают горизонтали на карте?",
+      "answer": "Какой высоты местность",
+      "wrong": [
+       "Где дороги",
+       "Где границы",
+       "Где ходит поезд"
+      ]
+     },
+     "tamJMzYH-WCl": {
+      "prompt": "Где обычно находится север на карте?",
+      "answer": "Вверху",
+      "wrong": [
+       "Внизу",
+       "Слева",
+       "Справа"
+      ]
+     },
+     "4PRaEgc5rLd-": {
+      "prompt": "Какого цвета указатели пешеходных маршрутов в Швейцарии?",
+      "answer": "Жёлтого",
+      "wrong": [
+       "Красного",
+       "Зелёного",
+       "Фиолетового"
+      ]
+     },
+     "HOFvqaH2es6q": {
+      "prompt": "Какое самое большое озеро целиком находится в Швейцарии?",
+      "answer": "Невшательское озеро",
+      "wrong": [
+       "Цюрихское озеро",
+       "Женевское озеро",
+       "Фирвальдштетское озеро"
+      ]
+     },
+     "aQdsRB3nJYvl": {
+      "prompt": "Что происходит с ледниками в Альпах из-за того, что становится теплее?",
+      "answer": "Они тают и уменьшаются",
+      "wrong": [
+       "Они растут",
+       "Они остаются прежними",
+       "Они зеленеют"
+      ]
+     },
+     "PbYWjo12DRYc": {
+      "prompt": "Как называются большие камни, которые ледники ледникового периода принесли на Швейцарское плато?",
+      "answer": "Эрратические валуны",
+      "wrong": [
+       "Галька",
+       "Метеориты",
+       "Вулканические породы"
+      ]
+     },
+     "-fTmvCou6wn0": {
+      "prompt": "Чем был цех в старом Цюрихе?",
+      "answer": "Объединением ремесленников",
+      "wrong": [
+       "Церковной песней",
+       "Замком",
+       "Кораблём"
+      ]
+     },
+     "Qyx6qHSxEn8U": {
+      "prompt": "Что римляне принесли в Швейцарию?",
+      "answer": "Каменные дороги и термы",
+      "wrong": [
+       "Железную дорогу",
+       "Электричество",
+       "Телефон"
+      ]
+     },
+     "6H1gQAKcf72-": {
+      "prompt": "Чем раньше писали дети в школе?",
+      "answer": "Грифелем на грифельной доске",
+      "wrong": [
+       "Планшетом",
+       "Ноутбуком",
+       "Мобильным телефоном"
+      ]
+     },
+     "ledQZm8b-bcQ": {
+      "prompt": "Какой путь проходит молоко, прежде чем ты его купишь?",
+      "answer": "Корова → молочный завод → магазин",
+      "wrong": [
+       "Магазин → корова → молочный завод",
+       "Молочный завод → магазин → корова",
+       "Корова → магазин → молочный завод"
+      ]
+     },
+     "x1YsBLOdOt5D": {
+      "prompt": "Из какого зерна у нас пекут больше всего хлеба?",
+      "answer": "Пшеница",
+      "wrong": [
+       "Рис",
+       "Кукуруза",
+       "Овёс"
+      ]
+     },
+     "-HIW-a7SHNx-": {
+      "prompt": "Какой овощ растёт под землёй?",
+      "answer": "Морковь",
+      "wrong": [
+       "Помидор",
+       "Огурец",
+       "Салат"
+      ]
+     },
+     "BOCA26tgv3mJ": {
+      "prompt": "Какие фрукты можно летом сорвать свежими с деревьев в Швейцарии?",
+      "answer": "Черешню",
+      "wrong": [
+       "Бананы",
+       "Ананасы",
+       "Манго"
+      ]
+     },
+     "WftRAwtcnlpi": {
+      "prompt": "Кто во многих общинах принимает решения на общинном собрании?",
+      "answer": "Граждане с правом голоса",
+      "wrong": [
+       "Король",
+       "Школьники",
+       "Полиция"
+      ]
+     },
+     "pC1V3EfnnA6b": {
+      "prompt": "В каком городе работают Федеральный совет и парламент?",
+      "answer": "Берн",
+      "wrong": [
+       "Цюрих",
+       "Женева",
+       "Базель"
+      ]
+     },
+     "Xo4loFtREXyE": {
+      "prompt": "Какой формы швейцарский флаг?",
+      "answer": "Квадратный",
+      "wrong": [
+       "Прямоугольный",
+       "Треугольный",
+       "Круглый"
+      ]
+     }
+    }
    }
   }
  }

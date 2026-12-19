@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 2. razred · Kviz 3",
+    "description": "60 pitanja za 2. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-2-3-quiz": "Kviz 3"
+    },
+    "cards": {
+     "9WisteiQ_cQM": {
+      "prompt": "Koja ptica kljunom buši rupe u drveću?",
+      "answer": "Djetlić",
+      "wrong": [
+       "Kos",
+       "Patka",
+       "Vrabac"
+      ]
+     },
+     "93RCGfTzusNQ": {
+      "prompt": "Gdje žaba polaže jaja?",
+      "answer": "U vodu",
+      "wrong": [
+       "U gnijezdo na stablu",
+       "U zemlju",
+       "U snijeg"
+      ]
+     },
+     "LOuMJa4uL9yg": {
+      "prompt": "Koji kukac svijetli u ljetnim noćima?",
+      "answer": "Krijesnica",
+      "wrong": [
+       "Pčela",
+       "Mrav",
+       "Muha"
+      ]
+     },
+     "4qF73kxfwzjN": {
+      "prompt": "Koja je ptica crna i ima žuti kljun?",
+      "answer": "Kos",
+      "wrong": [
+       "Vrabac",
+       "Sjenica",
+       "Golub"
+      ]
+     },
+     "hZBw9TEgiRyd": {
+      "prompt": "Koja je gljiva crvena s bijelim točkicama i otrovna?",
+      "answer": "Muhara",
+      "wrong": [
+       "Šampinjon",
+       "Lisičarka",
+       "Vrganj"
+      ]
+     },
+     "tz6IPBQrFZZI": {
+      "prompt": "Što puž ostavlja za sobom?",
+      "answer": "Trag sluzi",
+      "wrong": [
+       "Perje",
+       "Otiske stopala",
+       "Vunene niti"
+      ]
+     },
+     "53ooY-ThbSt7": {
+      "prompt": "Koja životinja živi u zemlji i izlazi nakon kiše?",
+      "answer": "Glista",
+      "wrong": [
+       "Jež",
+       "Kos",
+       "Gušter"
+      ]
+     },
+     "ILLPStgYv11N": {
+      "prompt": "Nađeš ptića na tlu. Što je obično ispravno?",
+      "answer": "Ostaviti ga na miru",
+      "wrong": [
+       "Odnijeti ga kući",
+       "Staviti ga u vodu",
+       "Zatvoriti ga u kutiju"
+      ]
+     },
+     "ZG0Mh55qT92b": {
+      "prompt": "Što je vretenca?",
+      "answer": "Kukac",
+      "wrong": [
+       "Ptica",
+       "Riba",
+       "Biljka"
+      ]
+     },
+     "IAg7oeEsmb6H": {
+      "prompt": "Koja ptica pliva na ribnjaku?",
+      "answer": "Patka",
+      "wrong": [
+       "Djetlić",
+       "Kos",
+       "Sjenica"
+      ]
+     },
+     "aULZgFUcTY_2": {
+      "prompt": "Koja životinja leti od cvijeta do cvijeta i ima šarena krila?",
+      "answer": "Leptir",
+      "wrong": [
+       "Pauk",
+       "Puž",
+       "Glista"
+      ]
+     },
+     "wgDzs87_rVJc": {
+      "prompt": "Što lisica rado jede?",
+      "answer": "Miševe",
+      "wrong": [
+       "Travu",
+       "Sijeno",
+       "Lišće"
+      ]
+     },
+     "sM6VcgkEk9gx": {
+      "prompt": "Što štiti tvoje uši od jako glasne buke?",
+      "answer": "Zaštitne slušalice",
+      "wrong": [
+       "Sunčane naočale",
+       "Rukavice",
+       "Čarape"
+      ]
+     },
+     "RAzCRh_dHaiL": {
+      "prompt": "Što pomaže djetetu koje još ne zna dobro plivati da ostane na vodi?",
+      "answer": "Prsluk za spašavanje",
+      "wrong": [
+       "Kaciga za bicikl",
+       "Gumene čizme",
+       "Ruksak"
+      ]
+     },
+     "r-UJ1p5mX9m8": {
+      "prompt": "Kako se zove zglob između šake i ruke?",
+      "answer": "Zapešće",
+      "wrong": [
+       "Koljeno",
+       "Lakat",
+       "Gležanj"
+      ]
+     },
+     "GOdDBG3gQEZ5": {
+      "prompt": "Kako se zove zglob na sredini noge?",
+      "answer": "Koljeno",
+      "wrong": [
+       "Lakat",
+       "Zapešće",
+       "Rame"
+      ]
+     },
+     "MPXxW1KndOYJ": {
+      "prompt": "Gdje čovjek ima kosti?",
+      "answer": "U cijelom tijelu",
+      "wrong": [
+       "Samo u nogama",
+       "Samo u glavi",
+       "Samo u rukama"
+      ]
+     },
+     "Hy9-Z3EFpxK4": {
+      "prompt": "Curi ti krv iz nosa. Što radiš?",
+      "answer": "Nagneš glavu naprijed",
+      "wrong": [
+       "Zabaciš glavu jako unatrag",
+       "Trčiš okolo",
+       "Legneš"
+      ]
+     },
+     "OUniK2jUrvak": {
+      "prompt": "Zašto ne diraš vruću ploču štednjaka?",
+      "answer": "Možeš se opeći",
+      "wrong": [
+       "Ljepljiva je",
+       "Preglasna je",
+       "Slomit će se"
+      ]
+     },
+     "tR0WCC5PRtZ7": {
+      "prompt": "Smiješ li sam na zaleđeni ribnjak?",
+      "answer": "Ne, led može puknuti",
+      "wrong": [
+       "Da, uvijek",
+       "Da, ako brzo trčiš",
+       "Da, noću"
+      ]
+     },
+     "aFuPgFr51gq2": {
+      "prompt": "Zašto ne smiješ gledati ravno u sunce?",
+      "answer": "Šteti tvojim očima",
+      "wrong": [
+       "Od toga ogladniš",
+       "Bole te uši",
+       "Smanjiš se"
+      ]
+     },
+     "OYq_U6Q8JfK1": {
+      "prompt": "Što mjeri toplomjer kad si bolestan?",
+      "answer": "Imaš li temperaturu",
+      "wrong": [
+       "Koliko si visok",
+       "Koliko si težak",
+       "Koliko dobro čuješ"
+      ]
+     },
+     "xDlqKaM4822F": {
+      "prompt": "Koliko dugo trebaš prati ruke sapunom?",
+      "answer": "Oko 20 do 30 sekundi",
+      "wrong": [
+       "1 sekundu",
+       "10 minuta",
+       "1 sat"
+      ]
+     },
+     "Vc59JFL1yHzL": {
+      "prompt": "Prilazi ti pas kojeg ne poznaješ. Što radiš?",
+      "answer": "Stojiš na mjestu i ostaješ miran",
+      "wrong": [
+       "Brzo pobjegneš",
+       "Glasno vrištiš",
+       "Zagrliš ga"
+      ]
+     },
+     "YwEJkRwi2H6I": {
+      "prompt": "Koji dan dolazi prije nedjelje?",
+      "answer": "Subota",
+      "wrong": [
+       "Ponedjeljak",
+       "Petak",
+       "Četvrtak"
+      ]
+     },
+     "wZPZfqKmEC9Q": {
+      "prompt": "Koji mjesec dolazi prije aprila?",
+      "answer": "Mart",
+      "wrong": [
+       "Maj",
+       "Februar",
+       "Juni"
+      ]
+     },
+     "o2la5JYJvivm": {
+      "prompt": "Koji je mjesec posljednji u godini?",
+      "answer": "Decembar",
+      "wrong": [
+       "Novembar",
+       "Januar",
+       "Oktobar"
+      ]
+     },
+     "UWhsYavqdpMa": {
+      "prompt": "Koji mjesec ima samo 28 ili 29 dana?",
+      "answer": "Februar",
+      "wrong": [
+       "Januar",
+       "Mart",
+       "April"
+      ]
+     },
+     "xMQGwkBfdpPu": {
+      "prompt": "Kako zovemo dan poslije današnjeg?",
+      "answer": "Sutra",
+      "wrong": [
+       "Jučer",
+       "Prekjučer",
+       "Danas"
+      ]
+     },
+     "FnDorzE-dm7j": {
+      "prompt": "Koliko sekundi ima jedna minuta?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "10",
+       "24"
+      ]
+     },
+     "FKTnwARSfJ4k": {
+      "prompt": "Velika kazaljka pokazuje 6, a mala je između 4 i 5. Koliko je sati?",
+      "answer": "Pola 5",
+      "wrong": [
+       "Pola 4",
+       "6 sati",
+       "4 i četvrt"
+      ]
+     },
+     "CCb31p6DqH93": {
+      "prompt": "Što traje najduže?",
+      "answer": "Školska godina",
+      "wrong": [
+       "Sedmica",
+       "Dan",
+       "Sat"
+      ]
+     },
+     "Jvd5XZps_AtT": {
+      "prompt": "Koji mjesec pripada zimi?",
+      "answer": "Januar",
+      "wrong": [
+       "Juli",
+       "Maj",
+       "Septembar"
+      ]
+     },
+     "IBtIsJWNUD4N": {
+      "prompt": "Otprilike koliko sedmica ima jedna godina?",
+      "answer": "52",
+      "wrong": [
+       "12",
+       "30",
+       "100"
+      ]
+     },
+     "lwHmoMTWtEy7": {
+      "prompt": "Koji obrok jedeš u podne?",
+      "answer": "Ručak",
+      "wrong": [
+       "Doručak",
+       "Večeru",
+       "Užinu"
+      ]
+     },
+     "3jt896UAPk75": {
+      "prompt": "Danas je petak. Koji je dan bio jučer?",
+      "answer": "Četvrtak",
+      "wrong": [
+       "Subota",
+       "Srijeda",
+       "Nedjelja"
+      ]
+     },
+     "-TJeZGrEPYwX": {
+      "prompt": "Magnet ima dva pola. Kako se zovu?",
+      "answer": "Sjeverni i južni pol",
+      "wrong": [
+       "Plus i minus",
+       "Gore i dolje",
+       "Lijevo i desno"
+      ]
+     },
+     "vIHs523ZHCb6": {
+      "prompt": "Koju boju dobiješ kad pomiješaš crvenu i plavu?",
+      "answer": "Ljubičastu",
+      "wrong": [
+       "Zelenu",
+       "Narančastu",
+       "Žutu"
+      ]
+     },
+     "ls0iltpfJV5m": {
+      "prompt": "Što je od ovoga tekućina?",
+      "answer": "Mlijeko",
+      "wrong": [
+       "Drvo",
+       "Kamen",
+       "Led"
+      ]
+     },
+     "koGLNEluTu98": {
+      "prompt": "Što radi gumena lopta kad je ispustiš na pod?",
+      "answer": "Odskoči",
+      "wrong": [
+       "Razbije se",
+       "Otopi se",
+       "Zalijepi se"
+      ]
+     },
+     "nhNDFTe166Di": {
+      "prompt": "Što je napravljeno od metala?",
+      "answer": "Vilica",
+      "wrong": [
+       "Gumica",
+       "Jastuk",
+       "Bilježnica"
+      ]
+     },
+     "wn_r4BXJEybw": {
+      "prompt": "Što možeš saviti, a da se ne slomi?",
+      "answer": "Žicu",
+      "wrong": [
+       "Čašu",
+       "Komad krede",
+       "Tanjur"
+      ]
+     },
+     "4oTrL4t9dRWs": {
+      "prompt": "Od čega se prave svijeće?",
+      "answer": "Od voska",
+      "wrong": [
+       "Od stakla",
+       "Od kamena",
+       "Od vune"
+      ]
+     },
+     "v_cO8Wj4jmen": {
+      "prompt": "Od kojeg materijala je topla zimska kapa?",
+      "answer": "Od vune",
+      "wrong": [
+       "Od stakla",
+       "Od papira",
+       "Od aluminijske folije"
+      ]
+     },
+     "J41mlQsT0fjX": {
+      "prompt": "Čime mjeriš vrijeme na utrci?",
+      "answer": "Štopericom",
+      "wrong": [
+       "Vagom",
+       "Metrom",
+       "Toplomjerom"
+      ]
+     },
+     "Jgf9TPJTeCKy": {
+      "prompt": "Čime mjeriš koliko je stol dug?",
+      "answer": "Metrom",
+      "wrong": [
+       "Vagom",
+       "Satom",
+       "Toplomjerom"
+      ]
+     },
+     "je8tcIejAetA": {
+      "prompt": "Što se dogodi s papirom kad se sasvim smoči?",
+      "answer": "Omekša i lako se podere",
+      "wrong": [
+       "Postane tvrd kao kamen",
+       "Pretvori se u metal",
+       "Počne svijetliti"
+      ]
+     },
+     "tt7egJajJAb_": {
+      "prompt": "Što treba džepnoj lampi da svijetli?",
+      "answer": "Baterija",
+      "wrong": [
+       "Voda",
+       "Pijesak",
+       "Sol"
+      ]
+     },
+     "w9NkQwjyGr8U": {
+      "prompt": "Do koje dobi djeca smiju voziti bicikl po pločniku ako nema biciklističke staze?",
+      "answer": "Do 12 godina",
+      "wrong": [
+       "Do 4 godine",
+       "Do 20 godina",
+       "Nikad"
+      ]
+     },
+     "imH-fpuOZqcN": {
+      "prompt": "Kada izlaziš iz autobusa?",
+      "answer": "Kad se potpuno zaustavi",
+      "wrong": [
+       "Dok vozi",
+       "U zavoju",
+       "Kad zatrubi"
+      ]
+     },
+     "KWrbZ51g21dL": {
+      "prompt": "Što mnoga djeca prije Uskrsa rade s kuhanim jajima?",
+      "answer": "Boje ih",
+      "wrong": [
+       "Zamrzavaju ih",
+       "Sade ih",
+       "Bacaju ih u jezero"
+      ]
+     },
+     "m0xqy4EJEZLd": {
+      "prompt": "Šestog januara postoji kolač sa skrivenom figuricom. Tko je nađe, postaje …",
+      "answer": "Kralj ili kraljica",
+      "wrong": [
+       "Gusar",
+       "Policajac",
+       "Čarobnjak"
+      ]
+     },
+     "o0xWxnpaoM9S": {
+      "prompt": "Koji kruh ljudi u Švicarskoj često jedu u nedjelju ujutro?",
+      "answer": "Zopf (pletenica)",
+      "wrong": [
+       "Grittibänz",
+       "Hrskavi kruh",
+       "Lepinja"
+      ]
+     },
+     "Gt_-wG2hYFPD": {
+      "prompt": "Što ljudi 1. augusta često vješaju na prozore i balkone?",
+      "answer": "Švicarske zastave",
+      "wrong": [
+       "Uskršnja jaja",
+       "Božićne kugle",
+       "Karnevalske maske"
+      ]
+     },
+     "bze50nHk82wA": {
+      "prompt": "Što ljudi u Švicarskoj žele jedni drugima prije jela?",
+      "answer": "Dobar tek",
+      "wrong": [
+       "Nazdravlje",
+       "Laku noć",
+       "Zdravo"
+      ]
+     },
+     "J831QHhIaZy7": {
+      "prompt": "Kako se zove kći tvojih roditelja?",
+      "answer": "Tvoja sestra",
+      "wrong": [
+       "Tvoja tetka",
+       "Tvoja rođakinja",
+       "Tvoja baka"
+      ]
+     },
+     "EwR4BjCNwRtL": {
+      "prompt": "Tko se u bolnici brine o bolesnim ljudima?",
+      "answer": "Medicinska sestra",
+      "wrong": [
+       "Pilot",
+       "Poljoprivrednik",
+       "Kuhar"
+      ]
+     },
+     "0LN8geACMz-c": {
+      "prompt": "Tko pravi namještaj od drva?",
+      "answer": "Stolar",
+      "wrong": [
+       "Mesar",
+       "Frizer",
+       "Soboslikar"
+      ]
+     },
+     "2efsBwrEp1Vs": {
+      "prompt": "Kako možeš stvarati manje otpada?",
+      "answer": "Nositi kutiju za užinu umjesto plastične vrećice",
+      "wrong": [
+       "Sve zamotati dvaput",
+       "Svaki dan uzeti nove plastične vrećice",
+       "Kupovati pića u malim limenkama"
+      ]
+     },
+     "2s74NlEEqXw5": {
+      "prompt": "Koje vozilo s plavim svjetlom i sirenom vozi bolesne u bolnicu?",
+      "answer": "Hitna pomoć",
+      "wrong": [
+       "Kamion za smeće",
+       "Poštanski autobus",
+       "Traktor"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 2-të · Kuiz 3",
+    "description": "60 pyetje për klasën e 2-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-2-3-quiz": "Kuiz 3"
+    },
+    "cards": {
+     "9WisteiQ_cQM": {
+      "prompt": "Cili zog hap vrima në pemë me sqep?",
+      "answer": "Qukapiku",
+      "wrong": [
+       "Mëllenja",
+       "Rosa",
+       "Harabeli"
+      ]
+     },
+     "93RCGfTzusNQ": {
+      "prompt": "Ku i lëshon vezët bretkosa?",
+      "answer": "Në ujë",
+      "wrong": [
+       "Në një fole në pemë",
+       "Në tokë",
+       "Në borë"
+      ]
+     },
+     "LOuMJa4uL9yg": {
+      "prompt": "Cili insekt ndriçon netëve të verës?",
+      "answer": "Xixëllonja",
+      "wrong": [
+       "Bleta",
+       "Milingona",
+       "Miza"
+      ]
+     },
+     "4qF73kxfwzjN": {
+      "prompt": "Cili zog është i zi dhe ka sqep të verdhë?",
+      "answer": "Mëllenja",
+      "wrong": [
+       "Harabeli",
+       "Trishtili",
+       "Pëllumbi"
+      ]
+     },
+     "hZBw9TEgiRyd": {
+      "prompt": "Cila kërpudhë është e kuqe me pika të bardha dhe helmuese?",
+      "answer": "Amanita",
+      "wrong": [
+       "Kampinjoni",
+       "Kanterela",
+       "Porçini"
+      ]
+     },
+     "tz6IPBQrFZZI": {
+      "prompt": "Çfarë lë pas kërmilli?",
+      "answer": "Një gjurmë jargësh",
+      "wrong": [
+       "Pupla",
+       "Gjurmë këmbësh",
+       "Fije leshi"
+      ]
+     },
+     "53ooY-ThbSt7": {
+      "prompt": "Cila kafshë jeton në dhe dhe del pas shiut?",
+      "answer": "Krimbi",
+      "wrong": [
+       "Iriqi",
+       "Mëllenja",
+       "Hardhuca"
+      ]
+     },
+     "ILLPStgYv11N": {
+      "prompt": "Gjen një zog të vogël në tokë. Çfarë është zakonisht e drejtë?",
+      "answer": "Ta lësh të qetë",
+      "wrong": [
+       "Ta marrësh në shtëpi",
+       "Ta fusësh në ujë",
+       "Ta mbyllësh në një kuti"
+      ]
+     },
+     "ZG0Mh55qT92b": {
+      "prompt": "Çfarë është pilivesa?",
+      "answer": "Një insekt",
+      "wrong": [
+       "Një zog",
+       "Një peshk",
+       "Një bimë"
+      ]
+     },
+     "IAg7oeEsmb6H": {
+      "prompt": "Cili zog noton në pellg?",
+      "answer": "Rosa",
+      "wrong": [
+       "Qukapiku",
+       "Mëllenja",
+       "Trishtili"
+      ]
+     },
+     "aULZgFUcTY_2": {
+      "prompt": "Cila kafshë fluturon nga lulja në lule dhe ka krahë shumëngjyrësh?",
+      "answer": "Flutura",
+      "wrong": [
+       "Merimanga",
+       "Kërmilli",
+       "Krimbi"
+      ]
+     },
+     "wgDzs87_rVJc": {
+      "prompt": "Çfarë i pëlqen të hajë dhelprës?",
+      "answer": "Minjtë",
+      "wrong": [
+       "Bari",
+       "Sana",
+       "Gjethet"
+      ]
+     },
+     "sM6VcgkEk9gx": {
+      "prompt": "Çfarë t'i mbron veshët nga zhurma shumë e fortë?",
+      "answer": "Kufjet mbrojtëse",
+      "wrong": [
+       "Syzet e diellit",
+       "Dorezat",
+       "Çorapet"
+      ]
+     },
+     "RAzCRh_dHaiL": {
+      "prompt": "Çfarë e ndihmon një fëmijë që ende nuk di të notojë mirë të qëndrojë mbi ujë?",
+      "answer": "Një jelek shpëtimi",
+      "wrong": [
+       "Një helmetë biçiklete",
+       "Çizme gome",
+       "Një çantë shpine"
+      ]
+     },
+     "r-UJ1p5mX9m8": {
+      "prompt": "Si quhet nyja ku pëllëmba lidhet me krahun?",
+      "answer": "Kyçi i dorës",
+      "wrong": [
+       "Gjuri",
+       "Bërryli",
+       "Kyçi i këmbës"
+      ]
+     },
+     "GOdDBG3gQEZ5": {
+      "prompt": "Si quhet nyja në mes të këmbës?",
+      "answer": "Gjuri",
+      "wrong": [
+       "Bërryli",
+       "Kyçi i dorës",
+       "Supi"
+      ]
+     },
+     "MPXxW1KndOYJ": {
+      "prompt": "Ku ka kocka njeriu?",
+      "answer": "Në gjithë trupin",
+      "wrong": [
+       "Vetëm në këmbë",
+       "Vetëm në kokë",
+       "Vetëm në krahë"
+      ]
+     },
+     "Hy9-Z3EFpxK4": {
+      "prompt": "Të rrjedh gjak nga hunda. Çfarë bën?",
+      "answer": "E përkul kokën përpara",
+      "wrong": [
+       "E hedh kokën shumë prapa",
+       "Vrapon andej-këtej",
+       "Shtrihesh"
+      ]
+     },
+     "OUniK2jUrvak": {
+      "prompt": "Pse nuk e prek pllakën e nxehtë të sobës?",
+      "answer": "Mund të digjesh",
+      "wrong": [
+       "Është ngjitëse",
+       "Bën shumë zhurmë",
+       "Do të thyhet"
+      ]
+     },
+     "tR0WCC5PRtZ7": {
+      "prompt": "A mund të shkosh vetëm mbi një pellg të ngrirë?",
+      "answer": "Jo, akulli mund të çahet",
+      "wrong": [
+       "Po, gjithmonë",
+       "Po, nëse vrapon shpejt",
+       "Po, natën"
+      ]
+     },
+     "aFuPgFr51gq2": {
+      "prompt": "Pse nuk duhet të shikosh drejt në diell?",
+      "answer": "Të dëmton sytë",
+      "wrong": [
+       "Të merr uria",
+       "Të dhembin veshët",
+       "Zvogëlohesh"
+      ]
+     },
+     "OYq_U6Q8JfK1": {
+      "prompt": "Çfarë mat termometri kur je i sëmurë?",
+      "answer": "Nëse ke temperaturë",
+      "wrong": [
+       "Sa i gjatë je",
+       "Sa i rëndë je",
+       "Sa mirë dëgjon"
+      ]
+     },
+     "xDlqKaM4822F": {
+      "prompt": "Sa gjatë duhet t'i lash duart me sapun?",
+      "answer": "Rreth 20 deri në 30 sekonda",
+      "wrong": [
+       "1 sekondë",
+       "10 minuta",
+       "1 orë"
+      ]
+     },
+     "Vc59JFL1yHzL": {
+      "prompt": "Të afrohet një qen që nuk e njeh. Çfarë bën?",
+      "answer": "Rri në vend dhe qëndron i qetë",
+      "wrong": [
+       "Ikën me vrap",
+       "Bërtet fort",
+       "E përqafon"
+      ]
+     },
+     "YwEJkRwi2H6I": {
+      "prompt": "Cila ditë vjen para së dielës?",
+      "answer": "E shtuna",
+      "wrong": [
+       "E hëna",
+       "E premtja",
+       "E enjtja"
+      ]
+     },
+     "wZPZfqKmEC9Q": {
+      "prompt": "Cili muaj vjen para prillit?",
+      "answer": "Marsi",
+      "wrong": [
+       "Maji",
+       "Shkurti",
+       "Qershori"
+      ]
+     },
+     "o2la5JYJvivm": {
+      "prompt": "Cili është muaji i fundit i vitit?",
+      "answer": "Dhjetori",
+      "wrong": [
+       "Nëntori",
+       "Janari",
+       "Tetori"
+      ]
+     },
+     "UWhsYavqdpMa": {
+      "prompt": "Cili muaj ka vetëm 28 ose 29 ditë?",
+      "answer": "Shkurti",
+      "wrong": [
+       "Janari",
+       "Marsi",
+       "Prilli"
+      ]
+     },
+     "xMQGwkBfdpPu": {
+      "prompt": "Si e quajmë ditën pas sotit?",
+      "answer": "Nesër",
+      "wrong": [
+       "Dje",
+       "Pardje",
+       "Sot"
+      ]
+     },
+     "FnDorzE-dm7j": {
+      "prompt": "Sa sekonda ka një minutë?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "10",
+       "24"
+      ]
+     },
+     "FKTnwARSfJ4k": {
+      "prompt": "Akrepi i gjatë tregon 6, i shkurtri është midis 4 dhe 5. Sa është ora?",
+      "answer": "4 e gjysmë",
+      "wrong": [
+       "3 e gjysmë",
+       "Ora 6",
+       "4 e një çerek"
+      ]
+     },
+     "CCb31p6DqH93": {
+      "prompt": "Çfarë zgjat më shumë?",
+      "answer": "Një vit shkollor",
+      "wrong": [
+       "Një javë",
+       "Një ditë",
+       "Një orë"
+      ]
+     },
+     "Jvd5XZps_AtT": {
+      "prompt": "Cili muaj i përket dimrit?",
+      "answer": "Janari",
+      "wrong": [
+       "Korriku",
+       "Maji",
+       "Shtatori"
+      ]
+     },
+     "IBtIsJWNUD4N": {
+      "prompt": "Afërsisht sa javë ka një vit?",
+      "answer": "52",
+      "wrong": [
+       "12",
+       "30",
+       "100"
+      ]
+     },
+     "lwHmoMTWtEy7": {
+      "prompt": "Cilin vakt e ha në mesditë?",
+      "answer": "Drekën",
+      "wrong": [
+       "Mëngjesin",
+       "Darkën",
+       "Ushqimin e pasdites"
+      ]
+     },
+     "3jt896UAPk75": {
+      "prompt": "Sot është e premte. Çfarë dite ishte dje?",
+      "answer": "E enjte",
+      "wrong": [
+       "E shtunë",
+       "E mërkurë",
+       "E diel"
+      ]
+     },
+     "-TJeZGrEPYwX": {
+      "prompt": "Një magnet ka dy pole. Si quhen?",
+      "answer": "Poli i veriut dhe poli i jugut",
+      "wrong": [
+       "Plus dhe minus",
+       "Lart dhe poshtë",
+       "Majtas dhe djathtas"
+      ]
+     },
+     "vIHs523ZHCb6": {
+      "prompt": "Çfarë ngjyre merr kur përzien të kuqen me blunë?",
+      "answer": "Vjollcë",
+      "wrong": [
+       "Jeshile",
+       "Portokalli",
+       "E verdhë"
+      ]
+     },
+     "ls0iltpfJV5m": {
+      "prompt": "Cila nga këto është lëng?",
+      "answer": "Qumështi",
+      "wrong": [
+       "Druri",
+       "Guri",
+       "Akulli"
+      ]
+     },
+     "koGLNEluTu98": {
+      "prompt": "Çfarë bën një top gome kur e lëshon në dysheme?",
+      "answer": "Kërcen lart",
+      "wrong": [
+       "Thyhet",
+       "Shkrihet",
+       "Ngjitet"
+      ]
+     },
+     "nhNDFTe166Di": {
+      "prompt": "Çfarë është prej metali?",
+      "answer": "Një pirun",
+      "wrong": [
+       "Një gomë fshirëse",
+       "Një jastëk",
+       "Një fletore"
+      ]
+     },
+     "wn_r4BXJEybw": {
+      "prompt": "Çfarë mund të përkulësh pa u thyer?",
+      "answer": "Një tel",
+      "wrong": [
+       "Një gotë",
+       "Një copë shkumës",
+       "Një pjatë"
+      ]
+     },
+     "4oTrL4t9dRWs": {
+      "prompt": "Prej çfarë bëhen qirinjtë?",
+      "answer": "Prej dylli",
+      "wrong": [
+       "Prej xhami",
+       "Prej guri",
+       "Prej leshi"
+      ]
+     },
+     "v_cO8Wj4jmen": {
+      "prompt": "Prej cilit material bëhet një kësulë e ngrohtë dimri?",
+      "answer": "Prej leshi",
+      "wrong": [
+       "Prej xhami",
+       "Prej letre",
+       "Prej fletë alumini"
+      ]
+     },
+     "J41mlQsT0fjX": {
+      "prompt": "Me çfarë e mat kohën e një gare vrapimi?",
+      "answer": "Me kronometër",
+      "wrong": [
+       "Me peshore",
+       "Me metër shirit",
+       "Me termometër"
+      ]
+     },
+     "Jgf9TPJTeCKy": {
+      "prompt": "Me çfarë e mat sa e gjatë është një tavolinë?",
+      "answer": "Me metër shirit",
+      "wrong": [
+       "Me peshore",
+       "Me orë",
+       "Me termometër"
+      ]
+     },
+     "je8tcIejAetA": {
+      "prompt": "Çfarë i ndodh letrës kur laget krejt?",
+      "answer": "Zbutet dhe griset lehtë",
+      "wrong": [
+       "Bëhet e fortë si guri",
+       "Bëhet metal",
+       "Fillon të ndriçojë"
+      ]
+     },
+     "tt7egJajJAb_": {
+      "prompt": "Çfarë i duhet një elektrik dore për të ndriçuar?",
+      "answer": "Një bateri",
+      "wrong": [
+       "Ujë",
+       "Rërë",
+       "Kripë"
+      ]
+     },
+     "w9NkQwjyGr8U": {
+      "prompt": "Deri në çfarë moshe mund të ngasin fëmijët biçikletën në trotuar, nëse nuk ka korsi biçikletash?",
+      "answer": "Deri në 12 vjeç",
+      "wrong": [
+       "Deri në 4 vjeç",
+       "Deri në 20 vjeç",
+       "Kurrë"
+      ]
+     },
+     "imH-fpuOZqcN": {
+      "prompt": "Kur zbret nga autobusi?",
+      "answer": "Kur ka ndaluar plotësisht",
+      "wrong": [
+       "Ndërsa lëviz",
+       "Në një kthesë",
+       "Kur i bie borisë"
+      ]
+     },
+     "KWrbZ51g21dL": {
+      "prompt": "Çfarë bëjnë shumë fëmijë me vezët e ziera para Pashkëve?",
+      "answer": "I ngjyrosin",
+      "wrong": [
+       "I ngrijnë",
+       "I mbjellin",
+       "I hedhin në liqen"
+      ]
+     },
+     "m0xqy4EJEZLd": {
+      "prompt": "Më 6 janar ka një kek me një figurë të fshehur. Kush e gjen, bëhet …",
+      "answer": "Mbret ose mbretëreshë",
+      "wrong": [
+       "Pirat",
+       "Polic",
+       "Magjistar"
+      ]
+     },
+     "o0xWxnpaoM9S": {
+      "prompt": "Cilën bukë hanë shpesh njerëzit në Zvicër të dielën në mëngjes?",
+      "answer": "Zopf (bukë e gërshetuar)",
+      "wrong": [
+       "Grittibänz",
+       "Bukë krokante",
+       "Bukë e sheshtë"
+      ]
+     },
+     "Gt_-wG2hYFPD": {
+      "prompt": "Çfarë varin shpesh njerëzit në dritare dhe ballkone më 1 gusht?",
+      "answer": "Flamuj zviceranë",
+      "wrong": [
+       "Vezë Pashke",
+       "Topa Krishtlindjesh",
+       "Maska karnavali"
+      ]
+     },
+     "bze50nHk82wA": {
+      "prompt": "Çfarë i urojnë njëri-tjetrit njerëzit në Zvicër para ngrënies?",
+      "answer": "Ju bëftë mirë",
+      "wrong": [
+       "Shëndet",
+       "Natën e mirë",
+       "Përshëndetje"
+      ]
+     },
+     "J831QHhIaZy7": {
+      "prompt": "Si quhet vajza e prindërve të tu?",
+      "answer": "Motra jote",
+      "wrong": [
+       "Tezja jote",
+       "Kushërira jote",
+       "Gjyshja jote"
+      ]
+     },
+     "EwR4BjCNwRtL": {
+      "prompt": "Kush kujdeset për njerëzit e sëmurë në spital?",
+      "answer": "Infermierja",
+      "wrong": [
+       "Piloti",
+       "Fermeri",
+       "Kuzhinieri"
+      ]
+     },
+     "0LN8geACMz-c": {
+      "prompt": "Kush bën mobilje prej druri?",
+      "answer": "Marangozi",
+      "wrong": [
+       "Kasapi",
+       "Berberi",
+       "Bojaxhiu"
+      ]
+     },
+     "2efsBwrEp1Vs": {
+      "prompt": "Si mund të bësh më pak mbeturina?",
+      "answer": "Të marrësh një kuti ushqimi në vend të një qeseje plastike",
+      "wrong": [
+       "Të mbështjellësh gjithçka dy herë",
+       "Të marrësh qese të reja plastike çdo ditë",
+       "Të blesh pije në kanaçe të vogla"
+      ]
+     },
+     "2s74NlEEqXw5": {
+      "prompt": "Cili mjet me dritë blu dhe sirenë i çon të sëmurët në spital?",
+      "answer": "Ambulanca",
+      "wrong": [
+       "Kamioni i plehrave",
+       "Autobusi postar",
+       "Traktori"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 2. sınıf · Test 3",
+    "description": "Zürih kantonunda 2. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-2-3-quiz": "Test 3"
+    },
+    "cards": {
+     "9WisteiQ_cQM": {
+      "prompt": "Hangi kuş gagasıyla gövdelere delik açar?",
+      "answer": "Ağaçkakan",
+      "wrong": [
+       "Karatavuk",
+       "Ördek",
+       "Serçe"
+      ]
+     },
+     "93RCGfTzusNQ": {
+      "prompt": "Kurbağa yumurtalarını nereye bırakır?",
+      "answer": "Suya",
+      "wrong": [
+       "Ağaçtaki bir yuvaya",
+       "Toprağa",
+       "Karın içine"
+      ]
+     },
+     "LOuMJa4uL9yg": {
+      "prompt": "Hangi küçük canlı yaz gecelerinde ışık saçar?",
+      "answer": "Ateş böceği",
+      "wrong": [
+       "Arı",
+       "Karınca",
+       "Sinek"
+      ]
+     },
+     "4qF73kxfwzjN": {
+      "prompt": "Hangi kuş siyahtır ve sarı bir gagası vardır?",
+      "answer": "Karatavuk",
+      "wrong": [
+       "Serçe",
+       "Baştankara",
+       "Güvercin"
+      ]
+     },
+     "hZBw9TEgiRyd": {
+      "prompt": "Hangi mantar kırmızı, beyaz benekli ve zehirlidir?",
+      "answer": "Sinek mantarı",
+      "wrong": [
+       "Kültür mantarı",
+       "Horoz mantarı",
+       "Çörek mantarı"
+      ]
+     },
+     "tz6IPBQrFZZI": {
+      "prompt": "Salyangoz arkasında ne bırakır?",
+      "answer": "Sümüksü bir iz",
+      "wrong": [
+       "Tüyler",
+       "Ayak izleri",
+       "Yün iplikler"
+      ]
+     },
+     "53ooY-ThbSt7": {
+      "prompt": "Hangi hayvan toprağın içinde yaşar ve yağmurdan sonra dışarı çıkar?",
+      "answer": "Solucan",
+      "wrong": [
+       "Kirpi",
+       "Karatavuk",
+       "Kertenkele"
+      ]
+     },
+     "ILLPStgYv11N": {
+      "prompt": "Yerde bir yavru kuş buluyorsun. Genellikle doğru olan nedir?",
+      "answer": "Ona dokunmamak",
+      "wrong": [
+       "Eve götürmek",
+       "Suya koymak",
+       "Bir kutuya kapatmak"
+      ]
+     },
+     "ZG0Mh55qT92b": {
+      "prompt": "Yusufçuk nedir?",
+      "answer": "Bir böcek",
+      "wrong": [
+       "Bir kuş",
+       "Bir balık",
+       "Bir bitki"
+      ]
+     },
+     "IAg7oeEsmb6H": {
+      "prompt": "Hangi kuş gölette yüzer?",
+      "answer": "Ördek",
+      "wrong": [
+       "Ağaçkakan",
+       "Karatavuk",
+       "Baştankara"
+      ]
+     },
+     "aULZgFUcTY_2": {
+      "prompt": "Hangi hayvan çiçekten çiçeğe uçar ve rengârenk kanatları vardır?",
+      "answer": "Kelebek",
+      "wrong": [
+       "Örümcek",
+       "Salyangoz",
+       "Solucan"
+      ]
+     },
+     "wgDzs87_rVJc": {
+      "prompt": "Tilki ne yemeyi sever?",
+      "answer": "Fare",
+      "wrong": [
+       "Ot",
+       "Saman",
+       "Yaprak"
+      ]
+     },
+     "sM6VcgkEk9gx": {
+      "prompt": "Çok yüksek gürültüde seni ne korur?",
+      "answer": "Koruyucu kulaklık",
+      "wrong": [
+       "Güneş gözlüğü",
+       "Eldiven",
+       "Çorap"
+      ]
+     },
+     "RAzCRh_dHaiL": {
+      "prompt": "Henüz iyi yüzemeyen bir çocuğun suyun üstünde kalmasına ne yardım eder?",
+      "answer": "Can yeleği",
+      "wrong": [
+       "Bisiklet kaskı",
+       "Lastik çizme",
+       "Sırt çantası"
+      ]
+     },
+     "r-UJ1p5mX9m8": {
+      "prompt": "El ile kol arasındaki ekleme ne denir?",
+      "answer": "Bilek",
+      "wrong": [
+       "Diz",
+       "Dirsek",
+       "Ayak bileği"
+      ]
+     },
+     "GOdDBG3gQEZ5": {
+      "prompt": "Bacağın ortasındaki ekleme ne denir?",
+      "answer": "Diz",
+      "wrong": [
+       "Dirsek",
+       "Bilek",
+       "Omuz"
+      ]
+     },
+     "MPXxW1KndOYJ": {
+      "prompt": "İnsanın kemikleri nerededir?",
+      "answer": "Bütün vücudunda",
+      "wrong": [
+       "Sadece bacaklarında",
+       "Sadece kafasında",
+       "Sadece kollarında"
+      ]
+     },
+     "Hy9-Z3EFpxK4": {
+      "prompt": "Burnun kanıyor. Ne yaparsın?",
+      "answer": "Başımı öne eğerim",
+      "wrong": [
+       "Başımı çok geriye yatırırım",
+       "Etrafta koşarım",
+       "Yere uzanırım"
+      ]
+     },
+     "OUniK2jUrvak": {
+      "prompt": "Sıcak ocak gözüne neden dokunmazsın?",
+      "answer": "Elin yanabilir",
+      "wrong": [
+       "Yapışkandır",
+       "Çok gürültülüdür",
+       "Kırılır"
+      ]
+     },
+     "tR0WCC5PRtZ7": {
+      "prompt": "Donmuş bir gölete tek başına çıkabilir misin?",
+      "answer": "Hayır, buz kırılabilir",
+      "wrong": [
+       "Evet, her zaman",
+       "Evet, hızlı koşarsan",
+       "Evet, gece"
+      ]
+     },
+     "aFuPgFr51gq2": {
+      "prompt": "Neden doğrudan güneşe bakmamalısın?",
+      "answer": "Gözlerine zarar verir",
+      "wrong": [
+       "Acıktırır",
+       "Kulaklarını acıtır",
+       "Seni küçültür"
+      ]
+     },
+     "OYq_U6Q8JfK1": {
+      "prompt": "Hastayken termometre neyi ölçer?",
+      "answer": "Ateşin olup olmadığını",
+      "wrong": [
+       "Boyunun ne kadar olduğunu",
+       "Kaç kilo olduğunu",
+       "Ne kadar iyi duyduğunu"
+      ]
+     },
+     "xDlqKaM4822F": {
+      "prompt": "Ellerini sabunla ne kadar süre yıkamalısın?",
+      "answer": "Yaklaşık 20 ila 30 saniye",
+      "wrong": [
+       "1 saniye",
+       "10 dakika",
+       "1 saat"
+      ]
+     },
+     "Vc59JFL1yHzL": {
+      "prompt": "Tanımadığın bir köpek sana yaklaşıyor. Ne yaparsın?",
+      "answer": "Kıpırdamadan dururum ve sakin kalırım",
+      "wrong": [
+       "Hızla kaçarım",
+       "Yüksek sesle bağırırım",
+       "Ona sarılırım"
+      ]
+     },
+     "YwEJkRwi2H6I": {
+      "prompt": "Pazardan önce hangi gün gelir?",
+      "answer": "Cumartesi",
+      "wrong": [
+       "Pazartesi",
+       "Cuma",
+       "Perşembe"
+      ]
+     },
+     "wZPZfqKmEC9Q": {
+      "prompt": "Nisandan önce hangi ay gelir?",
+      "answer": "Mart",
+      "wrong": [
+       "Mayıs",
+       "Şubat",
+       "Haziran"
+      ]
+     },
+     "o2la5JYJvivm": {
+      "prompt": "Yılın son ayı hangisidir?",
+      "answer": "Aralık",
+      "wrong": [
+       "Kasım",
+       "Ocak",
+       "Ekim"
+      ]
+     },
+     "UWhsYavqdpMa": {
+      "prompt": "Hangi ay sadece 28 ya da 29 gündür?",
+      "answer": "Şubat",
+      "wrong": [
+       "Ocak",
+       "Mart",
+       "Nisan"
+      ]
+     },
+     "xMQGwkBfdpPu": {
+      "prompt": "Bugünden sonraki güne ne deriz?",
+      "answer": "Yarın",
+      "wrong": [
+       "Dün",
+       "Evvelsi gün",
+       "Bugün"
+      ]
+     },
+     "FnDorzE-dm7j": {
+      "prompt": "Bir dakikada kaç saniye vardır?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "10",
+       "24"
+      ]
+     },
+     "FKTnwARSfJ4k": {
+      "prompt": "Uzun ibre 6'yı gösteriyor, kısa ibre 4 ile 5 arasında. Saat kaç?",
+      "answer": "4 buçuk",
+      "wrong": [
+       "3 buçuk",
+       "Saat 6",
+       "4'ü çeyrek geçiyor"
+      ]
+     },
+     "CCb31p6DqH93": {
+      "prompt": "Hangisi en uzun sürer?",
+      "answer": "Bir okul yılı",
+      "wrong": [
+       "Bir hafta",
+       "Bir gün",
+       "Bir saat"
+      ]
+     },
+     "Jvd5XZps_AtT": {
+      "prompt": "Hangi ay kışa aittir?",
+      "answer": "Ocak",
+      "wrong": [
+       "Temmuz",
+       "Mayıs",
+       "Eylül"
+      ]
+     },
+     "IBtIsJWNUD4N": {
+      "prompt": "Bir yılda yaklaşık kaç hafta vardır?",
+      "answer": "52",
+      "wrong": [
+       "12",
+       "30",
+       "100"
+      ]
+     },
+     "lwHmoMTWtEy7": {
+      "prompt": "Günün ortasında hangi öğünü yersin?",
+      "answer": "Öğle yemeği",
+      "wrong": [
+       "Kahvaltı",
+       "Akşam yemeği",
+       "İkindi kahvaltısı"
+      ]
+     },
+     "3jt896UAPk75": {
+      "prompt": "Bugün cuma. Dün hangi gündü?",
+      "answer": "Perşembe",
+      "wrong": [
+       "Cumartesi",
+       "Çarşamba",
+       "Pazar"
+      ]
+     },
+     "-TJeZGrEPYwX": {
+      "prompt": "Bir mıknatısın iki kutbu vardır. Bunlara ne denir?",
+      "answer": "Kuzey kutbu ve güney kutbu",
+      "wrong": [
+       "Artı ve eksi",
+       "Üst ve alt",
+       "Sol ve sağ"
+      ]
+     },
+     "vIHs523ZHCb6": {
+      "prompt": "Kırmızı ile maviyi karıştırınca hangi renk olur?",
+      "answer": "Mor",
+      "wrong": [
+       "Yeşil",
+       "Turuncu",
+       "Sarı"
+      ]
+     },
+     "ls0iltpfJV5m": {
+      "prompt": "Hangisi bir sıvıdır?",
+      "answer": "Süt",
+      "wrong": [
+       "Tahta",
+       "Taş",
+       "Buz"
+      ]
+     },
+     "koGLNEluTu98": {
+      "prompt": "Lastik bir topu yere bırakınca ne olur?",
+      "answer": "Zıplar",
+      "wrong": [
+       "Kırılır",
+       "Erir",
+       "Yapışır"
+      ]
+     },
+     "nhNDFTe166Di": {
+      "prompt": "Hangisi metalden yapılmıştır?",
+      "answer": "Çatal",
+      "wrong": [
+       "Silgi",
+       "Yastık",
+       "Defter"
+      ]
+     },
+     "wn_r4BXJEybw": {
+      "prompt": "Hangisini kırmadan bükebilirsin?",
+      "answer": "Tel",
+      "wrong": [
+       "Bardak",
+       "Tebeşir parçası",
+       "Tabak"
+      ]
+     },
+     "4oTrL4t9dRWs": {
+      "prompt": "Mumlar neden yapılır?",
+      "answer": "Balmumundan",
+      "wrong": [
+       "Camdan",
+       "Taştan",
+       "Yünden"
+      ]
+     },
+     "v_cO8Wj4jmen": {
+      "prompt": "Sıcak bir kış beresi hangi malzemeden yapılır?",
+      "answer": "Yün",
+      "wrong": [
+       "Cam",
+       "Kâğıt",
+       "Alüminyum folyo"
+      ]
+     },
+     "J41mlQsT0fjX": {
+      "prompt": "Bir koşu yarışının süresini neyle ölçersin?",
+      "answer": "Kronometreyle",
+      "wrong": [
+       "Teraziyle",
+       "Mezurayla",
+       "Termometreyle"
+      ]
+     },
+     "Jgf9TPJTeCKy": {
+      "prompt": "Bir masanın ne kadar uzun olduğunu neyle ölçersin?",
+      "answer": "Mezurayla",
+      "wrong": [
+       "Teraziyle",
+       "Saatle",
+       "Termometreyle"
+      ]
+     },
+     "je8tcIejAetA": {
+      "prompt": "Kâğıt sırılsıklam olunca ne olur?",
+      "answer": "Yumuşar ve kolayca yırtılır",
+      "wrong": [
+       "Taş gibi sertleşir",
+       "Metale dönüşür",
+       "Parlamaya başlar"
+      ]
+     },
+     "tt7egJajJAb_": {
+      "prompt": "El fenerinin yanması için neye ihtiyaç vardır?",
+      "answer": "Pile",
+      "wrong": [
+       "Suya",
+       "Kuma",
+       "Tuza"
+      ]
+     },
+     "w9NkQwjyGr8U": {
+      "prompt": "Bisiklet yolu yoksa çocuklar kaç yaşına kadar kaldırımda bisiklet sürebilir?",
+      "answer": "12 yaşına kadar",
+      "wrong": [
+       "4 yaşına kadar",
+       "20 yaşına kadar",
+       "Hiçbir zaman"
+      ]
+     },
+     "imH-fpuOZqcN": {
+      "prompt": "Otobüsten ne zaman inersin?",
+      "answer": "Tamamen durduğunda",
+      "wrong": [
+       "Hareket ederken",
+       "Virajda",
+       "Korna çaldığında"
+      ]
+     },
+     "KWrbZ51g21dL": {
+      "prompt": "Birçok çocuk Paskalya'dan önce haşlanmış yumurtalarla ne yapar?",
+      "answer": "Onları boyar",
+      "wrong": [
+       "Onları dondurur",
+       "Onları toprağa eker",
+       "Onları göle atar"
+      ]
+     },
+     "m0xqy4EJEZLd": {
+      "prompt": "6 Ocak'ta içinde gizli bir figür olan bir pasta yenir. Onu bulan kişi … olur",
+      "answer": "Kral ya da kraliçe",
+      "wrong": [
+       "Korsan",
+       "Polis",
+       "Büyücü"
+      ]
+     },
+     "o0xWxnpaoM9S": {
+      "prompt": "İsviçre'de insanlar pazar sabahı sık sık hangi ekmeği yer?",
+      "answer": "Zopf (örgü ekmek)",
+      "wrong": [
+       "Grittibänz",
+       "Gevrek ekmek",
+       "Yassı ekmek"
+      ]
+     },
+     "Gt_-wG2hYFPD": {
+      "prompt": "1 Ağustos'ta insanlar pencerelere ve balkonlara sık sık ne asar?",
+      "answer": "İsviçre bayrakları",
+      "wrong": [
+       "Paskalya yumurtaları",
+       "Noel süsleri",
+       "Karnaval maskeleri"
+      ]
+     },
+     "bze50nHk82wA": {
+      "prompt": "İsviçre'de insanlar yemekten önce birbirine ne der?",
+      "answer": "Afiyet olsun",
+      "wrong": [
+       "Çok yaşa",
+       "İyi geceler",
+       "Merhaba"
+      ]
+     },
+     "J831QHhIaZy7": {
+      "prompt": "Anne ve babanın kızı senin neyin olur?",
+      "answer": "Kız kardeşin",
+      "wrong": [
+       "Teyzen",
+       "Kuzenin",
+       "Büyükannen"
+      ]
+     },
+     "EwR4BjCNwRtL": {
+      "prompt": "Hastanede hasta insanlara kim bakar?",
+      "answer": "Hemşire",
+      "wrong": [
+       "Pilot",
+       "Çiftçi",
+       "Aşçı"
+      ]
+     },
+     "0LN8geACMz-c": {
+      "prompt": "Tahtadan mobilyayı kim yapar?",
+      "answer": "Marangoz",
+      "wrong": [
+       "Kasap",
+       "Kuaför",
+       "Boyacı"
+      ]
+     },
+     "2efsBwrEp1Vs": {
+      "prompt": "Nasıl daha az çöp çıkarırsın?",
+      "answer": "Plastik poşet yerine beslenme kutusu kullanarak",
+      "wrong": [
+       "Her şeyi iki kez sararak",
+       "Her gün yeni plastik poşet alarak",
+       "İçecekleri küçük kutularda alarak"
+      ]
+     },
+     "2s74NlEEqXw5": {
+      "prompt": "Mavi ışıklı ve sirenli hangi araç hastaları hastaneye götürür?",
+      "answer": "Ambulans",
+      "wrong": [
+       "Çöp kamyonu",
+       "Posta otobüsü",
+       "Traktör"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 2ª classe · Quiz 3",
+    "description": "60 domande per la 2ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-2-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "9WisteiQ_cQM": {
+      "prompt": "Quale uccello fa buchi negli alberi con il becco?",
+      "answer": "Il picchio",
+      "wrong": [
+       "Il merlo",
+       "L'anatra",
+       "Il passero"
+      ]
+     },
+     "93RCGfTzusNQ": {
+      "prompt": "Dove depone le uova la rana?",
+      "answer": "Nell'acqua",
+      "wrong": [
+       "In un nido su un albero",
+       "Nella terra",
+       "Nella neve"
+      ]
+     },
+     "LOuMJa4uL9yg": {
+      "prompt": "Quale insetto brilla nelle notti d'estate?",
+      "answer": "La lucciola",
+      "wrong": [
+       "L'ape",
+       "La formica",
+       "La mosca"
+      ]
+     },
+     "4qF73kxfwzjN": {
+      "prompt": "Quale uccello è nero e ha il becco giallo?",
+      "answer": "Il merlo",
+      "wrong": [
+       "Il passero",
+       "La cinciallegra",
+       "Il piccione"
+      ]
+     },
+     "hZBw9TEgiRyd": {
+      "prompt": "Quale fungo è rosso con puntini bianchi ed è velenoso?",
+      "answer": "L'ovolo malefico",
+      "wrong": [
+       "Lo champignon",
+       "Il finferlo",
+       "Il porcino"
+      ]
+     },
+     "tz6IPBQrFZZI": {
+      "prompt": "Che cosa lascia dietro di sé una lumaca?",
+      "answer": "Una scia di bava",
+      "wrong": [
+       "Piume",
+       "Impronte",
+       "Fili di lana"
+      ]
+     },
+     "53ooY-ThbSt7": {
+      "prompt": "Quale animale vive nella terra ed esce dopo la pioggia?",
+      "answer": "Il lombrico",
+      "wrong": [
+       "Il riccio",
+       "Il merlo",
+       "La lucertola"
+      ]
+     },
+     "ILLPStgYv11N": {
+      "prompt": "Trovi un uccellino per terra. Che cosa è giusto fare di solito?",
+      "answer": "Lasciarlo stare",
+      "wrong": [
+       "Portarlo a casa",
+       "Metterlo nell'acqua",
+       "Chiuderlo in una scatola"
+      ]
+     },
+     "ZG0Mh55qT92b": {
+      "prompt": "Che cos'è una libellula?",
+      "answer": "Un insetto",
+      "wrong": [
+       "Un uccello",
+       "Un pesce",
+       "Una pianta"
+      ]
+     },
+     "IAg7oeEsmb6H": {
+      "prompt": "Quale uccello nuota nello stagno?",
+      "answer": "L'anatra",
+      "wrong": [
+       "Il picchio",
+       "Il merlo",
+       "La cinciallegra"
+      ]
+     },
+     "aULZgFUcTY_2": {
+      "prompt": "Quale animale vola di fiore in fiore e ha ali colorate?",
+      "answer": "La farfalla",
+      "wrong": [
+       "Il ragno",
+       "La lumaca",
+       "Il lombrico"
+      ]
+     },
+     "wgDzs87_rVJc": {
+      "prompt": "Che cosa mangia volentieri la volpe?",
+      "answer": "Topi",
+      "wrong": [
+       "Erba",
+       "Fieno",
+       "Foglie"
+      ]
+     },
+     "sM6VcgkEk9gx": {
+      "prompt": "Che cosa protegge le tue orecchie da un suono fortissimo?",
+      "answer": "Le cuffie antirumore",
+      "wrong": [
+       "Gli occhiali da sole",
+       "I guanti",
+       "Le calze"
+      ]
+     },
+     "RAzCRh_dHaiL": {
+      "prompt": "Che cosa aiuta un bambino che non sa ancora nuotare bene a stare a galla?",
+      "answer": "Un giubbotto salvagente",
+      "wrong": [
+       "Un casco da bici",
+       "Degli stivali di gomma",
+       "Uno zaino"
+      ]
+     },
+     "r-UJ1p5mX9m8": {
+      "prompt": "Come si chiama l'articolazione tra la mano e il braccio?",
+      "answer": "Il polso",
+      "wrong": [
+       "Il ginocchio",
+       "Il gomito",
+       "La caviglia"
+      ]
+     },
+     "GOdDBG3gQEZ5": {
+      "prompt": "Come si chiama l'articolazione a metà della gamba?",
+      "answer": "Il ginocchio",
+      "wrong": [
+       "Il gomito",
+       "Il polso",
+       "La spalla"
+      ]
+     },
+     "MPXxW1KndOYJ": {
+      "prompt": "Dove ha le ossa una persona?",
+      "answer": "In tutto il corpo",
+      "wrong": [
+       "Solo nelle gambe",
+       "Solo nella testa",
+       "Solo nelle braccia"
+      ]
+     },
+     "Hy9-Z3EFpxK4": {
+      "prompt": "Ti sanguina il naso. Che cosa fai?",
+      "answer": "Pieghi la testa in avanti",
+      "wrong": [
+       "Butti la testa molto indietro",
+       "Corri in giro",
+       "Ti sdrai"
+      ]
+     },
+     "OUniK2jUrvak": {
+      "prompt": "Perché non tocchi una piastra calda del fornello?",
+      "answer": "Puoi bruciarti",
+      "wrong": [
+       "È appiccicosa",
+       "È troppo rumorosa",
+       "Si rompe"
+      ]
+     },
+     "tR0WCC5PRtZ7": {
+      "prompt": "Puoi andare da solo su uno stagno ghiacciato?",
+      "answer": "No, il ghiaccio può rompersi",
+      "wrong": [
+       "Sì, sempre",
+       "Sì, se corri veloce",
+       "Sì, di notte"
+      ]
+     },
+     "aFuPgFr51gq2": {
+      "prompt": "Perché non devi guardare dritto nel sole?",
+      "answer": "Fa male agli occhi",
+      "wrong": [
+       "Ti fa venire fame",
+       "Ti fa male alle orecchie",
+       "Ti fa diventare piccolo"
+      ]
+     },
+     "OYq_U6Q8JfK1": {
+      "prompt": "Che cosa misura il termometro quando sei malato?",
+      "answer": "Se hai la febbre",
+      "wrong": [
+       "Quanto sei alto",
+       "Quanto pesi",
+       "Quanto bene senti"
+      ]
+     },
+     "xDlqKaM4822F": {
+      "prompt": "Per quanto tempo devi lavarti le mani con il sapone?",
+      "answer": "Circa da 20 a 30 secondi",
+      "wrong": [
+       "1 secondo",
+       "10 minuti",
+       "1 ora"
+      ]
+     },
+     "Vc59JFL1yHzL": {
+      "prompt": "Un cane che non conosci si avvicina. Che cosa fai?",
+      "answer": "Stai fermo e resti calmo",
+      "wrong": [
+       "Scappi veloce",
+       "Urli forte",
+       "Lo abbracci"
+      ]
+     },
+     "YwEJkRwi2H6I": {
+      "prompt": "Quale giorno viene prima della domenica?",
+      "answer": "Sabato",
+      "wrong": [
+       "Lunedì",
+       "Venerdì",
+       "Giovedì"
+      ]
+     },
+     "wZPZfqKmEC9Q": {
+      "prompt": "Quale mese viene prima di aprile?",
+      "answer": "Marzo",
+      "wrong": [
+       "Maggio",
+       "Febbraio",
+       "Giugno"
+      ]
+     },
+     "o2la5JYJvivm": {
+      "prompt": "Qual è l'ultimo mese dell'anno?",
+      "answer": "Dicembre",
+      "wrong": [
+       "Novembre",
+       "Gennaio",
+       "Ottobre"
+      ]
+     },
+     "UWhsYavqdpMa": {
+      "prompt": "Quale mese ha solo 28 o 29 giorni?",
+      "answer": "Febbraio",
+      "wrong": [
+       "Gennaio",
+       "Marzo",
+       "Aprile"
+      ]
+     },
+     "xMQGwkBfdpPu": {
+      "prompt": "Come chiamiamo il giorno dopo oggi?",
+      "answer": "Domani",
+      "wrong": [
+       "Ieri",
+       "L'altro ieri",
+       "Oggi"
+      ]
+     },
+     "FnDorzE-dm7j": {
+      "prompt": "Quanti secondi ci sono in un minuto?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "10",
+       "24"
+      ]
+     },
+     "FKTnwARSfJ4k": {
+      "prompt": "La lancetta lunga indica il 6, quella corta è tra il 4 e il 5. Che ore sono?",
+      "answer": "Le 4 e mezza",
+      "wrong": [
+       "Le 3 e mezza",
+       "Le 6",
+       "Le 4 e un quarto"
+      ]
+     },
+     "CCb31p6DqH93": {
+      "prompt": "Che cosa dura più a lungo?",
+      "answer": "Un anno scolastico",
+      "wrong": [
+       "Una settimana",
+       "Un giorno",
+       "Un'ora"
+      ]
+     },
+     "Jvd5XZps_AtT": {
+      "prompt": "Quale mese fa parte dell'inverno?",
+      "answer": "Gennaio",
+      "wrong": [
+       "Luglio",
+       "Maggio",
+       "Settembre"
+      ]
+     },
+     "IBtIsJWNUD4N": {
+      "prompt": "Circa quante settimane ci sono in un anno?",
+      "answer": "52",
+      "wrong": [
+       "12",
+       "30",
+       "100"
+      ]
+     },
+     "lwHmoMTWtEy7": {
+      "prompt": "Quale pasto mangi a mezzogiorno?",
+      "answer": "Il pranzo",
+      "wrong": [
+       "La colazione",
+       "La cena",
+       "La merenda"
+      ]
+     },
+     "3jt896UAPk75": {
+      "prompt": "Oggi è venerdì. Che giorno era ieri?",
+      "answer": "Giovedì",
+      "wrong": [
+       "Sabato",
+       "Mercoledì",
+       "Domenica"
+      ]
+     },
+     "-TJeZGrEPYwX": {
+      "prompt": "Una calamita ha due poli. Come si chiamano?",
+      "answer": "Polo nord e polo sud",
+      "wrong": [
+       "Più e meno",
+       "Sopra e sotto",
+       "Sinistra e destra"
+      ]
+     },
+     "vIHs523ZHCb6": {
+      "prompt": "Che colore ottieni mescolando il rosso e il blu?",
+      "answer": "Viola",
+      "wrong": [
+       "Verde",
+       "Arancione",
+       "Giallo"
+      ]
+     },
+     "ls0iltpfJV5m": {
+      "prompt": "Quale di questi è un liquido?",
+      "answer": "Il latte",
+      "wrong": [
+       "Il legno",
+       "La pietra",
+       "Il ghiaccio"
+      ]
+     },
+     "koGLNEluTu98": {
+      "prompt": "Che cosa fa una palla di gomma se la lasci cadere sul pavimento?",
+      "answer": "Rimbalza",
+      "wrong": [
+       "Si rompe",
+       "Si scioglie",
+       "Si attacca"
+      ]
+     },
+     "nhNDFTe166Di": {
+      "prompt": "Che cosa è di metallo?",
+      "answer": "Una forchetta",
+      "wrong": [
+       "Una gomma",
+       "Un cuscino",
+       "Un quaderno"
+      ]
+     },
+     "wn_r4BXJEybw": {
+      "prompt": "Che cosa puoi piegare senza che si rompa?",
+      "answer": "Un filo di ferro",
+      "wrong": [
+       "Un bicchiere",
+       "Un pezzo di gesso",
+       "Un piatto"
+      ]
+     },
+     "4oTrL4t9dRWs": {
+      "prompt": "Di che cosa sono fatte le candele?",
+      "answer": "Di cera",
+      "wrong": [
+       "Di vetro",
+       "Di pietra",
+       "Di lana"
+      ]
+     },
+     "v_cO8Wj4jmen": {
+      "prompt": "Con quale materiale si fa un berretto invernale caldo?",
+      "answer": "Con la lana",
+      "wrong": [
+       "Con il vetro",
+       "Con la carta",
+       "Con la stagnola"
+      ]
+     },
+     "J41mlQsT0fjX": {
+      "prompt": "Con che cosa misuri il tempo di una gara di corsa?",
+      "answer": "Con un cronometro",
+      "wrong": [
+       "Con una bilancia",
+       "Con un metro a nastro",
+       "Con un termometro"
+      ]
+     },
+     "Jgf9TPJTeCKy": {
+      "prompt": "Con che cosa misuri quanto è lungo un tavolo?",
+      "answer": "Con un metro a nastro",
+      "wrong": [
+       "Con una bilancia",
+       "Con un orologio",
+       "Con un termometro"
+      ]
+     },
+     "je8tcIejAetA": {
+      "prompt": "Che cosa succede alla carta quando si bagna tutta?",
+      "answer": "Diventa molle e si strappa facilmente",
+      "wrong": [
+       "Diventa dura come la pietra",
+       "Diventa metallo",
+       "Comincia a brillare"
+      ]
+     },
+     "tt7egJajJAb_": {
+      "prompt": "Di che cosa ha bisogno una torcia per fare luce?",
+      "answer": "Di una pila",
+      "wrong": [
+       "Di acqua",
+       "Di sabbia",
+       "Di sale"
+      ]
+     },
+     "w9NkQwjyGr8U": {
+      "prompt": "Fino a che età i bambini possono andare in bici sul marciapiede se non c'è una pista ciclabile?",
+      "answer": "Fino a 12 anni",
+      "wrong": [
+       "Fino a 4 anni",
+       "Fino a 20 anni",
+       "Mai"
+      ]
+     },
+     "imH-fpuOZqcN": {
+      "prompt": "Quando scendi dal bus?",
+      "answer": "Quando si è fermato del tutto",
+      "wrong": [
+       "Mentre si muove",
+       "In curva",
+       "Quando suona il clacson"
+      ]
+     },
+     "KWrbZ51g21dL": {
+      "prompt": "Che cosa fanno molti bambini con le uova sode prima di Pasqua?",
+      "answer": "Le colorano",
+      "wrong": [
+       "Le congelano",
+       "Le piantano",
+       "Le buttano nel lago"
+      ]
+     },
+     "m0xqy4EJEZLd": {
+      "prompt": "Il 6 gennaio c'è una torta con una figurina nascosta. Chi la trova diventa …",
+      "answer": "Re o regina",
+      "wrong": [
+       "Pirata",
+       "Poliziotto",
+       "Mago"
+      ]
+     },
+     "o0xWxnpaoM9S": {
+      "prompt": "Quale pane si mangia spesso in Svizzera la domenica mattina?",
+      "answer": "Zopf (treccia)",
+      "wrong": [
+       "Grittibänz",
+       "Pane croccante",
+       "Piadina"
+      ]
+     },
+     "Gt_-wG2hYFPD": {
+      "prompt": "Che cosa si appende spesso a finestre e balconi il 1° agosto?",
+      "answer": "Bandiere svizzere",
+      "wrong": [
+       "Uova di Pasqua",
+       "Palline di Natale",
+       "Maschere di carnevale"
+      ]
+     },
+     "bze50nHk82wA": {
+      "prompt": "Che cosa ci si augura in Svizzera prima di mangiare?",
+      "answer": "Buon appetito",
+      "wrong": [
+       "Salute",
+       "Buona notte",
+       "Ciao"
+      ]
+     },
+     "J831QHhIaZy7": {
+      "prompt": "Come si chiama la figlia dei tuoi genitori?",
+      "answer": "Tua sorella",
+      "wrong": [
+       "Tua zia",
+       "Tua cugina",
+       "Tua nonna"
+      ]
+     },
+     "EwR4BjCNwRtL": {
+      "prompt": "Chi si prende cura dei malati in ospedale?",
+      "answer": "L'infermiera",
+      "wrong": [
+       "Il pilota",
+       "Il contadino",
+       "Il cuoco"
+      ]
+     },
+     "0LN8geACMz-c": {
+      "prompt": "Chi costruisce tavoli, sedie e armadi?",
+      "answer": "Il falegname",
+      "wrong": [
+       "Il macellaio",
+       "Il parrucchiere",
+       "L'imbianchino"
+      ]
+     },
+     "2efsBwrEp1Vs": {
+      "prompt": "Come puoi fare meno rifiuti?",
+      "answer": "Usare una scatola per la merenda invece di un sacchetto di plastica",
+      "wrong": [
+       "Incartare tutto due volte",
+       "Prendere ogni giorno sacchetti di plastica nuovi",
+       "Comprare le bibite in lattine piccole"
+      ]
+     },
+     "2s74NlEEqXw5": {
+      "prompt": "Quale veicolo con la luce blu e la sirena porta i malati all'ospedale?",
+      "answer": "L'ambulanza",
+      "wrong": [
+       "Il camion dei rifiuti",
+       "L'autopostale",
+       "Il trattore"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 2.º curso · Quiz 3",
+    "description": "60 preguntas para el 2.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-2-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "9WisteiQ_cQM": {
+      "prompt": "¿Qué pájaro hace agujeros en los árboles con el pico?",
+      "answer": "El pájaro carpintero",
+      "wrong": [
+       "El mirlo",
+       "El pato",
+       "El gorrión"
+      ]
+     },
+     "93RCGfTzusNQ": {
+      "prompt": "¿Dónde pone sus huevos la rana?",
+      "answer": "En el agua",
+      "wrong": [
+       "En un nido en un árbol",
+       "En la tierra",
+       "En la nieve"
+      ]
+     },
+     "LOuMJa4uL9yg": {
+      "prompt": "¿Qué insecto brilla en las noches de verano?",
+      "answer": "La luciérnaga",
+      "wrong": [
+       "La abeja",
+       "La hormiga",
+       "La mosca"
+      ]
+     },
+     "4qF73kxfwzjN": {
+      "prompt": "¿Qué pájaro es negro y tiene el pico amarillo?",
+      "answer": "El mirlo",
+      "wrong": [
+       "El gorrión",
+       "El carbonero",
+       "La paloma"
+      ]
+     },
+     "hZBw9TEgiRyd": {
+      "prompt": "¿Qué seta es roja con puntos blancos y venenosa?",
+      "answer": "La matamoscas",
+      "wrong": [
+       "El champiñón",
+       "El rebozuelo",
+       "El boleto"
+      ]
+     },
+     "tz6IPBQrFZZI": {
+      "prompt": "¿Qué deja detrás un caracol?",
+      "answer": "Un rastro de baba",
+      "wrong": [
+       "Plumas",
+       "Huellas de pies",
+       "Hilos de lana"
+      ]
+     },
+     "53ooY-ThbSt7": {
+      "prompt": "¿Qué animal vive en la tierra y sale después de la lluvia?",
+      "answer": "La lombriz",
+      "wrong": [
+       "El erizo",
+       "El mirlo",
+       "La lagartija"
+      ]
+     },
+     "ILLPStgYv11N": {
+      "prompt": "Encuentras un pajarito en el suelo. ¿Qué es lo correcto normalmente?",
+      "answer": "Dejarlo tranquilo",
+      "wrong": [
+       "Llevarlo a casa",
+       "Meterlo en el agua",
+       "Encerrarlo en una caja"
+      ]
+     },
+     "ZG0Mh55qT92b": {
+      "prompt": "¿Qué es una libélula?",
+      "answer": "Un insecto",
+      "wrong": [
+       "Un pájaro",
+       "Un pez",
+       "Una planta"
+      ]
+     },
+     "IAg7oeEsmb6H": {
+      "prompt": "¿Qué pájaro nada en el estanque?",
+      "answer": "El pato",
+      "wrong": [
+       "El pájaro carpintero",
+       "El mirlo",
+       "El carbonero"
+      ]
+     },
+     "aULZgFUcTY_2": {
+      "prompt": "¿Qué animal vuela de flor en flor y tiene alas de colores?",
+      "answer": "La mariposa",
+      "wrong": [
+       "La araña",
+       "El caracol",
+       "La lombriz"
+      ]
+     },
+     "wgDzs87_rVJc": {
+      "prompt": "¿Qué le gusta comer al zorro?",
+      "answer": "Ratones",
+      "wrong": [
+       "Hierba",
+       "Heno",
+       "Hojas"
+      ]
+     },
+     "sM6VcgkEk9gx": {
+      "prompt": "¿Qué protege tus oídos de un ruido muy fuerte?",
+      "answer": "Unos cascos protectores",
+      "wrong": [
+       "Unas gafas de sol",
+       "Unos guantes",
+       "Unos calcetines"
+      ]
+     },
+     "RAzCRh_dHaiL": {
+      "prompt": "¿Qué ayuda a flotar a un niño que todavía no sabe nadar bien?",
+      "answer": "Un chaleco salvavidas",
+      "wrong": [
+       "Un casco de bici",
+       "Unas botas de goma",
+       "Una mochila"
+      ]
+     },
+     "r-UJ1p5mX9m8": {
+      "prompt": "¿Cómo se llama la articulación entre la mano y el brazo?",
+      "answer": "La muñeca",
+      "wrong": [
+       "La rodilla",
+       "El codo",
+       "El tobillo"
+      ]
+     },
+     "GOdDBG3gQEZ5": {
+      "prompt": "¿Cómo se llama la articulación en medio de la pierna?",
+      "answer": "La rodilla",
+      "wrong": [
+       "El codo",
+       "La muñeca",
+       "El hombro"
+      ]
+     },
+     "MPXxW1KndOYJ": {
+      "prompt": "¿Dónde tiene huesos una persona?",
+      "answer": "En todo el cuerpo",
+      "wrong": [
+       "Solo en las piernas",
+       "Solo en la cabeza",
+       "Solo en los brazos"
+      ]
+     },
+     "Hy9-Z3EFpxK4": {
+      "prompt": "Te sangra la nariz. ¿Qué haces?",
+      "answer": "Inclinas la cabeza hacia delante",
+      "wrong": [
+       "Echas la cabeza muy atrás",
+       "Corres por ahí",
+       "Te tumbas"
+      ]
+     },
+     "OUniK2jUrvak": {
+      "prompt": "¿Por qué no tocas una placa caliente de la cocina?",
+      "answer": "Te puedes quemar",
+      "wrong": [
+       "Es pegajosa",
+       "Hace demasiado ruido",
+       "Se rompe"
+      ]
+     },
+     "tR0WCC5PRtZ7": {
+      "prompt": "¿Puedes ir tú solo sobre un estanque helado?",
+      "answer": "No, el hielo se puede romper",
+      "wrong": [
+       "Sí, siempre",
+       "Sí, si corres rápido",
+       "Sí, de noche"
+      ]
+     },
+     "aFuPgFr51gq2": {
+      "prompt": "¿Por qué no debes mirar directamente al sol?",
+      "answer": "Daña tus ojos",
+      "wrong": [
+       "Te da hambre",
+       "Te duelen los oídos",
+       "Te hace encoger"
+      ]
+     },
+     "OYq_U6Q8JfK1": {
+      "prompt": "¿Qué mide el termómetro cuando estás enfermo?",
+      "answer": "Si tienes fiebre",
+      "wrong": [
+       "Lo alto que eres",
+       "Lo que pesas",
+       "Lo bien que oyes"
+      ]
+     },
+     "xDlqKaM4822F": {
+      "prompt": "¿Cuánto tiempo debes lavarte las manos con jabón?",
+      "answer": "Unos 20 a 30 segundos",
+      "wrong": [
+       "1 segundo",
+       "10 minutos",
+       "1 hora"
+      ]
+     },
+     "Vc59JFL1yHzL": {
+      "prompt": "Un perro que no conoces se te acerca. ¿Qué haces?",
+      "answer": "Te quedas quieto y tranquilo",
+      "wrong": [
+       "Huyes corriendo",
+       "Gritas fuerte",
+       "Lo abrazas"
+      ]
+     },
+     "YwEJkRwi2H6I": {
+      "prompt": "¿Qué día viene antes del domingo?",
+      "answer": "El sábado",
+      "wrong": [
+       "El lunes",
+       "El viernes",
+       "El jueves"
+      ]
+     },
+     "wZPZfqKmEC9Q": {
+      "prompt": "¿Qué mes viene antes de abril?",
+      "answer": "Marzo",
+      "wrong": [
+       "Mayo",
+       "Febrero",
+       "Junio"
+      ]
+     },
+     "o2la5JYJvivm": {
+      "prompt": "¿Cuál es el último mes del año?",
+      "answer": "Diciembre",
+      "wrong": [
+       "Noviembre",
+       "Enero",
+       "Octubre"
+      ]
+     },
+     "UWhsYavqdpMa": {
+      "prompt": "¿Qué mes tiene solo 28 o 29 días?",
+      "answer": "Febrero",
+      "wrong": [
+       "Enero",
+       "Marzo",
+       "Abril"
+      ]
+     },
+     "xMQGwkBfdpPu": {
+      "prompt": "¿Cómo llamamos al día después de hoy?",
+      "answer": "Mañana",
+      "wrong": [
+       "Ayer",
+       "Anteayer",
+       "Hoy"
+      ]
+     },
+     "FnDorzE-dm7j": {
+      "prompt": "¿Cuántos segundos tiene un minuto?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "10",
+       "24"
+      ]
+     },
+     "FKTnwARSfJ4k": {
+      "prompt": "La aguja larga señala el 6 y la corta está entre el 4 y el 5. ¿Qué hora es?",
+      "answer": "Las 4 y media",
+      "wrong": [
+       "Las 3 y media",
+       "Las 6 en punto",
+       "Las 4 y cuarto"
+      ]
+     },
+     "CCb31p6DqH93": {
+      "prompt": "¿Qué dura más tiempo?",
+      "answer": "Un curso escolar",
+      "wrong": [
+       "Una semana",
+       "Un día",
+       "Una hora"
+      ]
+     },
+     "Jvd5XZps_AtT": {
+      "prompt": "¿Qué mes es de invierno?",
+      "answer": "Enero",
+      "wrong": [
+       "Julio",
+       "Mayo",
+       "Septiembre"
+      ]
+     },
+     "IBtIsJWNUD4N": {
+      "prompt": "¿Más o menos cuántas semanas tiene un año?",
+      "answer": "52",
+      "wrong": [
+       "12",
+       "30",
+       "100"
+      ]
+     },
+     "lwHmoMTWtEy7": {
+      "prompt": "¿Qué comida tomas al mediodía?",
+      "answer": "El almuerzo",
+      "wrong": [
+       "El desayuno",
+       "La cena",
+       "La merienda"
+      ]
+     },
+     "3jt896UAPk75": {
+      "prompt": "Hoy es viernes. ¿Qué día fue ayer?",
+      "answer": "Jueves",
+      "wrong": [
+       "Sábado",
+       "Miércoles",
+       "Domingo"
+      ]
+     },
+     "-TJeZGrEPYwX": {
+      "prompt": "Un imán tiene dos polos. ¿Cómo se llaman?",
+      "answer": "Polo norte y polo sur",
+      "wrong": [
+       "Más y menos",
+       "Arriba y abajo",
+       "Izquierda y derecha"
+      ]
+     },
+     "vIHs523ZHCb6": {
+      "prompt": "¿Qué color sale si mezclas rojo y azul?",
+      "answer": "Morado",
+      "wrong": [
+       "Verde",
+       "Naranja",
+       "Amarillo"
+      ]
+     },
+     "ls0iltpfJV5m": {
+      "prompt": "¿Cuál de estos es un líquido?",
+      "answer": "La leche",
+      "wrong": [
+       "La madera",
+       "La piedra",
+       "El hielo"
+      ]
+     },
+     "koGLNEluTu98": {
+      "prompt": "¿Qué hace una pelota de goma si la dejas caer al suelo?",
+      "answer": "Rebota",
+      "wrong": [
+       "Se rompe",
+       "Se derrite",
+       "Se pega"
+      ]
+     },
+     "nhNDFTe166Di": {
+      "prompt": "¿Qué está hecho de metal?",
+      "answer": "Un tenedor",
+      "wrong": [
+       "Una goma de borrar",
+       "Un cojín",
+       "Un cuaderno"
+      ]
+     },
+     "wn_r4BXJEybw": {
+      "prompt": "¿Qué puedes doblar sin que se rompa?",
+      "answer": "Un alambre",
+      "wrong": [
+       "Un vaso",
+       "Una tiza",
+       "Un plato"
+      ]
+     },
+     "4oTrL4t9dRWs": {
+      "prompt": "¿De qué están hechas las velas?",
+      "answer": "De cera",
+      "wrong": [
+       "De vidrio",
+       "De piedra",
+       "De lana"
+      ]
+     },
+     "v_cO8Wj4jmen": {
+      "prompt": "¿Con qué material se hace un gorro de invierno calentito?",
+      "answer": "Con lana",
+      "wrong": [
+       "Con vidrio",
+       "Con papel",
+       "Con papel de aluminio"
+      ]
+     },
+     "J41mlQsT0fjX": {
+      "prompt": "¿Con qué mides el tiempo de una carrera?",
+      "answer": "Con un cronómetro",
+      "wrong": [
+       "Con una báscula",
+       "Con una cinta métrica",
+       "Con un termómetro"
+      ]
+     },
+     "Jgf9TPJTeCKy": {
+      "prompt": "¿Con qué mides lo larga que es una mesa?",
+      "answer": "Con una cinta métrica",
+      "wrong": [
+       "Con una báscula",
+       "Con un reloj",
+       "Con un termómetro"
+      ]
+     },
+     "je8tcIejAetA": {
+      "prompt": "¿Qué le pasa al papel cuando se moja del todo?",
+      "answer": "Se ablanda y se rompe fácilmente",
+      "wrong": [
+       "Se pone duro como una piedra",
+       "Se convierte en metal",
+       "Empieza a brillar"
+      ]
+     },
+     "tt7egJajJAb_": {
+      "prompt": "¿Qué necesita una linterna para alumbrar?",
+      "answer": "Pilas",
+      "wrong": [
+       "Agua",
+       "Arena",
+       "Sal"
+      ]
+     },
+     "w9NkQwjyGr8U": {
+      "prompt": "¿Hasta qué edad pueden los niños ir en bici por la acera si no hay carril bici?",
+      "answer": "Hasta los 12 años",
+      "wrong": [
+       "Hasta los 4 años",
+       "Hasta los 20 años",
+       "Nunca"
+      ]
+     },
+     "imH-fpuOZqcN": {
+      "prompt": "¿Cuándo te bajas del autobús?",
+      "answer": "Cuando se ha parado del todo",
+      "wrong": [
+       "Mientras se mueve",
+       "En una curva",
+       "Cuando toca el claxon"
+      ]
+     },
+     "KWrbZ51g21dL": {
+      "prompt": "¿Qué hacen muchos niños con los huevos duros antes de Pascua?",
+      "answer": "Los pintan",
+      "wrong": [
+       "Los congelan",
+       "Los plantan",
+       "Los tiran al lago"
+      ]
+     },
+     "m0xqy4EJEZLd": {
+      "prompt": "El 6 de enero hay un pastel con una figurita escondida. Quien la encuentra se convierte en …",
+      "answer": "Rey o reina",
+      "wrong": [
+       "Pirata",
+       "Policía",
+       "Mago"
+      ]
+     },
+     "o0xWxnpaoM9S": {
+      "prompt": "¿Qué pan se come a menudo en Suiza el domingo por la mañana?",
+      "answer": "Zopf (pan trenzado)",
+      "wrong": [
+       "Grittibänz",
+       "Pan crujiente",
+       "Pan plano"
+      ]
+     },
+     "Gt_-wG2hYFPD": {
+      "prompt": "¿Qué se cuelga a menudo en ventanas y balcones el 1 de agosto?",
+      "answer": "Banderas suizas",
+      "wrong": [
+       "Huevos de Pascua",
+       "Bolas de Navidad",
+       "Máscaras de carnaval"
+      ]
+     },
+     "bze50nHk82wA": {
+      "prompt": "¿Qué se desea la gente en Suiza antes de comer?",
+      "answer": "Buen provecho",
+      "wrong": [
+       "Salud",
+       "Buenas noches",
+       "Hola"
+      ]
+     },
+     "J831QHhIaZy7": {
+      "prompt": "¿Cómo se llama la hija de tus padres?",
+      "answer": "Tu hermana",
+      "wrong": [
+       "Tu tía",
+       "Tu prima",
+       "Tu abuela"
+      ]
+     },
+     "EwR4BjCNwRtL": {
+      "prompt": "¿Quién cuida a los pacientes en el hospital?",
+      "answer": "La enfermera",
+      "wrong": [
+       "El piloto",
+       "El granjero",
+       "El cocinero"
+      ]
+     },
+     "0LN8geACMz-c": {
+      "prompt": "¿Quién hace muebles de madera?",
+      "answer": "El carpintero",
+      "wrong": [
+       "El carnicero",
+       "El peluquero",
+       "El pintor"
+      ]
+     },
+     "2efsBwrEp1Vs": {
+      "prompt": "¿Cómo puedes hacer menos basura?",
+      "answer": "Usar una caja para la merienda en vez de una bolsa de plástico",
+      "wrong": [
+       "Envolverlo todo dos veces",
+       "Tomar bolsas de plástico nuevas cada día",
+       "Comprar las bebidas en latas pequeñas"
+      ]
+     },
+     "2s74NlEEqXw5": {
+      "prompt": "¿Qué vehículo con luz azul y sirena lleva a los enfermos al hospital?",
+      "answer": "La ambulancia",
+      "wrong": [
+       "El camión de la basura",
+       "El autobús postal",
+       "El tractor"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 2 класс · Викторина 3",
+    "description": "60 вопросов для 2 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-2-3-quiz": "Викторина 3"
+    },
+    "cards": {
+     "9WisteiQ_cQM": {
+      "prompt": "Какая птица долбит клювом дырки в деревьях?",
+      "answer": "Дятел",
+      "wrong": [
+       "Дрозд",
+       "Утка",
+       "Воробей"
+      ]
+     },
+     "93RCGfTzusNQ": {
+      "prompt": "Куда лягушка откладывает икру?",
+      "answer": "В воду",
+      "wrong": [
+       "В гнездо на дереве",
+       "В землю",
+       "В снег"
+      ]
+     },
+     "LOuMJa4uL9yg": {
+      "prompt": "Какое насекомое мерцает летними ночами?",
+      "answer": "Светлячок",
+      "wrong": [
+       "Пчела",
+       "Муравей",
+       "Муха"
+      ]
+     },
+     "4qF73kxfwzjN": {
+      "prompt": "Какая птица чёрная и с жёлтым клювом?",
+      "answer": "Дрозд",
+      "wrong": [
+       "Воробей",
+       "Синица",
+       "Голубь"
+      ]
+     },
+     "hZBw9TEgiRyd": {
+      "prompt": "Какой гриб красный с белыми пятнышками и ядовитый?",
+      "answer": "Мухомор",
+      "wrong": [
+       "Шампиньон",
+       "Лисичка",
+       "Боровик"
+      ]
+     },
+     "tz6IPBQrFZZI": {
+      "prompt": "Что оставляет за собой улитка?",
+      "answer": "Слизистый след",
+      "wrong": [
+       "Перья",
+       "Отпечатки лап",
+       "Шерстяные нитки"
+      ]
+     },
+     "53ooY-ThbSt7": {
+      "prompt": "Какое животное живёт в земле и вылезает после дождя?",
+      "answer": "Червяк",
+      "wrong": [
+       "Ёж",
+       "Дрозд",
+       "Ящерица"
+      ]
+     },
+     "ILLPStgYv11N": {
+      "prompt": "Ты нашёл на земле птенца. Что обычно правильно сделать?",
+      "answer": "Оставить его в покое",
+      "wrong": [
+       "Забрать домой",
+       "Посадить в воду",
+       "Закрыть в коробке"
+      ]
+     },
+     "ZG0Mh55qT92b": {
+      "prompt": "Кто такая стрекоза?",
+      "answer": "Насекомое",
+      "wrong": [
+       "Птица",
+       "Рыба",
+       "Растение"
+      ]
+     },
+     "IAg7oeEsmb6H": {
+      "prompt": "Какая птица плавает в пруду?",
+      "answer": "Утка",
+      "wrong": [
+       "Дятел",
+       "Дрозд",
+       "Синица"
+      ]
+     },
+     "aULZgFUcTY_2": {
+      "prompt": "Какое животное летает с цветка на цветок и имеет яркие крылья?",
+      "answer": "Бабочка",
+      "wrong": [
+       "Паук",
+       "Улитка",
+       "Червяк"
+      ]
+     },
+     "wgDzs87_rVJc": {
+      "prompt": "Что любит есть лиса?",
+      "answer": "Мышей",
+      "wrong": [
+       "Траву",
+       "Сено",
+       "Листья"
+      ]
+     },
+     "sM6VcgkEk9gx": {
+      "prompt": "Что защищает слух от очень громкого шума?",
+      "answer": "Защитные наушники",
+      "wrong": [
+       "Солнечные очки",
+       "Перчатки",
+       "Носки"
+      ]
+     },
+     "RAzCRh_dHaiL": {
+      "prompt": "Что помогает ребёнку, который ещё плохо плавает, держаться на воде?",
+      "answer": "Спасательный жилет",
+      "wrong": [
+       "Велосипедный шлем",
+       "Резиновые сапоги",
+       "Рюкзак"
+      ]
+     },
+     "r-UJ1p5mX9m8": {
+      "prompt": "Как называется сустав между кистью и рукой?",
+      "answer": "Запястье",
+      "wrong": [
+       "Колено",
+       "Локоть",
+       "Лодыжка"
+      ]
+     },
+     "GOdDBG3gQEZ5": {
+      "prompt": "Как называется сустав посередине ноги?",
+      "answer": "Колено",
+      "wrong": [
+       "Локоть",
+       "Запястье",
+       "Плечо"
+      ]
+     },
+     "MPXxW1KndOYJ": {
+      "prompt": "Где у человека есть кости?",
+      "answer": "По всему телу",
+      "wrong": [
+       "Только в ногах",
+       "Только в голове",
+       "Только в руках"
+      ]
+     },
+     "Hy9-Z3EFpxK4": {
+      "prompt": "У тебя идёт кровь из носа. Что ты делаешь?",
+      "answer": "Наклоняю голову вперёд",
+      "wrong": [
+       "Сильно запрокидываю голову назад",
+       "Бегаю туда-сюда",
+       "Ложусь"
+      ]
+     },
+     "OUniK2jUrvak": {
+      "prompt": "Почему нельзя трогать горячую конфорку?",
+      "answer": "Можно обжечься",
+      "wrong": [
+       "Она липкая",
+       "Она слишком громкая",
+       "Она сломается"
+      ]
+     },
+     "tR0WCC5PRtZ7": {
+      "prompt": "Можно ли тебе одному выходить на замёрзший пруд?",
+      "answer": "Нет, лёд может проломиться",
+      "wrong": [
+       "Да, всегда",
+       "Да, если быстро бежать",
+       "Да, ночью"
+      ]
+     },
+     "aFuPgFr51gq2": {
+      "prompt": "Почему нельзя смотреть прямо на солнце?",
+      "answer": "Это вредно для глаз",
+      "wrong": [
+       "От этого хочется есть",
+       "От этого болят уши",
+       "От этого становишься меньше"
+      ]
+     },
+     "OYq_U6Q8JfK1": {
+      "prompt": "Что измеряет градусник, когда ты болеешь?",
+      "answer": "Есть ли у тебя температура",
+      "wrong": [
+       "Какого ты роста",
+       "Сколько ты весишь",
+       "Как хорошо ты слышишь"
+      ]
+     },
+     "xDlqKaM4822F": {
+      "prompt": "Сколько времени нужно мыть руки с мылом?",
+      "answer": "Примерно 20–30 секунд",
+      "wrong": [
+       "1 секунду",
+       "10 минут",
+       "1 час"
+      ]
+     },
+     "Vc59JFL1yHzL": {
+      "prompt": "К тебе подходит незнакомая собака. Что ты делаешь?",
+      "answer": "Стою на месте и не волнуюсь",
+      "wrong": [
+       "Быстро убегаю",
+       "Громко кричу",
+       "Обнимаю её"
+      ]
+     },
+     "YwEJkRwi2H6I": {
+      "prompt": "Какой день идёт перед воскресеньем?",
+      "answer": "Суббота",
+      "wrong": [
+       "Понедельник",
+       "Пятница",
+       "Четверг"
+      ]
+     },
+     "wZPZfqKmEC9Q": {
+      "prompt": "Какой месяц идёт перед апрелем?",
+      "answer": "Март",
+      "wrong": [
+       "Май",
+       "Февраль",
+       "Июнь"
+      ]
+     },
+     "o2la5JYJvivm": {
+      "prompt": "Какой месяц последний в году?",
+      "answer": "Декабрь",
+      "wrong": [
+       "Ноябрь",
+       "Январь",
+       "Октябрь"
+      ]
+     },
+     "UWhsYavqdpMa": {
+      "prompt": "В каком месяце всего 28 или 29 дней?",
+      "answer": "В феврале",
+      "wrong": [
+       "В январе",
+       "В марте",
+       "В апреле"
+      ]
+     },
+     "xMQGwkBfdpPu": {
+      "prompt": "Как называется день после сегодняшнего?",
+      "answer": "Завтра",
+      "wrong": [
+       "Вчера",
+       "Позавчера",
+       "Сегодня"
+      ]
+     },
+     "FnDorzE-dm7j": {
+      "prompt": "Сколько секунд в одной минуте?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "10",
+       "24"
+      ]
+     },
+     "FKTnwARSfJ4k": {
+      "prompt": "Длинная стрелка показывает на 6, короткая между 4 и 5. Который час?",
+      "answer": "Половина пятого",
+      "wrong": [
+       "Половина четвёртого",
+       "6 часов",
+       "Четверть пятого"
+      ]
+     },
+     "CCb31p6DqH93": {
+      "prompt": "Что длится дольше всего?",
+      "answer": "Учебный год",
+      "wrong": [
+       "Неделя",
+       "День",
+       "Час"
+      ]
+     },
+     "Jvd5XZps_AtT": {
+      "prompt": "Какой месяц относится к зиме?",
+      "answer": "Январь",
+      "wrong": [
+       "Июль",
+       "Май",
+       "Сентябрь"
+      ]
+     },
+     "IBtIsJWNUD4N": {
+      "prompt": "Примерно сколько недель в году?",
+      "answer": "52",
+      "wrong": [
+       "12",
+       "30",
+       "100"
+      ]
+     },
+     "lwHmoMTWtEy7": {
+      "prompt": "Как называется еда в середине дня?",
+      "answer": "Обед",
+      "wrong": [
+       "Завтрак",
+       "Ужин",
+       "Полдник"
+      ]
+     },
+     "3jt896UAPk75": {
+      "prompt": "Сегодня пятница. Какой день был вчера?",
+      "answer": "Четверг",
+      "wrong": [
+       "Суббота",
+       "Среда",
+       "Воскресенье"
+      ]
+     },
+     "-TJeZGrEPYwX": {
+      "prompt": "У магнита два полюса. Как они называются?",
+      "answer": "Северный и южный полюс",
+      "wrong": [
+       "Плюс и минус",
+       "Верх и низ",
+       "Лево и право"
+      ]
+     },
+     "vIHs523ZHCb6": {
+      "prompt": "Какой цвет получится, если смешать красный и синий?",
+      "answer": "Фиолетовый",
+      "wrong": [
+       "Зелёный",
+       "Оранжевый",
+       "Жёлтый"
+      ]
+     },
+     "ls0iltpfJV5m": {
+      "prompt": "Что из этого жидкость?",
+      "answer": "Молоко",
+      "wrong": [
+       "Дерево",
+       "Камень",
+       "Лёд"
+      ]
+     },
+     "koGLNEluTu98": {
+      "prompt": "Что делает резиновый мяч, если уронить его на пол?",
+      "answer": "Отскакивает",
+      "wrong": [
+       "Разбивается",
+       "Тает",
+       "Прилипает"
+      ]
+     },
+     "nhNDFTe166Di": {
+      "prompt": "Что сделано из металла?",
+      "answer": "Вилка",
+      "wrong": [
+       "Ластик",
+       "Подушка",
+       "Тетрадь"
+      ]
+     },
+     "wn_r4BXJEybw": {
+      "prompt": "Что можно согнуть, и оно не сломается?",
+      "answer": "Проволоку",
+      "wrong": [
+       "Стакан",
+       "Кусочек мела",
+       "Тарелку"
+      ]
+     },
+     "4oTrL4t9dRWs": {
+      "prompt": "Из чего делают свечи?",
+      "answer": "Из воска",
+      "wrong": [
+       "Из стекла",
+       "Из камня",
+       "Из шерсти"
+      ]
+     },
+     "v_cO8Wj4jmen": {
+      "prompt": "Из какого материала делают тёплую зимнюю шапку?",
+      "answer": "Из шерсти",
+      "wrong": [
+       "Из стекла",
+       "Из бумаги",
+       "Из фольги"
+      ]
+     },
+     "J41mlQsT0fjX": {
+      "prompt": "Чем засекают время забега?",
+      "answer": "Секундомером",
+      "wrong": [
+       "Весами",
+       "Рулеткой",
+       "Градусником"
+      ]
+     },
+     "Jgf9TPJTeCKy": {
+      "prompt": "Чем измеряют длину стола?",
+      "answer": "Рулеткой",
+      "wrong": [
+       "Весами",
+       "Часами",
+       "Градусником"
+      ]
+     },
+     "je8tcIejAetA": {
+      "prompt": "Что происходит с бумагой, когда она совсем промокает?",
+      "answer": "Становится мягкой и легко рвётся",
+      "wrong": [
+       "Становится твёрдой, как камень",
+       "Превращается в металл",
+       "Начинает светиться"
+      ]
+     },
+     "tt7egJajJAb_": {
+      "prompt": "Что нужно фонарику, чтобы светить?",
+      "answer": "Батарейка",
+      "wrong": [
+       "Вода",
+       "Песок",
+       "Соль"
+      ]
+     },
+     "w9NkQwjyGr8U": {
+      "prompt": "До какого возраста дети могут ездить на велосипеде по тротуару, если нет велодорожки?",
+      "answer": "До 12 лет",
+      "wrong": [
+       "До 4 лет",
+       "До 20 лет",
+       "Никогда"
+      ]
+     },
+     "imH-fpuOZqcN": {
+      "prompt": "Когда выходят из автобуса?",
+      "answer": "Когда он полностью остановился",
+      "wrong": [
+       "Пока он едет",
+       "На повороте",
+       "Когда он сигналит"
+      ]
+     },
+     "KWrbZ51g21dL": {
+      "prompt": "Что многие дети делают перед Пасхой с варёными яйцами?",
+      "answer": "Красят их",
+      "wrong": [
+       "Замораживают их",
+       "Сажают их",
+       "Бросают их в озеро"
+      ]
+     },
+     "m0xqy4EJEZLd": {
+      "prompt": "6 января бывает пирог со спрятанной фигуркой. Кто её найдёт, становится …",
+      "answer": "Королём или королевой",
+      "wrong": [
+       "Пиратом",
+       "Полицейским",
+       "Волшебником"
+      ]
+     },
+     "o0xWxnpaoM9S": {
+      "prompt": "Какой хлеб в Швейцарии часто едят в воскресенье утром?",
+      "answer": "Zopf (плетёная булка)",
+      "wrong": [
+       "Grittibänz",
+       "Хлебцы",
+       "Лепёшку"
+      ]
+     },
+     "Gt_-wG2hYFPD": {
+      "prompt": "Что 1 августа часто вешают на окна и балконы?",
+      "answer": "Швейцарские флаги",
+      "wrong": [
+       "Пасхальные яйца",
+       "Ёлочные шары",
+       "Карнавальные маски"
+      ]
+     },
+     "bze50nHk82wA": {
+      "prompt": "Что желают друг другу в Швейцарии перед едой?",
+      "answer": "Приятного аппетита",
+      "wrong": [
+       "Будь здоров",
+       "Спокойной ночи",
+       "Привет"
+      ]
+     },
+     "J831QHhIaZy7": {
+      "prompt": "Кем тебе приходится дочь твоих родителей?",
+      "answer": "Сестрой",
+      "wrong": [
+       "Тётей",
+       "Кузиной",
+       "Бабушкой"
+      ]
+     },
+     "EwR4BjCNwRtL": {
+      "prompt": "Кто ухаживает за больными в больнице?",
+      "answer": "Медсестра",
+      "wrong": [
+       "Пилот",
+       "Фермер",
+       "Повар"
+      ]
+     },
+     "0LN8geACMz-c": {
+      "prompt": "Кто делает мебель из дерева?",
+      "answer": "Столяр",
+      "wrong": [
+       "Мясник",
+       "Парикмахер",
+       "Маляр"
+      ]
+     },
+     "2efsBwrEp1Vs": {
+      "prompt": "Как можно делать меньше мусора?",
+      "answer": "Брать ланч-бокс вместо полиэтиленового пакета",
+      "wrong": [
+       "Заворачивать всё два раза",
+       "Каждый день брать новые пакеты",
+       "Покупать напитки в маленьких банках"
+      ]
+     },
+     "2s74NlEEqXw5": {
+      "prompt": "Какая машина с синей мигалкой и сиреной везёт больных в больницу?",
+      "answer": "Скорая помощь",
+      "wrong": [
+       "Мусоровоз",
+       "Почтовый автобус",
+       "Трактор"
+      ]
+     }
+    }
    }
   }
  }

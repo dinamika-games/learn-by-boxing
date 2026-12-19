@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 3. razred · Kviz 1",
+    "description": "60 pitanja za 3. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-3-1-quiz": "Kviz 1"
+    },
+    "cards": {
+     "5vMUMijeg8S3": {
+      "prompt": "Koje drvo ima bijelu koru s crnim mrljama?",
+      "answer": "Breza",
+      "wrong": [
+       "Bukva",
+       "Jela",
+       "Hrast"
+      ]
+     },
+     "AW-VdTUE6gMI": {
+      "prompt": "Koja šumska životinja rije zemlju njuškom?",
+      "answer": "Divlja svinja",
+      "wrong": [
+       "Srna",
+       "Vjeverica",
+       "Djetlić"
+      ]
+     },
+     "1ZrPnqAkSgl2": {
+      "prompt": "Koja šumska ptica doziva svoje vlastito ime?",
+      "answer": "Kukavica",
+      "wrong": [
+       "Kos",
+       "Djetlić",
+       "Sjenica"
+      ]
+     },
+     "EWn-ahwg3El4": {
+      "prompt": "Kako se zove najviši kat šume?",
+      "answer": "Sloj drveća",
+      "wrong": [
+       "Sloj mahovine",
+       "Sloj zeljastog bilja",
+       "Sloj grmlja"
+      ]
+     },
+     "QSf3Q0S3Aq8B": {
+      "prompt": "Što radi mahovina u šumi?",
+      "answer": "Čuva vodu kao spužva",
+      "wrong": [
+       "Ruši drveće",
+       "Jede kukce",
+       "Pravi buku"
+      ]
+     },
+     "tH_2Me-i307_": {
+      "prompt": "Trava → srna → ? Tko jede srnu?",
+      "answer": "Ris",
+      "wrong": [
+       "Zec",
+       "Vjeverica",
+       "Miš"
+      ]
+     },
+     "7bftSv4TcZTh": {
+      "prompt": "Koja se mala životinja zakači za kožu, pa se nakon šetnje šumom pregledaš?",
+      "answer": "Krpelj",
+      "wrong": [
+       "Mrav",
+       "Bubamara",
+       "Puž"
+      ]
+     },
+     "hlKufBN6Zala": {
+      "prompt": "Kako se zove šuma u kojoj rastu i listopadna i crnogorična stabla?",
+      "answer": "Mješovita šuma",
+      "wrong": [
+       "Listopadna šuma",
+       "Crnogorična šuma",
+       "Prašuma"
+      ]
+     },
+     "VQS-0pUK_pfU": {
+      "prompt": "Što jelen odbaci svake godine?",
+      "answer": "Svoje rogove",
+      "wrong": [
+       "Svoj rep",
+       "Svoja kopita",
+       "Svoje zube"
+      ]
+     },
+     "gxBktQ-lcJiA": {
+      "prompt": "Što čuva planinska sela od lavina?",
+      "answer": "Zaštitna šuma",
+      "wrong": [
+       "Jezero",
+       "Livada",
+       "Put"
+      ]
+     },
+     "WIr1EPXlILpC": {
+      "prompt": "Zašto u šumi ostaješ na stazama?",
+      "answer": "Da ne uznemiravaš životinje",
+      "wrong": [
+       "Da drveće brže raste",
+       "Da ne pada kiša",
+       "Da ti cipele ostanu čiste"
+      ]
+     },
+     "U6JxN0Br8Zdt": {
+      "prompt": "Koja je šumska bobica otrovna?",
+      "answer": "Velebilje",
+      "wrong": [
+       "Borovnica",
+       "Malina",
+       "Kupina"
+      ]
+     },
+     "6N3zO4mM1LHE": {
+      "prompt": "Kako se zovu cjevčice kroz koje teče krv?",
+      "answer": "Žile",
+      "wrong": [
+       "Živci",
+       "Mišići",
+       "Kosti"
+      ]
+     },
+     "U24CkehM4Tnt": {
+      "prompt": "Koja je kost najduža u tijelu?",
+      "answer": "Bedrena kost",
+      "wrong": [
+       "Kost prsta",
+       "Rebro",
+       "Lubanja"
+      ]
+     },
+     "9qSQyMQNonH6": {
+      "prompt": "Kamo ide hrana kad je progutaš?",
+      "answer": "Kroz jednjak u želudac",
+      "wrong": [
+       "U pluća",
+       "U srce",
+       "U glavu"
+      ]
+     },
+     "yLU83VkmHPl8": {
+      "prompt": "Što tijelo gubi kad se znojiš, pa to moraš ponovo popiti?",
+      "answer": "Vodu",
+      "wrong": [
+       "Krv",
+       "Zrak",
+       "Kosu"
+      ]
+     },
+     "qQBDgWkehM0x": {
+      "prompt": "Kako se zovu široki zubi straga u ustima kojima žvačemo?",
+      "answer": "Kutnjaci",
+      "wrong": [
+       "Sjekutići",
+       "Očnjaci",
+       "Mliječni zubi"
+      ]
+     },
+     "3A-6rrwVeX9t": {
+      "prompt": "Kako se zove rupa u zubu?",
+      "answer": "Karijes",
+      "wrong": [
+       "Aparatić za zube",
+       "Desni",
+       "Zubna caklina"
+      ]
+     },
+     "jeFt4L9erBpQ": {
+      "prompt": "Zašto se zagrijavaš prije sporta?",
+      "answer": "Da se mišići ne ozlijede",
+      "wrong": [
+       "Da se umoriš",
+       "Da ti cipele ne spadnu",
+       "Da porasteš"
+      ]
+     },
+     "PZ-kF1PfUC0B": {
+      "prompt": "Čemu služi vakcina?",
+      "answer": "Štiti od bolesti",
+      "wrong": [
+       "Čini zube bijelima",
+       "Čini te bržim u sportu",
+       "Liječi slomljenu nogu"
+      ]
+     },
+     "8hTtZk6dn1Fm": {
+      "prompt": "Što ti daje energiju dugo vremena?",
+      "answer": "Integralni kruh",
+      "wrong": [
+       "Gumeni medvjedići",
+       "Limunada",
+       "Bombone"
+      ]
+     },
+     "Oq-EAmS2zEjU": {
+      "prompt": "Otprilike koliko je toplo tijelo zdrave osobe?",
+      "answer": "37 °C",
+      "wrong": [
+       "20 °C",
+       "27 °C",
+       "47 °C"
+      ]
+     },
+     "Hjp1rp0RgBWM": {
+      "prompt": "Kako se zove kad je tijelo za vrijeme bolesti previše toplo?",
+      "answer": "Groznica",
+      "wrong": [
+       "Kašalj",
+       "Štucanje",
+       "Curenje nosa"
+      ]
+     },
+     "e_1p5bNtkr40": {
+      "prompt": "Kakvog su okusa jako tamna čokolada i cikorija?",
+      "answer": "Gorke",
+      "wrong": [
+       "Slatke",
+       "Slane",
+       "Kisele"
+      ]
+     },
+     "7OK9A8p6u-Wo": {
+      "prompt": "Što je snijeg?",
+      "answer": "Smrznuta voda",
+      "wrong": [
+       "Bijeli pijesak",
+       "Vata",
+       "Sol"
+      ]
+     },
+     "P3wVAo3Efimw": {
+      "prompt": "Zašto se ogledalo zamagli nakon tuširanja?",
+      "answer": "Vodena para na hladnom ogledalu postaje kapljice",
+      "wrong": [
+       "Ogledalo se znoji",
+       "Sapun prska",
+       "Svjetlo ga zamuti"
+      ]
+     },
+     "jL3izDlpgpqm": {
+      "prompt": "Kamo na kraju teče voda neke rijeke?",
+      "answer": "U more",
+      "wrong": [
+       "Uz planinu",
+       "U sunce",
+       "U šumu"
+      ]
+     },
+     "GxlhCblrElJC": {
+      "prompt": "Gdje počinje potok?",
+      "answer": "Kod izvora",
+      "wrong": [
+       "Kod mora",
+       "Kod mosta",
+       "Kod vodopada"
+      ]
+     },
+     "Vx4szNWa6vjJ": {
+      "prompt": "Kako se zove mjesto gdje se rijeka ulijeva u jezero ili more?",
+      "answer": "Ušće",
+      "wrong": [
+       "Izvor",
+       "Obala",
+       "Korito"
+      ]
+     },
+     "alGjLniz6jyu": {
+      "prompt": "Što u vremenskoj prognozi znači sunce s oblakom ispred?",
+      "answer": "Djelomično oblačno",
+      "wrong": [
+       "Grmljavina",
+       "Snijeg",
+       "Magla"
+      ]
+     },
+     "4Az6C1w6cIVC": {
+      "prompt": "Kamo ide prljava voda iz tuša i WC-a?",
+      "answer": "U uređaj za pročišćavanje",
+      "wrong": [
+       "Ravno u jezero",
+       "U šumu",
+       "Natrag u slavinu"
+      ]
+     },
+     "Ox5jot4OvbAu": {
+      "prompt": "Što je manje od rijeke?",
+      "answer": "Potok",
+      "wrong": [
+       "Jezero",
+       "More",
+       "Ocean"
+      ]
+     },
+     "Fbf50FDq5GW6": {
+      "prompt": "Kada svoj dah vidiš kao mali bijeli oblak?",
+      "answer": "Kad je vani hladno",
+      "wrong": [
+       "Kad je vruće",
+       "Kad puše vjetar",
+       "Kad pada kiša"
+      ]
+     },
+     "5OM8DRbtPdTx": {
+      "prompt": "Što je vjetar?",
+      "answer": "Zrak koji se kreće",
+      "wrong": [
+       "Voda koja teče",
+       "Svjetlo",
+       "Dim"
+      ]
+     },
+     "9doeNJ3nPDez": {
+      "prompt": "Što znači −5 °C?",
+      "answer": "5 stupnjeva ispod nule",
+      "wrong": [
+       "5 stupnjeva iznad nule",
+       "50 stupnjeva",
+       "5 minuta kiše"
+      ]
+     },
+     "_-JtPKEqzlEH": {
+      "prompt": "Koju vodu možeš piti u Švicarskoj?",
+      "answer": "Vodu iz slavine",
+      "wrong": [
+       "Morsku vodu",
+       "Vodu iz lokve",
+       "Vodu iz bačve za kišnicu"
+      ]
+     },
+     "3DIunyhNS1Ng": {
+      "prompt": "Gdje je kod nas sunce u podne?",
+      "answer": "Na jugu",
+      "wrong": [
+       "Na sjeveru",
+       "Na istoku",
+       "Na zapadu"
+      ]
+     },
+     "UFTqOidORo8M": {
+      "prompt": "Koja je strana svijeta nasuprot sjeveru?",
+      "answer": "Jug",
+      "wrong": [
+       "Istok",
+       "Zapad",
+       "Gore"
+      ]
+     },
+     "guJFh_ZH2x9l": {
+      "prompt": "Koji je smjer između sjevera i istoka?",
+      "answer": "Sjeveroistok",
+      "wrong": [
+       "Jugozapad",
+       "Sjeverozapad",
+       "Jugoistok"
+      ]
+     },
+     "wFGdEyV13W3w": {
+      "prompt": "Odakle vidiš krajolik na karti?",
+      "answer": "Odozgo",
+      "wrong": [
+       "Odozdo",
+       "Sa strane",
+       "Iznutra"
+      ]
+     },
+     "mud7KQ1Ogcuk": {
+      "prompt": "Gdje su objašnjeni znakovi na karti?",
+      "answer": "U legendi",
+      "wrong": [
+       "U naslovu",
+       "U mjerilu",
+       "U ruži vjetrova"
+      ]
+     },
+     "dEvE9nBQSufA": {
+      "prompt": "Tko upravlja gradom ili selom?",
+      "answer": "Općinsko vijeće",
+      "wrong": [
+       "Uprava škole",
+       "Policija",
+       "Pošta"
+      ]
+     },
+     "0YIkpGlqXUez": {
+      "prompt": "Koji broj zoveš u Švicarskoj ako je netko progutao nešto otrovno?",
+      "answer": "145",
+      "wrong": [
+       "117",
+       "118",
+       "1414"
+      ]
+     },
+     "ileN1gdU8nN4": {
+      "prompt": "U kojoj zoni pješaci smiju koristiti cijelu ulicu, a auta voze najviše 20 km/h?",
+      "answer": "Zona susreta (Begegnungszone)",
+      "wrong": [
+       "Autoput",
+       "Zona 50",
+       "Biciklistička traka"
+      ]
+     },
+     "otqlAyQ7TLFC": {
+      "prompt": "Koje su boje u Švicarskoj putokazi za autoput?",
+      "answer": "Zelene",
+      "wrong": [
+       "Plave",
+       "Žute",
+       "Crvene"
+      ]
+     },
+     "NgEr4-TE_BJj": {
+      "prompt": "Okrugli plavi znak pokazuje bijeli bicikl. Što znači?",
+      "answer": "Biciklistička staza",
+      "wrong": [
+       "Bicikli zabranjeni",
+       "Parking za bicikle",
+       "Servis za bicikle"
+      ]
+     },
+     "QbCYt9mJfOrJ": {
+      "prompt": "Što pokazuje trokutasti znak s crvenim rubom i vrhom prema gore?",
+      "answer": "Opasnost",
+      "wrong": [
+       "Zabranu",
+       "Parkiralište",
+       "Autobusnu stanicu"
+      ]
+     },
+     "vQgYU-5F6fhj": {
+      "prompt": "Kojom stranom ceste voze auta u Švicarskoj?",
+      "answer": "Desnom",
+      "wrong": [
+       "Lijevom",
+       "Sredinom",
+       "Kako hoće"
+      ]
+     },
+     "SEIFfcvPmYXi": {
+      "prompt": "Čime su ljudi osvjetljavali kuće prije struje?",
+      "answer": "Svijećama i uljanicama",
+      "wrong": [
+       "LED lampama",
+       "Džepnim lampama",
+       "Ekranima"
+      ]
+     },
+     "W0A5g-TQRCtH": {
+      "prompt": "Kako se nekad pralo rublje?",
+      "answer": "Rukom na dasci za pranje",
+      "wrong": [
+       "U perilici rublja",
+       "U perilici posuđa",
+       "Sušilom za kosu"
+      ]
+     },
+     "OENq806SaTuf": {
+      "prompt": "Kako zoveš sina svog brata?",
+      "answer": "Tvoj nećak",
+      "wrong": [
+       "Tvoj stric",
+       "Tvoj rođak",
+       "Tvoj djed"
+      ]
+     },
+     "7ts7HVQTd12q": {
+      "prompt": "Kako zoveš majku svog djeda?",
+      "answer": "Tvoja prabaka",
+      "wrong": [
+       "Tvoja teta",
+       "Tvoja baka",
+       "Tvoja sestrična"
+      ]
+     },
+     "__q4GFQCT_mt": {
+      "prompt": "Koliko godina ima jedan vijek?",
+      "answer": "100",
+      "wrong": [
+       "10",
+       "50",
+       "1000"
+      ]
+     },
+     "b_ssBp7U-FmP": {
+      "prompt": "Prema švicarskom običaju, odakle dolazi Sveti Nikola?",
+      "answer": "Iz šume",
+      "wrong": [
+       "Sa Sjevernog pola",
+       "Iz mora",
+       "Iz pustinje"
+      ]
+     },
+     "GtPN4DkA7Zce": {
+      "prompt": "Za što ljudi zahvaljuju na jesenskom prazniku zahvalnosti?",
+      "answer": "Za žetvu",
+      "wrong": [
+       "Za snijeg",
+       "Za ljetni odmor",
+       "Za novu godinu"
+      ]
+     },
+     "PtDu2ggYmxsM": {
+      "prompt": "Tko pravi kobasice?",
+      "answer": "Mesar",
+      "wrong": [
+       "Stolar",
+       "Moler",
+       "Vrtlar"
+      ]
+     },
+     "ZT_U_TS80dkN": {
+      "prompt": "Od koje se biljke nekad pravilo platno?",
+      "answer": "Od lana",
+      "wrong": [
+       "Od krumpira",
+       "Od jele",
+       "Od ruže"
+      ]
+     },
+     "PAIxFE4lQaKd": {
+      "prompt": "Tko je nekad u selu pravio željezne pločice za konjska kopita?",
+      "answer": "Kovač",
+      "wrong": [
+       "Pekar",
+       "Učitelj",
+       "Mlinar"
+      ]
+     },
+     "11IC1kxazeUI": {
+      "prompt": "Odakle dolaze zrna kakaa za švicarsku čokoladu?",
+      "answer": "Iz dalekih toplih zemalja",
+      "wrong": [
+       "Iz švicarskih planina",
+       "Iz švicarskih jezera",
+       "Od švicarskih krava"
+      ]
+     },
+     "3wO6huzEdTmf": {
+      "prompt": "Tko je vukao plug prije nego što je bilo traktora?",
+      "answer": "Konji ili volovi",
+      "wrong": [
+       "Roboti",
+       "Kamioni",
+       "Dronovi"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 3-të · Kuiz 1",
+    "description": "60 pyetje për klasën e 3-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-3-1-quiz": "Kuiz 1"
+    },
+    "cards": {
+     "5vMUMijeg8S3": {
+      "prompt": "Cila pemë ka lëvore të bardhë me njolla të zeza?",
+      "answer": "Mështekna",
+      "wrong": [
+       "Ahu",
+       "Bredhi",
+       "Lisi"
+      ]
+     },
+     "AW-VdTUE6gMI": {
+      "prompt": "Cila kafshë e pyllit e gërmon tokën me turi?",
+      "answer": "Derri i egër",
+      "wrong": [
+       "Kaprolli",
+       "Ketri",
+       "Qukapiku"
+      ]
+     },
+     "1ZrPnqAkSgl2": {
+      "prompt": "Cili zog i pyllit thërret emrin e vet?",
+      "answer": "Qyqja",
+      "wrong": [
+       "Mëllenja",
+       "Qukapiku",
+       "Trishtili"
+      ]
+     },
+     "EWn-ahwg3El4": {
+      "prompt": "Si quhet kati më i lartë i pyllit?",
+      "answer": "Kati i pemëve",
+      "wrong": [
+       "Kati i myshqeve",
+       "Kati i barërave",
+       "Kati i shkurreve"
+      ]
+     },
+     "QSf3Q0S3Aq8B": {
+      "prompt": "Çfarë bën myshku në pyll?",
+      "answer": "E mban ujin si sfungjer",
+      "wrong": [
+       "I rrëzon pemët",
+       "Ha insekte",
+       "Bën zhurmë"
+      ]
+     },
+     "tH_2Me-i307_": {
+      "prompt": "Bar → kaproll → ? Kush e ha kaprollin?",
+      "answer": "Rrëqebulli",
+      "wrong": [
+       "Lepuri",
+       "Ketri",
+       "Miu"
+      ]
+     },
+     "7bftSv4TcZTh": {
+      "prompt": "Cila kafshë e vogël ngjitet në lëkurë, prandaj e kontrollon veten pas një shëtitjeje në pyll?",
+      "answer": "Rriqra",
+      "wrong": [
+       "Milingona",
+       "Mollëkuqja",
+       "Kërmilli"
+      ]
+     },
+     "hlKufBN6Zala": {
+      "prompt": "Si quhet një pyll me pemë gjethegjera dhe halore?",
+      "answer": "Pyll i përzier",
+      "wrong": [
+       "Pyll gjethegjerë",
+       "Pyll halor",
+       "Pyll tropikal"
+      ]
+     },
+     "VQS-0pUK_pfU": {
+      "prompt": "Çfarë hedh dreri çdo vit?",
+      "answer": "Brirët",
+      "wrong": [
+       "Bishtin",
+       "Thundrat",
+       "Dhëmbët"
+      ]
+     },
+     "gxBktQ-lcJiA": {
+      "prompt": "Çfarë i ruan fshatrat malore nga ortekët?",
+      "answer": "Pylli mbrojtës",
+      "wrong": [
+       "Një liqen",
+       "Një livadh",
+       "Një rrugë"
+      ]
+     },
+     "WIr1EPXlILpC": {
+      "prompt": "Pse qëndron në shtigje kur je në pyll?",
+      "answer": "Që të mos shqetësosh kafshët",
+      "wrong": [
+       "Që pemët të rriten më shpejt",
+       "Që të mos bjerë shi",
+       "Që këpucët të mbeten të pastra"
+      ]
+     },
+     "U6JxN0Br8Zdt": {
+      "prompt": "Cila kokërr e pyllit është helmuese?",
+      "answer": "Beladona",
+      "wrong": [
+       "Boronica",
+       "Mjedra",
+       "Manaferra"
+      ]
+     },
+     "6N3zO4mM1LHE": {
+      "prompt": "Si quhen tubat nëpër të cilët rrjedh gjaku?",
+      "answer": "Damarët",
+      "wrong": [
+       "Nervat",
+       "Muskujt",
+       "Kockat"
+      ]
+     },
+     "U24CkehM4Tnt": {
+      "prompt": "Cila është kocka më e gjatë e trupit?",
+      "answer": "Kocka e kofshës",
+      "wrong": [
+       "Një kockë gishti",
+       "Një brinjë",
+       "Kafka"
+      ]
+     },
+     "9qSQyMQNonH6": {
+      "prompt": "Ku shkon ushqimi pasi e gëlltit?",
+      "answer": "Nëpër ezofag në stomak",
+      "wrong": [
+       "Në mushkëri",
+       "Në zemër",
+       "Në kokë"
+      ]
+     },
+     "yLU83VkmHPl8": {
+      "prompt": "Çfarë humbet trupi kur djersin, që duhet ta pish përsëri?",
+      "answer": "Ujë",
+      "wrong": [
+       "Gjak",
+       "Ajër",
+       "Flokë"
+      ]
+     },
+     "qQBDgWkehM0x": {
+      "prompt": "Si quhen dhëmbët e gjerë në fund të gojës, me të cilët përtypim?",
+      "answer": "Dhëmballët",
+      "wrong": [
+       "Prerësit",
+       "Qenët",
+       "Dhëmbët e qumështit"
+      ]
+     },
+     "3A-6rrwVeX9t": {
+      "prompt": "Si quhet një vrimë në dhëmb?",
+      "answer": "Kariesi",
+      "wrong": [
+       "Aparati dentar",
+       "Mishi i dhëmbëve",
+       "Smalti"
+      ]
+     },
+     "jeFt4L9erBpQ": {
+      "prompt": "Pse nxehesh para sportit?",
+      "answer": "Që të mos lëndohen muskujt",
+      "wrong": [
+       "Që të lodhesh",
+       "Që të mos të bien këpucët",
+       "Që të rritesh më i gjatë"
+      ]
+     },
+     "PZ-kF1PfUC0B": {
+      "prompt": "Për çfarë shërben një vaksinë?",
+      "answer": "Të mbron nga një sëmundje",
+      "wrong": [
+       "Të zbardh dhëmbët",
+       "Të bën më të shpejtë në sport",
+       "Shëron një këmbë të thyer"
+      ]
+     },
+     "8hTtZk6dn1Fm": {
+      "prompt": "Çfarë të jep energji për shumë kohë?",
+      "answer": "Buka integrale",
+      "wrong": [
+       "Arushat e gomës",
+       "Limonata",
+       "Karamelet"
+      ]
+     },
+     "Oq-EAmS2zEjU": {
+      "prompt": "Rreth sa i ngrohtë është trupi i një njeriu të shëndetshëm?",
+      "answer": "37 °C",
+      "wrong": [
+       "20 °C",
+       "27 °C",
+       "47 °C"
+      ]
+     },
+     "Hjp1rp0RgBWM": {
+      "prompt": "Si quhet kur trupi është shumë i nxehtë gjatë një sëmundjeje?",
+      "answer": "Ethet",
+      "wrong": [
+       "Kolla",
+       "Lemza",
+       "Rrufa"
+      ]
+     },
+     "e_1p5bNtkr40": {
+      "prompt": "Çfarë shije kanë çokollata shumë e errët dhe çikorja?",
+      "answer": "Të hidhur",
+      "wrong": [
+       "Të ëmbël",
+       "Të kripur",
+       "Të thartë"
+      ]
+     },
+     "7OK9A8p6u-Wo": {
+      "prompt": "Çfarë është bora?",
+      "answer": "Ujë i ngrirë",
+      "wrong": [
+       "Rërë e bardhë",
+       "Pambuk",
+       "Kripë"
+      ]
+     },
+     "P3wVAo3Efimw": {
+      "prompt": "Pse mjegullohet pasqyra pas dushit?",
+      "answer": "Avulli i ujit bëhet pika të vogla në pasqyrën e ftohtë",
+      "wrong": [
+       "Pasqyra djersin",
+       "Sapuni spërkat",
+       "Drita e turbullon"
+      ]
+     },
+     "jL3izDlpgpqm": {
+      "prompt": "Ku shkon në fund uji i një lumi?",
+      "answer": "Në det",
+      "wrong": [
+       "Lart në mal",
+       "Në diell",
+       "Në pyll"
+      ]
+     },
+     "GxlhCblrElJC": {
+      "prompt": "Ku fillon një përrua?",
+      "answer": "Te një burim",
+      "wrong": [
+       "Te deti",
+       "Te një urë",
+       "Te një ujëvarë"
+      ]
+     },
+     "Vx4szNWa6vjJ": {
+      "prompt": "Si quhet vendi ku një lumë hyn në një liqen ose në det?",
+      "answer": "Grykëderdhja",
+      "wrong": [
+       "Burimi",
+       "Bregu",
+       "Shtrati i lumit"
+      ]
+     },
+     "alGjLniz6jyu": {
+      "prompt": "Në parashikimin e motit, çfarë do të thotë një diell me një re përpara?",
+      "answer": "Pjesërisht me re",
+      "wrong": [
+       "Stuhi",
+       "Borë",
+       "Mjegull"
+      ]
+     },
+     "4Az6C1w6cIVC": {
+      "prompt": "Ku shkon uji i ndotur nga dushi dhe tualeti?",
+      "answer": "Në impiantin e pastrimit",
+      "wrong": [
+       "Drejt në liqen",
+       "Në pyll",
+       "Përsëri në rubinet"
+      ]
+     },
+     "Ox5jot4OvbAu": {
+      "prompt": "Çfarë është më e vogël se një lumë?",
+      "answer": "Një përrua",
+      "wrong": [
+       "Një liqen",
+       "Një det",
+       "Një oqean"
+      ]
+     },
+     "Fbf50FDq5GW6": {
+      "prompt": "Kur e sheh frymën tënde si një re të vogël të bardhë?",
+      "answer": "Kur jashtë bën ftohtë",
+      "wrong": [
+       "Kur bën vapë",
+       "Kur fryn erë",
+       "Kur bie shi"
+      ]
+     },
+     "5OM8DRbtPdTx": {
+      "prompt": "Çfarë është era?",
+      "answer": "Ajër që lëviz",
+      "wrong": [
+       "Ujë që rrjedh",
+       "Dritë",
+       "Tym"
+      ]
+     },
+     "9doeNJ3nPDez": {
+      "prompt": "Çfarë do të thotë −5 °C?",
+      "answer": "5 gradë nën zero",
+      "wrong": [
+       "5 gradë mbi zero",
+       "50 gradë",
+       "5 minuta shi"
+      ]
+     },
+     "_-JtPKEqzlEH": {
+      "prompt": "Cilin ujë mund ta pish në Zvicër?",
+      "answer": "Ujin e rubinetit",
+      "wrong": [
+       "Ujin e detit",
+       "Ujin e një pellgu",
+       "Ujin e fuçisë së shiut"
+      ]
+     },
+     "3DIunyhNS1Ng": {
+      "prompt": "Ku është dielli në mesditë te ne?",
+      "answer": "Në jug",
+      "wrong": [
+       "Në veri",
+       "Në lindje",
+       "Në perëndim"
+      ]
+     },
+     "UFTqOidORo8M": {
+      "prompt": "Cili drejtim është përballë veriut?",
+      "answer": "Jugu",
+      "wrong": [
+       "Lindja",
+       "Perëndimi",
+       "Lart"
+      ]
+     },
+     "guJFh_ZH2x9l": {
+      "prompt": "Cili drejtim është midis veriut dhe lindjes?",
+      "answer": "Verilindja",
+      "wrong": [
+       "Jugperëndimi",
+       "Veriperëndimi",
+       "Juglindja"
+      ]
+     },
+     "wFGdEyV13W3w": {
+      "prompt": "Nga ku e sheh vendin në një hartë?",
+      "answer": "Nga lart",
+      "wrong": [
+       "Nga poshtë",
+       "Nga anash",
+       "Nga brenda"
+      ]
+     },
+     "mud7KQ1Ogcuk": {
+      "prompt": "Ku shpjegohen shenjat e një harte?",
+      "answer": "Te legjenda",
+      "wrong": [
+       "Te titulli",
+       "Te shkalla",
+       "Te trëndafili i erërave"
+      ]
+     },
+     "dEvE9nBQSufA": {
+      "prompt": "Kush e drejton një qytet ose fshat?",
+      "answer": "Këshilli bashkiak",
+      "wrong": [
+       "Drejtoria e shkollës",
+       "Policia",
+       "Posta"
+      ]
+     },
+     "0YIkpGlqXUez": {
+      "prompt": "Cilin numër telefonon në Zvicër nëse dikush ka gëlltitur diçka helmuese?",
+      "answer": "145",
+      "wrong": [
+       "117",
+       "118",
+       "1414"
+      ]
+     },
+     "ileN1gdU8nN4": {
+      "prompt": "Në cilën zonë këmbësorët mund të përdorin gjithë rrugën dhe makinat ecin me jo më shumë se 20 km/h?",
+      "answer": "Zona e takimit (Begegnungszone)",
+      "wrong": [
+       "Autostrada",
+       "Zona 50 km/h",
+       "Korsia e biçikletave"
+      ]
+     },
+     "otqlAyQ7TLFC": {
+      "prompt": "Çfarë ngjyre kanë në Zvicër tabelat që tregojnë autostradën?",
+      "answer": "Jeshile",
+      "wrong": [
+       "Blu",
+       "Të verdha",
+       "Të kuqe"
+      ]
+     },
+     "NgEr4-TE_BJj": {
+      "prompt": "Një tabelë e rrumbullakët blu tregon një biçikletë të bardhë. Çfarë do të thotë?",
+      "answer": "Rrugë për biçikleta",
+      "wrong": [
+       "Biçikletat të ndaluara",
+       "Parking për biçikleta",
+       "Servis biçikletash"
+      ]
+     },
+     "QbCYt9mJfOrJ": {
+      "prompt": "Çfarë tregon një tabelë trekëndore me buzë të kuqe dhe majën lart?",
+      "answer": "Një rrezik",
+      "wrong": [
+       "Një ndalim",
+       "Një parking",
+       "Një stacion autobusi"
+      ]
+     },
+     "vQgYU-5F6fhj": {
+      "prompt": "Në cilën anë të rrugës ecin makinat në Zvicër?",
+      "answer": "Në të djathtë",
+      "wrong": [
+       "Në të majtë",
+       "Në mes",
+       "Ku të duan"
+      ]
+     },
+     "SEIFfcvPmYXi": {
+      "prompt": "Me çfarë i ndriçonin njerëzit shtëpitë para se të kishte rrymë?",
+      "answer": "Me qirinj dhe llamba vaji",
+      "wrong": [
+       "Me llamba LED",
+       "Me elektrike dore",
+       "Me ekrane"
+      ]
+     },
+     "W0A5g-TQRCtH": {
+      "prompt": "Si i lanin rrobat njerëzit dikur?",
+      "answer": "Me dorë në një dërrasë larjeje",
+      "wrong": [
+       "Në lavatriçe",
+       "Në pjatalarëse",
+       "Me tharëse flokësh"
+      ]
+     },
+     "OENq806SaTuf": {
+      "prompt": "Si e quan djalin e vëllait tënd?",
+      "answer": "Nipi yt",
+      "wrong": [
+       "Xhaxhai yt",
+       "Kushëriri yt",
+       "Gjyshi yt"
+      ]
+     },
+     "7ts7HVQTd12q": {
+      "prompt": "Si e quan nënën e gjyshit tënd?",
+      "answer": "Stërgjyshja jote",
+      "wrong": [
+       "Tezja jote",
+       "Gjyshja jote",
+       "Kushërira jote"
+      ]
+     },
+     "__q4GFQCT_mt": {
+      "prompt": "Sa vjet ka një shekull?",
+      "answer": "100",
+      "wrong": [
+       "10",
+       "50",
+       "1000"
+      ]
+     },
+     "b_ssBp7U-FmP": {
+      "prompt": "Sipas zakonit zviceran, nga vjen Shën Nikolla?",
+      "answer": "Nga pylli",
+      "wrong": [
+       "Nga Poli i Veriut",
+       "Nga deti",
+       "Nga shkretëtira"
+      ]
+     },
+     "GtPN4DkA7Zce": {
+      "prompt": "Për çfarë falënderojnë njerëzit në festën e falënderimit në vjeshtë?",
+      "answer": "Për të korrat",
+      "wrong": [
+       "Për borën",
+       "Për pushimet",
+       "Për vitin e ri"
+      ]
+     },
+     "PtDu2ggYmxsM": {
+      "prompt": "Kush bën salsiçe nga mishi?",
+      "answer": "Kasapi",
+      "wrong": [
+       "Zdrukthëtari",
+       "Bojaxhiu",
+       "Kopshtari"
+      ]
+     },
+     "ZT_U_TS80dkN": {
+      "prompt": "Nga cila bimë bëhej dikur pëlhura?",
+      "answer": "Liri",
+      "wrong": [
+       "Patatja",
+       "Bredhi",
+       "Trëndafili"
+      ]
+     },
+     "PAIxFE4lQaKd": {
+      "prompt": "Kush i bënte dikur në fshat patkonjtë për kuajt?",
+      "answer": "Farkëtari",
+      "wrong": [
+       "Bukëpjekësi",
+       "Mësuesi",
+       "Mullixhiu"
+      ]
+     },
+     "11IC1kxazeUI": {
+      "prompt": "Nga vijnë kokrrat e kakaos për çokollatën zvicerane?",
+      "answer": "Nga vende të nxehta larg",
+      "wrong": [
+       "Nga malet zvicerane",
+       "Nga liqenet zvicerane",
+       "Nga lopët zvicerane"
+      ]
+     },
+     "3wO6huzEdTmf": {
+      "prompt": "Kush e tërhiqte dikur parmendën, kur nuk kishte ende traktorë?",
+      "answer": "Kuajt ose qetë",
+      "wrong": [
+       "Robotët",
+       "Kamionët",
+       "Dronët"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 3. sınıf · Test 1",
+    "description": "Zürih kantonunda 3. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-3-1-quiz": "Test 1"
+    },
+    "cards": {
+     "5vMUMijeg8S3": {
+      "prompt": "Hangi ağacın siyah lekeli beyaz bir kabuğu vardır?",
+      "answer": "Huş",
+      "wrong": [
+       "Kayın",
+       "Köknar",
+       "Meşe"
+      ]
+     },
+     "AW-VdTUE6gMI": {
+      "prompt": "Hangi orman hayvanı burnuyla toprağı eşeler?",
+      "answer": "Yaban domuzu",
+      "wrong": [
+       "Karaca",
+       "Sincap",
+       "Ağaçkakan"
+      ]
+     },
+     "1ZrPnqAkSgl2": {
+      "prompt": "Hangi orman kuşu kendi adını söyleyerek öter?",
+      "answer": "Guguk kuşu",
+      "wrong": [
+       "Karatavuk",
+       "Ağaçkakan",
+       "Baştankara"
+      ]
+     },
+     "EWn-ahwg3El4": {
+      "prompt": "Ormanın en üst katına ne denir?",
+      "answer": "Ağaç katmanı",
+      "wrong": [
+       "Yosun katmanı",
+       "Ot katmanı",
+       "Çalı katmanı"
+      ]
+     },
+     "QSf3Q0S3Aq8B": {
+      "prompt": "Yosun ormanda ne işe yarar?",
+      "answer": "Suyu bir sünger gibi tutar",
+      "wrong": [
+       "Ağaçları devirir",
+       "Böcek yer",
+       "Gürültü yapar"
+      ]
+     },
+     "tH_2Me-i307_": {
+      "prompt": "Ot → karaca → ? Karacayı kim yer?",
+      "answer": "Vaşak",
+      "wrong": [
+       "Tavşan",
+       "Sincap",
+       "Fare"
+      ]
+     },
+     "7bftSv4TcZTh": {
+      "prompt": "Hangi küçük hayvan deriye yapışır, bu yüzden orman yürüyüşünden sonra kendini kontrol edersin?",
+      "answer": "Kene",
+      "wrong": [
+       "Karınca",
+       "Uğur böceği",
+       "Salyangoz"
+      ]
+     },
+     "hlKufBN6Zala": {
+      "prompt": "Hem yapraklı hem iğne yapraklı ağaçların olduğu ormana ne denir?",
+      "answer": "Karışık orman",
+      "wrong": [
+       "Yapraklı orman",
+       "İğne yapraklı orman",
+       "Yağmur ormanı"
+      ]
+     },
+     "VQS-0pUK_pfU": {
+      "prompt": "Geyik her yıl neyini düşürür?",
+      "answer": "Boynuzlarını",
+      "wrong": [
+       "Kuyruğunu",
+       "Toynaklarını",
+       "Dişlerini"
+      ]
+     },
+     "gxBktQ-lcJiA": {
+      "prompt": "Dağ köylerini çığlara karşı ne güvende tutar?",
+      "answer": "Koruma ormanı",
+      "wrong": [
+       "Bir göl",
+       "Bir çayır",
+       "Bir yol"
+      ]
+     },
+     "WIr1EPXlILpC": {
+      "prompt": "Ormanda neden patikalarda kalırsın?",
+      "answer": "Hayvanları rahatsız etmemek için",
+      "wrong": [
+       "Ağaçlar daha hızlı büyüsün diye",
+       "Yağmur yağmasın diye",
+       "Ayakkabıların temiz kalsın diye"
+      ]
+     },
+     "U6JxN0Br8Zdt": {
+      "prompt": "Hangi orman meyvesi zehirlidir?",
+      "answer": "Belladonna",
+      "wrong": [
+       "Yaban mersini",
+       "Ahududu",
+       "Böğürtlen"
+      ]
+     },
+     "6N3zO4mM1LHE": {
+      "prompt": "Kanın içinde aktığı borulara ne denir?",
+      "answer": "Damarlar",
+      "wrong": [
+       "Sinirler",
+       "Kaslar",
+       "Kemikler"
+      ]
+     },
+     "U24CkehM4Tnt": {
+      "prompt": "Vücuttaki en uzun kemik hangisidir?",
+      "answer": "Uyluk kemiği",
+      "wrong": [
+       "Parmak kemiği",
+       "Kaburga",
+       "Kafatası"
+      ]
+     },
+     "9qSQyMQNonH6": {
+      "prompt": "Yemeği yuttuktan sonra nereye gider?",
+      "answer": "Yemek borusundan mideye",
+      "wrong": [
+       "Akciğerlere",
+       "Kalbe",
+       "Kafaya"
+      ]
+     },
+     "yLU83VkmHPl8": {
+      "prompt": "Terlediğinde vücut neyi kaybeder ve onu tekrar içmen gerekir?",
+      "answer": "Su",
+      "wrong": [
+       "Kan",
+       "Hava",
+       "Saç"
+      ]
+     },
+     "qQBDgWkehM0x": {
+      "prompt": "Ağzın arkasındaki, çiğnediğimiz geniş dişlere ne denir?",
+      "answer": "Azı dişleri",
+      "wrong": [
+       "Kesici dişler",
+       "Köpek dişleri",
+       "Süt dişleri"
+      ]
+     },
+     "3A-6rrwVeX9t": {
+      "prompt": "Dişteki deliğe ne denir?",
+      "answer": "Diş çürüğü",
+      "wrong": [
+       "Diş teli",
+       "Diş eti",
+       "Diş minesi"
+      ]
+     },
+     "jeFt4L9erBpQ": {
+      "prompt": "Spordan önce neden ısınırsın?",
+      "answer": "Kaslar sakatlanmasın diye",
+      "wrong": [
+       "Yorulmak için",
+       "Ayakkabılar çıkmasın diye",
+       "Daha uzun olmak için"
+      ]
+     },
+     "PZ-kF1PfUC0B": {
+      "prompt": "Aşı ne işe yarar?",
+      "answer": "Bir hastalığa karşı korur",
+      "wrong": [
+       "Dişleri beyazlatır",
+       "Sporda daha hızlı yapar",
+       "Kırık bacağı iyileştirir"
+      ]
+     },
+     "8hTtZk6dn1Fm": {
+      "prompt": "Sana uzun süre enerji veren nedir?",
+      "answer": "Tam buğday ekmeği",
+      "wrong": [
+       "Jelibonlar",
+       "Limonata",
+       "Şekerlemeler"
+      ]
+     },
+     "Oq-EAmS2zEjU": {
+      "prompt": "Sağlıklı bir insanın vücudu yaklaşık kaç derecedir?",
+      "answer": "37 °C",
+      "wrong": [
+       "20 °C",
+       "27 °C",
+       "47 °C"
+      ]
+     },
+     "Hjp1rp0RgBWM": {
+      "prompt": "Hastalıkta vücut çok ısınırsa buna ne denir?",
+      "answer": "Ateş",
+      "wrong": [
+       "Öksürük",
+       "Hıçkırık",
+       "Burun akıntısı"
+      ]
+     },
+     "e_1p5bNtkr40": {
+      "prompt": "Çok koyu çikolata ve hindiba nasıl bir tattadır?",
+      "answer": "Acı",
+      "wrong": [
+       "Tatlı",
+       "Tuzlu",
+       "Ekşi"
+      ]
+     },
+     "7OK9A8p6u-Wo": {
+      "prompt": "Kar nedir?",
+      "answer": "Donmuş su",
+      "wrong": [
+       "Beyaz kum",
+       "Pamuk",
+       "Tuz"
+      ]
+     },
+     "P3wVAo3Efimw": {
+      "prompt": "Duştan sonra ayna neden buğulanır?",
+      "answer": "Su buharı soğuk aynada küçük damlalara dönüşür",
+      "wrong": [
+       "Ayna terler",
+       "Sabun sıçrar",
+       "Işık onu bulanıklaştırır"
+      ]
+     },
+     "jL3izDlpgpqm": {
+      "prompt": "Bir nehrin suyu en sonunda nereye akar?",
+      "answer": "Denize",
+      "wrong": [
+       "Dağın tepesine",
+       "Güneşe",
+       "Ormana"
+      ]
+     },
+     "GxlhCblrElJC": {
+      "prompt": "Bir dere nerede başlar?",
+      "answer": "Bir pınarda",
+      "wrong": [
+       "Denizde",
+       "Bir köprüde",
+       "Bir şelalede"
+      ]
+     },
+     "Vx4szNWa6vjJ": {
+      "prompt": "Bir nehrin göle ya da denize döküldüğü yere ne denir?",
+      "answer": "Nehir ağzı",
+      "wrong": [
+       "Kaynak",
+       "Kıyı",
+       "Nehir yatağı"
+      ]
+     },
+     "alGjLniz6jyu": {
+      "prompt": "Hava durumunda önünde bulut olan bir güneş ne anlama gelir?",
+      "answer": "Parçalı bulutlu",
+      "wrong": [
+       "Fırtına",
+       "Kar",
+       "Sis"
+      ]
+     },
+     "4Az6C1w6cIVC": {
+      "prompt": "Duştan ve tuvaletten gelen kirli su nereye gider?",
+      "answer": "Arıtma tesisine",
+      "wrong": [
+       "Doğrudan göle",
+       "Ormana",
+       "Tekrar musluğa"
+      ]
+     },
+     "Ox5jot4OvbAu": {
+      "prompt": "Hangisi nehirden daha küçüktür?",
+      "answer": "Dere",
+      "wrong": [
+       "Göl",
+       "Deniz",
+       "Okyanus"
+      ]
+     },
+     "Fbf50FDq5GW6": {
+      "prompt": "Nefesini ne zaman küçük beyaz bir bulut gibi görürsün?",
+      "answer": "Dışarısı soğukken",
+      "wrong": [
+       "Hava sıcakken",
+       "Rüzgâr eserken",
+       "Yağmur yağarken"
+      ]
+     },
+     "5OM8DRbtPdTx": {
+      "prompt": "Rüzgâr nedir?",
+      "answer": "Hareket eden hava",
+      "wrong": [
+       "Akan su",
+       "Işık",
+       "Duman"
+      ]
+     },
+     "9doeNJ3nPDez": {
+      "prompt": "−5 °C ne demektir?",
+      "answer": "Sıfırın altında 5 derece",
+      "wrong": [
+       "Sıfırın üstünde 5 derece",
+       "50 derece",
+       "5 dakika yağmur"
+      ]
+     },
+     "_-JtPKEqzlEH": {
+      "prompt": "İsviçre'de hangi suyu içebilirsin?",
+      "answer": "Musluk suyunu",
+      "wrong": [
+       "Deniz suyunu",
+       "Su birikintisindeki suyu",
+       "Yağmur fıçısındaki suyu"
+      ]
+     },
+     "3DIunyhNS1Ng": {
+      "prompt": "Bizim yaşadığımız yerde öğlen güneş nerededir?",
+      "answer": "Güneyde",
+      "wrong": [
+       "Kuzeyde",
+       "Doğuda",
+       "Batıda"
+      ]
+     },
+     "UFTqOidORo8M": {
+      "prompt": "Kuzeyin tam karşısındaki yön hangisidir?",
+      "answer": "Güney",
+      "wrong": [
+       "Doğu",
+       "Batı",
+       "Yukarı"
+      ]
+     },
+     "guJFh_ZH2x9l": {
+      "prompt": "Kuzey ile doğu arasındaki yön hangisidir?",
+      "answer": "Kuzeydoğu",
+      "wrong": [
+       "Güneybatı",
+       "Kuzeybatı",
+       "Güneydoğu"
+      ]
+     },
+     "wFGdEyV13W3w": {
+      "prompt": "Haritada araziyi nereden görürsün?",
+      "answer": "Yukarıdan",
+      "wrong": [
+       "Aşağıdan",
+       "Yandan",
+       "İçeriden"
+      ]
+     },
+     "mud7KQ1Ogcuk": {
+      "prompt": "Bir haritanın işaretleri nerede açıklanır?",
+      "answer": "Lejantta",
+      "wrong": [
+       "Başlıkta",
+       "Ölçekte",
+       "Rüzgâr gülünde"
+      ]
+     },
+     "dEvE9nBQSufA": {
+      "prompt": "Bir kasabayı ya da şehri kim yönetir?",
+      "answer": "Belediye meclisi",
+      "wrong": [
+       "Okul müdürlüğü",
+       "Polis",
+       "Postane"
+      ]
+     },
+     "0YIkpGlqXUez": {
+      "prompt": "Biri zehirli bir şey yuttuysa İsviçre'de hangi numarayı ararsın?",
+      "answer": "145",
+      "wrong": [
+       "117",
+       "118",
+       "1414"
+      ]
+     },
+     "ileN1gdU8nN4": {
+      "prompt": "Hangi bölgede yayalar bütün sokağı kullanabilir ve arabalar en fazla 20 km/sa hızla gider?",
+      "answer": "Karşılaşma bölgesi (Begegnungszone)",
+      "wrong": [
+       "Otoyol",
+       "50'lik bölge",
+       "Bisiklet şeridi"
+      ]
+     },
+     "otqlAyQ7TLFC": {
+      "prompt": "İsviçre'de otoyolu gösteren levhalar ne renktir?",
+      "answer": "Yeşil",
+      "wrong": [
+       "Mavi",
+       "Sarı",
+       "Kırmızı"
+      ]
+     },
+     "NgEr4-TE_BJj": {
+      "prompt": "Yuvarlak mavi bir levhada beyaz bir bisiklet var. Ne anlama gelir?",
+      "answer": "Bisiklet yolu",
+      "wrong": [
+       "Bisiklet yasak",
+       "Bisiklet park yeri",
+       "Bisiklet tamircisi"
+      ]
+     },
+     "QbCYt9mJfOrJ": {
+      "prompt": "Kırmızı kenarlı, ucu yukarıda olan üçgen bir levha neyi gösterir?",
+      "answer": "Bir tehlikeyi",
+      "wrong": [
+       "Bir yasağı",
+       "Bir otoparkı",
+       "Bir otobüs durağını"
+      ]
+     },
+     "vQgYU-5F6fhj": {
+      "prompt": "İsviçre'de arabalar yolun hangi tarafından gider?",
+      "answer": "Sağdan",
+      "wrong": [
+       "Soldan",
+       "Ortadan",
+       "İstedikleri yerden"
+      ]
+     },
+     "SEIFfcvPmYXi": {
+      "prompt": "Elektrik yokken insanlar evlerini neyle aydınlatırdı?",
+      "answer": "Mumlar ve gaz lambalarıyla",
+      "wrong": [
+       "LED lambalarla",
+       "El fenerleriyle",
+       "Ekranlarla"
+      ]
+     },
+     "W0A5g-TQRCtH": {
+      "prompt": "Eskiden çamaşırlar nasıl yıkanırdı?",
+      "answer": "Elde, çamaşır tahtasında",
+      "wrong": [
+       "Çamaşır makinesinde",
+       "Bulaşık makinesinde",
+       "Saç kurutma makinesiyle"
+      ]
+     },
+     "OENq806SaTuf": {
+      "prompt": "Erkek kardeşinin oğluna ne denir?",
+      "answer": "Yeğenin",
+      "wrong": [
+       "Amcan",
+       "Kuzenin",
+       "Deden"
+      ]
+     },
+     "7ts7HVQTd12q": {
+      "prompt": "Dedenin annesine ne denir?",
+      "answer": "Büyük büyükannen",
+      "wrong": [
+       "Teyzen",
+       "Büyükannen",
+       "Kuzenin"
+      ]
+     },
+     "__q4GFQCT_mt": {
+      "prompt": "Bir asırda kaç yıl vardır?",
+      "answer": "100",
+      "wrong": [
+       "10",
+       "50",
+       "1000"
+      ]
+     },
+     "b_ssBp7U-FmP": {
+      "prompt": "İsviçre geleneğine göre Aziz Nikolaos nereden gelir?",
+      "answer": "Ormandan",
+      "wrong": [
+       "Kuzey Kutbu'ndan",
+       "Denizden",
+       "Çölden"
+      ]
+     },
+     "GtPN4DkA7Zce": {
+      "prompt": "Sonbahardaki şükran bayramında insanlar ne için teşekkür eder?",
+      "answer": "Hasat için",
+      "wrong": [
+       "Kar için",
+       "Tatil için",
+       "Yeni yıl için"
+      ]
+     },
+     "PtDu2ggYmxsM": {
+      "prompt": "Etten sucuk ve sosis kim yapar?",
+      "answer": "Kasap",
+      "wrong": [
+       "Marangoz",
+       "Boyacı",
+       "Bahçıvan"
+      ]
+     },
+     "ZT_U_TS80dkN": {
+      "prompt": "Eskiden kumaş hangi bitkiden yapılırdı?",
+      "answer": "Keten",
+      "wrong": [
+       "Patates",
+       "Köknar",
+       "Gül"
+      ]
+     },
+     "PAIxFE4lQaKd": {
+      "prompt": "Eskiden köyde atların nallarını kim yapardı?",
+      "answer": "Demirci",
+      "wrong": [
+       "Fırıncı",
+       "Öğretmen",
+       "Değirmenci"
+      ]
+     },
+     "11IC1kxazeUI": {
+      "prompt": "İsviçre çikolatası için kakao çekirdekleri nereden gelir?",
+      "answer": "Uzaktaki sıcak ülkelerden",
+      "wrong": [
+       "İsviçre dağlarından",
+       "İsviçre göllerinden",
+       "İsviçre ineklerinden"
+      ]
+     },
+     "3wO6huzEdTmf": {
+      "prompt": "Eskiden traktörler yokken sabanı kim çekerdi?",
+      "answer": "Atlar ya da öküzler",
+      "wrong": [
+       "Robotlar",
+       "Kamyonlar",
+       "Dronlar"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 3ª classe · Quiz 1",
+    "description": "60 domande per la 3ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-3-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "5vMUMijeg8S3": {
+      "prompt": "Quale albero ha la corteccia bianca con macchie nere?",
+      "answer": "La betulla",
+      "wrong": [
+       "Il faggio",
+       "L'abete",
+       "La quercia"
+      ]
+     },
+     "AW-VdTUE6gMI": {
+      "prompt": "Quale animale del bosco scava il terreno con il muso?",
+      "answer": "Il cinghiale",
+      "wrong": [
+       "Il capriolo",
+       "Lo scoiattolo",
+       "Il picchio"
+      ]
+     },
+     "1ZrPnqAkSgl2": {
+      "prompt": "Quale uccello del bosco grida il proprio nome?",
+      "answer": "Il cuculo",
+      "wrong": [
+       "Il merlo",
+       "Il picchio",
+       "La cinciallegra"
+      ]
+     },
+     "EWn-ahwg3El4": {
+      "prompt": "Come si chiama il piano più alto del bosco?",
+      "answer": "Lo strato degli alberi",
+      "wrong": [
+       "Lo strato dei muschi",
+       "Lo strato delle erbe",
+       "Lo strato degli arbusti"
+      ]
+     },
+     "QSf3Q0S3Aq8B": {
+      "prompt": "Che cosa fa il muschio nel bosco?",
+      "answer": "Trattiene l'acqua come una spugna",
+      "wrong": [
+       "Fa cadere gli alberi",
+       "Mangia gli insetti",
+       "Fa rumore"
+      ]
+     },
+     "tH_2Me-i307_": {
+      "prompt": "Erba → capriolo → ? Chi mangia il capriolo?",
+      "answer": "La lince",
+      "wrong": [
+       "La lepre",
+       "Lo scoiattolo",
+       "Il topo"
+      ]
+     },
+     "7bftSv4TcZTh": {
+      "prompt": "Quale piccolo animale si attacca alla pelle, così dopo una passeggiata nel bosco ti controlli?",
+      "answer": "La zecca",
+      "wrong": [
+       "La formica",
+       "La coccinella",
+       "La lumaca"
+      ]
+     },
+     "hlKufBN6Zala": {
+      "prompt": "Come si chiama un bosco con latifoglie e conifere insieme?",
+      "answer": "Bosco misto",
+      "wrong": [
+       "Bosco di latifoglie",
+       "Bosco di conifere",
+       "Foresta pluviale"
+      ]
+     },
+     "VQS-0pUK_pfU": {
+      "prompt": "Che cosa perde il cervo ogni anno?",
+      "answer": "Le corna",
+      "wrong": [
+       "La coda",
+       "Gli zoccoli",
+       "I denti"
+      ]
+     },
+     "gxBktQ-lcJiA": {
+      "prompt": "Che cosa ripara i villaggi di montagna dalle valanghe?",
+      "answer": "Il bosco di protezione",
+      "wrong": [
+       "Un lago",
+       "Un prato",
+       "Una strada"
+      ]
+     },
+     "WIr1EPXlILpC": {
+      "prompt": "Perché nel bosco resti sui sentieri?",
+      "answer": "Per non disturbare gli animali",
+      "wrong": [
+       "Perché gli alberi crescano più in fretta",
+       "Perché non piova",
+       "Per tenere pulite le scarpe"
+      ]
+     },
+     "U6JxN0Br8Zdt": {
+      "prompt": "Quale bacca del bosco è velenosa?",
+      "answer": "La belladonna",
+      "wrong": [
+       "Il mirtillo",
+       "Il lampone",
+       "La mora"
+      ]
+     },
+     "6N3zO4mM1LHE": {
+      "prompt": "Come si chiamano i tubicini in cui scorre il sangue?",
+      "answer": "I vasi sanguigni",
+      "wrong": [
+       "I nervi",
+       "I muscoli",
+       "Le ossa"
+      ]
+     },
+     "U24CkehM4Tnt": {
+      "prompt": "Qual è l'osso più lungo del corpo?",
+      "answer": "Il femore",
+      "wrong": [
+       "Un osso del dito",
+       "Una costola",
+       "Il cranio"
+      ]
+     },
+     "9qSQyMQNonH6": {
+      "prompt": "Dove va il cibo dopo che l'hai inghiottito?",
+      "answer": "Per l'esofago nello stomaco",
+      "wrong": [
+       "Nei polmoni",
+       "Nel cuore",
+       "Nella testa"
+      ]
+     },
+     "yLU83VkmHPl8": {
+      "prompt": "Che cosa perde il corpo quando sudi, che devi bere di nuovo?",
+      "answer": "Acqua",
+      "wrong": [
+       "Sangue",
+       "Aria",
+       "Capelli"
+      ]
+     },
+     "qQBDgWkehM0x": {
+      "prompt": "Come si chiamano i denti larghi in fondo alla bocca con cui mastichiamo?",
+      "answer": "I molari",
+      "wrong": [
+       "Gli incisivi",
+       "I canini",
+       "I denti da latte"
+      ]
+     },
+     "3A-6rrwVeX9t": {
+      "prompt": "Come si chiama un buco in un dente?",
+      "answer": "La carie",
+      "wrong": [
+       "L'apparecchio",
+       "La gengiva",
+       "Lo smalto"
+      ]
+     },
+     "jeFt4L9erBpQ": {
+      "prompt": "Perché ti riscaldi prima dello sport?",
+      "answer": "Per non farti male ai muscoli",
+      "wrong": [
+       "Per stancarti",
+       "Perché le scarpe tengano",
+       "Per diventare più alto"
+      ]
+     },
+     "PZ-kF1PfUC0B": {
+      "prompt": "A che cosa serve una vaccinazione?",
+      "answer": "Protegge da una malattia",
+      "wrong": [
+       "Rende bianchi i denti",
+       "Rende più veloci nello sport",
+       "Guarisce una gamba rotta"
+      ]
+     },
+     "8hTtZk6dn1Fm": {
+      "prompt": "Che cosa ti dà energia a lungo?",
+      "answer": "Il pane integrale",
+      "wrong": [
+       "Gli orsetti gommosi",
+       "La limonata",
+       "Le caramelle"
+      ]
+     },
+     "Oq-EAmS2zEjU": {
+      "prompt": "Più o meno quanto è caldo il corpo di una persona sana?",
+      "answer": "37 °C",
+      "wrong": [
+       "20 °C",
+       "27 °C",
+       "47 °C"
+      ]
+     },
+     "Hjp1rp0RgBWM": {
+      "prompt": "Come si chiama quando il corpo è troppo caldo durante una malattia?",
+      "answer": "La febbre",
+      "wrong": [
+       "La tosse",
+       "Il singhiozzo",
+       "Il raffreddore"
+      ]
+     },
+     "e_1p5bNtkr40": {
+      "prompt": "Che sapore hanno il cioccolato molto scuro e la cicoria?",
+      "answer": "Amaro",
+      "wrong": [
+       "Dolce",
+       "Salato",
+       "Acido"
+      ]
+     },
+     "7OK9A8p6u-Wo": {
+      "prompt": "Che cos'è la neve?",
+      "answer": "Acqua ghiacciata",
+      "wrong": [
+       "Sabbia bianca",
+       "Ovatta",
+       "Sale"
+      ]
+     },
+     "P3wVAo3Efimw": {
+      "prompt": "Perché lo specchio si appanna dopo la doccia?",
+      "answer": "Il vapore acqueo diventa goccioline sullo specchio freddo",
+      "wrong": [
+       "Lo specchio suda",
+       "Il sapone schizza",
+       "La luce lo rende torbido"
+      ]
+     },
+     "jL3izDlpgpqm": {
+      "prompt": "Dove va a finire l'acqua di un fiume?",
+      "answer": "Nel mare",
+      "wrong": [
+       "In cima alla montagna",
+       "Nel sole",
+       "Nel bosco"
+      ]
+     },
+     "GxlhCblrElJC": {
+      "prompt": "Dove comincia un ruscello?",
+      "answer": "A una sorgente",
+      "wrong": [
+       "Al mare",
+       "A un ponte",
+       "A una cascata"
+      ]
+     },
+     "Vx4szNWa6vjJ": {
+      "prompt": "Come si chiama il punto dove un fiume si getta in un lago o nel mare?",
+      "answer": "La foce",
+      "wrong": [
+       "La sorgente",
+       "La riva",
+       "Il letto"
+      ]
+     },
+     "alGjLniz6jyu": {
+      "prompt": "Nelle previsioni del tempo, che cosa significa un sole con una nuvola davanti?",
+      "answer": "Parzialmente nuvoloso",
+      "wrong": [
+       "Temporale",
+       "Neve",
+       "Nebbia"
+      ]
+     },
+     "4Az6C1w6cIVC": {
+      "prompt": "Dove va l'acqua sporca della doccia e del WC?",
+      "answer": "All'impianto di depurazione",
+      "wrong": [
+       "Direttamente nel lago",
+       "Nel bosco",
+       "Di nuovo nel rubinetto"
+      ]
+     },
+     "Ox5jot4OvbAu": {
+      "prompt": "Che cosa è più piccolo di un fiume?",
+      "answer": "Un ruscello",
+      "wrong": [
+       "Un lago",
+       "Un mare",
+       "Un oceano"
+      ]
+     },
+     "Fbf50FDq5GW6": {
+      "prompt": "Quando vedi il tuo fiato come una piccola nuvola bianca?",
+      "answer": "Quando fuori fa freddo",
+      "wrong": [
+       "Quando fa caldo",
+       "Quando c'è vento",
+       "Quando piove"
+      ]
+     },
+     "5OM8DRbtPdTx": {
+      "prompt": "Che cos'è il vento?",
+      "answer": "Aria che si muove",
+      "wrong": [
+       "Acqua che scorre",
+       "Luce",
+       "Fumo"
+      ]
+     },
+     "9doeNJ3nPDez": {
+      "prompt": "Che cosa significa −5 °C?",
+      "answer": "5 gradi sotto zero",
+      "wrong": [
+       "5 gradi sopra zero",
+       "50 gradi",
+       "5 minuti di pioggia"
+      ]
+     },
+     "_-JtPKEqzlEH": {
+      "prompt": "Quale acqua puoi bere in Svizzera?",
+      "answer": "L'acqua del rubinetto",
+      "wrong": [
+       "L'acqua di mare",
+       "L'acqua di una pozzanghera",
+       "L'acqua del barile della pioggia"
+      ]
+     },
+     "3DIunyhNS1Ng": {
+      "prompt": "Dove si trova il sole a mezzogiorno da noi?",
+      "answer": "A sud",
+      "wrong": [
+       "A nord",
+       "A est",
+       "A ovest"
+      ]
+     },
+     "UFTqOidORo8M": {
+      "prompt": "Quale punto cardinale è opposto al nord?",
+      "answer": "Il sud",
+      "wrong": [
+       "L'est",
+       "L'ovest",
+       "L'alto"
+      ]
+     },
+     "guJFh_ZH2x9l": {
+      "prompt": "Quale direzione si trova tra nord ed est?",
+      "answer": "Nord-est",
+      "wrong": [
+       "Sud-ovest",
+       "Nord-ovest",
+       "Sud-est"
+      ]
+     },
+     "wFGdEyV13W3w": {
+      "prompt": "Da dove vedi il paesaggio su una carta?",
+      "answer": "Dall'alto",
+      "wrong": [
+       "Dal basso",
+       "Di lato",
+       "Dall'interno"
+      ]
+     },
+     "mud7KQ1Ogcuk": {
+      "prompt": "Dove sono spiegati i segni di una carta?",
+      "answer": "Nella legenda",
+      "wrong": [
+       "Nel titolo",
+       "Nella scala",
+       "Nella rosa dei venti"
+      ]
+     },
+     "dEvE9nBQSufA": {
+      "prompt": "Chi guida un Comune?",
+      "answer": "Il Municipio",
+      "wrong": [
+       "La direzione della scuola",
+       "La polizia",
+       "La posta"
+      ]
+     },
+     "0YIkpGlqXUez": {
+      "prompt": "Quale numero chiami in Svizzera se qualcuno ha inghiottito qualcosa di velenoso?",
+      "answer": "145",
+      "wrong": [
+       "117",
+       "118",
+       "1414"
+      ]
+     },
+     "ileN1gdU8nN4": {
+      "prompt": "In quale zona i pedoni possono usare tutta la strada e le auto vanno al massimo a 20 km/h?",
+      "answer": "Zona d'incontro (Begegnungszone)",
+      "wrong": [
+       "Autostrada",
+       "Zona 50",
+       "Corsia ciclabile"
+      ]
+     },
+     "otqlAyQ7TLFC": {
+      "prompt": "Di che colore sono in Svizzera i cartelli che indicano l'autostrada?",
+      "answer": "Verdi",
+      "wrong": [
+       "Blu",
+       "Gialli",
+       "Rossi"
+      ]
+     },
+     "NgEr4-TE_BJj": {
+      "prompt": "Un cartello rotondo e blu mostra una bicicletta bianca. Che cosa significa?",
+      "answer": "Pista ciclabile",
+      "wrong": [
+       "Bici vietate",
+       "Parcheggio per bici",
+       "Officina per bici"
+      ]
+     },
+     "QbCYt9mJfOrJ": {
+      "prompt": "Che cosa indica un cartello triangolare con il bordo rosso e la punta in alto?",
+      "answer": "Un pericolo",
+      "wrong": [
+       "Un divieto",
+       "Un parcheggio",
+       "Una fermata del bus"
+      ]
+     },
+     "vQgYU-5F6fhj": {
+      "prompt": "Da che lato della strada vanno le auto in Svizzera?",
+      "answer": "A destra",
+      "wrong": [
+       "A sinistra",
+       "In mezzo",
+       "Dove vogliono"
+      ]
+     },
+     "SEIFfcvPmYXi": {
+      "prompt": "Con che cosa illuminavano le case prima che ci fosse la corrente?",
+      "answer": "Con candele e lampade a olio",
+      "wrong": [
+       "Con lampade LED",
+       "Con torce elettriche",
+       "Con schermi"
+      ]
+     },
+     "W0A5g-TQRCtH": {
+      "prompt": "Come si lavavano i vestiti una volta?",
+      "answer": "A mano su un'asse da bucato",
+      "wrong": [
+       "In lavatrice",
+       "In lavastoviglie",
+       "Con il fon"
+      ]
+     },
+     "OENq806SaTuf": {
+      "prompt": "Come chiami il figlio di tuo fratello?",
+      "answer": "Tuo nipote",
+      "wrong": [
+       "Tuo zio",
+       "Tuo cugino",
+       "Tuo nonno"
+      ]
+     },
+     "7ts7HVQTd12q": {
+      "prompt": "Come chiami la mamma di tuo nonno?",
+      "answer": "La tua bisnonna",
+      "wrong": [
+       "La tua zia",
+       "La tua nonna",
+       "La tua cugina"
+      ]
+     },
+     "__q4GFQCT_mt": {
+      "prompt": "Quanti anni ci sono in un secolo?",
+      "answer": "100",
+      "wrong": [
+       "10",
+       "50",
+       "1000"
+      ]
+     },
+     "b_ssBp7U-FmP": {
+      "prompt": "Secondo l'usanza svizzera, da dove viene San Nicolao?",
+      "answer": "Dal bosco",
+      "wrong": [
+       "Dal Polo Nord",
+       "Dal mare",
+       "Dal deserto"
+      ]
+     },
+     "GtPN4DkA7Zce": {
+      "prompt": "Per che cosa si ringrazia alla festa del ringraziamento in autunno?",
+      "answer": "Per il raccolto",
+      "wrong": [
+       "Per la neve",
+       "Per le vacanze",
+       "Per l'anno nuovo"
+      ]
+     },
+     "PtDu2ggYmxsM": {
+      "prompt": "Chi fa le salsicce con la carne?",
+      "answer": "Il macellaio",
+      "wrong": [
+       "Il falegname",
+       "L'imbianchino",
+       "Il giardiniere"
+      ]
+     },
+     "ZT_U_TS80dkN": {
+      "prompt": "Da quale pianta si faceva una volta la stoffa?",
+      "answer": "Il lino",
+      "wrong": [
+       "La patata",
+       "L'abete",
+       "La rosa"
+      ]
+     },
+     "PAIxFE4lQaKd": {
+      "prompt": "Chi faceva una volta nel villaggio i ferri di cavallo?",
+      "answer": "Il fabbro",
+      "wrong": [
+       "Il panettiere",
+       "Il maestro",
+       "Il mugnaio"
+      ]
+     },
+     "11IC1kxazeUI": {
+      "prompt": "Da dove vengono le fave di cacao per il cioccolato svizzero?",
+      "answer": "Da paesi caldi e lontani",
+      "wrong": [
+       "Dalle montagne svizzere",
+       "Dai laghi svizzeri",
+       "Dalle mucche svizzere"
+      ]
+     },
+     "3wO6huzEdTmf": {
+      "prompt": "Chi tirava l'aratro una volta, quando non c'erano ancora i trattori?",
+      "answer": "Cavalli o buoi",
+      "wrong": [
+       "Robot",
+       "Camion",
+       "Droni"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 3.º curso · Quiz 1",
+    "description": "60 preguntas para el 3.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-3-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "5vMUMijeg8S3": {
+      "prompt": "¿Qué árbol tiene la corteza blanca con manchas negras?",
+      "answer": "El abedul",
+      "wrong": [
+       "El haya",
+       "El abeto",
+       "El roble"
+      ]
+     },
+     "AW-VdTUE6gMI": {
+      "prompt": "¿Qué animal del bosque remueve la tierra con el hocico?",
+      "answer": "El jabalí",
+      "wrong": [
+       "El corzo",
+       "La ardilla",
+       "El pájaro carpintero"
+      ]
+     },
+     "1ZrPnqAkSgl2": {
+      "prompt": "¿Qué pájaro del bosque canta su propio nombre?",
+      "answer": "El cuco",
+      "wrong": [
+       "El mirlo",
+       "El pájaro carpintero",
+       "El herrerillo"
+      ]
+     },
+     "EWn-ahwg3El4": {
+      "prompt": "¿Cómo se llama el piso más alto del bosque?",
+      "answer": "El estrato de los árboles",
+      "wrong": [
+       "El estrato de los musgos",
+       "El estrato de las hierbas",
+       "El estrato de los arbustos"
+      ]
+     },
+     "QSf3Q0S3Aq8B": {
+      "prompt": "¿Qué hace el musgo en el bosque?",
+      "answer": "Guarda el agua como una esponja",
+      "wrong": [
+       "Hace caer los árboles",
+       "Come insectos",
+       "Hace ruido"
+      ]
+     },
+     "tH_2Me-i307_": {
+      "prompt": "Hierba → corzo → ? ¿Quién se come al corzo?",
+      "answer": "El lince",
+      "wrong": [
+       "La liebre",
+       "La ardilla",
+       "El ratón"
+      ]
+     },
+     "7bftSv4TcZTh": {
+      "prompt": "¿Qué animal pequeño se agarra a la piel, por eso te revisas después de pasear por el bosque?",
+      "answer": "La garrapata",
+      "wrong": [
+       "La hormiga",
+       "La mariquita",
+       "El caracol"
+      ]
+     },
+     "hlKufBN6Zala": {
+      "prompt": "¿Cómo se llama un bosque con árboles de hoja ancha y coníferas a la vez?",
+      "answer": "Bosque mixto",
+      "wrong": [
+       "Bosque de hoja ancha",
+       "Bosque de coníferas",
+       "Selva tropical"
+      ]
+     },
+     "VQS-0pUK_pfU": {
+      "prompt": "¿Qué pierde el ciervo cada año?",
+      "answer": "Su cornamenta",
+      "wrong": [
+       "Su cola",
+       "Sus pezuñas",
+       "Sus dientes"
+      ]
+     },
+     "gxBktQ-lcJiA": {
+      "prompt": "¿Qué resguarda a los pueblos de montaña de los aludes?",
+      "answer": "El bosque protector",
+      "wrong": [
+       "Un lago",
+       "Un prado",
+       "Una carretera"
+      ]
+     },
+     "WIr1EPXlILpC": {
+      "prompt": "¿Por qué te quedas en los caminos en el bosque?",
+      "answer": "Para no molestar a los animales",
+      "wrong": [
+       "Para que los árboles crezcan más rápido",
+       "Para que no llueva",
+       "Para que tus zapatos sigan limpios"
+      ]
+     },
+     "U6JxN0Br8Zdt": {
+      "prompt": "¿Qué baya del bosque es venenosa?",
+      "answer": "La belladona",
+      "wrong": [
+       "El arándano",
+       "La frambuesa",
+       "La mora"
+      ]
+     },
+     "6N3zO4mM1LHE": {
+      "prompt": "¿Cómo se llaman los tubitos por los que corre la sangre?",
+      "answer": "Los vasos sanguíneos",
+      "wrong": [
+       "Los nervios",
+       "Los músculos",
+       "Los huesos"
+      ]
+     },
+     "U24CkehM4Tnt": {
+      "prompt": "¿Cuál es el hueso más largo del cuerpo?",
+      "answer": "El fémur",
+      "wrong": [
+       "Un hueso del dedo",
+       "Una costilla",
+       "El cráneo"
+      ]
+     },
+     "9qSQyMQNonH6": {
+      "prompt": "¿Adónde va la comida después de tragarla?",
+      "answer": "Por el esófago al estómago",
+      "wrong": [
+       "A los pulmones",
+       "Al corazón",
+       "A la cabeza"
+      ]
+     },
+     "yLU83VkmHPl8": {
+      "prompt": "¿Qué pierde el cuerpo cuando sudas, que tienes que volver a beber?",
+      "answer": "Agua",
+      "wrong": [
+       "Sangre",
+       "Aire",
+       "Pelo"
+      ]
+     },
+     "qQBDgWkehM0x": {
+      "prompt": "¿Cómo se llaman los dientes anchos del fondo de la boca con los que masticamos?",
+      "answer": "Las muelas",
+      "wrong": [
+       "Los incisivos",
+       "Los colmillos",
+       "Los dientes de leche"
+      ]
+     },
+     "3A-6rrwVeX9t": {
+      "prompt": "¿Cómo se llama un agujero en un diente?",
+      "answer": "Una caries",
+      "wrong": [
+       "Un aparato dental",
+       "La encía",
+       "El esmalte"
+      ]
+     },
+     "jeFt4L9erBpQ": {
+      "prompt": "¿Por qué calientas antes de hacer deporte?",
+      "answer": "Para no lesionarte los músculos",
+      "wrong": [
+       "Para cansarte",
+       "Para que no se te salgan los zapatos",
+       "Para crecer más"
+      ]
+     },
+     "PZ-kF1PfUC0B": {
+      "prompt": "¿Para qué sirve una vacuna?",
+      "answer": "Protege contra una enfermedad",
+      "wrong": [
+       "Blanquea los dientes",
+       "Te hace más rápido en el deporte",
+       "Cura una pierna rota"
+      ]
+     },
+     "8hTtZk6dn1Fm": {
+      "prompt": "¿Qué te da energía durante mucho tiempo?",
+      "answer": "El pan integral",
+      "wrong": [
+       "Las gominolas",
+       "La limonada",
+       "Los caramelos"
+      ]
+     },
+     "Oq-EAmS2zEjU": {
+      "prompt": "Más o menos, ¿qué temperatura tiene el cuerpo de una persona sana?",
+      "answer": "37 °C",
+      "wrong": [
+       "20 °C",
+       "27 °C",
+       "47 °C"
+      ]
+     },
+     "Hjp1rp0RgBWM": {
+      "prompt": "¿Cómo se llama cuando el cuerpo está demasiado caliente al estar enfermo?",
+      "answer": "Fiebre",
+      "wrong": [
+       "Tos",
+       "Hipo",
+       "Mocos"
+      ]
+     },
+     "e_1p5bNtkr40": {
+      "prompt": "¿A qué saben el chocolate muy negro y la achicoria?",
+      "answer": "Amargo",
+      "wrong": [
+       "Dulce",
+       "Salado",
+       "Ácido"
+      ]
+     },
+     "7OK9A8p6u-Wo": {
+      "prompt": "¿Qué es la nieve?",
+      "answer": "Agua congelada",
+      "wrong": [
+       "Arena blanca",
+       "Algodón",
+       "Sal"
+      ]
+     },
+     "P3wVAo3Efimw": {
+      "prompt": "¿Por qué se empaña el espejo después de la ducha?",
+      "answer": "El vapor de agua se convierte en gotitas en el espejo frío",
+      "wrong": [
+       "El espejo suda",
+       "El jabón salpica",
+       "La luz lo nubla"
+      ]
+     },
+     "jL3izDlpgpqm": {
+      "prompt": "¿Adónde va a parar al final el agua de un río?",
+      "answer": "Al mar",
+      "wrong": [
+       "A lo alto de la montaña",
+       "Al sol",
+       "Al bosque"
+      ]
+     },
+     "GxlhCblrElJC": {
+      "prompt": "¿Dónde empieza un arroyo?",
+      "answer": "En un manantial",
+      "wrong": [
+       "En el mar",
+       "En un puente",
+       "En una cascada"
+      ]
+     },
+     "Vx4szNWa6vjJ": {
+      "prompt": "¿Cómo se llama el lugar donde un río entra en un lago o en el mar?",
+      "answer": "La desembocadura",
+      "wrong": [
+       "El manantial",
+       "La orilla",
+       "El cauce"
+      ]
+     },
+     "alGjLniz6jyu": {
+      "prompt": "En el pronóstico del tiempo, ¿qué significa un sol con una nube delante?",
+      "answer": "Parcialmente nublado",
+      "wrong": [
+       "Tormenta",
+       "Nieve",
+       "Niebla"
+      ]
+     },
+     "4Az6C1w6cIVC": {
+      "prompt": "¿Adónde va el agua sucia de la ducha y del váter?",
+      "answer": "A la depuradora",
+      "wrong": [
+       "Directamente al lago",
+       "Al bosque",
+       "Otra vez al grifo"
+      ]
+     },
+     "Ox5jot4OvbAu": {
+      "prompt": "¿Qué es más pequeño que un río?",
+      "answer": "Un arroyo",
+      "wrong": [
+       "Un lago",
+       "Un mar",
+       "Un océano"
+      ]
+     },
+     "Fbf50FDq5GW6": {
+      "prompt": "¿Cuándo ves tu aliento como una nubecita blanca?",
+      "answer": "Cuando hace frío fuera",
+      "wrong": [
+       "Cuando hace calor",
+       "Cuando hace viento",
+       "Cuando llueve"
+      ]
+     },
+     "5OM8DRbtPdTx": {
+      "prompt": "¿Qué es el viento?",
+      "answer": "Aire que se mueve",
+      "wrong": [
+       "Agua que corre",
+       "Luz",
+       "Humo"
+      ]
+     },
+     "9doeNJ3nPDez": {
+      "prompt": "¿Qué significa −5 °C?",
+      "answer": "5 grados bajo cero",
+      "wrong": [
+       "5 grados sobre cero",
+       "50 grados",
+       "5 minutos de lluvia"
+      ]
+     },
+     "_-JtPKEqzlEH": {
+      "prompt": "¿Qué agua puedes beber en Suiza?",
+      "answer": "El agua del grifo",
+      "wrong": [
+       "El agua del mar",
+       "El agua de un charco",
+       "El agua del barril de lluvia"
+      ]
+     },
+     "3DIunyhNS1Ng": {
+      "prompt": "¿Dónde está el sol a mediodía donde vivimos?",
+      "answer": "En el sur",
+      "wrong": [
+       "En el norte",
+       "En el este",
+       "En el oeste"
+      ]
+     },
+     "UFTqOidORo8M": {
+      "prompt": "¿Qué punto cardinal está enfrente del norte?",
+      "answer": "El sur",
+      "wrong": [
+       "El este",
+       "El oeste",
+       "Arriba"
+      ]
+     },
+     "guJFh_ZH2x9l": {
+      "prompt": "¿Qué dirección está entre el norte y el este?",
+      "answer": "El noreste",
+      "wrong": [
+       "El suroeste",
+       "El noroeste",
+       "El sureste"
+      ]
+     },
+     "wFGdEyV13W3w": {
+      "prompt": "¿Desde dónde ves el paisaje en un mapa?",
+      "answer": "Desde arriba",
+      "wrong": [
+       "Desde abajo",
+       "Desde un lado",
+       "Desde dentro"
+      ]
+     },
+     "mud7KQ1Ogcuk": {
+      "prompt": "¿Dónde se explican los símbolos de un mapa?",
+      "answer": "En la leyenda",
+      "wrong": [
+       "En el título",
+       "En la escala",
+       "En la rosa de los vientos"
+      ]
+     },
+     "dEvE9nBQSufA": {
+      "prompt": "¿Quién dirige un municipio?",
+      "answer": "El ayuntamiento",
+      "wrong": [
+       "La dirección de la escuela",
+       "La policía",
+       "Correos"
+      ]
+     },
+     "0YIkpGlqXUez": {
+      "prompt": "¿A qué número llamas en Suiza si alguien se ha tragado algo venenoso?",
+      "answer": "145",
+      "wrong": [
+       "117",
+       "118",
+       "1414"
+      ]
+     },
+     "ileN1gdU8nN4": {
+      "prompt": "¿En qué zona los peatones pueden usar toda la calle y los coches van como mucho a 20 km/h?",
+      "answer": "Zona de encuentro (Begegnungszone)",
+      "wrong": [
+       "Autopista",
+       "Zona 50",
+       "Carril bici"
+      ]
+     },
+     "otqlAyQ7TLFC": {
+      "prompt": "¿De qué color son en Suiza las señales que indican la autopista?",
+      "answer": "Verdes",
+      "wrong": [
+       "Azules",
+       "Amarillas",
+       "Rojas"
+      ]
+     },
+     "NgEr4-TE_BJj": {
+      "prompt": "Una señal redonda y azul muestra una bicicleta blanca. ¿Qué significa?",
+      "answer": "Vía ciclista",
+      "wrong": [
+       "Bicis prohibidas",
+       "Aparcamiento de bicis",
+       "Taller de bicis"
+      ]
+     },
+     "QbCYt9mJfOrJ": {
+      "prompt": "¿Qué indica una señal triangular con borde rojo y la punta hacia arriba?",
+      "answer": "Un peligro",
+      "wrong": [
+       "Una prohibición",
+       "Un aparcamiento",
+       "Una parada de autobús"
+      ]
+     },
+     "vQgYU-5F6fhj": {
+      "prompt": "¿Por qué lado de la carretera van los coches en Suiza?",
+      "answer": "Por la derecha",
+      "wrong": [
+       "Por la izquierda",
+       "Por el medio",
+       "Por donde quieren"
+      ]
+     },
+     "SEIFfcvPmYXi": {
+      "prompt": "¿Con qué iluminaba la gente sus casas antes de que hubiera electricidad?",
+      "answer": "Con velas y lámparas de aceite",
+      "wrong": [
+       "Con lámparas LED",
+       "Con linternas",
+       "Con pantallas"
+      ]
+     },
+     "W0A5g-TQRCtH": {
+      "prompt": "¿Cómo se lavaba la ropa antiguamente?",
+      "answer": "A mano en una tabla de lavar",
+      "wrong": [
+       "En la lavadora",
+       "En el lavavajillas",
+       "Con el secador de pelo"
+      ]
+     },
+     "OENq806SaTuf": {
+      "prompt": "¿Cómo se llama el hijo de tu hermano?",
+      "answer": "Tu sobrino",
+      "wrong": [
+       "Tu tío",
+       "Tu primo",
+       "Tu abuelo"
+      ]
+     },
+     "7ts7HVQTd12q": {
+      "prompt": "¿Cómo se llama la madre de tu abuelo?",
+      "answer": "Tu bisabuela",
+      "wrong": [
+       "Tu tía",
+       "Tu abuela",
+       "Tu prima"
+      ]
+     },
+     "__q4GFQCT_mt": {
+      "prompt": "¿Cuántos años tiene un siglo?",
+      "answer": "100",
+      "wrong": [
+       "10",
+       "50",
+       "1000"
+      ]
+     },
+     "b_ssBp7U-FmP": {
+      "prompt": "Según la costumbre suiza, ¿de dónde viene San Nicolás?",
+      "answer": "Del bosque",
+      "wrong": [
+       "Del Polo Norte",
+       "Del mar",
+       "Del desierto"
+      ]
+     },
+     "GtPN4DkA7Zce": {
+      "prompt": "¿Qué se agradece en la fiesta de acción de gracias de otoño?",
+      "answer": "La cosecha",
+      "wrong": [
+       "La nieve",
+       "Las vacaciones",
+       "El año nuevo"
+      ]
+     },
+     "PtDu2ggYmxsM": {
+      "prompt": "¿Quién hace salchichas?",
+      "answer": "El carnicero",
+      "wrong": [
+       "El carpintero",
+       "El pintor",
+       "El jardinero"
+      ]
+     },
+     "ZT_U_TS80dkN": {
+      "prompt": "¿De qué planta se hacía antes la tela?",
+      "answer": "Del lino",
+      "wrong": [
+       "De la patata",
+       "Del abeto",
+       "De la rosa"
+      ]
+     },
+     "PAIxFE4lQaKd": {
+      "prompt": "¿Quién hacía antes en el pueblo las piezas de metal para los cascos de los caballos?",
+      "answer": "El herrero",
+      "wrong": [
+       "El panadero",
+       "El maestro",
+       "El molinero"
+      ]
+     },
+     "11IC1kxazeUI": {
+      "prompt": "¿De dónde vienen los granos de cacao del chocolate suizo?",
+      "answer": "De países cálidos y lejanos",
+      "wrong": [
+       "De las montañas suizas",
+       "De los lagos suizos",
+       "De las vacas suizas"
+      ]
+     },
+     "3wO6huzEdTmf": {
+      "prompt": "¿Quién tiraba del arado antiguamente, cuando aún no había tractores?",
+      "answer": "Caballos o bueyes",
+      "wrong": [
+       "Robots",
+       "Camiones",
+       "Drones"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 3 класс · Викторина 1",
+    "description": "60 вопросов для 3 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-3-1-quiz": "Викторина 1"
+    },
+    "cards": {
+     "5vMUMijeg8S3": {
+      "prompt": "У какого дерева белая кора с чёрными пятнами?",
+      "answer": "Берёза",
+      "wrong": [
+       "Бук",
+       "Пихта",
+       "Дуб"
+      ]
+     },
+     "AW-VdTUE6gMI": {
+      "prompt": "Какое лесное животное роет землю рылом?",
+      "answer": "Кабан",
+      "wrong": [
+       "Косуля",
+       "Белка",
+       "Дятел"
+      ]
+     },
+     "1ZrPnqAkSgl2": {
+      "prompt": "Какая лесная птица выкрикивает своё имя?",
+      "answer": "Кукушка",
+      "wrong": [
+       "Чёрный дрозд",
+       "Дятел",
+       "Синица"
+      ]
+     },
+     "EWn-ahwg3El4": {
+      "prompt": "Как называется самый верхний ярус леса?",
+      "answer": "Ярус деревьев",
+      "wrong": [
+       "Ярус мхов",
+       "Ярус трав",
+       "Ярус кустарников"
+      ]
+     },
+     "QSf3Q0S3Aq8B": {
+      "prompt": "Что делает мох в лесу?",
+      "answer": "Держит воду, как губка",
+      "wrong": [
+       "Валит деревья",
+       "Ест насекомых",
+       "Шумит"
+      ]
+     },
+     "tH_2Me-i307_": {
+      "prompt": "Трава → косуля → ? Кто ест косулю?",
+      "answer": "Рысь",
+      "wrong": [
+       "Заяц",
+       "Белка",
+       "Мышь"
+      ]
+     },
+     "7bftSv4TcZTh": {
+      "prompt": "Какое маленькое животное цепляется к коже, поэтому после прогулки по лесу ты себя осматриваешь?",
+      "answer": "Клещ",
+      "wrong": [
+       "Муравей",
+       "Божья коровка",
+       "Улитка"
+      ]
+     },
+     "hlKufBN6Zala": {
+      "prompt": "Как называется лес, где растут и лиственные, и хвойные деревья?",
+      "answer": "Смешанный лес",
+      "wrong": [
+       "Лиственный лес",
+       "Хвойный лес",
+       "Тропический лес"
+      ]
+     },
+     "VQS-0pUK_pfU": {
+      "prompt": "Что олень сбрасывает каждый год?",
+      "answer": "Рога",
+      "wrong": [
+       "Хвост",
+       "Копыта",
+       "Зубы"
+      ]
+     },
+     "gxBktQ-lcJiA": {
+      "prompt": "Что спасает горные деревни от лавин?",
+      "answer": "Защитный лес",
+      "wrong": [
+       "Озеро",
+       "Луг",
+       "Дорога"
+      ]
+     },
+     "WIr1EPXlILpC": {
+      "prompt": "Почему в лесу ты ходишь только по тропинкам?",
+      "answer": "Чтобы не беспокоить животных",
+      "wrong": [
+       "Чтобы деревья росли быстрее",
+       "Чтобы не было дождя",
+       "Чтобы обувь осталась чистой"
+      ]
+     },
+     "U6JxN0Br8Zdt": {
+      "prompt": "Какая лесная ягода ядовита?",
+      "answer": "Белладонна",
+      "wrong": [
+       "Черника",
+       "Малина",
+       "Ежевика"
+      ]
+     },
+     "6N3zO4mM1LHE": {
+      "prompt": "Как называются трубочки, по которым течёт кровь?",
+      "answer": "Сосуды",
+      "wrong": [
+       "Нервы",
+       "Мышцы",
+       "Кости"
+      ]
+     },
+     "U24CkehM4Tnt": {
+      "prompt": "Какая кость самая длинная в теле?",
+      "answer": "Бедренная кость",
+      "wrong": [
+       "Кость пальца",
+       "Ребро",
+       "Череп"
+      ]
+     },
+     "9qSQyMQNonH6": {
+      "prompt": "Куда попадает еда, когда ты её проглотил?",
+      "answer": "По пищеводу в желудок",
+      "wrong": [
+       "В лёгкие",
+       "В сердце",
+       "В голову"
+      ]
+     },
+     "yLU83VkmHPl8": {
+      "prompt": "Что теряет тело, когда ты потеешь, и что нужно снова выпить?",
+      "answer": "Воду",
+      "wrong": [
+       "Кровь",
+       "Воздух",
+       "Волосы"
+      ]
+     },
+     "qQBDgWkehM0x": {
+      "prompt": "Как называются широкие зубы в глубине рта, которыми мы жуём?",
+      "answer": "Коренные зубы",
+      "wrong": [
+       "Резцы",
+       "Клыки",
+       "Молочные зубы"
+      ]
+     },
+     "3A-6rrwVeX9t": {
+      "prompt": "Как называется дырка в зубе?",
+      "answer": "Кариес",
+      "wrong": [
+       "Брекеты",
+       "Десна",
+       "Эмаль"
+      ]
+     },
+     "jeFt4L9erBpQ": {
+      "prompt": "Зачем делать разминку перед спортом?",
+      "answer": "Чтобы не травмировать мышцы",
+      "wrong": [
+       "Чтобы устать",
+       "Чтобы не слетела обувь",
+       "Чтобы вырасти"
+      ]
+     },
+     "PZ-kF1PfUC0B": {
+      "prompt": "Для чего нужна прививка?",
+      "answer": "Она защищает от болезни",
+      "wrong": [
+       "Она отбеливает зубы",
+       "Она делает быстрее в спорте",
+       "Она лечит сломанную ногу"
+      ]
+     },
+     "8hTtZk6dn1Fm": {
+      "prompt": "Что даёт тебе энергию надолго?",
+      "answer": "Цельнозерновой хлеб",
+      "wrong": [
+       "Мармеладные мишки",
+       "Лимонад",
+       "Конфеты"
+      ]
+     },
+     "Oq-EAmS2zEjU": {
+      "prompt": "Примерно какая температура тела у здорового человека?",
+      "answer": "37 °C",
+      "wrong": [
+       "20 °C",
+       "27 °C",
+       "47 °C"
+      ]
+     },
+     "Hjp1rp0RgBWM": {
+      "prompt": "Как называется, когда тело во время болезни слишком горячее?",
+      "answer": "Жар",
+      "wrong": [
+       "Кашель",
+       "Икота",
+       "Насморк"
+      ]
+     },
+     "e_1p5bNtkr40": {
+      "prompt": "Какой вкус у очень тёмного шоколада и цикория?",
+      "answer": "Горький",
+      "wrong": [
+       "Сладкий",
+       "Солёный",
+       "Кислый"
+      ]
+     },
+     "7OK9A8p6u-Wo": {
+      "prompt": "Что такое снег?",
+      "answer": "Замёрзшая вода",
+      "wrong": [
+       "Белый песок",
+       "Вата",
+       "Соль"
+      ]
+     },
+     "P3wVAo3Efimw": {
+      "prompt": "Почему зеркало запотевает после душа?",
+      "answer": "Водяной пар превращается в капельки на холодном зеркале",
+      "wrong": [
+       "Зеркало потеет",
+       "Мыло брызгает",
+       "Свет делает его мутным"
+      ]
+     },
+     "jL3izDlpgpqm": {
+      "prompt": "Куда в конце концов течёт вода реки?",
+      "answer": "В море",
+      "wrong": [
+       "На гору",
+       "В солнце",
+       "В лес"
+      ]
+     },
+     "GxlhCblrElJC": {
+      "prompt": "Где начинается ручей?",
+      "answer": "У родника",
+      "wrong": [
+       "У моря",
+       "У моста",
+       "У водопада"
+      ]
+     },
+     "Vx4szNWa6vjJ": {
+      "prompt": "Как называется место, где река впадает в озеро или море?",
+      "answer": "Устье",
+      "wrong": [
+       "Исток",
+       "Берег",
+       "Русло"
+      ]
+     },
+     "alGjLniz6jyu": {
+      "prompt": "Что значит в прогнозе погоды солнце с тучкой перед ним?",
+      "answer": "Переменная облачность",
+      "wrong": [
+       "Гроза",
+       "Снег",
+       "Туман"
+      ]
+     },
+     "4Az6C1w6cIVC": {
+      "prompt": "Куда уходит грязная вода из душа и туалета?",
+      "answer": "На очистные сооружения",
+      "wrong": [
+       "Прямо в озеро",
+       "В лес",
+       "Обратно в кран"
+      ]
+     },
+     "Ox5jot4OvbAu": {
+      "prompt": "Что меньше реки?",
+      "answer": "Ручей",
+      "wrong": [
+       "Озеро",
+       "Море",
+       "Океан"
+      ]
+     },
+     "Fbf50FDq5GW6": {
+      "prompt": "Когда ты видишь своё дыхание как маленькое белое облачко?",
+      "answer": "Когда на улице холодно",
+      "wrong": [
+       "Когда жарко",
+       "Когда ветрено",
+       "Когда идёт дождь"
+      ]
+     },
+     "5OM8DRbtPdTx": {
+      "prompt": "Что такое ветер?",
+      "answer": "Движущийся воздух",
+      "wrong": [
+       "Текущая вода",
+       "Свет",
+       "Дым"
+      ]
+     },
+     "9doeNJ3nPDez": {
+      "prompt": "Что значит −5 °C?",
+      "answer": "5 градусов ниже нуля",
+      "wrong": [
+       "5 градусов выше нуля",
+       "50 градусов",
+       "5 минут дождя"
+      ]
+     },
+     "_-JtPKEqzlEH": {
+      "prompt": "Какую воду можно пить в Швейцарии?",
+      "answer": "Воду из-под крана",
+      "wrong": [
+       "Морскую воду",
+       "Воду из лужи",
+       "Воду из бочки для дождевой воды"
+      ]
+     },
+     "3DIunyhNS1Ng": {
+      "prompt": "Где у нас солнце в полдень?",
+      "answer": "На юге",
+      "wrong": [
+       "На севере",
+       "На востоке",
+       "На западе"
+      ]
+     },
+     "UFTqOidORo8M": {
+      "prompt": "Какая сторона света противоположна северу?",
+      "answer": "Юг",
+      "wrong": [
+       "Восток",
+       "Запад",
+       "Верх"
+      ]
+     },
+     "guJFh_ZH2x9l": {
+      "prompt": "Какое направление находится между севером и востоком?",
+      "answer": "Северо-восток",
+      "wrong": [
+       "Юго-запад",
+       "Северо-запад",
+       "Юго-восток"
+      ]
+     },
+     "wFGdEyV13W3w": {
+      "prompt": "Откуда ты видишь местность на карте?",
+      "answer": "Сверху",
+      "wrong": [
+       "Снизу",
+       "Сбоку",
+       "Изнутри"
+      ]
+     },
+     "mud7KQ1Ogcuk": {
+      "prompt": "Где объясняются знаки на карте?",
+      "answer": "В легенде",
+      "wrong": [
+       "В заголовке",
+       "В масштабе",
+       "В розе ветров"
+      ]
+     },
+     "dEvE9nBQSufA": {
+      "prompt": "Кто руководит городом или деревней?",
+      "answer": "Муниципальный совет",
+      "wrong": [
+       "Дирекция школы",
+       "Полиция",
+       "Почта"
+      ]
+     },
+     "0YIkpGlqXUez": {
+      "prompt": "По какому номеру ты звонишь в Швейцарии, если кто-то проглотил что-то ядовитое?",
+      "answer": "145",
+      "wrong": [
+       "117",
+       "118",
+       "1414"
+      ]
+     },
+     "ileN1gdU8nN4": {
+      "prompt": "В какой зоне пешеходы могут ходить по всей улице, а машины едут не быстрее 20 км/ч?",
+      "answer": "Зона встречи (Begegnungszone)",
+      "wrong": [
+       "Автомагистраль",
+       "Зона 50 км/ч",
+       "Велополоса"
+      ]
+     },
+     "otqlAyQ7TLFC": {
+      "prompt": "Какого цвета в Швейцарии указатели на автомагистраль?",
+      "answer": "Зелёные",
+      "wrong": [
+       "Синие",
+       "Жёлтые",
+       "Красные"
+      ]
+     },
+     "NgEr4-TE_BJj": {
+      "prompt": "Круглый синий знак показывает белый велосипед. Что он означает?",
+      "answer": "Велодорожка",
+      "wrong": [
+       "Велосипеды запрещены",
+       "Велопарковка",
+       "Веломастерская"
+      ]
+     },
+     "QbCYt9mJfOrJ": {
+      "prompt": "Что показывает треугольный знак с красной каймой и вершиной вверх?",
+      "answer": "Опасность",
+      "wrong": [
+       "Запрет",
+       "Парковку",
+       "Автобусную остановку"
+      ]
+     },
+     "vQgYU-5F6fhj": {
+      "prompt": "По какой стороне дороги ездят машины в Швейцарии?",
+      "answer": "По правой",
+      "wrong": [
+       "По левой",
+       "Посередине",
+       "Где хотят"
+      ]
+     },
+     "SEIFfcvPmYXi": {
+      "prompt": "Чем люди освещали дома, когда ещё не было электричества?",
+      "answer": "Свечами и масляными лампами",
+      "wrong": [
+       "Светодиодными лампами",
+       "Фонариками",
+       "Экранами"
+      ]
+     },
+     "W0A5g-TQRCtH": {
+      "prompt": "Как раньше стирали бельё?",
+      "answer": "Руками на стиральной доске",
+      "wrong": [
+       "В стиральной машине",
+       "В посудомоечной машине",
+       "Феном"
+      ]
+     },
+     "OENq806SaTuf": {
+      "prompt": "Как называется сын твоего брата?",
+      "answer": "Твой племянник",
+      "wrong": [
+       "Твой дядя",
+       "Твой двоюродный брат",
+       "Твой дедушка"
+      ]
+     },
+     "7ts7HVQTd12q": {
+      "prompt": "Как называется мама твоего дедушки?",
+      "answer": "Твоя прабабушка",
+      "wrong": [
+       "Твоя тётя",
+       "Твоя бабушка",
+       "Твоя двоюродная сестра"
+      ]
+     },
+     "__q4GFQCT_mt": {
+      "prompt": "Сколько лет в одном веке?",
+      "answer": "100",
+      "wrong": [
+       "10",
+       "50",
+       "1000"
+      ]
+     },
+     "b_ssBp7U-FmP": {
+      "prompt": "Откуда, по швейцарскому обычаю, приходит Святой Николай?",
+      "answer": "Из леса",
+      "wrong": [
+       "С Северного полюса",
+       "Из моря",
+       "Из пустыни"
+      ]
+     },
+     "GtPN4DkA7Zce": {
+      "prompt": "За что благодарят на осеннем празднике благодарения?",
+      "answer": "За урожай",
+      "wrong": [
+       "За снег",
+       "За каникулы",
+       "За Новый год"
+      ]
+     },
+     "PtDu2ggYmxsM": {
+      "prompt": "Кто делает колбасу?",
+      "answer": "Мясник",
+      "wrong": [
+       "Столяр",
+       "Маляр",
+       "Садовник"
+      ]
+     },
+     "ZT_U_TS80dkN": {
+      "prompt": "Из какого растения раньше делали ткань?",
+      "answer": "Из льна",
+      "wrong": [
+       "Из картофеля",
+       "Из пихты",
+       "Из розы"
+      ]
+     },
+     "PAIxFE4lQaKd": {
+      "prompt": "Кто раньше в деревне делал подковы для лошадей?",
+      "answer": "Кузнец",
+      "wrong": [
+       "Пекарь",
+       "Учитель",
+       "Мельник"
+      ]
+     },
+     "11IC1kxazeUI": {
+      "prompt": "Откуда берутся какао-бобы для швейцарского шоколада?",
+      "answer": "Из далёких жарких стран",
+      "wrong": [
+       "Из швейцарских гор",
+       "Из швейцарских озёр",
+       "От швейцарских коров"
+      ]
+     },
+     "3wO6huzEdTmf": {
+      "prompt": "Кто раньше тянул плуг, когда ещё не было тракторов?",
+      "answer": "Лошади или волы",
+      "wrong": [
+       "Роботы",
+       "Грузовики",
+       "Дроны"
+      ]
+     }
+    }
    }
   }
  }

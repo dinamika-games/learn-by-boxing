@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 6. razred · Kviz 2",
+    "description": "60 pitanja za 6. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-6-2-quiz": "Kviz 2"
+    },
+    "cards": {
+     "Eu0YYGHK-aLs": {
+      "prompt": "Na kojem se kontinentu nalazi Egipat?",
+      "answer": "Afrika",
+      "wrong": [
+       "Azija",
+       "Europa",
+       "Južna Amerika"
+      ]
+     },
+     "MCb_t8BZrg0U": {
+      "prompt": "Koji je kontinent gotovo potpuno prekriven ledom?",
+      "answer": "Antarktika",
+      "wrong": [
+       "Australija",
+       "Azija",
+       "Južna Amerika"
+      ]
+     },
+     "qqSVgrxgkJuz": {
+      "prompt": "Koji klimatski pojas leži oko ekvatora?",
+      "answer": "Tropi",
+      "wrong": [
+       "Polarni pojas",
+       "Umjereni pojas",
+       "Suptropi"
+      ]
+     },
+     "7NEJg8nHM2UH": {
+      "prompt": "U kojem se klimatskom pojasu nalazi Švicarska?",
+      "answer": "Umjereni pojas",
+      "wrong": [
+       "Tropi",
+       "Polarni pojas",
+       "Suptropi"
+      ]
+     },
+     "bF-WY2fsavCX": {
+      "prompt": "Gdje se nalazi najveća prašuma na Zemlji?",
+      "answer": "Uz Amazonu",
+      "wrong": [
+       "Uz Nil",
+       "U Sahari",
+       "Na Grenlandu"
+      ]
+     },
+     "NF8itlRb_cLj": {
+      "prompt": "Koja je najduža rijeka u Africi?",
+      "answer": "Nil",
+      "wrong": [
+       "Kongo",
+       "Niger",
+       "Zambezi"
+      ]
+     },
+     "SJZbQ7UkgsSS": {
+      "prompt": "Koja je najviša planina na Zemlji?",
+      "answer": "Mount Everest",
+      "wrong": [
+       "Kilimandžaro",
+       "Mont Blanc",
+       "Aconcagua"
+      ]
+     },
+     "kczqADgCYnJ7": {
+      "prompt": "Koji je kontinent ujedno i jedna jedina država?",
+      "answer": "Australija",
+      "wrong": [
+       "Afrika",
+       "Europa",
+       "Azija"
+      ]
+     },
+     "TRrUMf5JmkyH": {
+      "prompt": "Koje gorje čini dio granice između Europe i Azije?",
+      "answer": "Ural",
+      "wrong": [
+       "Alpe",
+       "Pireneji",
+       "Ande"
+      ]
+     },
+     "5HI8ZfHT0NZg": {
+      "prompt": "Koji ocean leži između Europe i Amerike?",
+      "answer": "Atlantski ocean",
+      "wrong": [
+       "Tihi ocean",
+       "Indijski ocean",
+       "Južni ocean"
+      ]
+     },
+     "PHUce2GymB4o": {
+      "prompt": "Na kojoj geografskoj širini leži Sjeverni pol?",
+      "answer": "90° sjeverno",
+      "wrong": [
+       "0°",
+       "45° sjeverno",
+       "180° sjeverno"
+      ]
+     },
+     "xU9KuL-VJqFT": {
+      "prompt": "Kako se zove široko travnato područje u Africi gdje žive slonovi, žirafe i zebre?",
+      "answer": "Savana",
+      "wrong": [
+       "Tajga",
+       "Tundra",
+       "Prašuma"
+      ]
+     },
+     "fryf2fcGUvhv": {
+      "prompt": "Kako se zove švicarski parlament?",
+      "answer": "Savezna skupština",
+      "wrong": [
+       "Savezno vijeće",
+       "Savezni vrhovni sud",
+       "Landsgemeinde"
+      ]
+     },
+     "T-ptfmrbnlU-": {
+      "prompt": "Koliko članova ima Vijeće kantona?",
+      "answer": "46",
+      "wrong": [
+       "200",
+       "26",
+       "7"
+      ]
+     },
+     "mYYUqgryHL1g": {
+      "prompt": "Koliko članova ima parlament kantona Zürich (Kantonsrat)?",
+      "answer": "180",
+      "wrong": [
+       "7",
+       "46",
+       "26"
+      ]
+     },
+     "sLDXCgG--NIt": {
+      "prompt": "Otprilike koliko često u Švicarskoj ima saveznih dana glasanja?",
+      "answer": "Oko četiri puta godišnje",
+      "wrong": [
+       "Dvaput svakog mjeseca",
+       "Svakih 10 godina",
+       "Samo svake 4 godine uz izbore"
+      ]
+     },
+     "oFVn9eomteST": {
+      "prompt": "Tko u Švicarskoj donosi zakone?",
+      "answer": "Parlament",
+      "wrong": [
+       "Sudovi",
+       "Policija",
+       "Škole"
+      ]
+     },
+     "S99YGVPTsT1t": {
+      "prompt": "Tko odlučuje kad se ljudi ne slažu, a netko je prekršio zakon?",
+      "answer": "Sudovi",
+      "wrong": [
+       "Parlament",
+       "Novine",
+       "Banke"
+      ]
+     },
+     "GLnfikxAz3KJ": {
+      "prompt": "Koliko je potpisa potrebno za referendum protiv novog saveznog zakona?",
+      "answer": "50.000",
+      "wrong": [
+       "500",
+       "5.000",
+       "1 milion"
+      ]
+     },
+     "eF85h3vpnpMr": {
+      "prompt": "Što ljudi traže referendumom?",
+      "answer": "Narodno glasanje o zakonu",
+      "wrong": [
+       "Novo Savezno vijeće",
+       "Novi kanton",
+       "Duže školske praznike"
+      ]
+     },
+     "JF9_gm49NfkA": {
+      "prompt": "U kojem se gradu nalazi Savezni vrhovni sud?",
+      "answer": "Lozana",
+      "wrong": [
+       "Bern",
+       "Zürich",
+       "Bazel"
+      ]
+     },
+     "W_VbJv9d_b9h": {
+      "prompt": "Koliko dugo predsjednik Švicarske Konfederacije ostaje na dužnosti?",
+      "answer": "1 godinu",
+      "wrong": [
+       "4 godine",
+       "7 godina",
+       "Doživotno"
+      ]
+     },
+     "tazqflCEYBGI": {
+      "prompt": "Što je potrebno da bi promjena Saveznog ustava bila prihvaćena?",
+      "answer": "Pristanak naroda i kantona",
+      "wrong": [
+       "Samo pristanak Saveznog vijeća",
+       "Samo pristanak parlamenta",
+       "Samo pristanak grada Berna"
+      ]
+     },
+     "-zn-NZCUAXT_": {
+      "prompt": "Koliko članova ima vlada kantona Zürich?",
+      "answer": "7",
+      "wrong": [
+       "2",
+       "26",
+       "180"
+      ]
+     },
+     "QAGdpUhtqZ4S": {
+      "prompt": "Od koje godine žene u Švicarskoj smiju glasati na saveznim glasanjima i izborima?",
+      "answer": "1971",
+      "wrong": [
+       "1848",
+       "1918",
+       "2001"
+      ]
+     },
+     "cy4OjUD6XbN7": {
+      "prompt": "Koje je godine Saveznim ustavom osnovana današnja švicarska savezna država?",
+      "answer": "1848",
+      "wrong": [
+       "1291",
+       "1648",
+       "1971"
+      ]
+     },
+     "I3EhIlDObegc": {
+      "prompt": "Koja hranjiva tvar daje najviše energije po gramu?",
+      "answer": "Mast",
+      "wrong": [
+       "Šećer",
+       "Proteini",
+       "Voda"
+      ]
+     },
+     "6OtpCopdVKhl": {
+      "prompt": "Koji organ ispušta probavni sok u tanko crijevo i proizvodi i inzulin?",
+      "answer": "Gušterača",
+      "wrong": [
+       "Slezena",
+       "Pluća",
+       "Mokraćni mjehur"
+      ]
+     },
+     "EUGdQADcDTzV": {
+      "prompt": "Što zatvara dušnik kad gutamo?",
+      "answer": "Grkljanski poklopac",
+      "wrong": [
+       "Resica",
+       "Krajnik",
+       "Bubnjić"
+      ]
+     },
+     "CClG7nv4DvZb": {
+      "prompt": "Koji se mali dio probavnog sistema može upaliti i onda se često mora operirati?",
+      "answer": "Slijepo crijevo",
+      "wrong": [
+       "Slezena",
+       "Krajnici",
+       "Mokraćni mjehur"
+      ]
+     },
+     "zVrIpUJsYt4S": {
+      "prompt": "Koji mineral treba krvi da bi mogla prenositi kisik?",
+      "answer": "Željezo",
+      "wrong": [
+       "Kalcij",
+       "Fluor",
+       "Jod"
+      ]
+     },
+     "ym54aXUiJ7Yk": {
+      "prompt": "Koji vitamin stvara naša koža uz pomoć sunčeve svjetlosti?",
+      "answer": "Vitamin D",
+      "wrong": [
+       "Vitamin C",
+       "Vitamin A",
+       "Vitamin B12"
+      ]
+     },
+     "NGmckjY51VXQ": {
+      "prompt": "Za što tijelo najviše treba proteine?",
+      "answer": "Za izgradnju mišića",
+      "wrong": [
+       "Za gledanje u mraku",
+       "Za boju kose",
+       "Za zijevanje"
+      ]
+     },
+     "ZScA6_EYNVvm": {
+      "prompt": "Za što su dobra prehrambena vlakna?",
+      "answer": "Za dobru probavu",
+      "wrong": [
+       "Za jake zube",
+       "Za dobar vid",
+       "Za brzu energiju"
+      ]
+     },
+     "7VgBVuSuQZm5": {
+      "prompt": "Što ti govore kilokalorije (kcal) na pakovanju?",
+      "answer": "Koliko energije hrana daje",
+      "wrong": [
+       "Koliko je pakovanje teško",
+       "Koliko dugo ostaje svježa",
+       "Koliko košta"
+      ]
+     },
+     "Pxxqnx5eKKVU": {
+      "prompt": "Otprilike koliko bi dijete trebalo popiti na dan?",
+      "answer": "Oko 1 do 1,5 litre",
+      "wrong": [
+       "Oko 1 decilitar",
+       "Oko 10 litara",
+       "Oko 20 litara"
+      ]
+     },
+     "xumM6nPf97CC": {
+      "prompt": "Otprilike koliko dugo obrok ostaje u želucu?",
+      "answer": "Nekoliko sati",
+      "wrong": [
+       "Nekoliko sekundi",
+       "Nekoliko sedmica",
+       "Cijelu godinu"
+      ]
+     },
+     "5pOnPuFwtEYK": {
+      "prompt": "Gdje se skuplja urin prije nego što odemo na WC?",
+      "answer": "U mokraćnom mjehuru",
+      "wrong": [
+       "U žučnom mjehuru",
+       "U želucu",
+       "U plućima"
+      ]
+     },
+     "3LIyGLJOjouZ": {
+      "prompt": "Što je slana voda?",
+      "answer": "Otopina",
+      "wrong": [
+       "Čista tvar",
+       "Plin",
+       "Metal"
+      ]
+     },
+     "uEu96tqeUsC9": {
+      "prompt": "Kako se zove razdvajanje kod kojeg čekaš da se teške čestice u tekućini slegnu na dno?",
+      "answer": "Sedimentacija",
+      "wrong": [
+       "Destilacija",
+       "Isparavanje",
+       "Taljenje"
+      ]
+     },
+     "OsDkXO7Ri6Zl": {
+      "prompt": "Što je zrak?",
+      "answer": "Smjesa različitih plinova",
+      "wrong": [
+       "Samo jedan čisti plin",
+       "Tekućina",
+       "Metal"
+      ]
+     },
+     "6itzq1L9UW2L": {
+      "prompt": "Koje tri stvari treba vatra?",
+      "answer": "Gorivo, kisik i toplina",
+      "wrong": [
+       "Voda, pijesak i zrak",
+       "Drvo, voda i led",
+       "Svjetlost, vjetar i kiša"
+      ]
+     },
+     "lwBrmRIKi_XW": {
+      "prompt": "Kako pokrivač za gašenje požara gasi malu vatru?",
+      "answer": "Oduzima joj kisik",
+      "wrong": [
+       "Ispušta vodu",
+       "Otpuhuje vatru",
+       "Čini vatru magnetskom"
+      ]
+     },
+     "VERPgVBQC9hV": {
+      "prompt": "Zašto zapaljeno ulje u tavi nikada ne smiješ gasiti vodom?",
+      "answer": "Nastaje opasan plamen koji sukne uvis",
+      "wrong": [
+       "Voda se pretvori u led",
+       "Ulje se pretvori u vodu",
+       "Ne dogodi se baš ništa"
+      ]
+     },
+     "yWxZQpG7cgRh": {
+      "prompt": "Koji je metal tekuć na sobnoj temperaturi?",
+      "answer": "Živa",
+      "wrong": [
+       "Željezo",
+       "Bakar",
+       "Aluminij"
+      ]
+     },
+     "Ix1kjONPVv1Q": {
+      "prompt": "U čašu vode stavljaš sve više šećera. U nekom trenutku on ostaje na dnu. Zašto?",
+      "answer": "Otopina je zasićena",
+      "wrong": [
+       "Voda je isparila",
+       "Šećer se pretvorio u pijesak",
+       "Voda se smrznula"
+      ]
+     },
+     "4NQUMtuXYXJP": {
+      "prompt": "U čemu se kocka šećera najbrže otapa?",
+      "answer": "U vrućem čaju",
+      "wrong": [
+       "U hladnoj vodi",
+       "U ledenoj vodi",
+       "U jestivom ulju"
+      ]
+     },
+     "dG8za6EP8uvU": {
+      "prompt": "Od koje se dvije tvari sastoji led?",
+      "answer": "Vodik i kisik",
+      "wrong": [
+       "Dušik i ugljik",
+       "Sol i šećer",
+       "Helij i željezo"
+      ]
+     },
+     "3-sq1KIkgmfI": {
+      "prompt": "Kojim se postupkom razdvajaju boje crnog flomastera na filter-papiru?",
+      "answer": "Kromatografija",
+      "wrong": [
+       "Destilacija",
+       "Prosijavanje",
+       "Magnetom"
+      ]
+     },
+     "m6XeeFV7AOQ9": {
+      "prompt": "Kako se zove razdvajanje kuhanjem i ponovnim hlađenjem, kojim se iz slane vode dobiva pitka voda?",
+      "answer": "Destilacija",
+      "wrong": [
+       "Filtriranje",
+       "Prosijavanje",
+       "Razvrstavanje"
+      ]
+     },
+     "JknZW5mbODER": {
+      "prompt": "Što je na početku industrijalizacije pokretalo tvornice i lokomotive?",
+      "answer": "Parni stroj",
+      "wrong": [
+       "Elektromotor",
+       "Benzinski motor",
+       "Solarna ćelija"
+      ]
+     },
+     "maea91wjUk_f": {
+      "prompt": "Kojom je relacijom 1847. vozila prva željeznica koja je cijela bila u Švicarskoj?",
+      "answer": "Zürich – Baden",
+      "wrong": [
+       "Bern – Thun",
+       "Ženeva – Lozana",
+       "Bazel – Luzern"
+      ]
+     },
+     "wHmq2xcJwzHM": {
+      "prompt": "Kakav je nadimak imala ta prva željeznica?",
+      "answer": "Spanisch-Brötli-Bahn",
+      "wrong": [
+       "Glacier Express",
+       "Željeznica Rigi",
+       "Gotthardska željeznica"
+      ]
+     },
+     "S75NBJzpgLP1": {
+      "prompt": "Koja je industrija u 19. stoljeću bila posebno važna u Zürcher Oberlandu?",
+      "answer": "Tekstilna industrija",
+      "wrong": [
+       "Automobilska industrija",
+       "Računalna industrija",
+       "Naftna industrija"
+      ]
+     },
+     "CvDyIeuzEJwO": {
+      "prompt": "Zašto su prve predionice često građene uz rijeke?",
+      "answer": "Snaga vode pokretala je strojeve",
+      "wrong": [
+       "Radnici su se voljeli kupati",
+       "Trebale su im ribe",
+       "Brodovi su dovozili kupce"
+      ]
+     },
+     "yL0p3JxSOYuS": {
+      "prompt": "Što je na početku industrijalizacije bilo uobičajeno u mnogim tvornicama, a danas je zabranjeno?",
+      "answer": "Dječji rad",
+      "wrong": [
+       "Pauze za ručak",
+       "Prozori",
+       "Stepenice"
+      ]
+     },
+     "91w_vjZsm1x0": {
+      "prompt": "Kada je otvoren prvi željeznički tunel kroz Gotthard?",
+      "answer": "1882",
+      "wrong": [
+       "1782",
+       "1950",
+       "1991"
+      ]
+     },
+     "dOr4wvHlhK-K": {
+      "prompt": "Otprilike koliko je dug bazni tunel Gotthard?",
+      "answer": "57 km",
+      "wrong": [
+       "5 km",
+       "15 km",
+       "150 km"
+      ]
+     },
+     "rchSgrqGgOxx": {
+      "prompt": "Što je željeznica u 19. stoljeću najviše promijenila?",
+      "answer": "Putovanja i prijevoz postali su brži i jeftiniji",
+      "wrong": [
+       "Ljudi su prestali putovati",
+       "Konji su postali veći",
+       "Gradovi su se ispraznili"
+      ]
+     },
+     "25WbTIAUHjgJ": {
+      "prompt": "Zašto su se u 19. stoljeću mnogi ljudi selili sa sela u gradove?",
+      "answer": "Da nađu posao u tvornicama",
+      "wrong": [
+       "Jer je ondje bilo više šuma",
+       "Da postanu seljaci",
+       "Jer su gradovi bili mirniji"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 6-të · Kuiz 2",
+    "description": "60 pyetje për klasën e 6-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-6-2-quiz": "Kuiz 2"
+    },
+    "cards": {
+     "Eu0YYGHK-aLs": {
+      "prompt": "Në cilin kontinent ndodhet Egjipti?",
+      "answer": "Afrika",
+      "wrong": [
+       "Azia",
+       "Evropa",
+       "Amerika e Jugut"
+      ]
+     },
+     "MCb_t8BZrg0U": {
+      "prompt": "Cili kontinent është pothuajse i tëri i mbuluar me akull?",
+      "answer": "Antarktida",
+      "wrong": [
+       "Australia",
+       "Azia",
+       "Amerika e Jugut"
+      ]
+     },
+     "qqSVgrxgkJuz": {
+      "prompt": "Cila zonë klimatike shtrihet rreth ekuatorit?",
+      "answer": "Tropikët",
+      "wrong": [
+       "Zona polare",
+       "Zona e butë",
+       "Subtropikët"
+      ]
+     },
+     "7NEJg8nHM2UH": {
+      "prompt": "Në cilën zonë klimatike ndodhet Zvicra?",
+      "answer": "Zona e butë",
+      "wrong": [
+       "Tropikët",
+       "Zona polare",
+       "Subtropikët"
+      ]
+     },
+     "bF-WY2fsavCX": {
+      "prompt": "Ku ndodhet pylli tropikal më i madh në Tokë?",
+      "answer": "Përgjatë Amazonës",
+      "wrong": [
+       "Përgjatë Nilit",
+       "Në Sahara",
+       "Në Groenlandë"
+      ]
+     },
+     "NF8itlRb_cLj": {
+      "prompt": "Cili është lumi më i gjatë në Afrikë?",
+      "answer": "Nili",
+      "wrong": [
+       "Kongo",
+       "Nigeri",
+       "Zambezi"
+      ]
+     },
+     "SJZbQ7UkgsSS": {
+      "prompt": "Cili është mali më i lartë në Tokë?",
+      "answer": "Mali Everest",
+      "wrong": [
+       "Kilimanxharo",
+       "Mont Blanc",
+       "Akonkagua"
+      ]
+     },
+     "kczqADgCYnJ7": {
+      "prompt": "Cili kontinent është njëkohësisht edhe një shtet i vetëm?",
+      "answer": "Australia",
+      "wrong": [
+       "Afrika",
+       "Evropa",
+       "Azia"
+      ]
+     },
+     "TRrUMf5JmkyH": {
+      "prompt": "Cili varg malor formon një pjesë të kufirit midis Evropës dhe Azisë?",
+      "answer": "Uralet",
+      "wrong": [
+       "Alpet",
+       "Pirenejtë",
+       "Andet"
+      ]
+     },
+     "5HI8ZfHT0NZg": {
+      "prompt": "Cili oqean ndodhet midis Evropës dhe Amerikës?",
+      "answer": "Atlantiku",
+      "wrong": [
+       "Paqësori",
+       "Oqeani Indian",
+       "Oqeani Jugor"
+      ]
+     },
+     "PHUce2GymB4o": {
+      "prompt": "Në cilën gjerësi gjeografike ndodhet Poli i Veriut?",
+      "answer": "90° Veri",
+      "wrong": [
+       "0°",
+       "45° Veri",
+       "180° Veri"
+      ]
+     },
+     "xU9KuL-VJqFT": {
+      "prompt": "Si quhet kullota e gjerë në Afrikë ku jetojnë elefantët, gjirafat dhe zebrat?",
+      "answer": "Savana",
+      "wrong": [
+       "Tajga",
+       "Tundra",
+       "Pylli tropikal"
+      ]
+     },
+     "fryf2fcGUvhv": {
+      "prompt": "Si quhet parlamenti i Zvicrës?",
+      "answer": "Asambleja Federale",
+      "wrong": [
+       "Këshilli Federal",
+       "Gjykata e Lartë Federale",
+       "Landsgemeinde"
+      ]
+     },
+     "T-ptfmrbnlU-": {
+      "prompt": "Sa anëtarë ka Këshilli i Shteteve?",
+      "answer": "46",
+      "wrong": [
+       "200",
+       "26",
+       "7"
+      ]
+     },
+     "mYYUqgryHL1g": {
+      "prompt": "Sa anëtarë ka parlamenti i kantonit të Cyrihut (Kantonsrat)?",
+      "answer": "180",
+      "wrong": [
+       "7",
+       "46",
+       "26"
+      ]
+     },
+     "sLDXCgG--NIt": {
+      "prompt": "Afërsisht sa shpesh ka ditë votimi federal në Zvicër?",
+      "answer": "Rreth katër herë në vit",
+      "wrong": [
+       "Dy herë çdo muaj",
+       "Çdo 10 vjet",
+       "Vetëm çdo 4 vjet me zgjedhjet"
+      ]
+     },
+     "oFVn9eomteST": {
+      "prompt": "Kush i bën ligjet në Zvicër?",
+      "answer": "Parlamenti",
+      "wrong": [
+       "Gjykatat",
+       "Policia",
+       "Shkollat"
+      ]
+     },
+     "S99YGVPTsT1t": {
+      "prompt": "Kush vendos kur njerëzit nuk pajtohen dhe dikush ka shkelur një ligj?",
+      "answer": "Gjykatat",
+      "wrong": [
+       "Parlamenti",
+       "Gazetat",
+       "Bankat"
+      ]
+     },
+     "GLnfikxAz3KJ": {
+      "prompt": "Sa nënshkrime i duhen një referendumi kundër një ligji të ri federal?",
+      "answer": "50 000",
+      "wrong": [
+       "500",
+       "5000",
+       "1 milion"
+      ]
+     },
+     "eF85h3vpnpMr": {
+      "prompt": "Çfarë kërkojnë njerëzit me një referendum?",
+      "answer": "Një votim popullor për një ligj",
+      "wrong": [
+       "Një Këshill Federal të ri",
+       "Një kanton të ri",
+       "Pushime shkollore më të gjata"
+      ]
+     },
+     "JF9_gm49NfkA": {
+      "prompt": "Në cilin qytet e ka selinë Gjykata e Lartë Federale?",
+      "answer": "Lozanë",
+      "wrong": [
+       "Bernë",
+       "Cyrih",
+       "Bazel"
+      ]
+     },
+     "W_VbJv9d_b9h": {
+      "prompt": "Sa kohë qëndron në detyrë Presidenti i Konfederatës Zvicerane?",
+      "answer": "1 vit",
+      "wrong": [
+       "4 vjet",
+       "7 vjet",
+       "Gjithë jetën"
+      ]
+     },
+     "tazqflCEYBGI": {
+      "prompt": "Çfarë i duhet një ndryshimi të Kushtetutës Federale që të pranohet?",
+      "answer": "Një po nga populli dhe kantonet",
+      "wrong": [
+       "Vetëm një po nga Këshilli Federal",
+       "Vetëm një po nga Parlamenti",
+       "Vetëm një po nga qyteti i Bernës"
+      ]
+     },
+     "-zn-NZCUAXT_": {
+      "prompt": "Sa anëtarë ka qeveria e kantonit të Cyrihut?",
+      "answer": "7",
+      "wrong": [
+       "2",
+       "26",
+       "180"
+      ]
+     },
+     "QAGdpUhtqZ4S": {
+      "prompt": "Që nga cili vit gratë në Zvicër mund të votojnë në votimet dhe zgjedhjet federale?",
+      "answer": "1971",
+      "wrong": [
+       "1848",
+       "1918",
+       "2001"
+      ]
+     },
+     "cy4OjUD6XbN7": {
+      "prompt": "Në cilin vit u themelua shteti federal zviceran i sotëm me Kushtetutën Federale?",
+      "answer": "1848",
+      "wrong": [
+       "1291",
+       "1648",
+       "1971"
+      ]
+     },
+     "I3EhIlDObegc": {
+      "prompt": "Cila lëndë ushqyese jep më shumë energji për gram?",
+      "answer": "Yndyra",
+      "wrong": [
+       "Sheqeri",
+       "Proteina",
+       "Uji"
+      ]
+     },
+     "6OtpCopdVKhl": {
+      "prompt": "Cili organ lëshon lëng tretës në zorrën e hollë dhe prodhon edhe insulinë?",
+      "answer": "Pankreasi",
+      "wrong": [
+       "Shpretka",
+       "Mushkëria",
+       "Fshikëza e urinës"
+      ]
+     },
+     "EUGdQADcDTzV": {
+      "prompt": "Si quhet kapaku që mbyll trakenë kur gëlltisim?",
+      "answer": "Epiglotisi",
+      "wrong": [
+       "Gjuhëza",
+       "Bajamja",
+       "Daullja e veshit"
+      ]
+     },
+     "CClG7nv4DvZb": {
+      "prompt": "Cila pjesë e vogël e zorrës mund të skuqet dhe shpesh duhet hequr me operacion?",
+      "answer": "Apendiksi",
+      "wrong": [
+       "Shpretka",
+       "Bajamet",
+       "Fshikëza e urinës"
+      ]
+     },
+     "zVrIpUJsYt4S": {
+      "prompt": "Cilin mineral i duhet gjakut për të mbartur oksigjenin?",
+      "answer": "Hekurin",
+      "wrong": [
+       "Kalciumin",
+       "Fluorin",
+       "Jodin"
+      ]
+     },
+     "ym54aXUiJ7Yk": {
+      "prompt": "Cilën vitaminë e prodhon lëkura jonë me ndihmën e dritës së diellit?",
+      "answer": "Vitaminën D",
+      "wrong": [
+       "Vitaminën C",
+       "Vitaminën A",
+       "Vitaminën B12"
+      ]
+     },
+     "NGmckjY51VXQ": {
+      "prompt": "Për çfarë i duhet trupit kryesisht proteina?",
+      "answer": "Për të ndërtuar muskujt",
+      "wrong": [
+       "Për të parë në errësirë",
+       "Për ngjyrën e flokëve",
+       "Për t'u gogësitur"
+      ]
+     },
+     "ZScA6_EYNVvm": {
+      "prompt": "Për çfarë janë të mira fibrat ushqimore?",
+      "answer": "Për një tretje të mirë",
+      "wrong": [
+       "Për dhëmbë të fortë",
+       "Për shikim të mirë",
+       "Për energji të shpejtë"
+      ]
+     },
+     "7VgBVuSuQZm5": {
+      "prompt": "Çfarë të tregojnë kilokaloritë (kcal) në një paketim?",
+      "answer": "Sa energji jep ushqimi",
+      "wrong": [
+       "Sa e rëndë është paketa",
+       "Sa kohë ruhet",
+       "Sa kushton"
+      ]
+     },
+     "Pxxqnx5eKKVU": {
+      "prompt": "Afërsisht sa duhet të pijë një fëmijë në ditë?",
+      "answer": "Rreth 1 deri në 1,5 litra",
+      "wrong": [
+       "Rreth 1 decilitër",
+       "Rreth 10 litra",
+       "Rreth 20 litra"
+      ]
+     },
+     "xumM6nPf97CC": {
+      "prompt": "Afërsisht sa kohë qëndron një vakt në stomak?",
+      "answer": "Disa orë",
+      "wrong": [
+       "Disa sekonda",
+       "Disa javë",
+       "Një vit të tërë"
+      ]
+     },
+     "5pOnPuFwtEYK": {
+      "prompt": "Ku mblidhet urina para se të shkojmë në tualet?",
+      "answer": "Në fshikëz",
+      "wrong": [
+       "Në fshikëzën e tëmthit",
+       "Në stomak",
+       "Në mushkëri"
+      ]
+     },
+     "3LIyGLJOjouZ": {
+      "prompt": "Çfarë është uji i kripur?",
+      "answer": "Një tretësirë",
+      "wrong": [
+       "Një lëndë e pastër",
+       "Një gaz",
+       "Një metal"
+      ]
+     },
+     "uEu96tqeUsC9": {
+      "prompt": "Si quhet ndarja kur pret derisa grimcat e rënda në një lëng të bien në fund?",
+      "answer": "Sedimentim",
+      "wrong": [
+       "Distilim",
+       "Avullim",
+       "Shkrirje"
+      ]
+     },
+     "OsDkXO7Ri6Zl": {
+      "prompt": "Çfarë është ajri?",
+      "answer": "Një përzierje gazesh të ndryshme",
+      "wrong": [
+       "Një gaz i vetëm i pastër",
+       "Një lëng",
+       "Një metal"
+      ]
+     },
+     "6itzq1L9UW2L": {
+      "prompt": "Cilat tri gjëra i duhen një zjarri?",
+      "answer": "Lëndë djegëse, oksigjen dhe nxehtësi",
+      "wrong": [
+       "Ujë, rërë dhe ajër",
+       "Dru, ujë dhe akull",
+       "Dritë, erë dhe shi"
+      ]
+     },
+     "lwBrmRIKi_XW": {
+      "prompt": "Si e shuan një batanije kundër zjarrit një zjarr të vogël?",
+      "answer": "I heq oksigjenin",
+      "wrong": [
+       "Lëshon ujë",
+       "E fryn zjarrin",
+       "E bën zjarrin magnetik"
+      ]
+     },
+     "VERPgVBQC9hV": {
+      "prompt": "Pse nuk duhet ta shuash kurrë me ujë vajin që digjet në tigan?",
+      "answer": "Del një flakë e madhe dhe e rrezikshme",
+      "wrong": [
+       "Uji bëhet akull",
+       "Vaji bëhet ujë",
+       "Nuk ndodh asgjë fare"
+      ]
+     },
+     "yWxZQpG7cgRh": {
+      "prompt": "Cili metal është i lëngët në temperaturën e dhomës?",
+      "answer": "Zhiva",
+      "wrong": [
+       "Hekuri",
+       "Bakri",
+       "Alumini"
+      ]
+     },
+     "Ix1kjONPVv1Q": {
+      "prompt": "Vazhdon të hedhësh sheqer në një gotë me ujë. Në një moment ai mbetet në fund. Pse?",
+      "answer": "Tretësira është e ngopur",
+      "wrong": [
+       "Uji ka avulluar",
+       "Sheqeri është bërë rërë",
+       "Uji ka ngrirë"
+      ]
+     },
+     "4NQUMtuXYXJP": {
+      "prompt": "Ku tretet më shpejt një kockë sheqeri?",
+      "answer": "Në çaj të nxehtë",
+      "wrong": [
+       "Në ujë të ftohtë",
+       "Në ujë me akull",
+       "Në vaj gatimi"
+      ]
+     },
+     "dG8za6EP8uvU": {
+      "prompt": "Nga cilat dy lëndë përbëhet uji?",
+      "answer": "Hidrogjeni dhe oksigjeni",
+      "wrong": [
+       "Azoti dhe karboni",
+       "Kripa dhe sheqeri",
+       "Heliumi dhe hekuri"
+      ]
+     },
+     "3-sq1KIkgmfI": {
+      "prompt": "Me cilën metodë ndahen ngjyrat e një flomasteri të zi mbi letër filtri?",
+      "answer": "Kromatografia",
+      "wrong": [
+       "Distilimi",
+       "Shoshitja",
+       "Me një magnet"
+      ]
+     },
+     "m6XeeFV7AOQ9": {
+      "prompt": "Si quhet ndarja me zierje dhe ftohje përsëri, për të marrë ujë të pijshëm nga uji i kripur?",
+      "answer": "Distilimi",
+      "wrong": [
+       "Filtrimi",
+       "Shoshitja",
+       "Renditja"
+      ]
+     },
+     "JknZW5mbODER": {
+      "prompt": "Çfarë i vinte në lëvizje fabrikat dhe lokomotivat në fillim të industrializimit?",
+      "answer": "Makina me avull",
+      "wrong": [
+       "Motori elektrik",
+       "Motori me benzinë",
+       "Qeliza diellore"
+      ]
+     },
+     "maea91wjUk_f": {
+      "prompt": "Ku udhëtonte në vitin 1847 hekurudha e parë që ishte e tëra brenda Zvicrës?",
+      "answer": "Nga Cyrihu në Baden",
+      "wrong": [
+       "Nga Berna në Thun",
+       "Nga Gjeneva në Lozanë",
+       "Nga Bazeli në Lucernë"
+      ]
+     },
+     "wHmq2xcJwzHM": {
+      "prompt": "Cila ishte nofka e asaj hekurudhe të parë?",
+      "answer": "Spanisch-Brötli-Bahn",
+      "wrong": [
+       "Glacier Express",
+       "Hekurudha e Rigit",
+       "Hekurudha e Gotthardit"
+      ]
+     },
+     "S75NBJzpgLP1": {
+      "prompt": "Cila industri ishte veçanërisht e rëndësishme në Oberlandin e Cyrihut në shekullin e 19-të?",
+      "answer": "Industria tekstile",
+      "wrong": [
+       "Industria e makinave",
+       "Industria kompjuterike",
+       "Industria e naftës"
+      ]
+     },
+     "CvDyIeuzEJwO": {
+      "prompt": "Pse fabrikat e para të tjerrjes ndërtoheshin shpesh pranë lumenjve?",
+      "answer": "Fuqia e ujit i vinte në lëvizje makineritë",
+      "wrong": [
+       "Punëtorëve u pëlqente të notonin",
+       "U duheshin peshq",
+       "Anijet sillnin klientët"
+      ]
+     },
+     "yL0p3JxSOYuS": {
+      "prompt": "Çfarë ishte e zakonshme në shumë fabrika në fillim të industrializimit, që sot është e ndaluar?",
+      "answer": "Puna e fëmijëve",
+      "wrong": [
+       "Pushimet e drekës",
+       "Dritaret",
+       "Shkallët"
+      ]
+     },
+     "91w_vjZsm1x0": {
+      "prompt": "Kur u hap tuneli i parë hekurudhor i Gotthardit?",
+      "answer": "1882",
+      "wrong": [
+       "1782",
+       "1950",
+       "1991"
+      ]
+     },
+     "dOr4wvHlhK-K": {
+      "prompt": "Afërsisht sa i gjatë është Tuneli bazë i Gotthardit?",
+      "answer": "57 km",
+      "wrong": [
+       "5 km",
+       "15 km",
+       "150 km"
+      ]
+     },
+     "rchSgrqGgOxx": {
+      "prompt": "Çfarë ndryshoi më shumë hekurudha në shekullin e 19-të?",
+      "answer": "Udhëtimi dhe transporti u bënë më të shpejtë dhe më të lirë",
+      "wrong": [
+       "Njerëzit nuk udhëtonin më",
+       "Kuajt u bënë më të mëdhenj",
+       "Qytetet u zbrazën"
+      ]
+     },
+     "25WbTIAUHjgJ": {
+      "prompt": "Pse shumë njerëz u shpërngulën nga fshati në qytete në shekullin e 19-të?",
+      "answer": "Për të gjetur punë në fabrika",
+      "wrong": [
+       "Sepse atje kishte më shumë pyje",
+       "Për t'u bërë bujq",
+       "Sepse qytetet ishin më të qeta"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 6. sınıf · Test 2",
+    "description": "Zürih kantonunda 6. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-6-2-quiz": "Test 2"
+    },
+    "cards": {
+     "Eu0YYGHK-aLs": {
+      "prompt": "Mısır hangi kıtadadır?",
+      "answer": "Afrika",
+      "wrong": [
+       "Asya",
+       "Avrupa",
+       "Güney Amerika"
+      ]
+     },
+     "MCb_t8BZrg0U": {
+      "prompt": "Hangi kıta neredeyse tamamen buzla kaplıdır?",
+      "answer": "Antarktika",
+      "wrong": [
+       "Avustralya",
+       "Asya",
+       "Güney Amerika"
+      ]
+     },
+     "qqSVgrxgkJuz": {
+      "prompt": "Ekvatorun çevresinde hangi iklim kuşağı vardır?",
+      "answer": "Tropikal kuşak",
+      "wrong": [
+       "Kutup kuşağı",
+       "Ilıman kuşak",
+       "Subtropikal kuşak"
+      ]
+     },
+     "7NEJg8nHM2UH": {
+      "prompt": "İsviçre hangi iklim kuşağındadır?",
+      "answer": "Ilıman kuşak",
+      "wrong": [
+       "Tropikal kuşak",
+       "Kutup kuşağı",
+       "Subtropikal kuşak"
+      ]
+     },
+     "bF-WY2fsavCX": {
+      "prompt": "Dünyanın en büyük yağmur ormanı nerededir?",
+      "answer": "Amazon boyunca",
+      "wrong": [
+       "Nil boyunca",
+       "Sahra'da",
+       "Grönland'da"
+      ]
+     },
+     "NF8itlRb_cLj": {
+      "prompt": "Afrika'nın en uzun nehri hangisidir?",
+      "answer": "Nil",
+      "wrong": [
+       "Kongo",
+       "Nijer",
+       "Zambezi"
+      ]
+     },
+     "SJZbQ7UkgsSS": {
+      "prompt": "Dünyanın en yüksek dağı hangisidir?",
+      "answer": "Everest Dağı",
+      "wrong": [
+       "Kilimanjaro",
+       "Mont Blanc",
+       "Aconcagua"
+      ]
+     },
+     "kczqADgCYnJ7": {
+      "prompt": "Hangi kıta aynı zamanda tek bir ülkedir?",
+      "answer": "Avustralya",
+      "wrong": [
+       "Afrika",
+       "Avrupa",
+       "Asya"
+      ]
+     },
+     "TRrUMf5JmkyH": {
+      "prompt": "Hangi sıradağlar Avrupa ile Asya arasındaki sınırın bir parçasıdır?",
+      "answer": "Ural Dağları",
+      "wrong": [
+       "Alpler",
+       "Pireneler",
+       "And Dağları"
+      ]
+     },
+     "5HI8ZfHT0NZg": {
+      "prompt": "Avrupa ile Amerika arasında hangi okyanus vardır?",
+      "answer": "Atlas Okyanusu",
+      "wrong": [
+       "Pasifik Okyanusu",
+       "Hint Okyanusu",
+       "Güney Okyanusu"
+      ]
+     },
+     "PHUce2GymB4o": {
+      "prompt": "Kuzey Kutbu hangi enlemdedir?",
+      "answer": "90° Kuzey",
+      "wrong": [
+       "0°",
+       "45° Kuzey",
+       "180° Kuzey"
+      ]
+     },
+     "xU9KuL-VJqFT": {
+      "prompt": "Afrika'da fillerin, zürafaların ve zebraların yaşadığı geniş otlak alana ne denir?",
+      "answer": "Savan",
+      "wrong": [
+       "Tayga",
+       "Tundra",
+       "Yağmur ormanı"
+      ]
+     },
+     "fryf2fcGUvhv": {
+      "prompt": "İsviçre parlamentosunun adı nedir?",
+      "answer": "Federal Meclis",
+      "wrong": [
+       "Federal Konsey",
+       "Federal Yüksek Mahkeme",
+       "Landsgemeinde"
+      ]
+     },
+     "T-ptfmrbnlU-": {
+      "prompt": "Kantonlar Meclisinin kaç üyesi vardır?",
+      "answer": "46",
+      "wrong": [
+       "200",
+       "26",
+       "7"
+      ]
+     },
+     "mYYUqgryHL1g": {
+      "prompt": "Zürih kantonunun parlamentosunun (Kantonsrat) kaç üyesi vardır?",
+      "answer": "180",
+      "wrong": [
+       "7",
+       "46",
+       "26"
+      ]
+     },
+     "sLDXCgG--NIt": {
+      "prompt": "İsviçre'de federal oylama günleri yaklaşık ne sıklıkla olur?",
+      "answer": "Yılda yaklaşık dört kez",
+      "wrong": [
+       "Her ay iki kez",
+       "10 yılda bir",
+       "Sadece 4 yılda bir, seçimlerle birlikte"
+      ]
+     },
+     "oFVn9eomteST": {
+      "prompt": "İsviçre'de yasaları kim yapar?",
+      "answer": "Parlamento",
+      "wrong": [
+       "Mahkemeler",
+       "Polis",
+       "Okullar"
+      ]
+     },
+     "S99YGVPTsT1t": {
+      "prompt": "İnsanlar anlaşamadığında ve biri bir yasayı çiğnediğinde kim karar verir?",
+      "answer": "Mahkemeler",
+      "wrong": [
+       "Parlamento",
+       "Gazeteler",
+       "Bankalar"
+      ]
+     },
+     "GLnfikxAz3KJ": {
+      "prompt": "Yeni bir federal yasaya karşı bir referandum için kaç imza gerekir?",
+      "answer": "50.000",
+      "wrong": [
+       "500",
+       "5.000",
+       "1 milyon"
+      ]
+     },
+     "eF85h3vpnpMr": {
+      "prompt": "İnsanlar bir referandumla ne ister?",
+      "answer": "Bir yasa hakkında halk oylaması",
+      "wrong": [
+       "Yeni bir Federal Konsey",
+       "Yeni bir kanton",
+       "Daha uzun okul tatilleri"
+      ]
+     },
+     "JF9_gm49NfkA": {
+      "prompt": "Federal Yüksek Mahkeme hangi şehirdedir?",
+      "answer": "Lozan",
+      "wrong": [
+       "Bern",
+       "Zürih",
+       "Basel"
+      ]
+     },
+     "W_VbJv9d_b9h": {
+      "prompt": "İsviçre Konfederasyonu Başkanı görevde ne kadar kalır?",
+      "answer": "1 yıl",
+      "wrong": [
+       "4 yıl",
+       "7 yıl",
+       "Ömür boyu"
+      ]
+     },
+     "tazqflCEYBGI": {
+      "prompt": "Federal Anayasa'daki bir değişikliğin kabul edilmesi için ne gerekir?",
+      "answer": "Halktan ve kantonlardan evet",
+      "wrong": [
+       "Sadece Federal Konseyden evet",
+       "Sadece Parlamentodan evet",
+       "Sadece Bern şehrinden evet"
+      ]
+     },
+     "-zn-NZCUAXT_": {
+      "prompt": "Zürih kantonunun hükümetinin kaç üyesi vardır?",
+      "answer": "7",
+      "wrong": [
+       "2",
+       "26",
+       "180"
+      ]
+     },
+     "QAGdpUhtqZ4S": {
+      "prompt": "İsviçre'de kadınlar hangi yıldan beri federal oylamalarda ve seçimlerde oy kullanabiliyor?",
+      "answer": "1971",
+      "wrong": [
+       "1848",
+       "1918",
+       "2001"
+      ]
+     },
+     "cy4OjUD6XbN7": {
+      "prompt": "Bugünkü İsviçre federal devleti Federal Anayasa ile hangi yılda kuruldu?",
+      "answer": "1848",
+      "wrong": [
+       "1291",
+       "1648",
+       "1971"
+      ]
+     },
+     "I3EhIlDObegc": {
+      "prompt": "Hangi besin öğesi gram başına en çok enerjiyi verir?",
+      "answer": "Yağ",
+      "wrong": [
+       "Şeker",
+       "Protein",
+       "Su"
+      ]
+     },
+     "6OtpCopdVKhl": {
+      "prompt": "Hangi organ ince bağırsağa sindirim suyu verir ve insülin de yapar?",
+      "answer": "Pankreas",
+      "wrong": [
+       "Dalak",
+       "Akciğer",
+       "Mesane"
+      ]
+     },
+     "EUGdQADcDTzV": {
+      "prompt": "Yutkunurken yemeğin soluk borusuna kaçmasını önleyen parçaya ne denir?",
+      "answer": "Gırtlak kapağı",
+      "wrong": [
+       "Küçük dil",
+       "Bademcik",
+       "Kulak zarı"
+      ]
+     },
+     "CClG7nv4DvZb": {
+      "prompt": "Bağırsağın hangi küçük çıkıntısı iltihaplanabilir ve sonra çoğu zaman ameliyatla alınması gerekir?",
+      "answer": "Apandis",
+      "wrong": [
+       "Dalak",
+       "Bademcikler",
+       "Mesane"
+      ]
+     },
+     "zVrIpUJsYt4S": {
+      "prompt": "Kanın oksijen taşıyabilmesi için hangi minerale ihtiyacı vardır?",
+      "answer": "Demir",
+      "wrong": [
+       "Kalsiyum",
+       "Flor",
+       "İyot"
+      ]
+     },
+     "ym54aXUiJ7Yk": {
+      "prompt": "Derimiz güneş ışığının yardımıyla hangi vitamini yapar?",
+      "answer": "D vitamini",
+      "wrong": [
+       "C vitamini",
+       "A vitamini",
+       "B12 vitamini"
+      ]
+     },
+     "NGmckjY51VXQ": {
+      "prompt": "Vücut proteine en çok ne için ihtiyaç duyar?",
+      "answer": "Kas yapmak için",
+      "wrong": [
+       "Karanlıkta görmek için",
+       "Saç rengi için",
+       "Esnemek için"
+      ]
+     },
+     "ZScA6_EYNVvm": {
+      "prompt": "Lifli besinler ne işe yarar?",
+      "answer": "İyi bir sindirim için",
+      "wrong": [
+       "Güçlü dişler için",
+       "İyi görmek için",
+       "Hızlı enerji için"
+      ]
+     },
+     "7VgBVuSuQZm5": {
+      "prompt": "Bir paketin üzerindeki kilokalori (kcal) sana ne söyler?",
+      "answer": "Yiyeceğin ne kadar enerji verdiğini",
+      "wrong": [
+       "Paketin ne kadar ağır olduğunu",
+       "Ne kadar süre bozulmadığını",
+       "Kaç para olduğunu"
+      ]
+     },
+     "Pxxqnx5eKKVU": {
+      "prompt": "Bir çocuk günde yaklaşık ne kadar içmelidir?",
+      "answer": "Yaklaşık 1 ila 1,5 litre",
+      "wrong": [
+       "Yaklaşık 1 desilitre",
+       "Yaklaşık 10 litre",
+       "Yaklaşık 20 litre"
+      ]
+     },
+     "xumM6nPf97CC": {
+      "prompt": "Bir yemek midede yaklaşık ne kadar kalır?",
+      "answer": "Birkaç saat",
+      "wrong": [
+       "Birkaç saniye",
+       "Birkaç hafta",
+       "Koca bir yıl"
+      ]
+     },
+     "5pOnPuFwtEYK": {
+      "prompt": "Tuvalete gitmeden önce idrar nerede toplanır?",
+      "answer": "Mesanede",
+      "wrong": [
+       "Safra kesesinde",
+       "Midede",
+       "Akciğerlerde"
+      ]
+     },
+     "3LIyGLJOjouZ": {
+      "prompt": "Tuzlu su nedir?",
+      "answer": "Bir çözelti",
+      "wrong": [
+       "Saf bir madde",
+       "Bir gaz",
+       "Bir metal"
+      ]
+     },
+     "uEu96tqeUsC9": {
+      "prompt": "Bir sıvıdaki ağır parçacıkların dibe inmesini bekleyerek ayırmaya ne denir?",
+      "answer": "Çöktürme",
+      "wrong": [
+       "Damıtma",
+       "Buharlaşma",
+       "Erime"
+      ]
+     },
+     "OsDkXO7Ri6Zl": {
+      "prompt": "Hava nedir?",
+      "answer": "Farklı gazların bir karışımı",
+      "wrong": [
+       "Tek bir saf gaz",
+       "Bir sıvı",
+       "Bir metal"
+      ]
+     },
+     "6itzq1L9UW2L": {
+      "prompt": "Bir ateşin yanması için hangi üç şey gerekir?",
+      "answer": "Yakıt, oksijen ve ısı",
+      "wrong": [
+       "Su, kum ve hava",
+       "Odun, su ve buz",
+       "Işık, rüzgâr ve yağmur"
+      ]
+     },
+     "lwBrmRIKi_XW": {
+      "prompt": "Yangın battaniyesi küçük bir yangını nasıl söndürür?",
+      "answer": "Oksijeni keser",
+      "wrong": [
+       "Su bırakır",
+       "Ateşi üfler",
+       "Ateşi mıknatıslı yapar"
+      ]
+     },
+     "VERPgVBQC9hV": {
+      "prompt": "Tavada yanan yağı neden asla suyla söndürmemelisin?",
+      "answer": "Tehlikeli bir alev patlaması olur",
+      "wrong": [
+       "Su buza dönüşür",
+       "Yağ suya dönüşür",
+       "Hiçbir şey olmaz"
+      ]
+     },
+     "yWxZQpG7cgRh": {
+      "prompt": "Hangi metal oda sıcaklığında sıvıdır?",
+      "answer": "Cıva",
+      "wrong": [
+       "Demir",
+       "Bakır",
+       "Alüminyum"
+      ]
+     },
+     "Ix1kjONPVv1Q": {
+      "prompt": "Bir bardak suya durmadan şeker ekliyorsun. Bir noktada şeker dipte kalıyor. Neden?",
+      "answer": "Çözelti doymuştur",
+      "wrong": [
+       "Su buharlaşmıştır",
+       "Şeker kuma dönüşmüştür",
+       "Su donmuştur"
+      ]
+     },
+     "4NQUMtuXYXJP": {
+      "prompt": "Kesme şeker en hızlı hangisinde erir?",
+      "answer": "Sıcak çayda",
+      "wrong": [
+       "Soğuk suda",
+       "Buzlu suda",
+       "Yemeklik yağda"
+      ]
+     },
+     "dG8za6EP8uvU": {
+      "prompt": "Su hangi iki maddeden oluşur?",
+      "answer": "Hidrojen ve oksijen",
+      "wrong": [
+       "Azot ve karbon",
+       "Tuz ve şeker",
+       "Helyum ve demir"
+      ]
+     },
+     "3-sq1KIkgmfI": {
+      "prompt": "Siyah bir keçeli kalemin boyalarını süzgeç kâğıdı üzerinde hangi yöntem ayırır?",
+      "answer": "Kromatografi",
+      "wrong": [
+       "Damıtma",
+       "Eleme",
+       "Mıknatısla"
+      ]
+     },
+     "m6XeeFV7AOQ9": {
+      "prompt": "Tuzlu sudan içme suyu elde etmek için kaynatıp yeniden soğutarak ayırmaya ne denir?",
+      "answer": "Damıtma",
+      "wrong": [
+       "Süzme",
+       "Eleme",
+       "Ayıklama"
+      ]
+     },
+     "JknZW5mbODER": {
+      "prompt": "Sanayileşmenin başında fabrikaları ve lokomotifleri hangi makine çalıştırıyordu?",
+      "answer": "Buhar makinesi",
+      "wrong": [
+       "Elektrik motoru",
+       "Benzinli motor",
+       "Güneş pili"
+      ]
+     },
+     "maea91wjUk_f": {
+      "prompt": "1847'de tamamen İsviçre içinde çalışan ilk demiryolu nereden nereye gidiyordu?",
+      "answer": "Zürih'ten Baden'e",
+      "wrong": [
+       "Bern'den Thun'a",
+       "Cenevre'den Lozan'a",
+       "Basel'den Luzern'e"
+      ]
+     },
+     "wHmq2xcJwzHM": {
+      "prompt": "Bu ilk demiryolunun lakabı neydi?",
+      "answer": "Spanisch-Brötli-Bahn",
+      "wrong": [
+       "Glacier Express",
+       "Rigi Demiryolu",
+       "Gotthard Demiryolu"
+      ]
+     },
+     "S75NBJzpgLP1": {
+      "prompt": "19. yüzyılda Zürih Oberland bölgesinde hangi sanayi özellikle önemliydi?",
+      "answer": "Tekstil sanayisi",
+      "wrong": [
+       "Otomobil sanayisi",
+       "Bilgisayar sanayisi",
+       "Petrol sanayisi"
+      ]
+     },
+     "CvDyIeuzEJwO": {
+      "prompt": "İlk iplik fabrikaları neden çoğu zaman nehir kenarına kurulurdu?",
+      "answer": "Su gücü makineleri çalıştırırdı",
+      "wrong": [
+       "İşçiler yüzmeyi severdi",
+       "Balığa ihtiyaç vardı",
+       "Müşterileri tekneler getirirdi"
+      ]
+     },
+     "yL0p3JxSOYuS": {
+      "prompt": "Sanayileşmenin başında birçok fabrikada olağan olan ama bugün yasak olan şey neydi?",
+      "answer": "Çocuk işçiliği",
+      "wrong": [
+       "Öğle araları",
+       "Pencereler",
+       "Merdivenler"
+      ]
+     },
+     "91w_vjZsm1x0": {
+      "prompt": "İlk Gotthard demiryolu tüneli ne zaman açıldı?",
+      "answer": "1882",
+      "wrong": [
+       "1782",
+       "1950",
+       "1991"
+      ]
+     },
+     "dOr4wvHlhK-K": {
+      "prompt": "Gotthard Temel Tüneli yaklaşık ne kadar uzundur?",
+      "answer": "57 km",
+      "wrong": [
+       "5 km",
+       "15 km",
+       "150 km"
+      ]
+     },
+     "rchSgrqGgOxx": {
+      "prompt": "19. yüzyılda demiryolu en çok neyi değiştirdi?",
+      "answer": "Yolculuk ve taşımacılık daha hızlı ve ucuz oldu",
+      "wrong": [
+       "İnsanlar yolculuk etmeyi bıraktı",
+       "Atlar büyüdü",
+       "Şehirler boşaldı"
+      ]
+     },
+     "25WbTIAUHjgJ": {
+      "prompt": "19. yüzyılda birçok insan neden köylerden şehirlere taşındı?",
+      "answer": "Fabrikalarda iş bulmak için",
+      "wrong": [
+       "Orada daha çok orman olduğu için",
+       "Çiftçi olmak için",
+       "Şehirler daha sakin olduğu için"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 6ª classe · Quiz 2",
+    "description": "60 domande per la 6ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-6-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "Eu0YYGHK-aLs": {
+      "prompt": "In quale continente si trova l'Egitto?",
+      "answer": "L'Africa",
+      "wrong": [
+       "L'Asia",
+       "L'Europa",
+       "L'America del Sud"
+      ]
+     },
+     "MCb_t8BZrg0U": {
+      "prompt": "Quale continente è coperto quasi tutto di ghiaccio?",
+      "answer": "L'Antartide",
+      "wrong": [
+       "L'Australia",
+       "L'Asia",
+       "L'America del Sud"
+      ]
+     },
+     "qqSVgrxgkJuz": {
+      "prompt": "Quale zona climatica si trova intorno all'equatore?",
+      "answer": "La zona tropicale",
+      "wrong": [
+       "La zona polare",
+       "La zona temperata",
+       "La zona subtropicale"
+      ]
+     },
+     "7NEJg8nHM2UH": {
+      "prompt": "In quale zona climatica si trova la Svizzera?",
+      "answer": "La zona temperata",
+      "wrong": [
+       "La zona tropicale",
+       "La zona polare",
+       "La zona subtropicale"
+      ]
+     },
+     "bF-WY2fsavCX": {
+      "prompt": "Dove si trova la foresta pluviale più grande della Terra?",
+      "answer": "Lungo il Rio delle Amazzoni",
+      "wrong": [
+       "Lungo il Nilo",
+       "Nel Sahara",
+       "In Groenlandia"
+      ]
+     },
+     "NF8itlRb_cLj": {
+      "prompt": "Qual è il fiume più lungo dell'Africa?",
+      "answer": "Il Nilo",
+      "wrong": [
+       "Il Congo",
+       "Il Niger",
+       "Lo Zambesi"
+      ]
+     },
+     "SJZbQ7UkgsSS": {
+      "prompt": "Qual è la montagna più alta della Terra?",
+      "answer": "L'Everest",
+      "wrong": [
+       "Il Kilimangiaro",
+       "Il Monte Bianco",
+       "L'Aconcagua"
+      ]
+     },
+     "kczqADgCYnJ7": {
+      "prompt": "Quale continente è anche un solo Paese?",
+      "answer": "L'Australia",
+      "wrong": [
+       "L'Africa",
+       "L'Europa",
+       "L'Asia"
+      ]
+     },
+     "TRrUMf5JmkyH": {
+      "prompt": "Quale catena di montagne forma una parte del confine tra Europa e Asia?",
+      "answer": "Gli Urali",
+      "wrong": [
+       "Le Alpi",
+       "I Pirenei",
+       "Le Ande"
+      ]
+     },
+     "5HI8ZfHT0NZg": {
+      "prompt": "Quale oceano si trova tra l'Europa e l'America?",
+      "answer": "L'Atlantico",
+      "wrong": [
+       "Il Pacifico",
+       "L'Oceano Indiano",
+       "L'Oceano Australe"
+      ]
+     },
+     "PHUce2GymB4o": {
+      "prompt": "A quale latitudine si trova il Polo Nord?",
+      "answer": "90° nord",
+      "wrong": [
+       "0°",
+       "45° nord",
+       "180° nord"
+      ]
+     },
+     "xU9KuL-VJqFT": {
+      "prompt": "Come si chiama la grande distesa d'erba in Africa dove vivono elefanti, giraffe e zebre?",
+      "answer": "La savana",
+      "wrong": [
+       "La taiga",
+       "La tundra",
+       "La foresta pluviale"
+      ]
+     },
+     "fryf2fcGUvhv": {
+      "prompt": "Come si chiama il parlamento svizzero?",
+      "answer": "Assemblea federale",
+      "wrong": [
+       "Consiglio federale",
+       "Tribunale federale",
+       "Landsgemeinde"
+      ]
+     },
+     "T-ptfmrbnlU-": {
+      "prompt": "Quanti membri ha il Consiglio degli Stati?",
+      "answer": "46",
+      "wrong": [
+       "200",
+       "26",
+       "7"
+      ]
+     },
+     "mYYUqgryHL1g": {
+      "prompt": "Quanti membri ha il parlamento del Cantone di Zurigo (Kantonsrat)?",
+      "answer": "180",
+      "wrong": [
+       "7",
+       "46",
+       "26"
+      ]
+     },
+     "sLDXCgG--NIt": {
+      "prompt": "Più o meno quante volte ci sono votazioni federali in Svizzera?",
+      "answer": "Circa quattro volte all'anno",
+      "wrong": [
+       "Due volte al mese",
+       "Ogni 10 anni",
+       "Solo ogni 4 anni con le elezioni"
+      ]
+     },
+     "oFVn9eomteST": {
+      "prompt": "Chi fa le leggi in Svizzera?",
+      "answer": "Il parlamento",
+      "wrong": [
+       "I tribunali",
+       "La polizia",
+       "Le scuole"
+      ]
+     },
+     "S99YGVPTsT1t": {
+      "prompt": "Chi decide quando delle persone litigano e qualcuno ha violato una legge?",
+      "answer": "I tribunali",
+      "wrong": [
+       "Il parlamento",
+       "I giornali",
+       "Le banche"
+      ]
+     },
+     "GLnfikxAz3KJ": {
+      "prompt": "Quante firme servono per un referendum contro una nuova legge federale?",
+      "answer": "50 000",
+      "wrong": [
+       "500",
+       "5000",
+       "1 milione"
+      ]
+     },
+     "eF85h3vpnpMr": {
+      "prompt": "Che cosa si chiede con un referendum?",
+      "answer": "Una votazione popolare su una legge",
+      "wrong": [
+       "Un nuovo Consiglio federale",
+       "Un nuovo Cantone",
+       "Vacanze scolastiche più lunghe"
+      ]
+     },
+     "JF9_gm49NfkA": {
+      "prompt": "In quale città ha sede il Tribunale federale?",
+      "answer": "Losanna",
+      "wrong": [
+       "Berna",
+       "Zurigo",
+       "Basilea"
+      ]
+     },
+     "W_VbJv9d_b9h": {
+      "prompt": "Per quanto tempo resta in carica il presidente o la presidente della Confederazione?",
+      "answer": "1 anno",
+      "wrong": [
+       "4 anni",
+       "7 anni",
+       "Tutta la vita"
+      ]
+     },
+     "tazqflCEYBGI": {
+      "prompt": "Di che cosa ha bisogno una modifica della Costituzione federale per essere accettata?",
+      "answer": "Di un sì del popolo e dei Cantoni",
+      "wrong": [
+       "Solo di un sì del Consiglio federale",
+       "Solo di un sì del parlamento",
+       "Solo di un sì della città di Berna"
+      ]
+     },
+     "-zn-NZCUAXT_": {
+      "prompt": "Quanti membri ha il governo del Cantone di Zurigo?",
+      "answer": "7",
+      "wrong": [
+       "2",
+       "26",
+       "180"
+      ]
+     },
+     "QAGdpUhtqZ4S": {
+      "prompt": "Da quale anno le donne in Svizzera possono votare ed eleggere a livello federale?",
+      "answer": "1971",
+      "wrong": [
+       "1848",
+       "1918",
+       "2001"
+      ]
+     },
+     "cy4OjUD6XbN7": {
+      "prompt": "In quale anno è stato fondato l'attuale Stato federale svizzero con la Costituzione federale?",
+      "answer": "1848",
+      "wrong": [
+       "1291",
+       "1648",
+       "1971"
+      ]
+     },
+     "I3EhIlDObegc": {
+      "prompt": "Quale sostanza nutritiva dà più energia per grammo?",
+      "answer": "I grassi",
+      "wrong": [
+       "Lo zucchero",
+       "Le proteine",
+       "L'acqua"
+      ]
+     },
+     "6OtpCopdVKhl": {
+      "prompt": "Quale organo versa un succo digestivo nell'intestino tenue e produce anche l'insulina?",
+      "answer": "Il pancreas",
+      "wrong": [
+       "La milza",
+       "Il polmone",
+       "La vescica"
+      ]
+     },
+     "EUGdQADcDTzV": {
+      "prompt": "Come si chiama la linguetta che chiude la trachea quando inghiottiamo?",
+      "answer": "L'epiglottide",
+      "wrong": [
+       "L'ugola",
+       "La tonsilla",
+       "Il timpano"
+      ]
+     },
+     "CClG7nv4DvZb": {
+      "prompt": "Quale piccola parte dell'intestino può infiammarsi e spesso va poi tolta con un'operazione?",
+      "answer": "L'appendice",
+      "wrong": [
+       "La milza",
+       "Le tonsille",
+       "La vescica"
+      ]
+     },
+     "zVrIpUJsYt4S": {
+      "prompt": "Di quale sale minerale ha bisogno il sangue per trasportare l'ossigeno?",
+      "answer": "Il ferro",
+      "wrong": [
+       "Il calcio",
+       "Il fluoro",
+       "Lo iodio"
+      ]
+     },
+     "ym54aXUiJ7Yk": {
+      "prompt": "Quale vitamina produce la nostra pelle con l'aiuto della luce del sole?",
+      "answer": "La vitamina D",
+      "wrong": [
+       "La vitamina C",
+       "La vitamina A",
+       "La vitamina B12"
+      ]
+     },
+     "NGmckjY51VXQ": {
+      "prompt": "A che cosa servono soprattutto le proteine al corpo?",
+      "answer": "A costruire i muscoli",
+      "wrong": [
+       "A vedere al buio",
+       "Al colore dei capelli",
+       "A sbadigliare"
+      ]
+     },
+     "ZScA6_EYNVvm": {
+      "prompt": "A che cosa servono le fibre alimentari?",
+      "answer": "A digerire bene",
+      "wrong": [
+       "Ad avere denti forti",
+       "A vedere bene",
+       "Ad avere energia veloce"
+      ]
+     },
+     "7VgBVuSuQZm5": {
+      "prompt": "Che cosa ti dicono le chilocalorie (kcal) su una confezione?",
+      "answer": "Quanta energia dà il cibo",
+      "wrong": [
+       "Quanto pesa la confezione",
+       "Quanto tempo si conserva",
+       "Quanto costa"
+      ]
+     },
+     "Pxxqnx5eKKVU": {
+      "prompt": "Più o meno quanto dovrebbe bere un bambino al giorno?",
+      "answer": "Circa 1-1,5 litri",
+      "wrong": [
+       "Circa 1 decilitro",
+       "Circa 10 litri",
+       "Circa 20 litri"
+      ]
+     },
+     "xumM6nPf97CC": {
+      "prompt": "Più o meno quanto tempo resta un pasto nello stomaco?",
+      "answer": "Qualche ora",
+      "wrong": [
+       "Qualche secondo",
+       "Qualche settimana",
+       "Un anno intero"
+      ]
+     },
+     "5pOnPuFwtEYK": {
+      "prompt": "Dove si raccoglie l'urina prima che andiamo in bagno?",
+      "answer": "Nella vescica",
+      "wrong": [
+       "Nella cistifellea",
+       "Nello stomaco",
+       "Nei polmoni"
+      ]
+     },
+     "3LIyGLJOjouZ": {
+      "prompt": "Che cos'è l'acqua salata?",
+      "answer": "Una soluzione",
+      "wrong": [
+       "Una sostanza pura",
+       "Un gas",
+       "Un metallo"
+      ]
+     },
+     "uEu96tqeUsC9": {
+      "prompt": "Come si chiama quando separi aspettando che le particelle pesanti di un liquido si depositino sul fondo?",
+      "answer": "La sedimentazione",
+      "wrong": [
+       "La distillazione",
+       "L'evaporazione",
+       "La fusione"
+      ]
+     },
+     "OsDkXO7Ri6Zl": {
+      "prompt": "Che cos'è l'aria?",
+      "answer": "Una miscela di gas diversi",
+      "wrong": [
+       "Un solo gas puro",
+       "Un liquido",
+       "Un metallo"
+      ]
+     },
+     "6itzq1L9UW2L": {
+      "prompt": "Di quali tre cose ha bisogno un fuoco?",
+      "answer": "Combustibile, ossigeno e calore",
+      "wrong": [
+       "Acqua, sabbia e aria",
+       "Legna, acqua e ghiaccio",
+       "Luce, vento e pioggia"
+      ]
+     },
+     "lwBrmRIKi_XW": {
+      "prompt": "Come spegne un piccolo fuoco una coperta antincendio?",
+      "answer": "Toglie l'ossigeno",
+      "wrong": [
+       "Libera acqua",
+       "Soffia via il fuoco",
+       "Rende il fuoco magnetico"
+      ]
+     },
+     "VERPgVBQC9hV": {
+      "prompt": "Perché non devi mai spegnere con l'acqua l'olio che brucia in padella?",
+      "answer": "Provoca una fiammata pericolosa",
+      "wrong": [
+       "L'acqua diventa ghiaccio",
+       "L'olio diventa acqua",
+       "Non succede niente"
+      ]
+     },
+     "yWxZQpG7cgRh": {
+      "prompt": "Quale metallo è liquido a temperatura ambiente?",
+      "answer": "Il mercurio",
+      "wrong": [
+       "Il ferro",
+       "Il rame",
+       "L'alluminio"
+      ]
+     },
+     "Ix1kjONPVv1Q": {
+      "prompt": "Continui ad aggiungere zucchero in un bicchiere d'acqua. A un certo punto resta sul fondo. Perché?",
+      "answer": "La soluzione è satura",
+      "wrong": [
+       "L'acqua è evaporata",
+       "Lo zucchero è diventato sabbia",
+       "L'acqua è gelata"
+      ]
+     },
+     "4NQUMtuXYXJP": {
+      "prompt": "Dove si scioglie più in fretta una zolletta di zucchero?",
+      "answer": "Nel tè caldo",
+      "wrong": [
+       "Nell'acqua fredda",
+       "Nell'acqua ghiacciata",
+       "Nell'olio da cucina"
+      ]
+     },
+     "dG8za6EP8uvU": {
+      "prompt": "Di quali due sostanze è fatta l'acqua?",
+      "answer": "Idrogeno e ossigeno",
+      "wrong": [
+       "Azoto e carbonio",
+       "Sale e zucchero",
+       "Elio e ferro"
+      ]
+     },
+     "3-sq1KIkgmfI": {
+      "prompt": "Quale metodo separa i colori di un pennarello nero sulla carta da filtro?",
+      "answer": "La cromatografia",
+      "wrong": [
+       "La distillazione",
+       "La setacciatura",
+       "Con una calamita"
+      ]
+     },
+     "m6XeeFV7AOQ9": {
+      "prompt": "Come si chiama il metodo per separare facendo bollire e poi raffreddare, per avere acqua potabile dall'acqua salata?",
+      "answer": "Distillazione",
+      "wrong": [
+       "Filtrazione",
+       "Setacciatura",
+       "Selezione"
+      ]
+     },
+     "JknZW5mbODER": {
+      "prompt": "Quale macchina faceva andare fabbriche e locomotive all'inizio dell'industrializzazione?",
+      "answer": "La macchina a vapore",
+      "wrong": [
+       "Il motore elettrico",
+       "Il motore a benzina",
+       "La cella solare"
+      ]
+     },
+     "maea91wjUk_f": {
+      "prompt": "Dove viaggiava nel 1847 la prima ferrovia tutta in Svizzera?",
+      "answer": "Da Zurigo a Baden",
+      "wrong": [
+       "Da Berna a Thun",
+       "Da Ginevra a Losanna",
+       "Da Basilea a Lucerna"
+      ]
+     },
+     "wHmq2xcJwzHM": {
+      "prompt": "Qual era il soprannome di quella prima ferrovia?",
+      "answer": "Spanisch-Brötli-Bahn",
+      "wrong": [
+       "Glacier Express",
+       "Ferrovia del Rigi",
+       "Ferrovia del Gottardo"
+      ]
+     },
+     "S75NBJzpgLP1": {
+      "prompt": "Quale industria era molto importante nell'Oberland zurighese nell'Ottocento?",
+      "answer": "L'industria tessile",
+      "wrong": [
+       "L'industria dell'auto",
+       "L'industria dei computer",
+       "L'industria del petrolio"
+      ]
+     },
+     "CvDyIeuzEJwO": {
+      "prompt": "Perché le prime filande erano spesso costruite sui fiumi?",
+      "answer": "La forza dell'acqua faceva andare le macchine",
+      "wrong": [
+       "Agli operai piaceva nuotare",
+       "Avevano bisogno di pesci",
+       "Le barche portavano i clienti"
+      ]
+     },
+     "yL0p3JxSOYuS": {
+      "prompt": "Che cosa era normale in molte fabbriche all'inizio dell'industrializzazione ed è vietato oggi?",
+      "answer": "Il lavoro minorile",
+      "wrong": [
+       "La pausa pranzo",
+       "Le finestre",
+       "Le scale"
+      ]
+     },
+     "91w_vjZsm1x0": {
+      "prompt": "Quando è stata aperta la prima galleria ferroviaria del San Gottardo?",
+      "answer": "1882",
+      "wrong": [
+       "1782",
+       "1950",
+       "1991"
+      ]
+     },
+     "dOr4wvHlhK-K": {
+      "prompt": "Più o meno quanto è lunga la galleria di base del San Gottardo?",
+      "answer": "57 km",
+      "wrong": [
+       "5 km",
+       "15 km",
+       "150 km"
+      ]
+     },
+     "rchSgrqGgOxx": {
+      "prompt": "Che cosa ha cambiato di più la ferrovia nell'Ottocento?",
+      "answer": "Viaggiare e trasportare merci diventò più veloce ed economico",
+      "wrong": [
+       "La gente smise di viaggiare",
+       "I cavalli diventarono più grandi",
+       "Le città si svuotarono"
+      ]
+     },
+     "25WbTIAUHjgJ": {
+      "prompt": "Perché nell'Ottocento molte persone si trasferirono dalla campagna in città?",
+      "answer": "Per trovare lavoro nelle fabbriche",
+      "wrong": [
+       "Perché lì c'era più bosco",
+       "Per diventare contadini",
+       "Perché le città erano più tranquille"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 6.º curso · Quiz 2",
+    "description": "60 preguntas para el 6.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-6-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "Eu0YYGHK-aLs": {
+      "prompt": "¿En qué continente está Egipto?",
+      "answer": "África",
+      "wrong": [
+       "Asia",
+       "Europa",
+       "América del Sur"
+      ]
+     },
+     "MCb_t8BZrg0U": {
+      "prompt": "¿Qué continente está cubierto casi del todo de hielo?",
+      "answer": "La Antártida",
+      "wrong": [
+       "Australia",
+       "Asia",
+       "América del Sur"
+      ]
+     },
+     "qqSVgrxgkJuz": {
+      "prompt": "¿Qué zona climática está alrededor del ecuador?",
+      "answer": "La zona tropical",
+      "wrong": [
+       "La zona polar",
+       "La zona templada",
+       "La zona subtropical"
+      ]
+     },
+     "7NEJg8nHM2UH": {
+      "prompt": "¿En qué zona climática está Suiza?",
+      "answer": "La zona templada",
+      "wrong": [
+       "La zona tropical",
+       "La zona polar",
+       "La zona subtropical"
+      ]
+     },
+     "bF-WY2fsavCX": {
+      "prompt": "¿Dónde está la selva tropical más grande de la Tierra?",
+      "answer": "En el Amazonas",
+      "wrong": [
+       "Junto al Nilo",
+       "En el Sahara",
+       "En Groenlandia"
+      ]
+     },
+     "NF8itlRb_cLj": {
+      "prompt": "¿Cuál es el río más largo de África?",
+      "answer": "El Nilo",
+      "wrong": [
+       "El Congo",
+       "El Níger",
+       "El Zambeze"
+      ]
+     },
+     "SJZbQ7UkgsSS": {
+      "prompt": "¿Cuál es la montaña más alta de la Tierra?",
+      "answer": "El Everest",
+      "wrong": [
+       "El Kilimanjaro",
+       "El Mont Blanc",
+       "El Aconcagua"
+      ]
+     },
+     "kczqADgCYnJ7": {
+      "prompt": "¿Qué continente es también un solo país?",
+      "answer": "Australia",
+      "wrong": [
+       "África",
+       "Europa",
+       "Asia"
+      ]
+     },
+     "TRrUMf5JmkyH": {
+      "prompt": "¿Qué cordillera forma parte de la frontera entre Europa y Asia?",
+      "answer": "Los Urales",
+      "wrong": [
+       "Los Alpes",
+       "Los Pirineos",
+       "Los Andes"
+      ]
+     },
+     "5HI8ZfHT0NZg": {
+      "prompt": "¿Qué océano está entre Europa y América?",
+      "answer": "El Atlántico",
+      "wrong": [
+       "El Pacífico",
+       "El océano Índico",
+       "El océano Antártico"
+      ]
+     },
+     "PHUce2GymB4o": {
+      "prompt": "¿En qué latitud está el Polo Norte?",
+      "answer": "90° norte",
+      "wrong": [
+       "0°",
+       "45° norte",
+       "180° norte"
+      ]
+     },
+     "xU9KuL-VJqFT": {
+      "prompt": "¿Cómo se llama la gran llanura de hierba de África donde viven elefantes, jirafas y cebras?",
+      "answer": "La sabana",
+      "wrong": [
+       "La taiga",
+       "La tundra",
+       "La selva tropical"
+      ]
+     },
+     "fryf2fcGUvhv": {
+      "prompt": "¿Cómo se llama el parlamento de Suiza?",
+      "answer": "Asamblea Federal",
+      "wrong": [
+       "Consejo Federal",
+       "Tribunal Supremo Federal",
+       "Landsgemeinde"
+      ]
+     },
+     "T-ptfmrbnlU-": {
+      "prompt": "¿Cuántos miembros tiene el Consejo de los Estados?",
+      "answer": "46",
+      "wrong": [
+       "200",
+       "26",
+       "7"
+      ]
+     },
+     "mYYUqgryHL1g": {
+      "prompt": "¿Cuántos miembros tiene el parlamento del cantón de Zurich (Kantonsrat)?",
+      "answer": "180",
+      "wrong": [
+       "7",
+       "46",
+       "26"
+      ]
+     },
+     "sLDXCgG--NIt": {
+      "prompt": "¿Más o menos cada cuánto hay días de votación federal en Suiza?",
+      "answer": "Unas cuatro veces al año",
+      "wrong": [
+       "Dos veces cada mes",
+       "Cada 10 años",
+       "Solo cada 4 años, con las elecciones"
+      ]
+     },
+     "oFVn9eomteST": {
+      "prompt": "¿Quién hace las leyes en Suiza?",
+      "answer": "El parlamento",
+      "wrong": [
+       "Los tribunales",
+       "La policía",
+       "Las escuelas"
+      ]
+     },
+     "S99YGVPTsT1t": {
+      "prompt": "¿Quién decide cuando hay una disputa y alguien ha incumplido una ley?",
+      "answer": "Los tribunales",
+      "wrong": [
+       "El parlamento",
+       "Los periódicos",
+       "Los bancos"
+      ]
+     },
+     "GLnfikxAz3KJ": {
+      "prompt": "¿Cuántas firmas necesita un referéndum contra una nueva ley federal?",
+      "answer": "50 000",
+      "wrong": [
+       "500",
+       "5000",
+       "1 millón"
+      ]
+     },
+     "eF85h3vpnpMr": {
+      "prompt": "¿Qué se pide con un referéndum?",
+      "answer": "Una votación popular sobre una ley",
+      "wrong": [
+       "Un nuevo Consejo Federal",
+       "Un nuevo cantón",
+       "Vacaciones escolares más largas"
+      ]
+     },
+     "JF9_gm49NfkA": {
+      "prompt": "¿En qué ciudad tiene su sede el Tribunal Supremo Federal?",
+      "answer": "Lausanne",
+      "wrong": [
+       "Bern",
+       "Zurich",
+       "Basel"
+      ]
+     },
+     "W_VbJv9d_b9h": {
+      "prompt": "¿Cuánto tiempo dura el cargo de presidente o presidenta de la Confederación Suiza?",
+      "answer": "1 año",
+      "wrong": [
+       "4 años",
+       "7 años",
+       "Toda la vida"
+      ]
+     },
+     "tazqflCEYBGI": {
+      "prompt": "¿Qué necesita un cambio de la Constitución Federal para ser aceptado?",
+      "answer": "Un sí del pueblo y de los cantones",
+      "wrong": [
+       "Solo un sí del Consejo Federal",
+       "Solo un sí del parlamento",
+       "Solo un sí de la ciudad de Bern"
+      ]
+     },
+     "-zn-NZCUAXT_": {
+      "prompt": "¿Cuántos miembros tiene el gobierno del cantón de Zurich?",
+      "answer": "7",
+      "wrong": [
+       "2",
+       "26",
+       "180"
+      ]
+     },
+     "QAGdpUhtqZ4S": {
+      "prompt": "¿Desde qué año pueden las mujeres en Suiza votar y elegir a nivel federal?",
+      "answer": "1971",
+      "wrong": [
+       "1848",
+       "1918",
+       "2001"
+      ]
+     },
+     "cy4OjUD6XbN7": {
+      "prompt": "¿En qué año se fundó el actual Estado federal suizo con la Constitución Federal?",
+      "answer": "1848",
+      "wrong": [
+       "1291",
+       "1648",
+       "1971"
+      ]
+     },
+     "I3EhIlDObegc": {
+      "prompt": "¿Qué nutriente da más energía por gramo?",
+      "answer": "La grasa",
+      "wrong": [
+       "El azúcar",
+       "La proteína",
+       "El agua"
+      ]
+     },
+     "6OtpCopdVKhl": {
+      "prompt": "¿Qué órgano echa jugo digestivo en el intestino delgado y además produce insulina?",
+      "answer": "El páncreas",
+      "wrong": [
+       "El bazo",
+       "El pulmón",
+       "La vejiga"
+      ]
+     },
+     "EUGdQADcDTzV": {
+      "prompt": "¿Cómo se llama la tapa que cierra el paso del aire cuando tragamos?",
+      "answer": "La epiglotis",
+      "wrong": [
+       "La úvula",
+       "La amígdala",
+       "El tímpano"
+      ]
+     },
+     "CClG7nv4DvZb": {
+      "prompt": "¿Qué pequeña bolsita del intestino se puede inflamar y entonces muchas veces hay que operar?",
+      "answer": "El apéndice",
+      "wrong": [
+       "El bazo",
+       "Las amígdalas",
+       "La vejiga"
+      ]
+     },
+     "zVrIpUJsYt4S": {
+      "prompt": "¿Qué mineral necesita la sangre para poder llevar oxígeno?",
+      "answer": "Hierro",
+      "wrong": [
+       "Calcio",
+       "Flúor",
+       "Yodo"
+      ]
+     },
+     "ym54aXUiJ7Yk": {
+      "prompt": "¿Qué vitamina fabrica nuestra piel con ayuda de la luz del sol?",
+      "answer": "Vitamina D",
+      "wrong": [
+       "Vitamina C",
+       "Vitamina A",
+       "Vitamina B12"
+      ]
+     },
+     "NGmckjY51VXQ": {
+      "prompt": "¿Para qué necesita el cuerpo sobre todo las proteínas?",
+      "answer": "Para formar músculos",
+      "wrong": [
+       "Para ver en la oscuridad",
+       "Para el color del pelo",
+       "Para bostezar"
+      ]
+     },
+     "ZScA6_EYNVvm": {
+      "prompt": "¿Para qué es buena la fibra de los alimentos?",
+      "answer": "Para hacer bien la digestión",
+      "wrong": [
+       "Para tener dientes fuertes",
+       "Para ver bien",
+       "Para tener energía rápida"
+      ]
+     },
+     "7VgBVuSuQZm5": {
+      "prompt": "¿Qué te dicen las kilocalorías (kcal) de un envase?",
+      "answer": "Cuánta energía da el alimento",
+      "wrong": [
+       "Cuánto pesa el envase",
+       "Cuánto tiempo se conserva",
+       "Cuánto cuesta"
+      ]
+     },
+     "Pxxqnx5eKKVU": {
+      "prompt": "¿Más o menos cuánto debería beber un niño al día?",
+      "answer": "Entre 1 y 1,5 litros",
+      "wrong": [
+       "Un decilitro",
+       "Unos 10 litros",
+       "Unos 20 litros"
+      ]
+     },
+     "xumM6nPf97CC": {
+      "prompt": "¿Más o menos cuánto tiempo se queda una comida en el estómago?",
+      "answer": "Unas horas",
+      "wrong": [
+       "Unos segundos",
+       "Unas semanas",
+       "Un año entero"
+      ]
+     },
+     "5pOnPuFwtEYK": {
+      "prompt": "¿Dónde se acumula la orina antes de ir al baño?",
+      "answer": "En la vejiga",
+      "wrong": [
+       "En la vesícula biliar",
+       "En el estómago",
+       "En los pulmones"
+      ]
+     },
+     "3LIyGLJOjouZ": {
+      "prompt": "¿Qué es el agua con sal?",
+      "answer": "Una disolución",
+      "wrong": [
+       "Una sustancia pura",
+       "Un gas",
+       "Un metal"
+      ]
+     },
+     "uEu96tqeUsC9": {
+      "prompt": "¿Cómo se llama separar esperando a que las partículas pesadas de un líquido se queden en el fondo?",
+      "answer": "Sedimentación",
+      "wrong": [
+       "Destilación",
+       "Evaporación",
+       "Fusión"
+      ]
+     },
+     "OsDkXO7Ri6Zl": {
+      "prompt": "¿Qué es el aire?",
+      "answer": "Una mezcla de distintos gases",
+      "wrong": [
+       "Un único gas puro",
+       "Un líquido",
+       "Un metal"
+      ]
+     },
+     "6itzq1L9UW2L": {
+      "prompt": "¿Qué tres cosas necesita un fuego?",
+      "answer": "Combustible, oxígeno y calor",
+      "wrong": [
+       "Agua, arena y aire",
+       "Madera, agua y hielo",
+       "Luz, viento y lluvia"
+      ]
+     },
+     "lwBrmRIKi_XW": {
+      "prompt": "¿Cómo apaga una manta ignífuga un fuego pequeño?",
+      "answer": "Le quita el oxígeno",
+      "wrong": [
+       "Suelta agua",
+       "Sopla el fuego",
+       "Vuelve magnético el fuego"
+      ]
+     },
+     "VERPgVBQC9hV": {
+      "prompt": "¿Por qué nunca debes apagar con agua el aceite que arde en una sartén?",
+      "answer": "Sale una llamarada peligrosa",
+      "wrong": [
+       "El agua se convierte en hielo",
+       "El aceite se convierte en agua",
+       "No pasa nada de nada"
+      ]
+     },
+     "yWxZQpG7cgRh": {
+      "prompt": "¿Qué metal es líquido a temperatura ambiente?",
+      "answer": "El mercurio",
+      "wrong": [
+       "El hierro",
+       "El cobre",
+       "El aluminio"
+      ]
+     },
+     "Ix1kjONPVv1Q": {
+      "prompt": "Echas cada vez más azúcar en un vaso de agua. En algún momento se queda en el fondo. ¿Por qué?",
+      "answer": "La disolución está saturada",
+      "wrong": [
+       "El agua se ha evaporado",
+       "El azúcar se ha vuelto arena",
+       "El agua se ha congelado"
+      ]
+     },
+     "4NQUMtuXYXJP": {
+      "prompt": "¿Dónde se disuelve más rápido un terrón de azúcar?",
+      "answer": "En té caliente",
+      "wrong": [
+       "En agua fría",
+       "En agua con hielo",
+       "En aceite de cocina"
+      ]
+     },
+     "dG8za6EP8uvU": {
+      "prompt": "¿De qué dos sustancias está hecha el agua?",
+      "answer": "Hidrógeno y oxígeno",
+      "wrong": [
+       "Nitrógeno y carbono",
+       "Sal y azúcar",
+       "Helio y hierro"
+      ]
+     },
+     "3-sq1KIkgmfI": {
+      "prompt": "¿Qué método separa los colores de un rotulador negro sobre papel de filtro?",
+      "answer": "La cromatografía",
+      "wrong": [
+       "Destilar",
+       "Tamizar",
+       "Con un imán"
+      ]
+     },
+     "m6XeeFV7AOQ9": {
+      "prompt": "¿Cómo se llama separar hirviendo y volviendo a enfriar, para sacar agua potable del agua salada?",
+      "answer": "Destilar",
+      "wrong": [
+       "Filtrar",
+       "Tamizar",
+       "Clasificar"
+      ]
+     },
+     "JknZW5mbODER": {
+      "prompt": "¿Qué máquina movía las fábricas y las locomotoras al principio de la industrialización?",
+      "answer": "La máquina de vapor",
+      "wrong": [
+       "El motor eléctrico",
+       "El motor de gasolina",
+       "La célula solar"
+      ]
+     },
+     "maea91wjUk_f": {
+      "prompt": "¿Por dónde circuló en 1847 el primer tren que iba solo por Suiza?",
+      "answer": "De Zurich a Baden",
+      "wrong": [
+       "De Bern a Thun",
+       "De Ginebra a Lausanne",
+       "De Basel a Lucerna"
+      ]
+     },
+     "wHmq2xcJwzHM": {
+      "prompt": "¿Qué apodo tenía ese primer tren?",
+      "answer": "Spanisch-Brötli-Bahn",
+      "wrong": [
+       "Glacier Express",
+       "Tren del Rigi",
+       "Tren del Gotthard"
+      ]
+     },
+     "S75NBJzpgLP1": {
+      "prompt": "¿Qué industria era muy importante en el Oberland de Zurich en el siglo XIX?",
+      "answer": "La industria textil",
+      "wrong": [
+       "La industria del automóvil",
+       "La industria informática",
+       "La industria del petróleo"
+      ]
+     },
+     "CvDyIeuzEJwO": {
+      "prompt": "¿Por qué las primeras hilanderías estaban muchas veces junto a los ríos?",
+      "answer": "La fuerza del agua movía las máquinas",
+      "wrong": [
+       "A los obreros les gustaba nadar",
+       "Necesitaban peces",
+       "Los barcos traían a los clientes"
+      ]
+     },
+     "yL0p3JxSOYuS": {
+      "prompt": "¿Qué había en muchas fábricas al principio de la industrialización que hoy está prohibido?",
+      "answer": "Trabajo infantil",
+      "wrong": [
+       "Pausas para comer",
+       "Ventanas",
+       "Escaleras"
+      ]
+     },
+     "91w_vjZsm1x0": {
+      "prompt": "¿Cuándo se abrió el primer túnel de tren del Gotthard?",
+      "answer": "1882",
+      "wrong": [
+       "1782",
+       "1950",
+       "1991"
+      ]
+     },
+     "dOr4wvHlhK-K": {
+      "prompt": "¿Más o menos cuánto mide el túnel de base del Gotthard?",
+      "answer": "57 km",
+      "wrong": [
+       "5 km",
+       "15 km",
+       "150 km"
+      ]
+     },
+     "rchSgrqGgOxx": {
+      "prompt": "¿Qué cambió más el tren en el siglo XIX?",
+      "answer": "Viajar y transportar se volvió más rápido y barato",
+      "wrong": [
+       "La gente dejó de viajar",
+       "Los caballos se hicieron más grandes",
+       "Las ciudades se quedaron vacías"
+      ]
+     },
+     "25WbTIAUHjgJ": {
+      "prompt": "¿Por qué mucha gente se fue del campo a las ciudades en el siglo XIX?",
+      "answer": "Para encontrar trabajo en las fábricas",
+      "wrong": [
+       "Porque allí había más bosque",
+       "Para hacerse campesinos",
+       "Porque las ciudades eran más tranquilas"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 6 класс · Викторина 2",
+    "description": "60 вопросов для 6 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-6-2-quiz": "Викторина 2"
+    },
+    "cards": {
+     "Eu0YYGHK-aLs": {
+      "prompt": "На каком континенте находится Египет?",
+      "answer": "Африка",
+      "wrong": [
+       "Азия",
+       "Европа",
+       "Южная Америка"
+      ]
+     },
+     "MCb_t8BZrg0U": {
+      "prompt": "Какой континент почти полностью покрыт льдом?",
+      "answer": "Антарктида",
+      "wrong": [
+       "Австралия",
+       "Азия",
+       "Южная Америка"
+      ]
+     },
+     "qqSVgrxgkJuz": {
+      "prompt": "Какой климатический пояс находится вокруг экватора?",
+      "answer": "Тропический пояс",
+      "wrong": [
+       "Полярный пояс",
+       "Умеренный пояс",
+       "Субтропический пояс"
+      ]
+     },
+     "7NEJg8nHM2UH": {
+      "prompt": "В каком климатическом поясе находится Швейцария?",
+      "answer": "Умеренный пояс",
+      "wrong": [
+       "Тропический пояс",
+       "Полярный пояс",
+       "Субтропический пояс"
+      ]
+     },
+     "bF-WY2fsavCX": {
+      "prompt": "Где находится самый большой тропический лес на Земле?",
+      "answer": "Вдоль Амазонки",
+      "wrong": [
+       "Вдоль Нила",
+       "В Сахаре",
+       "В Гренландии"
+      ]
+     },
+     "NF8itlRb_cLj": {
+      "prompt": "Какая река самая длинная в Африке?",
+      "answer": "Нил",
+      "wrong": [
+       "Конго",
+       "Нигер",
+       "Замбези"
+      ]
+     },
+     "SJZbQ7UkgsSS": {
+      "prompt": "Какая гора самая высокая на Земле?",
+      "answer": "Эверест",
+      "wrong": [
+       "Килиманджаро",
+       "Монблан",
+       "Аконкагуа"
+      ]
+     },
+     "kczqADgCYnJ7": {
+      "prompt": "Какой континент одновременно является одной страной?",
+      "answer": "Австралия",
+      "wrong": [
+       "Африка",
+       "Европа",
+       "Азия"
+      ]
+     },
+     "TRrUMf5JmkyH": {
+      "prompt": "Какие горы образуют часть границы между Европой и Азией?",
+      "answer": "Урал",
+      "wrong": [
+       "Альпы",
+       "Пиренеи",
+       "Анды"
+      ]
+     },
+     "5HI8ZfHT0NZg": {
+      "prompt": "Какой океан находится между Европой и Америкой?",
+      "answer": "Атлантический океан",
+      "wrong": [
+       "Тихий океан",
+       "Индийский океан",
+       "Южный океан"
+      ]
+     },
+     "PHUce2GymB4o": {
+      "prompt": "На какой широте находится Северный полюс?",
+      "answer": "90° северной широты",
+      "wrong": [
+       "0°",
+       "45° северной широты",
+       "180° северной широты"
+      ]
+     },
+     "xU9KuL-VJqFT": {
+      "prompt": "Как называется широкая травянистая равнина в Африке, где живут слоны, жирафы и зебры?",
+      "answer": "Саванна",
+      "wrong": [
+       "Тайга",
+       "Тундра",
+       "Дождевой лес"
+      ]
+     },
+     "fryf2fcGUvhv": {
+      "prompt": "Как называется парламент Швейцарии?",
+      "answer": "Федеральное собрание",
+      "wrong": [
+       "Федеральный совет",
+       "Федеральный верховный суд",
+       "Ландсгемайнде"
+      ]
+     },
+     "T-ptfmrbnlU-": {
+      "prompt": "Сколько членов в Совете кантонов?",
+      "answer": "46",
+      "wrong": [
+       "200",
+       "26",
+       "7"
+      ]
+     },
+     "mYYUqgryHL1g": {
+      "prompt": "Сколько членов в парламенте кантона Цюрих (Kantonsrat)?",
+      "answer": "180",
+      "wrong": [
+       "7",
+       "46",
+       "26"
+      ]
+     },
+     "sLDXCgG--NIt": {
+      "prompt": "Как часто примерно в Швейцарии бывают дни федеральных голосований?",
+      "answer": "Примерно четыре раза в год",
+      "wrong": [
+       "Два раза каждый месяц",
+       "Раз в 10 лет",
+       "Только раз в 4 года вместе с выборами"
+      ]
+     },
+     "oFVn9eomteST": {
+      "prompt": "Кто принимает законы в Швейцарии?",
+      "answer": "Парламент",
+      "wrong": [
+       "Суды",
+       "Полиция",
+       "Школы"
+      ]
+     },
+     "S99YGVPTsT1t": {
+      "prompt": "Кто решает, когда люди спорят и кто-то нарушил закон?",
+      "answer": "Суды",
+      "wrong": [
+       "Парламент",
+       "Газеты",
+       "Банки"
+      ]
+     },
+     "GLnfikxAz3KJ": {
+      "prompt": "Сколько подписей нужно для референдума против нового федерального закона?",
+      "answer": "50 000",
+      "wrong": [
+       "500",
+       "5000",
+       "1 миллион"
+      ]
+     },
+     "eF85h3vpnpMr": {
+      "prompt": "Чего требуют люди с помощью референдума?",
+      "answer": "Народного голосования по закону",
+      "wrong": [
+       "Нового Федерального совета",
+       "Нового кантона",
+       "Более длинных школьных каникул"
+      ]
+     },
+     "JF9_gm49NfkA": {
+      "prompt": "В каком городе находится Федеральный верховный суд?",
+      "answer": "Лозанна",
+      "wrong": [
+       "Берн",
+       "Цюрих",
+       "Базель"
+      ]
+     },
+     "W_VbJv9d_b9h": {
+      "prompt": "Сколько времени Президент Швейцарской Конфедерации остаётся в должности?",
+      "answer": "1 год",
+      "wrong": [
+       "4 года",
+       "7 лет",
+       "Всю жизнь"
+      ]
+     },
+     "tazqflCEYBGI": {
+      "prompt": "Что нужно, чтобы изменение Федеральной конституции было принято?",
+      "answer": "Согласие народа и кантонов",
+      "wrong": [
+       "Только согласие Федерального совета",
+       "Только согласие парламента",
+       "Только согласие города Берн"
+      ]
+     },
+     "-zn-NZCUAXT_": {
+      "prompt": "Сколько членов в правительстве кантона Цюрих?",
+      "answer": "7",
+      "wrong": [
+       "2",
+       "26",
+       "180"
+      ]
+     },
+     "QAGdpUhtqZ4S": {
+      "prompt": "С какого года женщины в Швейцарии могут участвовать в федеральных голосованиях и выборах?",
+      "answer": "1971",
+      "wrong": [
+       "1848",
+       "1918",
+       "2001"
+      ]
+     },
+     "cy4OjUD6XbN7": {
+      "prompt": "В каком году было основано нынешнее швейцарское федеративное государство с Федеральной конституцией?",
+      "answer": "1848",
+      "wrong": [
+       "1291",
+       "1648",
+       "1971"
+      ]
+     },
+     "I3EhIlDObegc": {
+      "prompt": "Какое питательное вещество даёт больше всего энергии на грамм?",
+      "answer": "Жир",
+      "wrong": [
+       "Сахар",
+       "Белок",
+       "Вода"
+      ]
+     },
+     "6OtpCopdVKhl": {
+      "prompt": "Какой орган выделяет пищеварительный сок в тонкую кишку и ещё вырабатывает инсулин?",
+      "answer": "Поджелудочная железа",
+      "wrong": [
+       "Селезёнка",
+       "Лёгкое",
+       "Мочевой пузырь"
+      ]
+     },
+     "EUGdQADcDTzV": {
+      "prompt": "Как называется клапан, который закрывает трахею, когда мы глотаем?",
+      "answer": "Надгортанник",
+      "wrong": [
+       "Язычок",
+       "Миндалина",
+       "Барабанная перепонка"
+      ]
+     },
+     "CClG7nv4DvZb": {
+      "prompt": "Какой маленький отросток кишечника может воспалиться, и тогда его часто удаляют на операции?",
+      "answer": "Аппендикс",
+      "wrong": [
+       "Селезёнка",
+       "Миндалины",
+       "Мочевой пузырь"
+      ]
+     },
+     "zVrIpUJsYt4S": {
+      "prompt": "Какой минерал нужен крови, чтобы переносить кислород?",
+      "answer": "Железо",
+      "wrong": [
+       "Кальций",
+       "Фтор",
+       "Йод"
+      ]
+     },
+     "ym54aXUiJ7Yk": {
+      "prompt": "Какой витамин наша кожа вырабатывает с помощью солнечного света?",
+      "answer": "Витамин D",
+      "wrong": [
+       "Витамин C",
+       "Витамин A",
+       "Витамин B12"
+      ]
+     },
+     "NGmckjY51VXQ": {
+      "prompt": "Для чего организму в основном нужен белок?",
+      "answer": "Чтобы строить мышцы",
+      "wrong": [
+       "Чтобы видеть в темноте",
+       "Для цвета волос",
+       "Чтобы зевать"
+      ]
+     },
+     "ZScA6_EYNVvm": {
+      "prompt": "Для чего полезны пищевые волокна?",
+      "answer": "Для хорошего пищеварения",
+      "wrong": [
+       "Для крепких зубов",
+       "Для хорошего зрения",
+       "Для быстрой энергии"
+      ]
+     },
+     "7VgBVuSuQZm5": {
+      "prompt": "О чём говорят килокалории (ккал) на упаковке?",
+      "answer": "Сколько энергии даёт продукт",
+      "wrong": [
+       "Сколько весит упаковка",
+       "Как долго продукт хранится",
+       "Сколько он стоит"
+      ]
+     },
+     "Pxxqnx5eKKVU": {
+      "prompt": "Сколько примерно должен выпивать ребёнок в день?",
+      "answer": "Примерно 1–1,5 литра",
+      "wrong": [
+       "Примерно 1 децилитр",
+       "Примерно 10 литров",
+       "Примерно 20 литров"
+      ]
+     },
+     "xumM6nPf97CC": {
+      "prompt": "Сколько примерно еда остаётся в желудке?",
+      "answer": "Несколько часов",
+      "wrong": [
+       "Несколько секунд",
+       "Несколько недель",
+       "Целый год"
+      ]
+     },
+     "5pOnPuFwtEYK": {
+      "prompt": "Где копится жидкость, прежде чем мы идём в туалет по-маленькому?",
+      "answer": "В мочевом пузыре",
+      "wrong": [
+       "В желчном пузыре",
+       "В желудке",
+       "В лёгких"
+      ]
+     },
+     "3LIyGLJOjouZ": {
+      "prompt": "Что такое солёная вода?",
+      "answer": "Раствор",
+      "wrong": [
+       "Чистое вещество",
+       "Газ",
+       "Металл"
+      ]
+     },
+     "uEu96tqeUsC9": {
+      "prompt": "Как называется разделение, когда ждёшь, пока тяжёлые частицы в жидкости опустятся на дно?",
+      "answer": "Отстаивание",
+      "wrong": [
+       "Дистилляция",
+       "Испарение",
+       "Плавление"
+      ]
+     },
+     "OsDkXO7Ri6Zl": {
+      "prompt": "Что такое воздух?",
+      "answer": "Смесь разных газов",
+      "wrong": [
+       "Один чистый газ",
+       "Жидкость",
+       "Металл"
+      ]
+     },
+     "6itzq1L9UW2L": {
+      "prompt": "Какие три вещи нужны огню?",
+      "answer": "Горючее, кислород и тепло",
+      "wrong": [
+       "Вода, песок и воздух",
+       "Дерево, вода и лёд",
+       "Свет, ветер и дождь"
+      ]
+     },
+     "lwBrmRIKi_XW": {
+      "prompt": "Как противопожарное покрывало тушит небольшой огонь?",
+      "answer": "Оно не пускает к огню кислород",
+      "wrong": [
+       "Оно выпускает воду",
+       "Оно задувает огонь",
+       "Оно делает огонь магнитным"
+      ]
+     },
+     "VERPgVBQC9hV": {
+      "prompt": "Почему горящее масло на сковороде никогда нельзя тушить водой?",
+      "answer": "Возникает опасная вспышка пламени",
+      "wrong": [
+       "Вода превращается в лёд",
+       "Масло превращается в воду",
+       "Ничего не происходит"
+      ]
+     },
+     "yWxZQpG7cgRh": {
+      "prompt": "Какой металл жидкий при комнатной температуре?",
+      "answer": "Ртуть",
+      "wrong": [
+       "Железо",
+       "Медь",
+       "Алюминий"
+      ]
+     },
+     "Ix1kjONPVv1Q": {
+      "prompt": "Ты всё добавляешь и добавляешь сахар в стакан воды. В какой-то момент он остаётся на дне. Почему?",
+      "answer": "Раствор насыщенный",
+      "wrong": [
+       "Вода испарилась",
+       "Сахар превратился в песок",
+       "Вода замёрзла"
+      ]
+     },
+     "4NQUMtuXYXJP": {
+      "prompt": "В чём быстрее всего растворится кусочек сахара?",
+      "answer": "В горячем чае",
+      "wrong": [
+       "В холодной воде",
+       "В ледяной воде",
+       "В растительном масле"
+      ]
+     },
+     "dG8za6EP8uvU": {
+      "prompt": "Из каких двух веществ состоят дождь, снег и лёд?",
+      "answer": "Водород и кислород",
+      "wrong": [
+       "Азот и углерод",
+       "Соль и сахар",
+       "Гелий и железо"
+      ]
+     },
+     "3-sq1KIkgmfI": {
+      "prompt": "Каким способом разделяют краски чёрного фломастера на фильтровальной бумаге?",
+      "answer": "Хроматография",
+      "wrong": [
+       "Дистилляция",
+       "Просеивание",
+       "С помощью магнита"
+      ]
+     },
+     "m6XeeFV7AOQ9": {
+      "prompt": "Как называется разделение кипячением и новым охлаждением, чтобы получить из солёной воды питьевую?",
+      "answer": "Дистилляция",
+      "wrong": [
+       "Фильтрация",
+       "Просеивание",
+       "Сортировка"
+      ]
+     },
+     "JknZW5mbODER": {
+      "prompt": "Какая машина приводила в движение фабрики и паровозы в начале индустриализации?",
+      "answer": "Паровая машина",
+      "wrong": [
+       "Электромотор",
+       "Бензиновый двигатель",
+       "Солнечная батарея"
+      ]
+     },
+     "maea91wjUk_f": {
+      "prompt": "Куда в 1847 году ходила первая железная дорога, проходившая полностью по Швейцарии?",
+      "answer": "Из Цюриха в Баден",
+      "wrong": [
+       "Из Берна в Тун",
+       "Из Женевы в Лозанну",
+       "Из Базеля в Люцерн"
+      ]
+     },
+     "wHmq2xcJwzHM": {
+      "prompt": "Какое прозвище было у этой первой железной дороги?",
+      "answer": "Spanisch-Brötli-Bahn",
+      "wrong": [
+       "Glacier Express",
+       "Железная дорога на Риги",
+       "Готтардская железная дорога"
+      ]
+     },
+     "S75NBJzpgLP1": {
+      "prompt": "Какая промышленность была особенно важна в Цюрихском Оберланде в XIX веке?",
+      "answer": "Текстильная промышленность",
+      "wrong": [
+       "Автомобильная промышленность",
+       "Компьютерная промышленность",
+       "Нефтяная промышленность"
+      ]
+     },
+     "CvDyIeuzEJwO": {
+      "prompt": "Почему первые прядильные фабрики часто строили у рек?",
+      "answer": "Сила воды приводила в движение машины",
+      "wrong": [
+       "Рабочие любили купаться",
+       "Нужна была рыба",
+       "Лодки привозили покупателей"
+      ]
+     },
+     "yL0p3JxSOYuS": {
+      "prompt": "Что было обычным на многих фабриках в начале индустриализации, а сегодня запрещено?",
+      "answer": "Детский труд",
+      "wrong": [
+       "Обеденные перерывы",
+       "Окна",
+       "Лестницы"
+      ]
+     },
+     "91w_vjZsm1x0": {
+      "prompt": "Когда открыли первый Готтардский железнодорожный тоннель?",
+      "answer": "1882",
+      "wrong": [
+       "1782",
+       "1950",
+       "1991"
+      ]
+     },
+     "dOr4wvHlhK-K": {
+      "prompt": "Какой примерно длины Готтардский базисный тоннель?",
+      "answer": "57 км",
+      "wrong": [
+       "5 км",
+       "15 км",
+       "150 км"
+      ]
+     },
+     "rchSgrqGgOxx": {
+      "prompt": "Что железная дорога изменила больше всего в XIX веке?",
+      "answer": "Поездки и перевозки стали быстрее и дешевле",
+      "wrong": [
+       "Люди перестали путешествовать",
+       "Лошади стали больше",
+       "Города опустели"
+      ]
+     },
+     "25WbTIAUHjgJ": {
+      "prompt": "Почему в XIX веке многие люди переезжали из деревни в города?",
+      "answer": "Чтобы найти работу на фабриках",
+      "wrong": [
+       "Потому что там было больше леса",
+       "Чтобы стать крестьянами",
+       "Потому что в городах было тише"
+      ]
+     }
+    }
    }
   }
  }

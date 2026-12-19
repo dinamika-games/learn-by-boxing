@@ -65,7 +65,7 @@ The content is organized in **decks** (a subject, e.g. "Capitals of Europe"), ea
 A card has a **prompt**, its right **answer**, and optionally **wrong answers** of its own (the look-alikes and the typical mistakes); the game shows those first and fills the other punches with the answers of the other cards of the level.
 
 The library comes with a few decks: hiragana and katakana (row by row, then the dakuten, the combinations and whole words), the times tables (2, then 4, then 6 answers), the capitals of Europe, and the flags of the world (the flag is shown, the country is the answer; the flags are small SVG pictures inside the deck, drawn for it, so it works offline).
-And quizzes of "Mensch und Umwelt" (NMG, Lehrplan 21) for the primary school in the canton of Zurich, three of 60 questions per grade, in English, German and French: each is one level, open from the start, made for sparring; the questions are in `scripts/mu-source/` (no famous people as answers).
+And quizzes of "Mensch und Umwelt" (NMG, Lehrplan 21) for the primary school in the canton of Zurich, three of 60 questions per grade, in English, German, French, Bosnian/Croatian/Serbian, Albanian, Turkish, Italian, Spanish and Russian (the languages besides English and German are drafts made with Claude): each is one level, open from the start, made for sparring; the questions are in `scripts/mu-source/` (no famous people as answers).
 They are loaded on the first start; load them again from the library to reset them.
 
 ### Flashcards

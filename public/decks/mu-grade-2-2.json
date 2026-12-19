@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 2. razred · Kviz 2",
+    "description": "60 pitanja za 2. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-2-2-quiz": "Kviz 2"
+    },
+    "cards": {
+     "srw75q_-DOIg": {
+      "prompt": "Koje voće ima tvrdu košticu u sredini?",
+      "answer": "Trešnja",
+      "wrong": [
+       "Banana",
+       "Jagoda",
+       "Malina"
+      ]
+     },
+     "qsRncZM00vb5": {
+      "prompt": "Što se u školi često sije na vlažnu vatu jer brzo klija?",
+      "answer": "Kres salata",
+      "wrong": [
+       "Krumpir",
+       "Lukovice tulipana",
+       "Kesteni"
+      ]
+     },
+     "GzNKjNYy0IFS": {
+      "prompt": "Koje su boje listovi ljeti najčešće?",
+      "answer": "Zeleni",
+      "wrong": [
+       "Plavi",
+       "Crni",
+       "Bijeli"
+      ]
+     },
+     "9mJEKX0j7zn5": {
+      "prompt": "Što u proljeće vidiš na grančicama prije nego što izađe lišće?",
+      "answer": "Pupoljke",
+      "wrong": [
+       "Plodove",
+       "Šišarke",
+       "Orahe"
+      ]
+     },
+     "ClTq6ugTBuXM": {
+      "prompt": "Što izraste iz cvijeta na jabuci?",
+      "answer": "Jabuka",
+      "wrong": [
+       "List",
+       "Korijen",
+       "Grana"
+      ]
+     },
+     "1BI3lT9Yzp4d": {
+      "prompt": "Koja biljka ima mnogo grana odmah od tla i manja je od stabla?",
+      "answer": "Grm",
+      "wrong": [
+       "Jela",
+       "Trava",
+       "Mahovina"
+      ]
+     },
+     "RDtn7Gyb5Dog": {
+      "prompt": "Koji žuti proljetni cvijet izgleda kao mala truba?",
+      "answer": "Narcis",
+      "wrong": [
+       "Visibaba",
+       "Tratinčica",
+       "Različak"
+      ]
+     },
+     "Mfhxasf90E_k": {
+      "prompt": "Kojim redom idu dijelovi cvijeta odozdo prema gore?",
+      "answer": "Korijen, stabljika, list, cvijet",
+      "wrong": [
+       "Cvijet, korijen, list, stabljika",
+       "List, cvijet, korijen, stabljika",
+       "Stabljika, cvijet, korijen, list"
+      ]
+     },
+     "uVxwl4JrQplZ": {
+      "prompt": "Što štiti deblo kao koža?",
+      "answer": "Kora",
+      "wrong": [
+       "Listovi",
+       "Korijenje",
+       "Cvjetovi"
+      ]
+     },
+     "jtC1qWM-DNme": {
+      "prompt": "Koji crveni cvijet često raste na rubu žitnih polja?",
+      "answer": "Mak",
+      "wrong": [
+       "Visibaba",
+       "Tratinčica",
+       "Narcis"
+      ]
+     },
+     "8M4Fe7lHRZ9_": {
+      "prompt": "U koje godišnje doba cvjetaju trešnje?",
+      "answer": "U proljeće",
+      "wrong": [
+       "Ljeti",
+       "U jesen",
+       "Zimi"
+      ]
+     },
+     "o9pVCHJgb_hF": {
+      "prompt": "Koliko listića ima djetelina za sreću?",
+      "answer": "4",
+      "wrong": [
+       "3",
+       "2",
+       "6"
+      ]
+     },
+     "Aw2aCL5fLVeM": {
+      "prompt": "Što od ovoga je voće?",
+      "answer": "Kruška",
+      "wrong": [
+       "Krumpir",
+       "Mrkva",
+       "Luk"
+      ]
+     },
+     "17X7lDrxDItQ": {
+      "prompt": "Od kojeg povrća ti suze oči kad ga režeš?",
+      "answer": "Luk",
+      "wrong": [
+       "Krastavac",
+       "Zelena salata",
+       "Mrkva"
+      ]
+     },
+     "1lwnmZ-a6CR4": {
+      "prompt": "Koliko porcija voća i povrća trebaš jesti svaki dan?",
+      "answer": "5",
+      "wrong": [
+       "1",
+       "15",
+       "30"
+      ]
+     },
+     "ebhZo1R5cm-N": {
+      "prompt": "Kada je bolje ostati kod kuće u krevetu?",
+      "answer": "Kad imaš temperaturu",
+      "wrong": [
+       "Kad pada kiša",
+       "Kad si gladan",
+       "Ponedjeljkom"
+      ]
+     },
+     "jkmj7RNx7Lvt": {
+      "prompt": "Od čega se pravi džem?",
+      "answer": "Od voća i šećera",
+      "wrong": [
+       "Od mlijeka i soli",
+       "Od brašna i jaja",
+       "Od krumpira"
+      ]
+     },
+     "mQtPLPTCrzeP": {
+      "prompt": "Od čega se prave tjestenine poput špageta?",
+      "answer": "Od pšenice",
+      "wrong": [
+       "Od krumpira",
+       "Od jabuka",
+       "Od mlijeka"
+      ]
+     },
+     "wsg9yAgCVdX8": {
+      "prompt": "Od čega se pravi brašno?",
+      "answer": "Od žita",
+      "wrong": [
+       "Od mlijeka",
+       "Od soli",
+       "Od jaja"
+      ]
+     },
+     "xIocbF2H6kC8": {
+      "prompt": "Zašto ti svake noći treba dovoljno sna?",
+      "answer": "Da se tijelo odmori i oporavi",
+      "wrong": [
+       "Da ti kosa naraste duža",
+       "Da ogladniš",
+       "Da padne mrak"
+      ]
+     },
+     "XA3iwy4_zq1d": {
+      "prompt": "Čega ima puno u koli i ledenom čaju?",
+      "answer": "Šećera",
+      "wrong": [
+       "Soli",
+       "Papra",
+       "Brašna"
+      ]
+     },
+     "_JaQeyQrIjxp": {
+      "prompt": "Što ti treba da te čitanje ne zamara za oči?",
+      "answer": "Dovoljno svjetla",
+      "wrong": [
+       "Sunčane naočale",
+       "Glasna glazba",
+       "Šešir"
+      ]
+     },
+     "OuzVst95dMTN": {
+      "prompt": "Zašto peremo voće prije jela?",
+      "answer": "Da uklonimo prljavštinu",
+      "wrong": [
+       "Da bude slađe",
+       "Da bude veće",
+       "Da bude šarenije"
+      ]
+     },
+     "edYO8kPNqOOM": {
+      "prompt": "Zašto je kretanje zdravo?",
+      "answer": "Jača mišiće i srce",
+      "wrong": [
+       "Umara oči",
+       "Produžuje kosu",
+       "Izbjeljuje zube"
+      ]
+     },
+     "eITErZlNNtNP": {
+      "prompt": "Kako se zove bijeli smrznuti sloj na travi u hladna jutra?",
+      "answer": "Inje",
+      "wrong": [
+       "Rosa",
+       "Tuča",
+       "Magla"
+      ]
+     },
+     "NByEYzxfWdAG": {
+      "prompt": "Odakle dolazi kiša?",
+      "answer": "Iz oblaka",
+      "wrong": [
+       "Sa sunca",
+       "S mjeseca",
+       "S planina"
+      ]
+     },
+     "hXeP5f61bGYw": {
+      "prompt": "Kada nebo često postane narančasto i crveno?",
+      "answer": "Pri zalasku sunca",
+      "wrong": [
+       "U podne",
+       "U ponoć",
+       "U magli"
+      ]
+     },
+     "yrUCucdgywWn": {
+      "prompt": "Gdje si siguran za vrijeme grmljavine?",
+      "answer": "U kući",
+      "wrong": [
+       "Pod usamljenim stablom",
+       "Dok plivaš u jezeru",
+       "Na vrhu brda"
+      ]
+     },
+     "KvZOvp5CiMB_": {
+      "prompt": "Što ljudi u jesen rado puštaju kad puše vjetar?",
+      "answer": "Zmaja",
+      "wrong": [
+       "Sanjke",
+       "Lopatu",
+       "Vijaču"
+      ]
+     },
+     "hvPG0Lryj9ff": {
+      "prompt": "Kako se zovu male kapi vode na travi ujutro?",
+      "answer": "Rosa",
+      "wrong": [
+       "Tuča",
+       "Magla",
+       "Snijeg"
+      ]
+     },
+     "XD95_Q2hPgqr": {
+      "prompt": "U koje su godišnje doba dani najduži?",
+      "answer": "Ljeti",
+      "wrong": [
+       "Zimi",
+       "U jesen",
+       "U proljeće"
+      ]
+     },
+     "Epkp8GFGj06S": {
+      "prompt": "Što vidiš na noćnom nebu?",
+      "answer": "Mjesec i zvijezde",
+      "wrong": [
+       "Dugu",
+       "Podnevno sunce",
+       "Leptire"
+      ]
+     },
+     "peY67apLkX_k": {
+      "prompt": "Po čemu često vidiš da će uskoro grmljavina?",
+      "answer": "Tamni, visoki oblaci",
+      "wrong": [
+       "Duga",
+       "Mnogo zvijezda",
+       "Vedro plavo nebo"
+      ]
+     },
+     "iu66e5hyJ1US": {
+      "prompt": "Kako zovemo jako snažan vjetar?",
+      "answer": "Oluja",
+      "wrong": [
+       "Magla",
+       "Rosa",
+       "Inje"
+      ]
+     },
+     "ScoaI1txwAkK": {
+      "prompt": "Što mjerimo u stupnjevima, na primjer 20 stupnjeva?",
+      "answer": "Temperaturu",
+      "wrong": [
+       "Dužinu",
+       "Težinu",
+       "Vrijeme"
+      ]
+     },
+     "Tx5yFvrpfXaW": {
+      "prompt": "Koja boja nije u dugi?",
+      "answer": "Crna",
+      "wrong": [
+       "Crvena",
+       "Žuta",
+       "Zelena"
+      ]
+     },
+     "FRyL-EpdGZa4": {
+      "prompt": "Kako se zove mladunče ovce?",
+      "answer": "Janje",
+      "wrong": [
+       "Ždrijebe",
+       "Tele",
+       "Štene"
+      ]
+     },
+     "2Zqju10LpTbV": {
+      "prompt": "Kako se zove mladunče svinje?",
+      "answer": "Prase",
+      "wrong": [
+       "Janje",
+       "Ždrijebe",
+       "Jare"
+      ]
+     },
+     "r2GiQqlgJhiC": {
+      "prompt": "Gdje su krave na farmi zimi?",
+      "answer": "U štali",
+      "wrong": [
+       "U gnijezdu",
+       "U jazbini",
+       "U ribnjaku"
+      ]
+     },
+     "OkZuTbMRX_JI": {
+      "prompt": "Što se pravi od vrhnja?",
+      "answer": "Maslac",
+      "wrong": [
+       "Kruh",
+       "Med",
+       "Šećer"
+      ]
+     },
+     "AkBsYXxcur9n": {
+      "prompt": "Koji stroj vuče plug po polju?",
+      "answer": "Traktor",
+      "wrong": [
+       "Bager",
+       "Dizalica",
+       "Tramvaj"
+      ]
+     },
+     "rhVkH9RfmwqC": {
+      "prompt": "Od čega se prave kokice?",
+      "answer": "Od kukuruza",
+      "wrong": [
+       "Od riže",
+       "Od pšenice",
+       "Od graška"
+      ]
+     },
+     "iPFDdQwSRwTi": {
+      "prompt": "Što se pravi od jabuka?",
+      "answer": "Sok od jabuke",
+      "wrong": [
+       "Sir",
+       "Jogurt",
+       "Kruh"
+      ]
+     },
+     "6O46YJ6nfZHY": {
+      "prompt": "Što seljak ljeti pravi od trave s livade?",
+      "answer": "Sijeno",
+      "wrong": [
+       "Brašno",
+       "Vunu",
+       "Šećer"
+      ]
+     },
+     "Bi5cCxREfk2X": {
+      "prompt": "Gdje možeš kupiti povrće izravno od seljaka?",
+      "answer": "U trgovini na farmi",
+      "wrong": [
+       "U ljekarni",
+       "Na kiosku na stanici",
+       "U knjižnici"
+      ]
+     },
+     "D3BCu_ixnF79": {
+      "prompt": "Kako se zove mužjak u kokošinjcu?",
+      "answer": "Pijetao",
+      "wrong": [
+       "Pile",
+       "Kokoš",
+       "Guska"
+      ]
+     },
+     "xr1XBsVTC3Iv": {
+      "prompt": "Kamo ljeti idu mnoge krave?",
+      "answer": "Gore na planinski pašnjak",
+      "wrong": [
+       "Na jezero na kupanje",
+       "U grad",
+       "U zoološki vrt"
+      ]
+     },
+     "sM4wOHF1l0r-": {
+      "prompt": "Što je fondue?",
+      "answer": "Otopljeni sir",
+      "wrong": [
+       "Kolač",
+       "Kobasica",
+       "Salata"
+      ]
+     },
+     "nratvcp7DsOd": {
+      "prompt": "Kako u Zürichu prelaziš jezero?",
+      "answer": "Brodom",
+      "wrong": [
+       "Tramvajem",
+       "Biciklom",
+       "Vlakom"
+      ]
+     },
+     "mgxyN8qjGrvJ": {
+      "prompt": "Tko popravlja pokvaren bicikl?",
+      "answer": "Serviser",
+      "wrong": [
+       "Pekar",
+       "Dimnjačar",
+       "Zubar"
+      ]
+     },
+     "JOf6GXIf7bzj": {
+      "prompt": "Kako se u Zürichu stari papir iznosi na ulicu?",
+      "answer": "Svezan u snop špagom",
+      "wrong": [
+       "Rasut na vjetru",
+       "U plastičnoj vrećici",
+       "Mokar u kutiji"
+      ]
+     },
+     "WSQIAsdYHJnK": {
+      "prompt": "Što radiš s odjećom koja ti je mala, ali je još dobra?",
+      "answer": "Pokloniš je ili daš u sakupljanje odjeće",
+      "wrong": [
+       "Baciš je u jezero",
+       "Spališ je",
+       "Staviš je na kompost"
+      ]
+     },
+     "AvLwXBt68AlP": {
+      "prompt": "Tko čisti čađu u kućama?",
+      "answer": "Dimnjačar",
+      "wrong": [
+       "Poštar",
+       "Pekar",
+       "Frizer"
+      ]
+     },
+     "jptqYntvy1ne": {
+      "prompt": "Tko se brine o cvijeću i drveću u parku?",
+      "answer": "Vrtlar",
+      "wrong": [
+       "Pilot",
+       "Liječnik",
+       "Kuhar"
+      ]
+     },
+     "mA_BZDAgIVhd": {
+      "prompt": "Tko upravlja vlakom?",
+      "answer": "Strojovođa",
+      "wrong": [
+       "Pilot",
+       "Kapetan broda",
+       "Pekar"
+      ]
+     },
+     "fP3BEnccjpxW": {
+      "prompt": "Kako se zovu ljudi koji žive u Zürichu?",
+      "answer": "Zürišani",
+      "wrong": [
+       "Bernčani",
+       "Bazelčani",
+       "Ženevljani"
+      ]
+     },
+     "k5sRFRYw1BNS": {
+      "prompt": "Zašto razvrstavamo otpad?",
+      "answer": "Da se može reciklirati",
+      "wrong": [
+       "Da ljepše izgleda",
+       "Da bude teži",
+       "Da kamion za smeće ne dođe"
+      ]
+     },
+     "ir9PZglGVGn9": {
+      "prompt": "Kamo idu prazne limenke od pića?",
+      "answer": "U sakupljanje aluminija",
+      "wrong": [
+       "U kompost",
+       "U sakupljanje papira",
+       "U šumu"
+      ]
+     },
+     "fx88Q7wuch-P": {
+      "prompt": "Što radi policajka na cesti?",
+      "answer": "Upravlja prometom",
+      "wrong": [
+       "Peče kruh",
+       "Šiša kosu",
+       "Muze krave"
+      ]
+     },
+     "cpc2JO9KgcxZ": {
+      "prompt": "Gdje u Zürichu možeš vidjeti slonove i pingvine?",
+      "answer": "U zoološkom vrtu",
+      "wrong": [
+       "Na bazenu",
+       "Na glavnom kolodvoru",
+       "U knjižnici"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 2-të · Kuiz 2",
+    "description": "60 pyetje për klasën e 2-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-2-2-quiz": "Kuiz 2"
+    },
+    "cards": {
+     "srw75q_-DOIg": {
+      "prompt": "Cila frutë ka një bërthamë të fortë në mes?",
+      "answer": "Qershia",
+      "wrong": [
+       "Banania",
+       "Luleshtrydhja",
+       "Mjedra"
+      ]
+     },
+     "qsRncZM00vb5": {
+      "prompt": "Çfarë mbillet shpesh në shkollë mbi pambuk të lagur, sepse mbin shpejt?",
+      "answer": "Lakërishtja",
+      "wrong": [
+       "Patatet",
+       "Qepujkat e tulipanit",
+       "Gështenjat"
+      ]
+     },
+     "GzNKjNYy0IFS": {
+      "prompt": "Çfarë ngjyre kanë gjethet në verë në shumicën e kohës?",
+      "answer": "Të gjelbra",
+      "wrong": [
+       "Blu",
+       "Të zeza",
+       "Të bardha"
+      ]
+     },
+     "9mJEKX0j7zn5": {
+      "prompt": "Çfarë sheh në degë në pranverë para se të dalin gjethet?",
+      "answer": "Sythat",
+      "wrong": [
+       "Frutat",
+       "Boçet e pishës",
+       "Arrat"
+      ]
+     },
+     "ClTq6ugTBuXM": {
+      "prompt": "Çfarë rritet nga lulja e një molle?",
+      "answer": "Një mollë",
+      "wrong": [
+       "Një gjethe",
+       "Një rrënjë",
+       "Një degë"
+      ]
+     },
+     "1BI3lT9Yzp4d": {
+      "prompt": "Cila bimë ka shumë degë që nga toka dhe është më e vogël se një pemë?",
+      "answer": "Një shkurre",
+      "wrong": [
+       "Një bredh",
+       "Bari",
+       "Myshku"
+      ]
+     },
+     "RDtn7Gyb5Dog": {
+      "prompt": "Cila lule e verdhë pranvere duket si një trumbetë e vogël?",
+      "answer": "Narcisi",
+      "wrong": [
+       "Luleborë",
+       "Margarita",
+       "Lulegruri"
+      ]
+     },
+     "Mfhxasf90E_k": {
+      "prompt": "Cilat janë pjesët e një luleje nga poshtë lart?",
+      "answer": "Rrënja, kërcelli, gjethja, lulja",
+      "wrong": [
+       "Lulja, rrënja, gjethja, kërcelli",
+       "Gjethja, lulja, rrënja, kërcelli",
+       "Kërcelli, lulja, rrënja, gjethja"
+      ]
+     },
+     "uVxwl4JrQplZ": {
+      "prompt": "Çfarë e mbron trungun e pemës si një lëkurë?",
+      "answer": "Lëvorja",
+      "wrong": [
+       "Gjethet",
+       "Rrënjët",
+       "Lulet"
+      ]
+     },
+     "jtC1qWM-DNme": {
+      "prompt": "Cila lule ngjyrë gjaku rritet shpesh buzë arave me drithë?",
+      "answer": "Lulëkuqja",
+      "wrong": [
+       "Luleborë",
+       "Margarita",
+       "Narcisi"
+      ]
+     },
+     "8M4Fe7lHRZ9_": {
+      "prompt": "Në cilën stinë lulëzojnë qershitë?",
+      "answer": "Në pranverë",
+      "wrong": [
+       "Në verë",
+       "Në vjeshtë",
+       "Në dimër"
+      ]
+     },
+     "o9pVCHJgb_hF": {
+      "prompt": "Sa gjethe ka tërfili i fatit?",
+      "answer": "4",
+      "wrong": [
+       "3",
+       "2",
+       "6"
+      ]
+     },
+     "Aw2aCL5fLVeM": {
+      "prompt": "Cila nga këto është frutë?",
+      "answer": "Dardha",
+      "wrong": [
+       "Patatja",
+       "Karota",
+       "Qepa"
+      ]
+     },
+     "17X7lDrxDItQ": {
+      "prompt": "Nga cila perime të lotojnë sytë kur e pret?",
+      "answer": "Qepa",
+      "wrong": [
+       "Kastraveci",
+       "Marula",
+       "Karota"
+      ]
+     },
+     "1lwnmZ-a6CR4": {
+      "prompt": "Sa porcione fruta dhe perime duhet të hash çdo ditë?",
+      "answer": "5",
+      "wrong": [
+       "1",
+       "15",
+       "30"
+      ]
+     },
+     "ebhZo1R5cm-N": {
+      "prompt": "Kur është më mirë të rrish në shtëpi në shtrat?",
+      "answer": "Kur ke temperaturë",
+      "wrong": [
+       "Kur bie shi",
+       "Kur ke uri",
+       "Të hënave"
+      ]
+     },
+     "jkmj7RNx7Lvt": {
+      "prompt": "Prej çfarë bëhet reçeli?",
+      "answer": "Prej frutash dhe sheqeri",
+      "wrong": [
+       "Prej qumështi dhe kripe",
+       "Prej mielli dhe vezësh",
+       "Prej patatesh"
+      ]
+     },
+     "mQtPLPTCrzeP": {
+      "prompt": "Prej çfarë bëhen makaronat si shpageti?",
+      "answer": "Prej gruri",
+      "wrong": [
+       "Prej patatesh",
+       "Prej mollësh",
+       "Prej qumështi"
+      ]
+     },
+     "wsg9yAgCVdX8": {
+      "prompt": "Prej çfarë bëhet mielli?",
+      "answer": "Prej drithërash",
+      "wrong": [
+       "Prej qumështi",
+       "Prej kripe",
+       "Prej vezësh"
+      ]
+     },
+     "xIocbF2H6kC8": {
+      "prompt": "Pse të duhet gjumë i mjaftueshëm çdo natë?",
+      "answer": "Që trupi të pushojë dhe të marrë veten",
+      "wrong": [
+       "Që të rriten flokët më shumë",
+       "Që të të marrë uria",
+       "Që të errësohet"
+      ]
+     },
+     "XA3iwy4_zq1d": {
+      "prompt": "Çfarë ka shumë në kola dhe në çajin e ftohtë?",
+      "answer": "Sheqer",
+      "wrong": [
+       "Kripë",
+       "Piper",
+       "Miell"
+      ]
+     },
+     "_JaQeyQrIjxp": {
+      "prompt": "Çfarë të duhet që leximi të mos t'i lodhë sytë?",
+      "answer": "Dritë e mjaftueshme",
+      "wrong": [
+       "Syze dielli",
+       "Muzikë e lartë",
+       "Një kapelë"
+      ]
+     },
+     "OuzVst95dMTN": {
+      "prompt": "Pse i lajmë frutat para se t'i hamë?",
+      "answer": "Për të hequr papastërtinë",
+      "wrong": [
+       "Që të bëhen më të ëmbla",
+       "Që të bëhen më të mëdha",
+       "Që të bëhen më shumëngjyrëshe"
+      ]
+     },
+     "edYO8kPNqOOM": {
+      "prompt": "Pse është e shëndetshme lëvizja?",
+      "answer": "I forcon muskujt dhe zemrën",
+      "wrong": [
+       "Të lodh sytë",
+       "Të zgjat flokët",
+       "Të zbardh dhëmbët"
+      ]
+     },
+     "eITErZlNNtNP": {
+      "prompt": "Si quhet shtresa e bardhë e ngrirë mbi bar në mëngjeset e ftohta?",
+      "answer": "Bryma",
+      "wrong": [
+       "Vesa",
+       "Breshëri",
+       "Mjegulla"
+      ]
+     },
+     "NByEYzxfWdAG": {
+      "prompt": "Nga vjen shiu?",
+      "answer": "Nga retë",
+      "wrong": [
+       "Nga dielli",
+       "Nga hëna",
+       "Nga malet"
+      ]
+     },
+     "hXeP5f61bGYw": {
+      "prompt": "Kur bëhet shpesh qielli portokalli dhe i kuq?",
+      "answer": "Kur perëndon dielli",
+      "wrong": [
+       "Në mesditë",
+       "Në mesnatë",
+       "Në mjegull"
+      ]
+     },
+     "yrUCucdgywWn": {
+      "prompt": "Ku je i sigurt gjatë një stuhie me bubullima?",
+      "answer": "Brenda në shtëpi",
+      "wrong": [
+       "Nën një pemë të vetmuar",
+       "Duke notuar në liqen",
+       "Në majë të një kodre"
+      ]
+     },
+     "KvZOvp5CiMB_": {
+      "prompt": "Çfarë lëshojnë njerëzit në qiell në vjeshtë kur fryn erë?",
+      "answer": "Një fluturake",
+      "wrong": [
+       "Një slitë",
+       "Një lopatë",
+       "Një litar kërcimi"
+      ]
+     },
+     "hvPG0Lryj9ff": {
+      "prompt": "Si quhen pikat e vogla të ujit mbi bar në mëngjes?",
+      "answer": "Vesa",
+      "wrong": [
+       "Breshëri",
+       "Mjegulla",
+       "Bora"
+      ]
+     },
+     "XD95_Q2hPgqr": {
+      "prompt": "Në cilën stinë ditët janë më të gjata?",
+      "answer": "Në verë",
+      "wrong": [
+       "Në dimër",
+       "Në vjeshtë",
+       "Në pranverë"
+      ]
+     },
+     "Epkp8GFGj06S": {
+      "prompt": "Çfarë sheh në qiellin e natës?",
+      "answer": "Hënën dhe yjet",
+      "wrong": [
+       "Një ylber",
+       "Diellin e mesditës",
+       "Flutura"
+      ]
+     },
+     "peY67apLkX_k": {
+      "prompt": "Si e kupton shpesh që po vjen së shpejti një stuhi me bubullima?",
+      "answer": "Re të errëta e shumë të larta",
+      "wrong": [
+       "Një ylber",
+       "Shumë yje",
+       "Një qiell i kaltër e i kthjellët"
+      ]
+     },
+     "iu66e5hyJ1US": {
+      "prompt": "Si quhet një erë shumë e fortë?",
+      "answer": "Furtunë",
+      "wrong": [
+       "Mjegull",
+       "Vesë",
+       "Brymë"
+      ]
+     },
+     "ScoaI1txwAkK": {
+      "prompt": "Çfarë masim në gradë, për shembull 20 gradë?",
+      "answer": "Temperaturën",
+      "wrong": [
+       "Gjatësinë",
+       "Peshën",
+       "Kohën"
+      ]
+     },
+     "Tx5yFvrpfXaW": {
+      "prompt": "Cila ngjyrë nuk është në ylber?",
+      "answer": "E zeza",
+      "wrong": [
+       "E kuqja",
+       "E verdha",
+       "E gjelbra"
+      ]
+     },
+     "FRyL-EpdGZa4": {
+      "prompt": "Si quhet i vogli i deles?",
+      "answer": "Qengj",
+      "wrong": [
+       "Mëz",
+       "Viç",
+       "Këlysh"
+      ]
+     },
+     "2Zqju10LpTbV": {
+      "prompt": "Si quhet i vogli i derrit?",
+      "answer": "Gic",
+      "wrong": [
+       "Qengj",
+       "Mëz",
+       "Kec"
+      ]
+     },
+     "r2GiQqlgJhiC": {
+      "prompt": "Ku janë lopët e fermës në dimër?",
+      "answer": "Në stallë",
+      "wrong": [
+       "Në një fole",
+       "Në një strofkë",
+       "Në pellg"
+      ]
+     },
+     "OkZuTbMRX_JI": {
+      "prompt": "Çfarë bëhet nga ajka?",
+      "answer": "Gjalpë",
+      "wrong": [
+       "Bukë",
+       "Mjaltë",
+       "Sheqer"
+      ]
+     },
+     "AkBsYXxcur9n": {
+      "prompt": "Cila makinë e tërheq parmendën në arë?",
+      "answer": "Traktori",
+      "wrong": [
+       "Ekskavatori",
+       "Vinçi",
+       "Tramvaji"
+      ]
+     },
+     "rhVkH9RfmwqC": {
+      "prompt": "Prej çfarë bëhen kokoshkat?",
+      "answer": "Prej misri",
+      "wrong": [
+       "Prej orizi",
+       "Prej gruri",
+       "Prej bizeleje"
+      ]
+     },
+     "iPFDdQwSRwTi": {
+      "prompt": "Çfarë bëhet nga mollët?",
+      "answer": "Lëng molle",
+      "wrong": [
+       "Djathë",
+       "Kos",
+       "Bukë"
+      ]
+     },
+     "6O46YJ6nfZHY": {
+      "prompt": "Çfarë bën fshatari në verë nga bari i livadhit?",
+      "answer": "Sanë",
+      "wrong": [
+       "Miell",
+       "Lesh",
+       "Sheqer"
+      ]
+     },
+     "Bi5cCxREfk2X": {
+      "prompt": "Ku mund të blesh perime drejtpërdrejt nga fshatari?",
+      "answer": "Në dyqanin e fermës",
+      "wrong": [
+       "Në farmaci",
+       "Në kioskun e stacionit",
+       "Në bibliotekë"
+      ]
+     },
+     "D3BCu_ixnF79": {
+      "prompt": "Si quhet mashkulli në kotecin e pulave?",
+      "answer": "Gjeli",
+      "wrong": [
+       "Zogu i pulës",
+       "Pula",
+       "Pata"
+      ]
+     },
+     "xr1XBsVTC3Iv": {
+      "prompt": "Ku shkojnë shumë lopë në verë?",
+      "answer": "Lart në kullotat alpine",
+      "wrong": [
+       "Në liqen për të notuar",
+       "Në qytet",
+       "Në kopshtin zoologjik"
+      ]
+     },
+     "sM4wOHF1l0r-": {
+      "prompt": "Çfarë është fondue?",
+      "answer": "Djathë i shkrirë",
+      "wrong": [
+       "Një tortë",
+       "Një suxhuk",
+       "Një sallatë"
+      ]
+     },
+     "nratvcp7DsOd": {
+      "prompt": "Si e kalon liqenin në Cyrih?",
+      "answer": "Me anije",
+      "wrong": [
+       "Me tramvaj",
+       "Me biçikletë",
+       "Me tren"
+      ]
+     },
+     "mgxyN8qjGrvJ": {
+      "prompt": "Kush e rregullon një biçikletë të prishur?",
+      "answer": "Mekaniku",
+      "wrong": [
+       "Furrtari",
+       "Oxhakpastruesi",
+       "Dentisti"
+      ]
+     },
+     "JOf6GXIf7bzj": {
+      "prompt": "Si e nxjerrin letrën e vjetër në rrugë në Cyrih?",
+      "answer": "E lidhur pako me spango",
+      "wrong": [
+       "E shpërndarë në erë",
+       "Në një qese plastike",
+       "E lagur në një kuti"
+      ]
+     },
+     "WSQIAsdYHJnK": {
+      "prompt": "Çfarë bën me rrobat që të kanë ngelur të vogla, por janë ende të mira?",
+      "answer": "Ua jep të tjerëve ose i çon te grumbullimi i rrobave",
+      "wrong": [
+       "I hedh në liqen",
+       "I djeg",
+       "I hedh në kompost"
+      ]
+     },
+     "AvLwXBt68AlP": {
+      "prompt": "Kush e pastron blozën në shtëpi?",
+      "answer": "Oxhakpastruesi",
+      "wrong": [
+       "Postieri",
+       "Furrtari",
+       "Berberi"
+      ]
+     },
+     "jptqYntvy1ne": {
+      "prompt": "Kush kujdeset për lulet dhe pemët në park?",
+      "answer": "Kopshtari",
+      "wrong": [
+       "Piloti",
+       "Mjeku",
+       "Kuzhinieri"
+      ]
+     },
+     "mA_BZDAgIVhd": {
+      "prompt": "Kush e drejton trenin?",
+      "answer": "Makinisti",
+      "wrong": [
+       "Piloti",
+       "Kapiteni i anijes",
+       "Furrtari"
+      ]
+     },
+     "fP3BEnccjpxW": {
+      "prompt": "Si quhen njerëzit që jetojnë në Cyrih?",
+      "answer": "Cyrihasit",
+      "wrong": [
+       "Bernasit",
+       "Bazelasit",
+       "Gjenevasit"
+      ]
+     },
+     "k5sRFRYw1BNS": {
+      "prompt": "Pse e ndajmë mbeturinat?",
+      "answer": "Që të riciklohen",
+      "wrong": [
+       "Që të duken më bukur",
+       "Që të bëhen më të rënda",
+       "Që të mos vijë kamioni i plehrave"
+      ]
+     },
+     "ir9PZglGVGn9": {
+      "prompt": "Ku shkojnë kanaçet bosh të pijeve?",
+      "answer": "Te grumbullimi i aluminit",
+      "wrong": [
+       "Në kompost",
+       "Te grumbullimi i letrës",
+       "Në pyll"
+      ]
+     },
+     "fx88Q7wuch-P": {
+      "prompt": "Çfarë bën një policeshë në rrugë?",
+      "answer": "Drejton trafikun",
+      "wrong": [
+       "Pjek bukë",
+       "Pret flokë",
+       "Mjel lopë"
+      ]
+     },
+     "cpc2JO9KgcxZ": {
+      "prompt": "Ku mund të shohësh elefantë dhe pinguinë në Cyrih?",
+      "answer": "Në kopshtin zoologjik",
+      "wrong": [
+       "Në pishinë",
+       "Në stacionin qendror",
+       "Në bibliotekë"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 2. sınıf · Test 2",
+    "description": "Zürih kantonunda 2. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-2-2-quiz": "Test 2"
+    },
+    "cards": {
+     "srw75q_-DOIg": {
+      "prompt": "Hangi meyvenin ortasında sert bir çekirdek vardır?",
+      "answer": "Kiraz",
+      "wrong": [
+       "Muz",
+       "Çilek",
+       "Ahududu"
+      ]
+     },
+     "qsRncZM00vb5": {
+      "prompt": "Okulda çabuk filizlendiği için ıslak pamuğa sık sık ne ekilir?",
+      "answer": "Tere",
+      "wrong": [
+       "Patates",
+       "Lale soğanı",
+       "Kestane"
+      ]
+     },
+     "GzNKjNYy0IFS": {
+      "prompt": "Yazın yapraklar çoğu zaman ne renktir?",
+      "answer": "Yeşil",
+      "wrong": [
+       "Mavi",
+       "Siyah",
+       "Beyaz"
+      ]
+     },
+     "9mJEKX0j7zn5": {
+      "prompt": "İlkbaharda yapraklar çıkmadan önce dallarda ne görürsün?",
+      "answer": "Tomurcuk",
+      "wrong": [
+       "Meyve",
+       "Çam kozalağı",
+       "Ceviz"
+      ]
+     },
+     "ClTq6ugTBuXM": {
+      "prompt": "Elma ağacında bir çiçekten ne büyür?",
+      "answer": "Elma",
+      "wrong": [
+       "Yaprak",
+       "Kök",
+       "Dal"
+      ]
+     },
+     "1BI3lT9Yzp4d": {
+      "prompt": "Hangi bitkinin yerden itibaren çok dalı vardır ve ağaçtan küçüktür?",
+      "answer": "Çalı",
+      "wrong": [
+       "Köknar",
+       "Çimen",
+       "Yosun"
+      ]
+     },
+     "RDtn7Gyb5Dog": {
+      "prompt": "Hangi sarı bahar çiçeği küçük bir trompete benzer?",
+      "answer": "Nergis",
+      "wrong": [
+       "Kardelen",
+       "Papatya",
+       "Peygamber çiçeği"
+      ]
+     },
+     "Mfhxasf90E_k": {
+      "prompt": "Bir çiçeğin bölümleri aşağıdan yukarıya nasıl sıralanır?",
+      "answer": "Kök, gövde, yaprak, çiçek",
+      "wrong": [
+       "Çiçek, kök, yaprak, gövde",
+       "Yaprak, çiçek, kök, gövde",
+       "Gövde, çiçek, kök, yaprak"
+      ]
+     },
+     "uVxwl4JrQplZ": {
+      "prompt": "Ağacın gövdesini bir deri gibi ne korur?",
+      "answer": "Kabuk",
+      "wrong": [
+       "Yapraklar",
+       "Kökler",
+       "Çiçekler"
+      ]
+     },
+     "jtC1qWM-DNme": {
+      "prompt": "Tahıl tarlalarının kenarında sık sık hangi kırmızı çiçek açar?",
+      "answer": "Gelincik",
+      "wrong": [
+       "Kardelen",
+       "Papatya",
+       "Nergis"
+      ]
+     },
+     "8M4Fe7lHRZ9_": {
+      "prompt": "Kiraz ağaçları hangi mevsimde çiçek açar?",
+      "answer": "İlkbaharda",
+      "wrong": [
+       "Yazın",
+       "Sonbaharda",
+       "Kışın"
+      ]
+     },
+     "o9pVCHJgb_hF": {
+      "prompt": "Şans yoncasının kaç yaprağı vardır?",
+      "answer": "4",
+      "wrong": [
+       "3",
+       "2",
+       "6"
+      ]
+     },
+     "Aw2aCL5fLVeM": {
+      "prompt": "Hangisi bir meyvedir?",
+      "answer": "Armut",
+      "wrong": [
+       "Patates",
+       "Havuç",
+       "Soğan"
+      ]
+     },
+     "17X7lDrxDItQ": {
+      "prompt": "Hangi sebzeyi keserken gözlerin yaşarır?",
+      "answer": "Soğan",
+      "wrong": [
+       "Salatalık",
+       "Marul",
+       "Havuç"
+      ]
+     },
+     "1lwnmZ-a6CR4": {
+      "prompt": "Her gün kaç porsiyon meyve ve sebze yemelisin?",
+      "answer": "5",
+      "wrong": [
+       "1",
+       "15",
+       "30"
+      ]
+     },
+     "ebhZo1R5cm-N": {
+      "prompt": "Ne zaman evde yatakta kalmak daha iyidir?",
+      "answer": "Ateşin olduğunda",
+      "wrong": [
+       "Yağmur yağdığında",
+       "Acıktığında",
+       "Pazartesileri"
+      ]
+     },
+     "jkmj7RNx7Lvt": {
+      "prompt": "Reçel neden yapılır?",
+      "answer": "Meyve ve şekerden",
+      "wrong": [
+       "Süt ve tuzdan",
+       "Un ve yumurtadan",
+       "Patatesten"
+      ]
+     },
+     "mQtPLPTCrzeP": {
+      "prompt": "Spagetti gibi makarnalar neden yapılır?",
+      "answer": "Buğdaydan",
+      "wrong": [
+       "Patatesten",
+       "Elmadan",
+       "Sütten"
+      ]
+     },
+     "wsg9yAgCVdX8": {
+      "prompt": "Un neden yapılır?",
+      "answer": "Tahıldan",
+      "wrong": [
+       "Sütten",
+       "Tuzdan",
+       "Yumurtadan"
+      ]
+     },
+     "xIocbF2H6kC8": {
+      "prompt": "Neden her gece yeterince uyumalısın?",
+      "answer": "Vücudun dinlenip toparlansın diye",
+      "wrong": [
+       "Saçın uzasın diye",
+       "Acıkasın diye",
+       "Hava kararsın diye"
+      ]
+     },
+     "XA3iwy4_zq1d": {
+      "prompt": "Kola ve buzlu çayda bol miktarda ne vardır?",
+      "answer": "Şeker",
+      "wrong": [
+       "Tuz",
+       "Biber",
+       "Un"
+      ]
+     },
+     "_JaQeyQrIjxp": {
+      "prompt": "Okurken gözlerin yorulmasın diye neye ihtiyacın var?",
+      "answer": "Yeterli ışığa",
+      "wrong": [
+       "Güneş gözlüğüne",
+       "Yüksek sesli müziğe",
+       "Şapkaya"
+      ]
+     },
+     "OuzVst95dMTN": {
+      "prompt": "Meyveleri yemeden önce neden yıkarız?",
+      "answer": "Kirden kurtulmak için",
+      "wrong": [
+       "Daha tatlı olsun diye",
+       "Daha büyük olsun diye",
+       "Daha renkli olsun diye"
+      ]
+     },
+     "edYO8kPNqOOM": {
+      "prompt": "Hareket etmek neden sağlıklıdır?",
+      "answer": "Kasları ve kalbi güçlendirir",
+      "wrong": [
+       "Gözleri yorar",
+       "Saçı uzatır",
+       "Dişleri beyazlatır"
+      ]
+     },
+     "eITErZlNNtNP": {
+      "prompt": "Soğuk sabahlarda çimenlerin üstündeki beyaz donmuş tabakaya ne denir?",
+      "answer": "Kırağı",
+      "wrong": [
+       "Çiy",
+       "Dolu",
+       "Sis"
+      ]
+     },
+     "NByEYzxfWdAG": {
+      "prompt": "Yağmur nereden gelir?",
+      "answer": "Bulutlardan",
+      "wrong": [
+       "Güneşten",
+       "Aydan",
+       "Dağlardan"
+      ]
+     },
+     "hXeP5f61bGYw": {
+      "prompt": "Gökyüzü sık sık ne zaman turuncu ve kırmızı olur?",
+      "answer": "Güneş batarken",
+      "wrong": [
+       "Öğlen",
+       "Gece yarısı",
+       "Siste"
+      ]
+     },
+     "yrUCucdgywWn": {
+      "prompt": "Gök gürültülü fırtınada nerede güvendesin?",
+      "answer": "Bir evin içinde",
+      "wrong": [
+       "Tek başına duran bir ağacın altında",
+       "Gölde yüzerken",
+       "Bir tepenin üstünde"
+      ]
+     },
+     "KvZOvp5CiMB_": {
+      "prompt": "Sonbaharda rüzgârlı havalarda insanlar ne ile oynamayı sever?",
+      "answer": "Uçurtma",
+      "wrong": [
+       "Kızak",
+       "Kürek",
+       "Atlama ipi"
+      ]
+     },
+     "hvPG0Lryj9ff": {
+      "prompt": "Sabahları çimenlerin üstündeki küçük su damlalarına ne denir?",
+      "answer": "Çiy",
+      "wrong": [
+       "Dolu",
+       "Sis",
+       "Kar"
+      ]
+     },
+     "XD95_Q2hPgqr": {
+      "prompt": "Günler hangi mevsimde en uzundur?",
+      "answer": "Yazın",
+      "wrong": [
+       "Kışın",
+       "Sonbaharda",
+       "İlkbaharda"
+      ]
+     },
+     "Epkp8GFGj06S": {
+      "prompt": "Gece gökyüzünde ne görürsün?",
+      "answer": "Ay ve yıldızları",
+      "wrong": [
+       "Gökkuşağını",
+       "Öğle güneşini",
+       "Kelebekleri"
+      ]
+     },
+     "peY67apLkX_k": {
+      "prompt": "Yakında gök gürültülü bir fırtına geleceğini çoğu zaman nasıl anlarsın?",
+      "answer": "Koyu, yükselen bulutlardan",
+      "wrong": [
+       "Gökkuşağından",
+       "Çok sayıda yıldızdan",
+       "Açık mavi gökyüzünden"
+      ]
+     },
+     "iu66e5hyJ1US": {
+      "prompt": "Çok güçlü bir rüzgâra ne denir?",
+      "answer": "Fırtına",
+      "wrong": [
+       "Sis",
+       "Çiy",
+       "Kırağı"
+      ]
+     },
+     "ScoaI1txwAkK": {
+      "prompt": "Neyi derece ile ölçeriz, örneğin 20 derece?",
+      "answer": "Sıcaklığı",
+      "wrong": [
+       "Uzunluğu",
+       "Ağırlığı",
+       "Zamanı"
+      ]
+     },
+     "Tx5yFvrpfXaW": {
+      "prompt": "Hangi renk gökkuşağında yoktur?",
+      "answer": "Siyah",
+      "wrong": [
+       "Kırmızı",
+       "Sarı",
+       "Yeşil"
+      ]
+     },
+     "FRyL-EpdGZa4": {
+      "prompt": "Koyunun yavrusuna ne denir?",
+      "answer": "Kuzu",
+      "wrong": [
+       "Tay",
+       "Buzağı",
+       "Köpek yavrusu"
+      ]
+     },
+     "2Zqju10LpTbV": {
+      "prompt": "Çiftlikte \"oink oink\" diye ses çıkaran hayvanın yavrusuna ne denir?",
+      "answer": "Domuz yavrusu",
+      "wrong": [
+       "Kuzu",
+       "Tay",
+       "Oğlak"
+      ]
+     },
+     "r2GiQqlgJhiC": {
+      "prompt": "Kışın çiftlikteki inekler nerededir?",
+      "answer": "Ahırda",
+      "wrong": [
+       "Bir yuvada",
+       "Bir inde",
+       "Gölette"
+      ]
+     },
+     "OkZuTbMRX_JI": {
+      "prompt": "Kremadan ne yapılır?",
+      "answer": "Tereyağı",
+      "wrong": [
+       "Ekmek",
+       "Bal",
+       "Şeker"
+      ]
+     },
+     "AkBsYXxcur9n": {
+      "prompt": "Tarlada sabanı hangi makine çeker?",
+      "answer": "Traktör",
+      "wrong": [
+       "Kepçe",
+       "Vinç",
+       "Tramvay"
+      ]
+     },
+     "rhVkH9RfmwqC": {
+      "prompt": "Popkorn neden yapılır?",
+      "answer": "Mısırdan",
+      "wrong": [
+       "Pirinçten",
+       "Buğdaydan",
+       "Bezelyeden"
+      ]
+     },
+     "iPFDdQwSRwTi": {
+      "prompt": "Elmadan ne yapılır?",
+      "answer": "Elma suyu",
+      "wrong": [
+       "Peynir",
+       "Yoğurt",
+       "Ekmek"
+      ]
+     },
+     "6O46YJ6nfZHY": {
+      "prompt": "Çiftçi yazın çayırdaki otlardan ne yapar?",
+      "answer": "Saman",
+      "wrong": [
+       "Un",
+       "Yün",
+       "Şeker"
+      ]
+     },
+     "Bi5cCxREfk2X": {
+      "prompt": "Sebzeyi doğrudan üreticiden nereden alabilirsin?",
+      "answer": "Çiftlik dükkânından",
+      "wrong": [
+       "Eczaneden",
+       "İstasyon büfesinden",
+       "Kütüphaneden"
+      ]
+     },
+     "D3BCu_ixnF79": {
+      "prompt": "Kümesteki erkek kuşa ne denir?",
+      "answer": "Horoz",
+      "wrong": [
+       "Civciv",
+       "Tavuk",
+       "Kaz"
+      ]
+     },
+     "xr1XBsVTC3Iv": {
+      "prompt": "Yazın birçok inek nereye gider?",
+      "answer": "Yukarı, yayla otlağına",
+      "wrong": [
+       "Yüzmek için göle",
+       "Şehre",
+       "Hayvanat bahçesine"
+      ]
+     },
+     "sM4wOHF1l0r-": {
+      "prompt": "Fondue nedir?",
+      "answer": "Erimiş peynir",
+      "wrong": [
+       "Bir pasta",
+       "Bir sucuk",
+       "Bir salata"
+      ]
+     },
+     "nratvcp7DsOd": {
+      "prompt": "Zürih'te gölün karşısına nasıl geçersin?",
+      "answer": "Gemiyle",
+      "wrong": [
+       "Tramvayla",
+       "Bisikletle",
+       "Trenle"
+      ]
+     },
+     "mgxyN8qjGrvJ": {
+      "prompt": "Bozuk bir bisikleti kim tamir eder?",
+      "answer": "Tamirci",
+      "wrong": [
+       "Fırıncı",
+       "Baca temizleyicisi",
+       "Diş hekimi"
+      ]
+     },
+     "JOf6GXIf7bzj": {
+      "prompt": "Zürih'te atık kâğıt sokağa nasıl çıkarılır?",
+      "answer": "İple bağlanmış deste halinde",
+      "wrong": [
+       "Rüzgârda dağınık",
+       "Naylon poşette",
+       "Kutuda ıslak"
+      ]
+     },
+     "WSQIAsdYHJnK": {
+      "prompt": "Sana küçük gelen ama hâlâ iyi olan giysileri ne yaparsın?",
+      "answer": "Başkasına verir ya da giysi toplamaya bırakırım",
+      "wrong": [
+       "Göle atarım",
+       "Yakarım",
+       "Komposta koyarım"
+      ]
+     },
+     "AvLwXBt68AlP": {
+      "prompt": "Evlerdeki isi kim temizler?",
+      "answer": "Baca temizleyicisi",
+      "wrong": [
+       "Postacı",
+       "Fırıncı",
+       "Kuaför"
+      ]
+     },
+     "jptqYntvy1ne": {
+      "prompt": "Parktaki çiçeklere ve ağaçlara kim bakar?",
+      "answer": "Bahçıvan",
+      "wrong": [
+       "Pilot",
+       "Doktor",
+       "Aşçı"
+      ]
+     },
+     "mA_BZDAgIVhd": {
+      "prompt": "Treni kim kullanır?",
+      "answer": "Makinist",
+      "wrong": [
+       "Pilot",
+       "Gemi kaptanı",
+       "Fırıncı"
+      ]
+     },
+     "fP3BEnccjpxW": {
+      "prompt": "Zürih'te yaşayan insanlara ne denir?",
+      "answer": "Zürihliler",
+      "wrong": [
+       "Bernliler",
+       "Baselliler",
+       "Cenevreliler"
+      ]
+     },
+     "k5sRFRYw1BNS": {
+      "prompt": "Çöpleri neden ayırırız?",
+      "answer": "Geri dönüştürülebilsin diye",
+      "wrong": [
+       "Daha güzel görünsün diye",
+       "Daha ağır olsun diye",
+       "Çöp kamyonu gelmesin diye"
+      ]
+     },
+     "ir9PZglGVGn9": {
+      "prompt": "Boş içecek kutuları nereye gider?",
+      "answer": "Alüminyum toplamaya",
+      "wrong": [
+       "Komposta",
+       "Kâğıt toplamaya",
+       "Ormana"
+      ]
+     },
+     "fx88Q7wuch-P": {
+      "prompt": "Bir kadın polis yolda ne yapar?",
+      "answer": "Trafiği yönetir",
+      "wrong": [
+       "Ekmek pişirir",
+       "Saç keser",
+       "İnek sağar"
+      ]
+     },
+     "cpc2JO9KgcxZ": {
+      "prompt": "Zürih'te filleri ve penguenleri nerede görebilirsin?",
+      "answer": "Hayvanat bahçesinde",
+      "wrong": [
+       "Yüzme havuzunda",
+       "Ana istasyonda",
+       "Kütüphanede"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 2ª classe · Quiz 2",
+    "description": "60 domande per la 2ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-2-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "srw75q_-DOIg": {
+      "prompt": "Quale frutto ha un nocciolo duro nel mezzo?",
+      "answer": "La ciliegia",
+      "wrong": [
+       "La banana",
+       "La fragola",
+       "Il lampone"
+      ]
+     },
+     "qsRncZM00vb5": {
+      "prompt": "Che cosa si semina spesso a scuola sul cotone bagnato perché germoglia in fretta?",
+      "answer": "Il crescione",
+      "wrong": [
+       "Le patate",
+       "I bulbi di tulipano",
+       "Le castagne"
+      ]
+     },
+     "GzNKjNYy0IFS": {
+      "prompt": "Di che colore sono le foglie d'estate quasi sempre?",
+      "answer": "Verdi",
+      "wrong": [
+       "Blu",
+       "Nere",
+       "Bianche"
+      ]
+     },
+     "9mJEKX0j7zn5": {
+      "prompt": "Che cosa vedi sui rametti in primavera prima che spuntino le foglie?",
+      "answer": "Le gemme",
+      "wrong": [
+       "I frutti",
+       "Le pigne",
+       "Le noci"
+      ]
+     },
+     "ClTq6ugTBuXM": {
+      "prompt": "Che cosa cresce da un fiore del melo?",
+      "answer": "Una mela",
+      "wrong": [
+       "Una foglia",
+       "Una radice",
+       "Un ramo"
+      ]
+     },
+     "1BI3lT9Yzp4d": {
+      "prompt": "Quale pianta ha tanti rami già dal suolo ed è più piccola di un albero?",
+      "answer": "Un cespuglio",
+      "wrong": [
+       "Un abete",
+       "L'erba",
+       "Il muschio"
+      ]
+     },
+     "RDtn7Gyb5Dog": {
+      "prompt": "Quale fiore giallo di primavera sembra una piccola trombetta?",
+      "answer": "Il narciso",
+      "wrong": [
+       "Il bucaneve",
+       "La margherita",
+       "Il fiordaliso"
+      ]
+     },
+     "Mfhxasf90E_k": {
+      "prompt": "Quali sono le parti di un fiore dal basso verso l'alto?",
+      "answer": "Radice, stelo, foglia, fiore",
+      "wrong": [
+       "Fiore, radice, foglia, stelo",
+       "Foglia, fiore, radice, stelo",
+       "Stelo, fiore, radice, foglia"
+      ]
+     },
+     "uVxwl4JrQplZ": {
+      "prompt": "Che cosa protegge il tronco di un albero come una pelle?",
+      "answer": "La corteccia",
+      "wrong": [
+       "Le foglie",
+       "Le radici",
+       "I fiori"
+      ]
+     },
+     "jtC1qWM-DNme": {
+      "prompt": "Quale fiore rosso cresce spesso ai bordi dei campi di grano?",
+      "answer": "Il papavero",
+      "wrong": [
+       "Il bucaneve",
+       "La margherita",
+       "Il narciso"
+      ]
+     },
+     "8M4Fe7lHRZ9_": {
+      "prompt": "In quale stagione fioriscono i ciliegi?",
+      "answer": "In primavera",
+      "wrong": [
+       "In estate",
+       "In autunno",
+       "In inverno"
+      ]
+     },
+     "o9pVCHJgb_hF": {
+      "prompt": "Quante foglie ha un trifoglio portafortuna?",
+      "answer": "4",
+      "wrong": [
+       "3",
+       "2",
+       "6"
+      ]
+     },
+     "Aw2aCL5fLVeM": {
+      "prompt": "Quale di questi è un frutto?",
+      "answer": "La pera",
+      "wrong": [
+       "La patata",
+       "La carota",
+       "La cipolla"
+      ]
+     },
+     "17X7lDrxDItQ": {
+      "prompt": "Quale verdura ti fa lacrimare gli occhi quando la tagli?",
+      "answer": "La cipolla",
+      "wrong": [
+       "Il cetriolo",
+       "L'insalata",
+       "La carota"
+      ]
+     },
+     "1lwnmZ-a6CR4": {
+      "prompt": "Quante porzioni di frutta e verdura dovresti mangiare ogni giorno?",
+      "answer": "5",
+      "wrong": [
+       "1",
+       "15",
+       "30"
+      ]
+     },
+     "ebhZo1R5cm-N": {
+      "prompt": "Quando è meglio restare a casa a letto?",
+      "answer": "Quando hai la febbre",
+      "wrong": [
+       "Quando piove",
+       "Quando hai fame",
+       "Il lunedì"
+      ]
+     },
+     "jkmj7RNx7Lvt": {
+      "prompt": "Con che cosa si fa la marmellata?",
+      "answer": "Con frutta e zucchero",
+      "wrong": [
+       "Con latte e sale",
+       "Con farina e uova",
+       "Con le patate"
+      ]
+     },
+     "mQtPLPTCrzeP": {
+      "prompt": "Con che cosa si fa la pasta come gli spaghetti?",
+      "answer": "Con il grano",
+      "wrong": [
+       "Con le patate",
+       "Con le mele",
+       "Con il latte"
+      ]
+     },
+     "wsg9yAgCVdX8": {
+      "prompt": "Con che cosa si fa la farina?",
+      "answer": "Con i cereali",
+      "wrong": [
+       "Con il latte",
+       "Con il sale",
+       "Con le uova"
+      ]
+     },
+     "xIocbF2H6kC8": {
+      "prompt": "Perché ogni notte hai bisogno di dormire abbastanza?",
+      "answer": "Perché il corpo possa riposarsi e recuperare",
+      "wrong": [
+       "Perché i capelli crescano più lunghi",
+       "Per farti venire fame",
+       "Perché diventi buio"
+      ]
+     },
+     "XA3iwy4_zq1d": {
+      "prompt": "Che cosa c'è in grande quantità nella cola e nel tè freddo?",
+      "answer": "Zucchero",
+      "wrong": [
+       "Sale",
+       "Pepe",
+       "Farina"
+      ]
+     },
+     "_JaQeyQrIjxp": {
+      "prompt": "Di che cosa hai bisogno perché leggere non ti stanchi gli occhi?",
+      "answer": "Di abbastanza luce",
+      "wrong": [
+       "Di occhiali da sole",
+       "Di musica ad alto volume",
+       "Di un cappello"
+      ]
+     },
+     "OuzVst95dMTN": {
+      "prompt": "Perché laviamo la frutta prima di mangiarla?",
+      "answer": "Per togliere lo sporco",
+      "wrong": [
+       "Per renderla più dolce",
+       "Per renderla più grande",
+       "Per renderla più colorata"
+      ]
+     },
+     "edYO8kPNqOOM": {
+      "prompt": "Perché il movimento fa bene alla salute?",
+      "answer": "Rende forti i muscoli e il cuore",
+      "wrong": [
+       "Stanca gli occhi",
+       "Allunga i capelli",
+       "Sbianca i denti"
+      ]
+     },
+     "eITErZlNNtNP": {
+      "prompt": "Come si chiama lo strato bianco ghiacciato sull'erba nelle mattine fredde?",
+      "answer": "La brina",
+      "wrong": [
+       "La rugiada",
+       "La grandine",
+       "La nebbia"
+      ]
+     },
+     "NByEYzxfWdAG": {
+      "prompt": "Da dove viene la pioggia?",
+      "answer": "Dalle nuvole",
+      "wrong": [
+       "Dal sole",
+       "Dalla luna",
+       "Dalle montagne"
+      ]
+     },
+     "hXeP5f61bGYw": {
+      "prompt": "Quando il cielo diventa spesso arancione e rosso?",
+      "answer": "Al tramonto",
+      "wrong": [
+       "A mezzogiorno",
+       "A mezzanotte",
+       "Nella nebbia"
+      ]
+     },
+     "yrUCucdgywWn": {
+      "prompt": "Dove sei al sicuro durante un temporale?",
+      "answer": "Dentro una casa",
+      "wrong": [
+       "Sotto un albero isolato",
+       "Nuotando nel lago",
+       "In cima a una collina"
+      ]
+     },
+     "KvZOvp5CiMB_": {
+      "prompt": "Che cosa si fa volare volentieri in autunno quando c'è vento?",
+      "answer": "Un aquilone",
+      "wrong": [
+       "Una slitta",
+       "Una pala",
+       "Una corda per saltare"
+      ]
+     },
+     "hvPG0Lryj9ff": {
+      "prompt": "Come si chiamano le goccioline d'acqua sull'erba al mattino?",
+      "answer": "La rugiada",
+      "wrong": [
+       "La grandine",
+       "La nebbia",
+       "La neve"
+      ]
+     },
+     "XD95_Q2hPgqr": {
+      "prompt": "In quale stagione le giornate sono più lunghe?",
+      "answer": "In estate",
+      "wrong": [
+       "In inverno",
+       "In autunno",
+       "In primavera"
+      ]
+     },
+     "Epkp8GFGj06S": {
+      "prompt": "Che cosa vedi nel cielo di notte?",
+      "answer": "La luna e le stelle",
+      "wrong": [
+       "Un arcobaleno",
+       "Il sole di mezzogiorno",
+       "Le farfalle"
+      ]
+     },
+     "peY67apLkX_k": {
+      "prompt": "Come capisci spesso che sta per arrivare un temporale?",
+      "answer": "Nuvole scure e altissime",
+      "wrong": [
+       "Un arcobaleno",
+       "Tante stelle",
+       "Un cielo azzurro e limpido"
+      ]
+     },
+     "iu66e5hyJ1US": {
+      "prompt": "Come si chiama un vento molto forte?",
+      "answer": "Una tempesta",
+      "wrong": [
+       "La nebbia",
+       "La rugiada",
+       "La brina"
+      ]
+     },
+     "ScoaI1txwAkK": {
+      "prompt": "Che cosa misuriamo in gradi, per esempio 20 gradi?",
+      "answer": "La temperatura",
+      "wrong": [
+       "La lunghezza",
+       "Il peso",
+       "Il tempo"
+      ]
+     },
+     "Tx5yFvrpfXaW": {
+      "prompt": "Quale colore non c'è nell'arcobaleno?",
+      "answer": "Il nero",
+      "wrong": [
+       "Il rosso",
+       "Il giallo",
+       "Il verde"
+      ]
+     },
+     "FRyL-EpdGZa4": {
+      "prompt": "Come si chiama il piccolo della pecora?",
+      "answer": "L'agnello",
+      "wrong": [
+       "Il puledro",
+       "Il vitello",
+       "Il cagnolino"
+      ]
+     },
+     "2Zqju10LpTbV": {
+      "prompt": "Come si chiama il piccolo del maiale?",
+      "answer": "Il porcellino",
+      "wrong": [
+       "L'agnello",
+       "Il puledro",
+       "Il capretto"
+      ]
+     },
+     "r2GiQqlgJhiC": {
+      "prompt": "Dove stanno le mucche della fattoria d'inverno?",
+      "answer": "Nella stalla",
+      "wrong": [
+       "In un nido",
+       "In una tana",
+       "Nello stagno"
+      ]
+     },
+     "OkZuTbMRX_JI": {
+      "prompt": "Che cosa si fa con la panna?",
+      "answer": "Il burro",
+      "wrong": [
+       "Il pane",
+       "Il miele",
+       "Lo zucchero"
+      ]
+     },
+     "AkBsYXxcur9n": {
+      "prompt": "Quale macchina tira l'aratro nel campo?",
+      "answer": "Il trattore",
+      "wrong": [
+       "La scavatrice",
+       "La gru",
+       "Il tram"
+      ]
+     },
+     "rhVkH9RfmwqC": {
+      "prompt": "Con che cosa si fanno i popcorn?",
+      "answer": "Con il mais",
+      "wrong": [
+       "Con il riso",
+       "Con il grano",
+       "Con i piselli"
+      ]
+     },
+     "iPFDdQwSRwTi": {
+      "prompt": "Che cosa si fa con le mele?",
+      "answer": "Il succo di mela",
+      "wrong": [
+       "Il formaggio",
+       "Lo yogurt",
+       "Il pane"
+      ]
+     },
+     "6O46YJ6nfZHY": {
+      "prompt": "Che cosa fa il contadino d'estate con l'erba del prato?",
+      "answer": "Il fieno",
+      "wrong": [
+       "La farina",
+       "La lana",
+       "Lo zucchero"
+      ]
+     },
+     "Bi5cCxREfk2X": {
+      "prompt": "Dove puoi comprare la verdura direttamente dal contadino?",
+      "answer": "Nel negozio della fattoria",
+      "wrong": [
+       "In farmacia",
+       "Al chiosco della stazione",
+       "In biblioteca"
+      ]
+     },
+     "D3BCu_ixnF79": {
+      "prompt": "Come si chiama il maschio nel pollaio?",
+      "answer": "Il gallo",
+      "wrong": [
+       "Il pulcino",
+       "La gallina",
+       "L'oca"
+      ]
+     },
+     "xr1XBsVTC3Iv": {
+      "prompt": "Dove vanno molte mucche d'estate?",
+      "answer": "Su all'alpe",
+      "wrong": [
+       "Al lago a fare il bagno",
+       "In città",
+       "Allo zoo"
+      ]
+     },
+     "sM4wOHF1l0r-": {
+      "prompt": "Che cos'è una fondue?",
+      "answer": "Formaggio sciolto",
+      "wrong": [
+       "Una torta",
+       "Una salsiccia",
+       "Un'insalata"
+      ]
+     },
+     "nratvcp7DsOd": {
+      "prompt": "Come attraversi il lago a Zurigo?",
+      "answer": "In battello",
+      "wrong": [
+       "In tram",
+       "In bici",
+       "In treno"
+      ]
+     },
+     "mgxyN8qjGrvJ": {
+      "prompt": "Chi ripara una bici rotta?",
+      "answer": "Il meccanico",
+      "wrong": [
+       "Il fornaio",
+       "Lo spazzacamino",
+       "Il dentista"
+      ]
+     },
+     "JOf6GXIf7bzj": {
+      "prompt": "Come si mette fuori in strada la carta vecchia a Zurigo?",
+      "answer": "Legata in un pacco con lo spago",
+      "wrong": [
+       "Sparsa al vento",
+       "In un sacchetto di plastica",
+       "Bagnata in una scatola"
+      ]
+     },
+     "WSQIAsdYHJnK": {
+      "prompt": "Che cosa fai con i vestiti troppo piccoli ma ancora buoni?",
+      "answer": "Li regali o li dai alla raccolta degli abiti",
+      "wrong": [
+       "Li butti nel lago",
+       "Li bruci",
+       "Li metti nel compost"
+      ]
+     },
+     "AvLwXBt68AlP": {
+      "prompt": "Chi pulisce la fuliggine nelle case?",
+      "answer": "Lo spazzacamino",
+      "wrong": [
+       "Il postino",
+       "Il fornaio",
+       "Il parrucchiere"
+      ]
+     },
+     "jptqYntvy1ne": {
+      "prompt": "Chi si prende cura dei fiori e degli alberi nel parco?",
+      "answer": "Il giardiniere",
+      "wrong": [
+       "Il pilota",
+       "Il medico",
+       "Il cuoco"
+      ]
+     },
+     "mA_BZDAgIVhd": {
+      "prompt": "Chi guida il treno?",
+      "answer": "Il macchinista",
+      "wrong": [
+       "Il pilota",
+       "Il capitano della nave",
+       "Il fornaio"
+      ]
+     },
+     "fP3BEnccjpxW": {
+      "prompt": "Come si chiamano le persone che abitano a Zurigo?",
+      "answer": "Gli zurighesi",
+      "wrong": [
+       "I bernesi",
+       "I basilesi",
+       "I ginevrini"
+      ]
+     },
+     "k5sRFRYw1BNS": {
+      "prompt": "Perché separiamo i rifiuti?",
+      "answer": "Perché si possano riciclare",
+      "wrong": [
+       "Perché siano più belli",
+       "Perché diventino più pesanti",
+       "Perché il camion dei rifiuti non passi"
+      ]
+     },
+     "ir9PZglGVGn9": {
+      "prompt": "Dove vanno le lattine vuote delle bibite?",
+      "answer": "Alla raccolta dell'alluminio",
+      "wrong": [
+       "Nel compost",
+       "Alla raccolta della carta",
+       "Nel bosco"
+      ]
+     },
+     "fx88Q7wuch-P": {
+      "prompt": "Che cosa fa una poliziotta sulla strada?",
+      "answer": "Dirige il traffico",
+      "wrong": [
+       "Cuoce il pane",
+       "Taglia i capelli",
+       "Munge le mucche"
+      ]
+     },
+     "cpc2JO9KgcxZ": {
+      "prompt": "Dove puoi vedere elefanti e pinguini a Zurigo?",
+      "answer": "Allo zoo",
+      "wrong": [
+       "In piscina",
+       "Alla stazione centrale",
+       "In biblioteca"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 2.º curso · Quiz 2",
+    "description": "60 preguntas para el 2.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-2-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "srw75q_-DOIg": {
+      "prompt": "¿Qué fruta tiene un hueso duro en el centro?",
+      "answer": "La cereza",
+      "wrong": [
+       "El plátano",
+       "La fresa",
+       "La frambuesa"
+      ]
+     },
+     "qsRncZM00vb5": {
+      "prompt": "¿Qué se siembra a menudo en la escuela sobre algodón húmedo porque brota rápido?",
+      "answer": "Los berros",
+      "wrong": [
+       "Las patatas",
+       "Los bulbos de tulipán",
+       "Las castañas"
+      ]
+     },
+     "GzNKjNYy0IFS": {
+      "prompt": "¿De qué color son casi siempre las hojas en verano?",
+      "answer": "Verdes",
+      "wrong": [
+       "Azules",
+       "Negras",
+       "Blancas"
+      ]
+     },
+     "9mJEKX0j7zn5": {
+      "prompt": "¿Qué ves en las ramitas en primavera antes de que salgan las hojas?",
+      "answer": "Los brotes",
+      "wrong": [
+       "La fruta",
+       "Las piñas",
+       "Las nueces"
+      ]
+     },
+     "ClTq6ugTBuXM": {
+      "prompt": "¿Qué crece de una flor del manzano?",
+      "answer": "Una manzana",
+      "wrong": [
+       "Una hoja",
+       "Una raíz",
+       "Una rama"
+      ]
+     },
+     "1BI3lT9Yzp4d": {
+      "prompt": "¿Qué planta tiene muchas ramas desde el suelo y es más pequeña que un árbol?",
+      "answer": "Un arbusto",
+      "wrong": [
+       "Un abeto",
+       "La hierba",
+       "El musgo"
+      ]
+     },
+     "RDtn7Gyb5Dog": {
+      "prompt": "¿Qué flor amarilla de primavera parece una pequeña trompeta?",
+      "answer": "El narciso",
+      "wrong": [
+       "La campanilla de invierno",
+       "La margarita",
+       "El aciano"
+      ]
+     },
+     "Mfhxasf90E_k": {
+      "prompt": "¿Cuáles son las partes de una flor de abajo arriba?",
+      "answer": "Raíz, tallo, hoja, flor",
+      "wrong": [
+       "Flor, raíz, hoja, tallo",
+       "Hoja, flor, raíz, tallo",
+       "Tallo, flor, raíz, hoja"
+      ]
+     },
+     "uVxwl4JrQplZ": {
+      "prompt": "¿Qué protege el tronco de un árbol como una piel?",
+      "answer": "La corteza",
+      "wrong": [
+       "Las hojas",
+       "Las raíces",
+       "Las flores"
+      ]
+     },
+     "jtC1qWM-DNme": {
+      "prompt": "¿Qué flor roja crece a menudo al borde de los campos de cereal?",
+      "answer": "La amapola",
+      "wrong": [
+       "La campanilla de invierno",
+       "La margarita",
+       "El narciso"
+      ]
+     },
+     "8M4Fe7lHRZ9_": {
+      "prompt": "¿En qué estación florecen los cerezos?",
+      "answer": "En primavera",
+      "wrong": [
+       "En verano",
+       "En otoño",
+       "En invierno"
+      ]
+     },
+     "o9pVCHJgb_hF": {
+      "prompt": "¿Cuántas hojas tiene un trébol de la suerte?",
+      "answer": "4",
+      "wrong": [
+       "3",
+       "2",
+       "6"
+      ]
+     },
+     "Aw2aCL5fLVeM": {
+      "prompt": "¿Cuál de estas es una fruta?",
+      "answer": "La pera",
+      "wrong": [
+       "La patata",
+       "La zanahoria",
+       "La cebolla"
+      ]
+     },
+     "17X7lDrxDItQ": {
+      "prompt": "¿Qué verdura te hace llorar cuando la cortas?",
+      "answer": "La cebolla",
+      "wrong": [
+       "El pepino",
+       "La lechuga",
+       "La zanahoria"
+      ]
+     },
+     "1lwnmZ-a6CR4": {
+      "prompt": "¿Cuántas raciones de fruta y verdura deberías comer cada día?",
+      "answer": "5",
+      "wrong": [
+       "1",
+       "15",
+       "30"
+      ]
+     },
+     "ebhZo1R5cm-N": {
+      "prompt": "¿Cuándo es mejor quedarse en casa en la cama?",
+      "answer": "Cuando tienes fiebre",
+      "wrong": [
+       "Cuando llueve",
+       "Cuando tienes hambre",
+       "Los lunes"
+      ]
+     },
+     "jkmj7RNx7Lvt": {
+      "prompt": "¿De qué se hace la mermelada?",
+      "answer": "De fruta y azúcar",
+      "wrong": [
+       "De leche y sal",
+       "De harina y huevos",
+       "De patatas"
+      ]
+     },
+     "mQtPLPTCrzeP": {
+      "prompt": "¿De qué se hace la pasta como los espaguetis?",
+      "answer": "De trigo",
+      "wrong": [
+       "De patatas",
+       "De manzanas",
+       "De leche"
+      ]
+     },
+     "wsg9yAgCVdX8": {
+      "prompt": "¿De qué se hace la harina?",
+      "answer": "De cereales",
+      "wrong": [
+       "De leche",
+       "De sal",
+       "De huevos"
+      ]
+     },
+     "xIocbF2H6kC8": {
+      "prompt": "¿Por qué necesitas dormir lo suficiente cada noche?",
+      "answer": "Para que tu cuerpo descanse y se recupere",
+      "wrong": [
+       "Para que te crezca más el pelo",
+       "Para tener hambre",
+       "Para que se haga de noche"
+      ]
+     },
+     "XA3iwy4_zq1d": {
+      "prompt": "¿Qué hay en gran cantidad en la cola y el té frío?",
+      "answer": "Azúcar",
+      "wrong": [
+       "Sal",
+       "Pimienta",
+       "Harina"
+      ]
+     },
+     "_JaQeyQrIjxp": {
+      "prompt": "¿Qué necesitas para que leer no te canse la vista?",
+      "answer": "Suficiente luz",
+      "wrong": [
+       "Gafas de sol",
+       "Música muy alta",
+       "Un sombrero"
+      ]
+     },
+     "OuzVst95dMTN": {
+      "prompt": "¿Por qué lavamos la fruta antes de comerla?",
+      "answer": "Para quitarle la suciedad",
+      "wrong": [
+       "Para que sea más dulce",
+       "Para que sea más grande",
+       "Para que tenga más colores"
+      ]
+     },
+     "edYO8kPNqOOM": {
+      "prompt": "¿Por qué es sano moverse?",
+      "answer": "Fortalece los músculos y el corazón",
+      "wrong": [
+       "Cansa los ojos",
+       "Alarga el pelo",
+       "Blanquea los dientes"
+      ]
+     },
+     "eITErZlNNtNP": {
+      "prompt": "¿Cómo se llama la capa blanca y helada sobre la hierba en las mañanas frías?",
+      "answer": "La escarcha",
+      "wrong": [
+       "El rocío",
+       "El granizo",
+       "La niebla"
+      ]
+     },
+     "NByEYzxfWdAG": {
+      "prompt": "¿De dónde viene la lluvia?",
+      "answer": "De las nubes",
+      "wrong": [
+       "Del sol",
+       "De la luna",
+       "De las montañas"
+      ]
+     },
+     "hXeP5f61bGYw": {
+      "prompt": "¿Cuándo se pone el cielo a menudo naranja y rojo?",
+      "answer": "Al atardecer",
+      "wrong": [
+       "Al mediodía",
+       "A medianoche",
+       "Con niebla"
+      ]
+     },
+     "yrUCucdgywWn": {
+      "prompt": "¿Dónde estás a salvo durante una tormenta?",
+      "answer": "Dentro de una casa",
+      "wrong": [
+       "Debajo de un árbol solitario",
+       "Nadando en el lago",
+       "En lo alto de una colina"
+      ]
+     },
+     "KvZOvp5CiMB_": {
+      "prompt": "¿Qué le gusta a la gente hacer volar en otoño cuando hace viento?",
+      "answer": "Una cometa",
+      "wrong": [
+       "Un trineo",
+       "Una pala",
+       "Una comba"
+      ]
+     },
+     "hvPG0Lryj9ff": {
+      "prompt": "¿Cómo se llaman las gotitas de agua sobre la hierba por la mañana?",
+      "answer": "El rocío",
+      "wrong": [
+       "El granizo",
+       "La niebla",
+       "La nieve"
+      ]
+     },
+     "XD95_Q2hPgqr": {
+      "prompt": "¿En qué estación son más largos los días?",
+      "answer": "En verano",
+      "wrong": [
+       "En invierno",
+       "En otoño",
+       "En primavera"
+      ]
+     },
+     "Epkp8GFGj06S": {
+      "prompt": "¿Qué ves en el cielo por la noche?",
+      "answer": "La luna y las estrellas",
+      "wrong": [
+       "Un arcoíris",
+       "El sol del mediodía",
+       "Mariposas"
+      ]
+     },
+     "peY67apLkX_k": {
+      "prompt": "¿Cómo sabes a menudo que pronto llegará una tormenta?",
+      "answer": "Nubes oscuras y muy altas",
+      "wrong": [
+       "Un arcoíris",
+       "Muchas estrellas",
+       "Un cielo azul y despejado"
+      ]
+     },
+     "iu66e5hyJ1US": {
+      "prompt": "¿Cómo se llama un viento muy fuerte?",
+      "answer": "Un temporal",
+      "wrong": [
+       "La niebla",
+       "El rocío",
+       "La escarcha"
+      ]
+     },
+     "ScoaI1txwAkK": {
+      "prompt": "¿Qué medimos en grados, por ejemplo 20 grados?",
+      "answer": "La temperatura",
+      "wrong": [
+       "La longitud",
+       "El peso",
+       "El tiempo"
+      ]
+     },
+     "Tx5yFvrpfXaW": {
+      "prompt": "¿Qué color no está en el arcoíris?",
+      "answer": "El negro",
+      "wrong": [
+       "El rojo",
+       "El amarillo",
+       "El verde"
+      ]
+     },
+     "FRyL-EpdGZa4": {
+      "prompt": "¿Cómo se llama la cría de la oveja?",
+      "answer": "El cordero",
+      "wrong": [
+       "El potro",
+       "El ternero",
+       "El cachorro"
+      ]
+     },
+     "2Zqju10LpTbV": {
+      "prompt": "¿Cómo se llama la cría del cerdo?",
+      "answer": "El lechón",
+      "wrong": [
+       "El cordero",
+       "El potro",
+       "El cabrito"
+      ]
+     },
+     "r2GiQqlgJhiC": {
+      "prompt": "¿Dónde están las vacas de la granja en invierno?",
+      "answer": "En el establo",
+      "wrong": [
+       "En un nido",
+       "En una madriguera",
+       "En el estanque"
+      ]
+     },
+     "OkZuTbMRX_JI": {
+      "prompt": "¿Qué se hace con la nata?",
+      "answer": "Mantequilla",
+      "wrong": [
+       "Pan",
+       "Miel",
+       "Azúcar"
+      ]
+     },
+     "AkBsYXxcur9n": {
+      "prompt": "¿Qué máquina tira del arado en el campo?",
+      "answer": "El tractor",
+      "wrong": [
+       "La excavadora",
+       "La grúa",
+       "El tranvía"
+      ]
+     },
+     "rhVkH9RfmwqC": {
+      "prompt": "¿De qué se hacen las palomitas?",
+      "answer": "De maíz",
+      "wrong": [
+       "De arroz",
+       "De trigo",
+       "De guisantes"
+      ]
+     },
+     "iPFDdQwSRwTi": {
+      "prompt": "¿Qué se hace con las manzanas?",
+      "answer": "Zumo de manzana",
+      "wrong": [
+       "Queso",
+       "Yogur",
+       "Pan"
+      ]
+     },
+     "6O46YJ6nfZHY": {
+      "prompt": "¿Qué hace el campesino en verano con la hierba del prado?",
+      "answer": "Heno",
+      "wrong": [
+       "Harina",
+       "Lana",
+       "Azúcar"
+      ]
+     },
+     "Bi5cCxREfk2X": {
+      "prompt": "¿Dónde puedes comprar verdura directamente al agricultor?",
+      "answer": "En la tienda de la granja",
+      "wrong": [
+       "En la farmacia",
+       "En el quiosco de la estación",
+       "En la biblioteca"
+      ]
+     },
+     "D3BCu_ixnF79": {
+      "prompt": "¿Cómo se llama el macho entre las aves del corral?",
+      "answer": "El gallo",
+      "wrong": [
+       "El pollito",
+       "La gallina",
+       "El ganso"
+      ]
+     },
+     "xr1XBsVTC3Iv": {
+      "prompt": "¿Adónde van muchas vacas en verano?",
+      "answer": "Arriba, a los pastos de montaña",
+      "wrong": [
+       "Al lago a bañarse",
+       "A la ciudad",
+       "Al zoo"
+      ]
+     },
+     "sM4wOHF1l0r-": {
+      "prompt": "¿Qué es una fondue?",
+      "answer": "Queso derretido",
+      "wrong": [
+       "Un pastel",
+       "Una salchicha",
+       "Una ensalada"
+      ]
+     },
+     "nratvcp7DsOd": {
+      "prompt": "¿Cómo cruzas el lago en Zúrich?",
+      "answer": "En barco",
+      "wrong": [
+       "En tranvía",
+       "En bici",
+       "En tren"
+      ]
+     },
+     "mgxyN8qjGrvJ": {
+      "prompt": "¿Quién arregla una bici rota?",
+      "answer": "El mecánico",
+      "wrong": [
+       "El panadero",
+       "El deshollinador",
+       "El dentista"
+      ]
+     },
+     "JOf6GXIf7bzj": {
+      "prompt": "¿Cómo se saca a la calle el papel viejo en Zúrich?",
+      "answer": "Atado en un paquete con cuerda",
+      "wrong": [
+       "Suelto al viento",
+       "En una bolsa de plástico",
+       "Mojado en una caja"
+      ]
+     },
+     "WSQIAsdYHJnK": {
+      "prompt": "¿Qué haces con la ropa que te queda pequeña pero aún está bien?",
+      "answer": "Regalarla o llevarla a la recogida de ropa",
+      "wrong": [
+       "Tirarla al lago",
+       "Quemarla",
+       "Echarla al compost"
+      ]
+     },
+     "AvLwXBt68AlP": {
+      "prompt": "¿Quién limpia las chimeneas?",
+      "answer": "El deshollinador",
+      "wrong": [
+       "El cartero",
+       "El panadero",
+       "El peluquero"
+      ]
+     },
+     "jptqYntvy1ne": {
+      "prompt": "¿Quién cuida las flores y los árboles del parque?",
+      "answer": "El jardinero",
+      "wrong": [
+       "El piloto",
+       "El médico",
+       "El cocinero"
+      ]
+     },
+     "mA_BZDAgIVhd": {
+      "prompt": "¿Quién conduce un tren?",
+      "answer": "El maquinista",
+      "wrong": [
+       "El piloto",
+       "El capitán del barco",
+       "El panadero"
+      ]
+     },
+     "fP3BEnccjpxW": {
+      "prompt": "¿Cómo se llama la gente que vive en Zúrich?",
+      "answer": "Los zuriqueses",
+      "wrong": [
+       "Los berneses",
+       "Los basilenses",
+       "Los ginebrinos"
+      ]
+     },
+     "k5sRFRYw1BNS": {
+      "prompt": "¿Por qué separamos la basura?",
+      "answer": "Para que se pueda reciclar",
+      "wrong": [
+       "Para que se vea más bonita",
+       "Para que pese más",
+       "Para que no venga el camión de la basura"
+      ]
+     },
+     "ir9PZglGVGn9": {
+      "prompt": "¿Adónde van las latas vacías de bebida?",
+      "answer": "A la recogida de aluminio",
+      "wrong": [
+       "Al compost",
+       "A la recogida de papel",
+       "Al bosque"
+      ]
+     },
+     "fx88Q7wuch-P": {
+      "prompt": "¿Qué hace una policía en la calle?",
+      "answer": "Dirige el tráfico",
+      "wrong": [
+       "Hornea pan",
+       "Corta el pelo",
+       "Ordeña vacas"
+      ]
+     },
+     "cpc2JO9KgcxZ": {
+      "prompt": "¿Dónde puedes ver elefantes y pingüinos en Zúrich?",
+      "answer": "En el zoo",
+      "wrong": [
+       "En la piscina",
+       "En la estación central",
+       "En la biblioteca"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 2 класс · Викторина 2",
+    "description": "60 вопросов для 2 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-2-2-quiz": "Викторина 2"
+    },
+    "cards": {
+     "srw75q_-DOIg": {
+      "prompt": "У какого фрукта внутри твёрдая косточка?",
+      "answer": "Вишня",
+      "wrong": [
+       "Банан",
+       "Клубника",
+       "Малина"
+      ]
+     },
+     "qsRncZM00vb5": {
+      "prompt": "Что в школе часто сеют на мокрую вату, потому что оно быстро прорастает?",
+      "answer": "Кресс-салат",
+      "wrong": [
+       "Картофель",
+       "Луковицы тюльпанов",
+       "Каштаны"
+      ]
+     },
+     "GzNKjNYy0IFS": {
+      "prompt": "Какого цвета летом чаще всего листья?",
+      "answer": "Зелёные",
+      "wrong": [
+       "Синие",
+       "Чёрные",
+       "Белые"
+      ]
+     },
+     "9mJEKX0j7zn5": {
+      "prompt": "Что весной видно на веточках, пока ещё не появились листья?",
+      "answer": "Почки",
+      "wrong": [
+       "Плоды",
+       "Шишки",
+       "Орехи"
+      ]
+     },
+     "ClTq6ugTBuXM": {
+      "prompt": "Что вырастает из цветка на яблоне?",
+      "answer": "Яблоко",
+      "wrong": [
+       "Лист",
+       "Корень",
+       "Ветка"
+      ]
+     },
+     "1BI3lT9Yzp4d": {
+      "prompt": "У какого растения много веток прямо от земли и оно ниже дерева?",
+      "answer": "Куст",
+      "wrong": [
+       "Ель",
+       "Трава",
+       "Мох"
+      ]
+     },
+     "RDtn7Gyb5Dog": {
+      "prompt": "Какой жёлтый весенний цветок похож на маленькую трубу?",
+      "answer": "Нарцисс",
+      "wrong": [
+       "Подснежник",
+       "Маргаритка",
+       "Василёк"
+      ]
+     },
+     "Mfhxasf90E_k": {
+      "prompt": "Как идут части цветка снизу вверх?",
+      "answer": "Корень, стебель, лист, цветок",
+      "wrong": [
+       "Цветок, корень, лист, стебель",
+       "Лист, цветок, корень, стебель",
+       "Стебель, цветок, корень, лист"
+      ]
+     },
+     "uVxwl4JrQplZ": {
+      "prompt": "Что защищает ствол дерева, как кожа?",
+      "answer": "Кора",
+      "wrong": [
+       "Листья",
+       "Корни",
+       "Цветы"
+      ]
+     },
+     "jtC1qWM-DNme": {
+      "prompt": "Какой красный цветок часто растёт по краю хлебных полей?",
+      "answer": "Мак",
+      "wrong": [
+       "Подснежник",
+       "Маргаритка",
+       "Нарцисс"
+      ]
+     },
+     "8M4Fe7lHRZ9_": {
+      "prompt": "В какое время года цветут вишни?",
+      "answer": "Весной",
+      "wrong": [
+       "Летом",
+       "Осенью",
+       "Зимой"
+      ]
+     },
+     "o9pVCHJgb_hF": {
+      "prompt": "Сколько листиков у счастливого клевера?",
+      "answer": "4",
+      "wrong": [
+       "3",
+       "2",
+       "6"
+      ]
+     },
+     "Aw2aCL5fLVeM": {
+      "prompt": "Что из этого фрукт?",
+      "answer": "Груша",
+      "wrong": [
+       "Картошка",
+       "Морковь",
+       "Лук"
+      ]
+     },
+     "17X7lDrxDItQ": {
+      "prompt": "От какого овоща слезятся глаза, когда его режешь?",
+      "answer": "Лук",
+      "wrong": [
+       "Огурец",
+       "Салат",
+       "Морковь"
+      ]
+     },
+     "1lwnmZ-a6CR4": {
+      "prompt": "Сколько порций фруктов и овощей нужно съедать каждый день?",
+      "answer": "5",
+      "wrong": [
+       "1",
+       "15",
+       "30"
+      ]
+     },
+     "ebhZo1R5cm-N": {
+      "prompt": "Когда лучше остаться дома в постели?",
+      "answer": "Когда у тебя температура",
+      "wrong": [
+       "Когда идёт дождь",
+       "Когда ты голоден",
+       "По понедельникам"
+      ]
+     },
+     "jkmj7RNx7Lvt": {
+      "prompt": "Из чего делают варенье?",
+      "answer": "Из фруктов и сахара",
+      "wrong": [
+       "Из молока и соли",
+       "Из муки и яиц",
+       "Из картошки"
+      ]
+     },
+     "mQtPLPTCrzeP": {
+      "prompt": "Из чего делают макароны, например спагетти?",
+      "answer": "Из пшеницы",
+      "wrong": [
+       "Из картошки",
+       "Из яблок",
+       "Из молока"
+      ]
+     },
+     "wsg9yAgCVdX8": {
+      "prompt": "Из чего делают муку?",
+      "answer": "Из зерна",
+      "wrong": [
+       "Из молока",
+       "Из соли",
+       "Из яиц"
+      ]
+     },
+     "xIocbF2H6kC8": {
+      "prompt": "Зачем каждую ночь нужно достаточно спать?",
+      "answer": "Чтобы тело отдохнуло и набралось сил",
+      "wrong": [
+       "Чтобы волосы стали длиннее",
+       "Чтобы проголодаться",
+       "Чтобы стало темно"
+      ]
+     },
+     "XA3iwy4_zq1d": {
+      "prompt": "Чего много в коле и холодном чае?",
+      "answer": "Сахара",
+      "wrong": [
+       "Соли",
+       "Перца",
+       "Муки"
+      ]
+     },
+     "_JaQeyQrIjxp": {
+      "prompt": "Что нужно, чтобы глаза не уставали при чтении?",
+      "answer": "Достаточно света",
+      "wrong": [
+       "Солнечные очки",
+       "Громкая музыка",
+       "Шляпа"
+      ]
+     },
+     "OuzVst95dMTN": {
+      "prompt": "Зачем мы моем фрукты перед едой?",
+      "answer": "Чтобы смыть грязь",
+      "wrong": [
+       "Чтобы они стали слаще",
+       "Чтобы они стали больше",
+       "Чтобы они стали ярче"
+      ]
+     },
+     "edYO8kPNqOOM": {
+      "prompt": "Почему движение полезно для здоровья?",
+      "answer": "Оно укрепляет мышцы и сердце",
+      "wrong": [
+       "Оно утомляет глаза",
+       "Оно удлиняет волосы",
+       "Оно отбеливает зубы"
+      ]
+     },
+     "eITErZlNNtNP": {
+      "prompt": "Как называется белый замёрзший слой на траве холодным утром?",
+      "answer": "Иней",
+      "wrong": [
+       "Роса",
+       "Град",
+       "Туман"
+      ]
+     },
+     "NByEYzxfWdAG": {
+      "prompt": "Откуда берётся дождь?",
+      "answer": "Из облаков",
+      "wrong": [
+       "От солнца",
+       "С луны",
+       "С гор"
+      ]
+     },
+     "hXeP5f61bGYw": {
+      "prompt": "Когда небо часто становится оранжевым и красным?",
+      "answer": "На закате",
+      "wrong": [
+       "В полдень",
+       "В полночь",
+       "В тумане"
+      ]
+     },
+     "yrUCucdgywWn": {
+      "prompt": "Где ты в безопасности во время грозы?",
+      "answer": "В доме",
+      "wrong": [
+       "Под одиноким деревом",
+       "Плавая в озере",
+       "На вершине холма"
+      ]
+     },
+     "KvZOvp5CiMB_": {
+      "prompt": "Что люди любят запускать осенью, когда ветрено?",
+      "answer": "Воздушного змея",
+      "wrong": [
+       "Санки",
+       "Лопату",
+       "Скакалку"
+      ]
+     },
+     "hvPG0Lryj9ff": {
+      "prompt": "Как называются маленькие капли воды на траве утром?",
+      "answer": "Роса",
+      "wrong": [
+       "Град",
+       "Туман",
+       "Снег"
+      ]
+     },
+     "XD95_Q2hPgqr": {
+      "prompt": "В какое время года самые длинные дни?",
+      "answer": "Летом",
+      "wrong": [
+       "Зимой",
+       "Осенью",
+       "Весной"
+      ]
+     },
+     "Epkp8GFGj06S": {
+      "prompt": "Что ты видишь на ночном небе?",
+      "answer": "Луну и звёзды",
+      "wrong": [
+       "Радугу",
+       "Полуденное солнце",
+       "Бабочек"
+      ]
+     },
+     "peY67apLkX_k": {
+      "prompt": "По чему часто видно, что скоро будет гроза?",
+      "answer": "Тёмные высокие тучи",
+      "wrong": [
+       "Радуга",
+       "Много звёзд",
+       "Ясное голубое небо"
+      ]
+     },
+     "iu66e5hyJ1US": {
+      "prompt": "Как называется очень сильный ветер?",
+      "answer": "Буря",
+      "wrong": [
+       "Туман",
+       "Роса",
+       "Иней"
+      ]
+     },
+     "ScoaI1txwAkK": {
+      "prompt": "Что мы измеряем в градусах, например 20 градусов?",
+      "answer": "Температуру",
+      "wrong": [
+       "Длину",
+       "Вес",
+       "Время"
+      ]
+     },
+     "Tx5yFvrpfXaW": {
+      "prompt": "Какого цвета нет в радуге?",
+      "answer": "Чёрного",
+      "wrong": [
+       "Красного",
+       "Жёлтого",
+       "Зелёного"
+      ]
+     },
+     "FRyL-EpdGZa4": {
+      "prompt": "Как называют детёныша овцы?",
+      "answer": "Ягнёнок",
+      "wrong": [
+       "Жеребёнок",
+       "Телёнок",
+       "Щенок"
+      ]
+     },
+     "2Zqju10LpTbV": {
+      "prompt": "Как называют детёныша свиньи?",
+      "answer": "Поросёнок",
+      "wrong": [
+       "Ягнёнок",
+       "Жеребёнок",
+       "Козлёнок"
+      ]
+     },
+     "r2GiQqlgJhiC": {
+      "prompt": "Где зимой находятся коровы на ферме?",
+      "answer": "В хлеву",
+      "wrong": [
+       "В гнезде",
+       "В норе",
+       "В пруду"
+      ]
+     },
+     "OkZuTbMRX_JI": {
+      "prompt": "Что делают из сливок?",
+      "answer": "Масло",
+      "wrong": [
+       "Хлеб",
+       "Мёд",
+       "Сахар"
+      ]
+     },
+     "AkBsYXxcur9n": {
+      "prompt": "Какая машина тянет плуг по полю?",
+      "answer": "Трактор",
+      "wrong": [
+       "Экскаватор",
+       "Подъёмный кран",
+       "Трамвай"
+      ]
+     },
+     "rhVkH9RfmwqC": {
+      "prompt": "Из чего делают попкорн?",
+      "answer": "Из кукурузы",
+      "wrong": [
+       "Из риса",
+       "Из пшеницы",
+       "Из гороха"
+      ]
+     },
+     "iPFDdQwSRwTi": {
+      "prompt": "Что делают из яблок?",
+      "answer": "Яблочный сок",
+      "wrong": [
+       "Сыр",
+       "Йогурт",
+       "Хлеб"
+      ]
+     },
+     "6O46YJ6nfZHY": {
+      "prompt": "Что крестьянин летом делает из луговой травы?",
+      "answer": "Сено",
+      "wrong": [
+       "Муку",
+       "Шерсть",
+       "Сахар"
+      ]
+     },
+     "Bi5cCxREfk2X": {
+      "prompt": "Где можно купить овощи прямо у крестьянина?",
+      "answer": "В магазине при ферме",
+      "wrong": [
+       "В аптеке",
+       "В киоске на вокзале",
+       "В библиотеке"
+      ]
+     },
+     "D3BCu_ixnF79": {
+      "prompt": "Как называется самец на птичьем дворе?",
+      "answer": "Петух",
+      "wrong": [
+       "Цыплёнок",
+       "Курица",
+       "Гусь"
+      ]
+     },
+     "xr1XBsVTC3Iv": {
+      "prompt": "Куда летом уходят многие коровы?",
+      "answer": "Наверх, на альпийские луга",
+      "wrong": [
+       "На озеро купаться",
+       "В город",
+       "В зоопарк"
+      ]
+     },
+     "sM4wOHF1l0r-": {
+      "prompt": "Что такое Fondue?",
+      "answer": "Растопленный сыр",
+      "wrong": [
+       "Торт",
+       "Колбаса",
+       "Салат"
+      ]
+     },
+     "nratvcp7DsOd": {
+      "prompt": "Как в Цюрихе переправиться через озеро?",
+      "answer": "На корабле",
+      "wrong": [
+       "На трамвае",
+       "На велосипеде",
+       "На поезде"
+      ]
+     },
+     "mgxyN8qjGrvJ": {
+      "prompt": "Кто чинит сломанный велосипед?",
+      "answer": "Мастер",
+      "wrong": [
+       "Пекарь",
+       "Трубочист",
+       "Зубной врач"
+      ]
+     },
+     "JOf6GXIf7bzj": {
+      "prompt": "Как в Цюрихе выставляют макулатуру на улицу?",
+      "answer": "Перевязанной в пачку бечёвкой",
+      "wrong": [
+       "Россыпью на ветру",
+       "В полиэтиленовом пакете",
+       "Мокрой в коробке"
+      ]
+     },
+     "WSQIAsdYHJnK": {
+      "prompt": "Что ты делаешь с одеждой, которая мала, но ещё хорошая?",
+      "answer": "Отдаю другим или в пункт сбора одежды",
+      "wrong": [
+       "Бросаю в озеро",
+       "Сжигаю",
+       "Кладу в компост"
+      ]
+     },
+     "AvLwXBt68AlP": {
+      "prompt": "Кто чистит дымоход?",
+      "answer": "Трубочист",
+      "wrong": [
+       "Почтальон",
+       "Пекарь",
+       "Парикмахер"
+      ]
+     },
+     "jptqYntvy1ne": {
+      "prompt": "Кто ухаживает за цветами и деревьями в парке?",
+      "answer": "Садовник",
+      "wrong": [
+       "Пилот",
+       "Врач",
+       "Повар"
+      ]
+     },
+     "mA_BZDAgIVhd": {
+      "prompt": "Кто водит поезд?",
+      "answer": "Машинист",
+      "wrong": [
+       "Пилот",
+       "Капитан корабля",
+       "Пекарь"
+      ]
+     },
+     "fP3BEnccjpxW": {
+      "prompt": "Как называют людей, которые живут в Цюрихе?",
+      "answer": "Цюрихцы",
+      "wrong": [
+       "Бернцы",
+       "Базельцы",
+       "Женевцы"
+      ]
+     },
+     "k5sRFRYw1BNS": {
+      "prompt": "Зачем мы сортируем мусор?",
+      "answer": "Чтобы его можно было переработать",
+      "wrong": [
+       "Чтобы он красивее выглядел",
+       "Чтобы он стал тяжелее",
+       "Чтобы мусоровоз не приезжал"
+      ]
+     },
+     "ir9PZglGVGn9": {
+      "prompt": "Куда идут пустые банки из-под напитков?",
+      "answer": "В сбор алюминия",
+      "wrong": [
+       "В компост",
+       "В сбор бумаги",
+       "В лес"
+      ]
+     },
+     "fx88Q7wuch-P": {
+      "prompt": "Что делает женщина-полицейский на дороге?",
+      "answer": "Регулирует движение",
+      "wrong": [
+       "Печёт хлеб",
+       "Стрижёт волосы",
+       "Доит коров"
+      ]
+     },
+     "cpc2JO9KgcxZ": {
+      "prompt": "Где в Цюрихе можно увидеть слонов и пингвинов?",
+      "answer": "В зоопарке",
+      "wrong": [
+       "В бассейне",
+       "На главном вокзале",
+       "В библиотеке"
+      ]
+     }
+    }
    }
   }
  }

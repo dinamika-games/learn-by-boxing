@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 5. razred · Kviz 3",
+    "description": "60 pitanja za 5. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-5-3-quiz": "Kviz 3"
+    },
+    "cards": {
+     "FnxcbCqYZxFT": {
+      "prompt": "Koji grad je glavni grad kantona Graubünden?",
+      "answer": "Chur",
+      "wrong": [
+       "Davos",
+       "St. Moritz",
+       "Sion"
+      ]
+     },
+     "e0pwJvMFHGVr": {
+      "prompt": "Koji grad je glavni grad kantona Valais?",
+      "answer": "Sion",
+      "wrong": [
+       "Brig",
+       "Zermatt",
+       "Chur"
+      ]
+     },
+     "jpic17WAb3N1": {
+      "prompt": "Koji grad je glavni grad kantona Ticino?",
+      "answer": "Bellinzona",
+      "wrong": [
+       "Lugano",
+       "Locarno",
+       "Ascona"
+      ]
+     },
+     "Co4Y_nssV6DJ": {
+      "prompt": "U kojem gradu je sjedište Međunarodnog odbora Crvenog križa?",
+      "answer": "Ženeva",
+      "wrong": [
+       "Zürich",
+       "Bazel",
+       "Luzern"
+      ]
+     },
+     "K_2B1_uDQNpN": {
+      "prompt": "Koji grad leži na Rajni, na granici s Njemačkom i Francuskom?",
+      "answer": "Bazel",
+      "wrong": [
+       "Ženeva",
+       "Lugano",
+       "Chur"
+      ]
+     },
+     "hvlvJC8pRLes": {
+      "prompt": "Gdje je u Švicarskoj u prosjeku najtoplije?",
+      "answer": "U Ticinu",
+      "wrong": [
+       "U Juri",
+       "U Engadinu",
+       "U Bernskom Oberlandu"
+      ]
+     },
+     "6RNM3taupnT3": {
+      "prompt": "Zašto je na visokoj planini hladnije nego u dolini?",
+      "answer": "Što se ide više, zrak je hladniji",
+      "wrong": [
+       "Planina je dalje od Sunca",
+       "Sunce nikad ne sja na planinama",
+       "Na planinama nema zraka"
+      ]
+     },
+     "91rnRot6NGHO": {
+      "prompt": "Što je u Švicarskoj „Alp“?",
+      "answer": "Ljetni pašnjak u planinama",
+      "wrong": [
+       "Ledenjak",
+       "Jezero u Juri",
+       "Dolina na Središnjoj visoravni"
+      ]
+     },
+     "Vp3oF063RUL0": {
+      "prompt": "Otprilike iznad koje visine u švicarskim Alpama više ne raste drveće?",
+      "answer": "Oko 2000 m",
+      "wrong": [
+       "Oko 500 m",
+       "Oko 4000 m",
+       "Oko 6000 m"
+      ]
+     },
+     "gAiRDgxGaE8h": {
+      "prompt": "Kod kojeg sela u Valaisu stoji Matterhorn?",
+      "answer": "Zermatt",
+      "wrong": [
+       "Davos",
+       "Grindelwald",
+       "Engelberg"
+      ]
+     },
+     "1wDoviZj6jhK": {
+      "prompt": "Koji ledenjak pokriva najviše površine u Alpama?",
+      "answer": "Veliki ledenjak Aletsch",
+      "wrong": [
+       "Ledenjak Rhône",
+       "Ledenjak Morteratsch",
+       "Ledenjak Gorner"
+      ]
+     },
+     "KST50h_EKMOj": {
+      "prompt": "Kako se zove kamenje koje ledenjak gura pred sobom i ostavlja za sobom?",
+      "answer": "Morena",
+      "wrong": [
+       "Lava",
+       "Delta",
+       "Dina"
+      ]
+     },
+     "pmILBslmUM-q": {
+      "prompt": "Kako se zovu sitne vrećice u plućima gdje kisik prelazi u krv?",
+      "answer": "Alveole",
+      "wrong": [
+       "Želučane vrećice",
+       "Pore kože",
+       "Znojne žlijezde"
+      ]
+     },
+     "IdlPCevMwUjM": {
+      "prompt": "Koji plin izdišemo jer ga tijelo više ne treba?",
+      "answer": "Ugljikov dioksid",
+      "wrong": [
+       "Kisik",
+       "Helij",
+       "Vodik"
+      ]
+     },
+     "TtmK2cKqKTWe": {
+      "prompt": "Kroz koju cijev zrak ulazi u pluća?",
+      "answer": "Dušnik",
+      "wrong": [
+       "Jednjak",
+       "Krvna žila",
+       "Crijevo"
+      ]
+     },
+     "cl2kdwLdX_qC": {
+      "prompt": "Koji mišić nam najviše pomaže pri udisanju?",
+      "answer": "Dijafragma",
+      "wrong": [
+       "Biceps",
+       "Mišić lista",
+       "Mišić stražnjice"
+      ]
+     },
+     "-ljO0CUnKfzK": {
+      "prompt": "Kako se zove vrijeme kada djeca postaju tinejdžeri?",
+      "answer": "Pubertet",
+      "wrong": [
+       "Rano djetinjstvo",
+       "Mirovina",
+       "Kameno doba"
+      ]
+     },
+     "loMcTklwgl3K": {
+      "prompt": "Što se u pubertetu događa s mnogim mladima?",
+      "answer": "Brzo rastu",
+      "wrong": [
+       "Postaju manji",
+       "Izgube sve zube",
+       "Više im ne treba san"
+      ]
+     },
+     "GuK3YHTepUKL": {
+      "prompt": "Što upravlja promjenama u pubertetu?",
+      "answer": "Hormoni",
+      "wrong": [
+       "Vitamini",
+       "Mišići",
+       "Zubi"
+      ]
+     },
+     "EQBn2Nb5sHWy": {
+      "prompt": "Zašto je svakodnevna njega tijela u pubertetu posebno važna?",
+      "answer": "Više se znojiš",
+      "wrong": [
+       "Ispada ti kosa",
+       "Koža ti postane plava",
+       "Postaješ manji"
+      ]
+     },
+     "VojQaYvad1aH": {
+      "prompt": "Koji zglob omogućuje pokrete u svim smjerovima, kao kod ramena?",
+      "answer": "Kuglasti zglob",
+      "wrong": [
+       "Šarnirni zglob",
+       "Sedlasti zglob",
+       "Nijedan"
+      ]
+     },
+     "AQ2rGUW41bhM": {
+      "prompt": "Što povezuje mišiće s kostima?",
+      "answer": "Tetive",
+      "wrong": [
+       "Živci",
+       "Krvne žile",
+       "Dlake"
+      ]
+     },
+     "-3cGbOkZo38R": {
+      "prompt": "Koji mišić radi, a da mi o tome ne moramo misliti?",
+      "answer": "Srčani mišić",
+      "wrong": [
+       "Biceps",
+       "Mišić lista",
+       "Trbušni mišić"
+      ]
+     },
+     "a7n8-nGX5_dr": {
+      "prompt": "Zašto je dobro udisati kroz nos?",
+      "answer": "Zagrijava i čisti zrak",
+      "wrong": [
+       "Pretvara zrak u kisik",
+       "Šalje zrak u želudac",
+       "Čini zrak suhljim"
+      ]
+     },
+     "1hLMBu35-0JN": {
+      "prompt": "Koja životinja živi u Alpama iznad granice šume?",
+      "answer": "Kozorog",
+      "wrong": [
+       "Divlja svinja",
+       "Poljski zec",
+       "Jež"
+      ]
+     },
+     "E8V_v0-fRtcE": {
+      "prompt": "Kako svizac preživi zimu?",
+      "answer": "Spava mjesecima",
+      "wrong": [
+       "Odleti na jug",
+       "Jede snijeg",
+       "Preseli se na more"
+      ]
+     },
+     "NM69X7zlNWQ3": {
+      "prompt": "Koja ptica u Alpama zimi postaje bijela?",
+      "answer": "Snježnica",
+      "wrong": [
+       "Kos",
+       "Vrabac",
+       "Roda"
+      ]
+     },
+     "YJQOHKNl6iH-": {
+      "prompt": "Koji zaštićeni cvijet raste visoko u Alpama?",
+      "answer": "Runolist",
+      "wrong": [
+       "Tulipan",
+       "Suncokret",
+       "Lopoč"
+      ]
+     },
+     "PMEfbrqL4N-8": {
+      "prompt": "Što najviše pogoršava klimatske promjene?",
+      "answer": "Spaljivanje nafte, plina i ugljena",
+      "wrong": [
+       "Sadnja drveća",
+       "Vožnja bicikla",
+       "Kiša"
+      ]
+     },
+     "VRFo245sAFqu": {
+      "prompt": "Što znači „održivo“?",
+      "answer": "Živjeti tako da i kasnije bude dovoljno za sve",
+      "wrong": [
+       "Kupiti što više",
+       "Sve brzo baciti",
+       "Raditi samo ljeti"
+      ]
+     },
+     "MJEur0NAaP7s": {
+      "prompt": "Kako se zove područje gdje su životinje i biljke posebno zaštićene?",
+      "answer": "Rezervat prirode",
+      "wrong": [
+       "Industrijska zona",
+       "Skijalište",
+       "Trgovački centar"
+      ]
+     },
+     "6TtJA8wrXasJ": {
+      "prompt": "Koje voće ima najkraći put do Züricha?",
+      "answer": "Jabuke iz Thurgaua",
+      "wrong": [
+       "Banane iz Ekvadora",
+       "Ananas iz Kostarike",
+       "Mango iz Perua"
+      ]
+     },
+     "SMOEFYh27S9Z": {
+      "prompt": "Što je littering?",
+      "answer": "Ostavljanje smeća bilo gdje",
+      "wrong": [
+       "Razvrstavanje smeća",
+       "Recikliranje smeća",
+       "Izbjegavanje smeća"
+      ]
+     },
+     "Z9wu7Vqg0SXb": {
+      "prompt": "Koliko treba plastičnoj boci da se raspadne u prirodi?",
+      "answer": "Nekoliko stotina godina",
+      "wrong": [
+       "Jedan tjedan",
+       "Jedna godina",
+       "Deset minuta"
+      ]
+     },
+     "pcDDrQSQJM_o": {
+      "prompt": "Zašto se ispravljeni potoci i rijeke vraćaju u prirodno stanje?",
+      "answer": "Da životinje i biljke opet imaju dom",
+      "wrong": [
+       "Da brodovi plove brže",
+       "Da postanu još ravniji",
+       "Da presuše"
+      ]
+     },
+     "Irhk48axDFrq": {
+      "prompt": "Što znači biodiverzitet?",
+      "answer": "Raznolikost živih bića",
+      "wrong": [
+       "Bio-trgovina",
+       "Bolest",
+       "Vremenska prognoza"
+      ]
+     },
+     "UE7FQAIFEHjS": {
+      "prompt": "Kada su dan i noć posvuda na Zemlji otprilike jednako dugi?",
+      "answer": "U martu i septembru",
+      "wrong": [
+       "Samo 1. januara",
+       "U junu",
+       "U decembru"
+      ]
+     },
+     "-YqOIzS6z90a": {
+      "prompt": "Što se događa pri pomrčini Sunca?",
+      "answer": "Mjesec prolazi ispred Sunca",
+      "wrong": [
+       "Zemlja prolazi ispred Sunca",
+       "Sunce se ugasi",
+       "Oblak prekrije Sunce"
+      ]
+     },
+     "OTKb6enhsTbO": {
+      "prompt": "Kako se zove najvanjskiji čvrsti kameni sloj Zemlje?",
+      "answer": "Kora",
+      "wrong": [
+       "Jezgra",
+       "Plašt",
+       "Nafta"
+      ]
+     },
+     "Xm7M8gm3t2bT": {
+      "prompt": "Što Mjesec uzrokuje u morima na Zemlji?",
+      "answer": "Plimu i oseku",
+      "wrong": [
+       "Potrese",
+       "Kišu",
+       "Dan i noć"
+      ]
+     },
+     "RrU67I-rTHl1": {
+      "prompt": "Kako se zove zamišljena linija koja dijeli Zemlju na sjevernu i južnu polovinu?",
+      "answer": "Ekvator",
+      "wrong": [
+       "Početni meridijan",
+       "Polarni krug",
+       "Datumska granica"
+      ]
+     },
+     "fJvkI30xE-1A": {
+      "prompt": "Koje je godišnje doba u Australiji kad je kod nas zima?",
+      "answer": "Ljeto",
+      "wrong": [
+       "Zima",
+       "Jesen",
+       "Proljeće"
+      ]
+     },
+     "e_sqn_EzlmLE": {
+      "prompt": "Koja zvijezda stoji gotovo točno iznad Sjevernog pola?",
+      "answer": "Sjevernjača",
+      "wrong": [
+       "Sirijus",
+       "Večernjača",
+       "Sunce"
+      ]
+     },
+     "njOc7ngIeZ-W": {
+      "prompt": "Zašto jabuka pada sa stabla prema dolje?",
+      "answer": "Zbog sile teže",
+      "wrong": [
+       "Zbog vjetra",
+       "Zbog magnetizma",
+       "Zbog svjetlosti"
+      ]
+     },
+     "fOXdt2h5Wu2d": {
+      "prompt": "Koji je ocean najveći?",
+      "answer": "Tihi ocean",
+      "wrong": [
+       "Atlantski ocean",
+       "Indijski ocean",
+       "Sjeverni ledeni ocean"
+      ]
+     },
+     "4PCTvgSJWjFN": {
+      "prompt": "Koji je kontinent najveći?",
+      "answer": "Azija",
+      "wrong": [
+       "Afrika",
+       "Europa",
+       "Australija"
+      ]
+     },
+     "dr86Qhxu4ks8": {
+      "prompt": "Koliki dio Zemljine površine otprilike prekriva voda?",
+      "answer": "Oko 70 %",
+      "wrong": [
+       "Oko 10 %",
+       "Oko 30 %",
+       "Oko 50 %"
+      ]
+     },
+     "cmMHU61V048x": {
+      "prompt": "Kako se zove vruća tekuća stijena koja izlazi iz vulkana?",
+      "answer": "Lava",
+      "wrong": [
+       "Granit",
+       "Vapnenac",
+       "Pijesak"
+      ]
+     },
+     "BS-J3HBtz8I2": {
+      "prompt": "Kako se zove obrazovanje u firmi uz stručnu školu?",
+      "answer": "Učenje zanata",
+      "wrong": [
+       "Gimnazija",
+       "Vrtić",
+       "Fakultet"
+      ]
+     },
+     "AGspY-YrKv2j": {
+      "prompt": "Odakle dolazi većina zrna kakaa na svijetu?",
+      "answer": "Iz zapadne Afrike",
+      "wrong": [
+       "Iz sjeverne Europe",
+       "Iz Kanade",
+       "S Grenlanda"
+      ]
+     },
+     "ad774GXubftH": {
+      "prompt": "Što Švicarska u velikim količinama prodaje u inozemstvo?",
+      "answer": "Lijekove",
+      "wrong": [
+       "Banane",
+       "Naftu",
+       "Rižu"
+      ]
+     },
+     "fj09bteMRd-g": {
+      "prompt": "Kako se zove kada neka zemlja prodaje robu u inozemstvo?",
+      "answer": "Izvoz",
+      "wrong": [
+       "Uvoz",
+       "Recikliranje",
+       "Porez"
+      ]
+     },
+     "wfGfQVY7sPF7": {
+      "prompt": "Što je od ovoga usluga?",
+      "answer": "Šišanje kod frizera",
+      "wrong": [
+       "Jabuka",
+       "Bicikl",
+       "Stol"
+      ]
+     },
+     "PY4-HEAZhMbY": {
+      "prompt": "Što znači oznaka „Fairtrade“?",
+      "answer": "Seljaci dobiju poštenu cijenu",
+      "wrong": [
+       "Proizvod je besplatan",
+       "Proizvod dolazi iz Švicarske",
+       "Proizvod je jako sladak"
+      ]
+     },
+     "vTB1-46j6tUn": {
+      "prompt": "Što znači „kupovati sezonski“?",
+      "answer": "Kupovati voće i povrće kad kod nas dozrije",
+      "wrong": [
+       "Ići u kupovinu samo ljeti",
+       "Kupovati samo smrznutu hranu",
+       "Ići u kupovinu svaki dan"
+      ]
+     },
+     "nWmBcNPjAGxg": {
+      "prompt": "U kojem mjesecu u Švicarskoj možeš brati svježe jagode s polja?",
+      "answer": "Juni",
+      "wrong": [
+       "Januar",
+       "Novembar",
+       "Decembar"
+      ]
+     },
+     "Wi2t1zUNDJ6Q": {
+      "prompt": "Što reklama najviše želi postići?",
+      "answer": "Da nešto kupiš",
+      "wrong": [
+       "Da dobiješ neutralne informacije",
+       "Da ranije ideš spavati",
+       "Da kupuješ manje"
+      ]
+     },
+     "w1HNLXgdm_pt": {
+      "prompt": "Koji je najbolji način da provjeriš je li neka vijest na internetu istinita?",
+      "answer": "Usporediti više izvora",
+      "wrong": [
+       "Prebrojati lajkove",
+       "Vidjeti je li smiješna",
+       "Vjerovati prvoj stranici"
+      ]
+     },
+     "Zlub2hEB4LLt": {
+      "prompt": "Što nikad ne smiješ reći nepoznatoj osobi na internetu?",
+      "answer": "Svoju lozinku",
+      "wrong": [
+       "Svoju omiljenu boju",
+       "Svoju omiljenu životinju",
+       "Svoje omiljeno godišnje doba"
+      ]
+     },
+     "_5e59F2qRdt8": {
+      "prompt": "Što je „fake news“?",
+      "answer": "Vijest koja je namjerno netočna",
+      "wrong": [
+       "Stare novine",
+       "Vremenska karta",
+       "Knjiga za djecu"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 5-të · Kuiz 3",
+    "description": "60 pyetje për klasën e 5-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-5-3-quiz": "Kuiz 3"
+    },
+    "cards": {
+     "FnxcbCqYZxFT": {
+      "prompt": "Cili qytet është kryeqendra e kantonit Graubünden?",
+      "answer": "Chur",
+      "wrong": [
+       "Davos",
+       "St. Moritz",
+       "Sion"
+      ]
+     },
+     "e0pwJvMFHGVr": {
+      "prompt": "Cili qytet është kryeqendra e kantonit Valais?",
+      "answer": "Sion",
+      "wrong": [
+       "Brig",
+       "Zermatt",
+       "Chur"
+      ]
+     },
+     "jpic17WAb3N1": {
+      "prompt": "Cili qytet është kryeqendra e kantonit Ticino?",
+      "answer": "Bellinzona",
+      "wrong": [
+       "Lugano",
+       "Locarno",
+       "Ascona"
+      ]
+     },
+     "Co4Y_nssV6DJ": {
+      "prompt": "Në cilin qytet e ka selinë Komiteti Ndërkombëtar i Kryqit të Kuq?",
+      "answer": "Gjenevë",
+      "wrong": [
+       "Cyrih",
+       "Bazel",
+       "Lucernë"
+      ]
+     },
+     "K_2B1_uDQNpN": {
+      "prompt": "Cili qytet ndodhet buzë Rinit, në kufi me Gjermaninë dhe Francën?",
+      "answer": "Bazel",
+      "wrong": [
+       "Gjenevë",
+       "Lugano",
+       "Chur"
+      ]
+     },
+     "hvlvJC8pRLes": {
+      "prompt": "Ku është mesatarisht më ngrohtë në Zvicër?",
+      "answer": "Në Ticino",
+      "wrong": [
+       "Në Jura",
+       "Në Engadinë",
+       "Në Oberlandin e Bernës"
+      ]
+     },
+     "6RNM3taupnT3": {
+      "prompt": "Pse është më ftohtë në një mal të lartë se në luginë?",
+      "answer": "Ajri ftohet sa më lart që shkon",
+      "wrong": [
+       "Mali është më larg nga Dielli",
+       "Dielli nuk ndriçon kurrë në male",
+       "Në male nuk ka ajër"
+      ]
+     },
+     "91rnRot6NGHO": {
+      "prompt": "Çfarë është një \"Alp\" në Zvicër?",
+      "answer": "Një kullotë verore në mal",
+      "wrong": [
+       "Një akullnajë",
+       "Një liqen në Jura",
+       "Një luginë në Rrafshnaltën Qendrore"
+      ]
+     },
+     "Vp3oF063RUL0": {
+      "prompt": "Mbi afërsisht çfarë lartësie nuk rriten më pemë në Alpet zvicerane?",
+      "answer": "Rreth 2000 m",
+      "wrong": [
+       "Rreth 500 m",
+       "Rreth 4000 m",
+       "Rreth 6000 m"
+      ]
+     },
+     "gAiRDgxGaE8h": {
+      "prompt": "Pranë cilit fshat në Valais ngrihet Matterhorni?",
+      "answer": "Zermatt",
+      "wrong": [
+       "Davos",
+       "Grindelwald",
+       "Engelberg"
+      ]
+     },
+     "1wDoviZj6jhK": {
+      "prompt": "Cila akullnajë mbulon më shumë sipërfaqe në Alpe?",
+      "answer": "Akullnaja e Madhe e Aletschit",
+      "wrong": [
+       "Akullnaja e Ronës",
+       "Akullnaja e Morteratschit",
+       "Akullnaja e Gornerit"
+      ]
+     },
+     "KST50h_EKMOj": {
+      "prompt": "Si quhen gurët dhe dheu që një akullnajë i shtyn përpara dhe i lë pas?",
+      "answer": "Morenë",
+      "wrong": [
+       "Llavë",
+       "Deltë",
+       "Dunë"
+      ]
+     },
+     "pmILBslmUM-q": {
+      "prompt": "Si quhen qeskat e vogla në mushkëri, ku oksigjeni kalon në gjak?",
+      "answer": "Alveolat",
+      "wrong": [
+       "Qeskat e stomakut",
+       "Poret e lëkurës",
+       "Gjëndrat e djersës"
+      ]
+     },
+     "IdlPCevMwUjM": {
+      "prompt": "Cilin gaz e nxjerrim me frymë, sepse trupit nuk i duhet më?",
+      "answer": "Dioksidin e karbonit",
+      "wrong": [
+       "Oksigjenin",
+       "Heliumin",
+       "Hidrogjenin"
+      ]
+     },
+     "TtmK2cKqKTWe": {
+      "prompt": "Nëpër cilin tub hyn ajri në mushkëri?",
+      "answer": "Trakeja",
+      "wrong": [
+       "Ezofagu",
+       "Një enë gjaku",
+       "Zorra"
+      ]
+     },
+     "cl2kdwLdX_qC": {
+      "prompt": "Cili muskul na ndihmon më shumë kur marrim frymë brenda?",
+      "answer": "Diafragma",
+      "wrong": [
+       "Bicepsi",
+       "Muskuli i pulpës",
+       "Muskuli i vitheve"
+      ]
+     },
+     "-ljO0CUnKfzK": {
+      "prompt": "Si quhet koha kur fëmijët bëhen adoleshentë?",
+      "answer": "Puberteti",
+      "wrong": [
+       "Fëmijëria e hershme",
+       "Pensioni",
+       "Epoka e gurit"
+      ]
+     },
+     "loMcTklwgl3K": {
+      "prompt": "Çfarë u ndodh shumë të rinjve gjatë pubertetit?",
+      "answer": "Rriten shpejt",
+      "wrong": [
+       "Bëhen më të vegjël",
+       "Humbasin të gjithë dhëmbët",
+       "Nuk kanë më nevojë për gjumë"
+      ]
+     },
+     "GuK3YHTepUKL": {
+      "prompt": "Çfarë i drejton ndryshimet gjatë pubertetit?",
+      "answer": "Hormonet",
+      "wrong": [
+       "Vitaminat",
+       "Muskujt",
+       "Dhëmbët"
+      ]
+     },
+     "EQBn2Nb5sHWy": {
+      "prompt": "Pse është kujdesi i përditshëm për trupin veçanërisht i rëndësishëm gjatë pubertetit?",
+      "answer": "Djersitesh më shumë",
+      "wrong": [
+       "Të bien flokët",
+       "Lëkura të bëhet blu",
+       "Bëhesh më i vogël"
+      ]
+     },
+     "VojQaYvad1aH": {
+      "prompt": "Cila nyjë lejon lëvizje në të gjitha drejtimet, si te supi?",
+      "answer": "Nyja sferike",
+      "wrong": [
+       "Nyja menteshë",
+       "Nyja shalë",
+       "Asnjë"
+      ]
+     },
+     "AQ2rGUW41bhM": {
+      "prompt": "Çfarë i lidh muskujt me kockat?",
+      "answer": "Tendinat",
+      "wrong": [
+       "Nervat",
+       "Enët e gjakut",
+       "Qimet"
+      ]
+     },
+     "-3cGbOkZo38R": {
+      "prompt": "Cili muskul punon pa pasur nevojë të mendojmë për të?",
+      "answer": "Muskuli i zemrës",
+      "wrong": [
+       "Bicepsi",
+       "Muskuli i pulpës",
+       "Muskuli i barkut"
+      ]
+     },
+     "a7n8-nGX5_dr": {
+      "prompt": "Pse është mirë të marrësh frymë nga hunda?",
+      "answer": "Ajo e ngroh dhe e pastron ajrin",
+      "wrong": [
+       "Ajo e kthen ajrin në oksigjen",
+       "Ajo e çon ajrin në stomak",
+       "Ajo e bën ajrin më të thatë"
+      ]
+     },
+     "1hLMBu35-0JN": {
+      "prompt": "Cila kafshë jeton në Alpe mbi kufirin e pyjeve?",
+      "answer": "Dhia e egër",
+      "wrong": [
+       "Derri i egër",
+       "Lepuri i fushës",
+       "Iriqi"
+      ]
+     },
+     "E8V_v0-fRtcE": {
+      "prompt": "Si e kalon dimrin marmota?",
+      "answer": "Fle për muaj të tërë",
+      "wrong": [
+       "Fluturon në jug",
+       "Ha borë",
+       "Shkon buzë detit"
+      ]
+     },
+     "NM69X7zlNWQ3": {
+      "prompt": "Cili zog i Alpeve bëhet i bardhë në dimër?",
+      "answer": "Thëllëza e malit",
+      "wrong": [
+       "Mëllenja",
+       "Harabeli",
+       "Lejleku"
+      ]
+     },
+     "YJQOHKNl6iH-": {
+      "prompt": "Cila lule e mbrojtur rritet lart në Alpe?",
+      "answer": "Edelvajsi",
+      "wrong": [
+       "Tulipani",
+       "Luledielli",
+       "Zambaku i ujit"
+      ]
+     },
+     "PMEfbrqL4N-8": {
+      "prompt": "Çfarë e përkeqëson më shumë ndryshimin e klimës?",
+      "answer": "Djegia e naftës, gazit dhe qymyrit",
+      "wrong": [
+       "Mbjellja e pemëve",
+       "Ngasja e biçikletës",
+       "Shiu"
+      ]
+     },
+     "VRFo245sAFqu": {
+      "prompt": "Çfarë do të thotë \"e qëndrueshme\"?",
+      "answer": "Të jetosh që të ketë mjaft për të gjithë edhe më vonë",
+      "wrong": [
+       "Të blesh sa më shumë",
+       "Të hedhësh gjithçka shpejt",
+       "Të punosh vetëm në verë"
+      ]
+     },
+     "MJEur0NAaP7s": {
+      "prompt": "Si quhet një zonë ku kafshët dhe bimët mbrohen në mënyrë të veçantë?",
+      "answer": "Rezervat natyror",
+      "wrong": [
+       "Zonë industriale",
+       "Zonë skijimi",
+       "Qendër tregtare"
+      ]
+     },
+     "6TtJA8wrXasJ": {
+      "prompt": "Cilat fruta kanë rrugën më të shkurtër deri në Cyrih?",
+      "answer": "Mollët nga Thurgau",
+      "wrong": [
+       "Bananet nga Ekuadori",
+       "Ananasët nga Kosta Rika",
+       "Mangot nga Peruja"
+      ]
+     },
+     "SMOEFYh27S9Z": {
+      "prompt": "Çfarë është littering?",
+      "answer": "Lënia e mbeturinave kudo",
+      "wrong": [
+       "Ndarja e mbeturinave",
+       "Riciklimi i mbeturinave",
+       "Shmangia e mbeturinave"
+      ]
+     },
+     "Z9wu7Vqg0SXb": {
+      "prompt": "Sa kohë i duhet një shishe plastike që të shpërbëhet në natyrë?",
+      "answer": "Disa qindra vjet",
+      "wrong": [
+       "Një javë",
+       "Një vit",
+       "Dhjetë minuta"
+      ]
+     },
+     "pcDDrQSQJM_o": {
+      "prompt": "Pse përrenjtë dhe lumenjtë e drejtuar kthehen sërish në gjendje natyrore?",
+      "answer": "Që kafshët dhe bimët të kenë sërish shtëpi",
+      "wrong": [
+       "Që anijet të shkojnë më shpejt",
+       "Që të bëhen edhe më të drejtë",
+       "Që të thahen"
+      ]
+     },
+     "Irhk48axDFrq": {
+      "prompt": "Çfarë do të thotë biodiversitet?",
+      "answer": "Shumëllojshmëria e qenieve të gjalla",
+      "wrong": [
+       "Një dyqan bio",
+       "Një sëmundje",
+       "Një parashikim moti"
+      ]
+     },
+     "UE7FQAIFEHjS": {
+      "prompt": "Kur janë dita dhe nata afërsisht njësoj të gjata kudo në Tokë?",
+      "answer": "Në mars dhe në shtator",
+      "wrong": [
+       "Vetëm më 1 janar",
+       "Në qershor",
+       "Në dhjetor"
+      ]
+     },
+     "-YqOIzS6z90a": {
+      "prompt": "Çfarë ndodh gjatë një eklipsi të Diellit?",
+      "answer": "Hëna kalon para Diellit",
+      "wrong": [
+       "Toka kalon para Diellit",
+       "Dielli shuhet",
+       "Një re e mbulon Diellin"
+      ]
+     },
+     "OTKb6enhsTbO": {
+      "prompt": "Si quhet shtresa më e jashtme prej shkëmbi të fortë e Tokës?",
+      "answer": "Korja",
+      "wrong": [
+       "Bërthama",
+       "Manteli",
+       "Nafta"
+      ]
+     },
+     "Xm7M8gm3t2bT": {
+      "prompt": "Çfarë shkakton Hëna në detet e Tokës?",
+      "answer": "Zbaticën dhe baticën",
+      "wrong": [
+       "Tërmetet",
+       "Shiun",
+       "Ditën dhe natën"
+      ]
+     },
+     "RrU67I-rTHl1": {
+      "prompt": "Si quhet vija e menduar që e ndan Tokën në një gjysmë veriore dhe një jugore?",
+      "answer": "Ekuatori",
+      "wrong": [
+       "Meridiani zero",
+       "Rrethi polar",
+       "Vija e ndërrimit të datës"
+      ]
+     },
+     "fJvkI30xE-1A": {
+      "prompt": "Cila stinë është në Australi kur këtu është dimër?",
+      "answer": "Vera",
+      "wrong": [
+       "Dimri",
+       "Vjeshta",
+       "Pranvera"
+      ]
+     },
+     "e_sqn_EzlmLE": {
+      "prompt": "Cili yll ndodhet pothuajse saktësisht mbi Polin e Veriut?",
+      "answer": "Ylli Polar",
+      "wrong": [
+       "Siriusi",
+       "Ylli i Mbrëmjes",
+       "Dielli"
+      ]
+     },
+     "njOc7ngIeZ-W": {
+      "prompt": "Pse bie një mollë poshtë nga pema?",
+      "answer": "Për shkak të gravitetit",
+      "wrong": [
+       "Për shkak të erës",
+       "Për shkak të magnetizmit",
+       "Për shkak të dritës"
+      ]
+     },
+     "fOXdt2h5Wu2d": {
+      "prompt": "Cili është oqeani më i madh?",
+      "answer": "Oqeani Paqësor",
+      "wrong": [
+       "Oqeani Atlantik",
+       "Oqeani Indian",
+       "Oqeani Arktik"
+      ]
+     },
+     "4PCTvgSJWjFN": {
+      "prompt": "Cili është kontinenti më i madh?",
+      "answer": "Azia",
+      "wrong": [
+       "Afrika",
+       "Evropa",
+       "Australia"
+      ]
+     },
+     "dr86Qhxu4ks8": {
+      "prompt": "Afërsisht sa nga sipërfaqja e Tokës është e mbuluar me ujë?",
+      "answer": "Rreth 70 %",
+      "wrong": [
+       "Rreth 10 %",
+       "Rreth 30 %",
+       "Rreth 50 %"
+      ]
+     },
+     "cmMHU61V048x": {
+      "prompt": "Si quhet shkëmbi i nxehtë dhe i lëngshëm që del nga një vullkan?",
+      "answer": "Llava",
+      "wrong": [
+       "Graniti",
+       "Gëlqerori",
+       "Rëra"
+      ]
+     },
+     "BS-J3HBtz8I2": {
+      "prompt": "Si quhet formimi në një firmë së bashku me shkollën profesionale?",
+      "answer": "Mësimi i një zanati",
+      "wrong": [
+       "Gjimnazi",
+       "Kopshti",
+       "Universiteti"
+      ]
+     },
+     "AGspY-YrKv2j": {
+      "prompt": "Nga vijnë shumica e kokrrave të kakaos në botë?",
+      "answer": "Nga Afrika Perëndimore",
+      "wrong": [
+       "Nga Evropa Veriore",
+       "Nga Kanadaja",
+       "Nga Groenlanda"
+      ]
+     },
+     "ad774GXubftH": {
+      "prompt": "Çfarë shet Zvicra jashtë vendit në sasi të mëdha?",
+      "answer": "Ilaçe",
+      "wrong": [
+       "Banane",
+       "Naftë",
+       "Oriz"
+      ]
+     },
+     "fj09bteMRd-g": {
+      "prompt": "Si quhet kur një vend shet mallra jashtë vendit?",
+      "answer": "Eksport",
+      "wrong": [
+       "Import",
+       "Riciklim",
+       "Tatim"
+      ]
+     },
+     "wfGfQVY7sPF7": {
+      "prompt": "Cila nga këto është një shërbim?",
+      "answer": "Një qethje te parukieri",
+      "wrong": [
+       "Një mollë",
+       "Një biçikletë",
+       "Një tavolinë"
+      ]
+     },
+     "PY4-HEAZhMbY": {
+      "prompt": "Çfarë do të thotë etiketa \"Fairtrade\"?",
+      "answer": "Fermerët marrin një çmim të drejtë",
+      "wrong": [
+       "Produkti është falas",
+       "Produkti vjen nga Zvicra",
+       "Produkti është shumë i ëmbël"
+      ]
+     },
+     "vTB1-46j6tUn": {
+      "prompt": "Çfarë do të thotë \"të blesh sipas stinës\"?",
+      "answer": "Të blesh fruta dhe perime kur piqen këtu",
+      "wrong": [
+       "Të bësh pazar vetëm në verë",
+       "Të blesh vetëm ushqim të ngrirë",
+       "Të bësh pazar çdo ditë"
+      ]
+     },
+     "nWmBcNPjAGxg": {
+      "prompt": "Në cilin muaj mund të mbledhësh luleshtrydhe të freskëta në fushë në Zvicër?",
+      "answer": "Qershor",
+      "wrong": [
+       "Janar",
+       "Nëntor",
+       "Dhjetor"
+      ]
+     },
+     "Wi2t1zUNDJ6Q": {
+      "prompt": "Çfarë do kryesisht të arrijë reklama?",
+      "answer": "Që të blesh diçka",
+      "wrong": [
+       "Që të marrësh informacion neutral",
+       "Që të shkosh më herët në shtrat",
+       "Që të blesh më pak"
+      ]
+     },
+     "w1HNLXgdm_pt": {
+      "prompt": "Cila është mënyra më e mirë për të kontrolluar nëse një lajm në internet është i vërtetë?",
+      "answer": "Krahaso disa burime",
+      "wrong": [
+       "Numëro pëlqimet",
+       "Shiko nëse është qesharak",
+       "Besoji faqes së parë"
+      ]
+     },
+     "Zlub2hEB4LLt": {
+      "prompt": "Çfarë nuk duhet t'i tregosh kurrë një të panjohuri në internet?",
+      "answer": "Fjalëkalimin tënd",
+      "wrong": [
+       "Ngjyrën tënde të preferuar",
+       "Kafshën tënde të preferuar",
+       "Stinën tënde të preferuar"
+      ]
+     },
+     "_5e59F2qRdt8": {
+      "prompt": "Çfarë është \"fake news\"?",
+      "answer": "Një lajm qëllimisht i rremë",
+      "wrong": [
+       "Një gazetë e vjetër",
+       "Një hartë e motit",
+       "Një libër për fëmijë"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 5. sınıf · Test 3",
+    "description": "Zürih kantonunda 5. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-5-3-quiz": "Test 3"
+    },
+    "cards": {
+     "FnxcbCqYZxFT": {
+      "prompt": "Graubünden kantonunun başkenti hangi şehirdir?",
+      "answer": "Chur",
+      "wrong": [
+       "Davos",
+       "St. Moritz",
+       "Sion"
+      ]
+     },
+     "e0pwJvMFHGVr": {
+      "prompt": "Valais kantonunun başkenti hangi şehirdir?",
+      "answer": "Sion",
+      "wrong": [
+       "Brig",
+       "Zermatt",
+       "Chur"
+      ]
+     },
+     "jpic17WAb3N1": {
+      "prompt": "Ticino kantonunun başkenti hangi şehirdir?",
+      "answer": "Bellinzona",
+      "wrong": [
+       "Lugano",
+       "Locarno",
+       "Ascona"
+      ]
+     },
+     "Co4Y_nssV6DJ": {
+      "prompt": "Uluslararası Kızılhaç Komitesi'nin merkezi hangi şehirdedir?",
+      "answer": "Cenevre",
+      "wrong": [
+       "Zürih",
+       "Basel",
+       "Luzern"
+      ]
+     },
+     "K_2B1_uDQNpN": {
+      "prompt": "Hangi şehir Ren Nehri kıyısında, Almanya ve Fransa sınırındadır?",
+      "answer": "Basel",
+      "wrong": [
+       "Cenevre",
+       "Lugano",
+       "Chur"
+      ]
+     },
+     "hvlvJC8pRLes": {
+      "prompt": "İsviçre'de ortalama olarak en sıcak yer neresidir?",
+      "answer": "Ticino'da",
+      "wrong": [
+       "Jura'da",
+       "Engadin'de",
+       "Bern Oberland'ında"
+      ]
+     },
+     "6RNM3taupnT3": {
+      "prompt": "Yüksek bir dağda neden vadiden daha soğuktur?",
+      "answer": "Yükseldikçe hava soğur",
+      "wrong": [
+       "Dağ Güneş'e daha uzaktır",
+       "Dağlarda güneş hiç parlamaz",
+       "Dağlarda hava yoktur"
+      ]
+     },
+     "91rnRot6NGHO": {
+      "prompt": "İsviçre'de \"Alp\" nedir?",
+      "answer": "Dağlarda bir yaz otlağı",
+      "wrong": [
+       "Bir buzul",
+       "Jura'da bir göl",
+       "Orta Plato'da bir vadi"
+      ]
+     },
+     "Vp3oF063RUL0": {
+      "prompt": "İsviçre Alpleri'nde yaklaşık hangi yükseklikten sonra ağaçlar büyümez?",
+      "answer": "Yaklaşık 2000 m",
+      "wrong": [
+       "Yaklaşık 500 m",
+       "Yaklaşık 4000 m",
+       "Yaklaşık 6000 m"
+      ]
+     },
+     "gAiRDgxGaE8h": {
+      "prompt": "Matterhorn, Valais'deki hangi köyün yakınındadır?",
+      "answer": "Zermatt",
+      "wrong": [
+       "Davos",
+       "Grindelwald",
+       "Engelberg"
+      ]
+     },
+     "1wDoviZj6jhK": {
+      "prompt": "Alpler'in en geniş buzulu hangisidir?",
+      "answer": "Büyük Aletsch Buzulu",
+      "wrong": [
+       "Rhône Buzulu",
+       "Morteratsch Buzulu",
+       "Gorner Buzulu"
+      ]
+     },
+     "KST50h_EKMOj": {
+      "prompt": "Bir buzulun önünde ittiği ve geride bıraktığı taş yığınına ne denir?",
+      "answer": "Moren",
+      "wrong": [
+       "Lav",
+       "Delta",
+       "Kumul"
+      ]
+     },
+     "pmILBslmUM-q": {
+      "prompt": "Akciğerlerde oksijenin kana geçtiği küçük keseciklere ne denir?",
+      "answer": "Hava kesecikleri (alveoller)",
+      "wrong": [
+       "Mide kesecikleri",
+       "Deri gözenekleri",
+       "Ter bezleri"
+      ]
+     },
+     "IdlPCevMwUjM": {
+      "prompt": "Vücudun artık ihtiyaç duymadığı hangi gazı dışarı veririz?",
+      "answer": "Karbondioksit",
+      "wrong": [
+       "Oksijen",
+       "Helyum",
+       "Hidrojen"
+      ]
+     },
+     "TtmK2cKqKTWe": {
+      "prompt": "Hava akciğerlere hangi borudan girer?",
+      "answer": "Soluk borusu",
+      "wrong": [
+       "Yemek borusu",
+       "Kan damarı",
+       "Bağırsak"
+      ]
+     },
+     "cl2kdwLdX_qC": {
+      "prompt": "Nefes almamıza en çok hangi kas yardım eder?",
+      "answer": "Diyafram",
+      "wrong": [
+       "Pazı kası",
+       "Baldır kası",
+       "Kalça kası"
+      ]
+     },
+     "-ljO0CUnKfzK": {
+      "prompt": "Çocukların gence dönüştüğü döneme ne denir?",
+      "answer": "Ergenlik",
+      "wrong": [
+       "Küçük çocukluk",
+       "Emeklilik",
+       "Taş Devri"
+      ]
+     },
+     "loMcTklwgl3K": {
+      "prompt": "Ergenlikte birçok gence ne olur?",
+      "answer": "Hızla boy atarlar",
+      "wrong": [
+       "Küçülürler",
+       "Bütün dişlerini kaybederler",
+       "Artık uykuya ihtiyaç duymazlar"
+      ]
+     },
+     "GuK3YHTepUKL": {
+      "prompt": "Ergenlikteki değişiklikleri ne yönetir?",
+      "answer": "Hormonlar",
+      "wrong": [
+       "Vitaminler",
+       "Kaslar",
+       "Dişler"
+      ]
+     },
+     "EQBn2Nb5sHWy": {
+      "prompt": "Ergenlikte günlük vücut bakımı neden özellikle önemlidir?",
+      "answer": "Daha çok terlersin",
+      "wrong": [
+       "Saçların dökülür",
+       "Derin maviye döner",
+       "Küçülürsün"
+      ]
+     },
+     "VojQaYvad1aH": {
+      "prompt": "Hangi eklem, omuzdaki gibi her yöne harekete izin verir?",
+      "answer": "Küresel eklem",
+      "wrong": [
+       "Menteşe eklem",
+       "Eyer eklem",
+       "Hiçbiri"
+      ]
+     },
+     "AQ2rGUW41bhM": {
+      "prompt": "Kasları kemiklere ne bağlar?",
+      "answer": "Tendonlar",
+      "wrong": [
+       "Sinirler",
+       "Kan damarları",
+       "Kıllar"
+      ]
+     },
+     "-3cGbOkZo38R": {
+      "prompt": "Hangi kas biz hiç düşünmeden çalışır?",
+      "answer": "Kalp kası",
+      "wrong": [
+       "Pazı kası",
+       "Baldır kası",
+       "Karın kası"
+      ]
+     },
+     "a7n8-nGX5_dr": {
+      "prompt": "Burnundan nefes almak neden iyidir?",
+      "answer": "Havayı ısıtır ve temizler",
+      "wrong": [
+       "Havayı oksijene çevirir",
+       "Havayı mideye gönderir",
+       "Havayı daha kuru yapar"
+      ]
+     },
+     "1hLMBu35-0JN": {
+      "prompt": "Alpler'de ağaç sınırının üstünde hangi hayvan yaşar?",
+      "answer": "Dağ keçisi",
+      "wrong": [
+       "Yaban domuzu",
+       "Yaban tavşanı",
+       "Kirpi"
+      ]
+     },
+     "E8V_v0-fRtcE": {
+      "prompt": "Dağ sıçanı soğuk aylarda ne yapar?",
+      "answer": "Kış uykusuna yatar",
+      "wrong": [
+       "Güneye uçar",
+       "Kar yer",
+       "Deniz kıyısına taşınır"
+      ]
+     },
+     "NM69X7zlNWQ3": {
+      "prompt": "Alpler'deki hangi kuş kışın beyazlaşır?",
+      "answer": "Dağ kar tavuğu",
+      "wrong": [
+       "Karatavuk",
+       "Serçe",
+       "Leylek"
+      ]
+     },
+     "YJQOHKNl6iH-": {
+      "prompt": "Alpler'de yükseklerde hangi korunan çiçek yetişir?",
+      "answer": "Edelvays",
+      "wrong": [
+       "Lale",
+       "Ayçiçeği",
+       "Nilüfer"
+      ]
+     },
+     "PMEfbrqL4N-8": {
+      "prompt": "İklim değişikliğini en çok ne kötüleştirir?",
+      "answer": "Petrol, gaz ve kömür yakmak",
+      "wrong": [
+       "Ağaç dikmek",
+       "Bisiklete binmek",
+       "Yağmur"
+      ]
+     },
+     "VRFo245sAFqu": {
+      "prompt": "\"Sürdürülebilir\" ne demektir?",
+      "answer": "Sonra da herkese yetecek şekilde yaşamak",
+      "wrong": [
+       "Olabildiğince çok satın almak",
+       "Her şeyi hızla atmak",
+       "Sadece yazın çalışmak"
+      ]
+     },
+     "MJEur0NAaP7s": {
+      "prompt": "Hayvanların ve bitkilerin özel olarak gözetildiği bölgeye ne denir?",
+      "answer": "Doğa koruma alanı",
+      "wrong": [
+       "Sanayi bölgesi",
+       "Kayak merkezi",
+       "Alışveriş merkezi"
+      ]
+     },
+     "6TtJA8wrXasJ": {
+      "prompt": "Zürih'e en kısa yolu hangi meyve yapar?",
+      "answer": "Thurgau'dan elmalar",
+      "wrong": [
+       "Ekvador'dan muzlar",
+       "Kosta Rika'dan ananaslar",
+       "Peru'dan mangolar"
+      ]
+     },
+     "SMOEFYh27S9Z": {
+      "prompt": "Littering nedir?",
+      "answer": "Çöpü öylece ortada bırakmak",
+      "wrong": [
+       "Çöpü ayırmak",
+       "Çöpü geri dönüştürmek",
+       "Çöp oluşturmamak"
+      ]
+     },
+     "Z9wu7Vqg0SXb": {
+      "prompt": "Plastik bir şişenin doğada çözünmesi ne kadar sürer?",
+      "answer": "Birkaç yüz yıl",
+      "wrong": [
+       "Bir hafta",
+       "Bir yıl",
+       "On dakika"
+      ]
+     },
+     "pcDDrQSQJM_o": {
+      "prompt": "Düzleştirilmiş dereler ve nehirler neden yeniden doğal hale getirilir?",
+      "answer": "Hayvanlar ve bitkiler yeniden yuva bulsun diye",
+      "wrong": [
+       "Gemiler daha hızlı gitsin diye",
+       "Daha da düz olsunlar diye",
+       "Kurusunlar diye"
+      ]
+     },
+     "Irhk48axDFrq": {
+      "prompt": "Biyoçeşitlilik ne demektir?",
+      "answer": "Pek çok farklı canlının bulunması",
+      "wrong": [
+       "Bir bio market",
+       "Bir hastalık",
+       "Bir hava durumu raporu"
+      ]
+     },
+     "UE7FQAIFEHjS": {
+      "prompt": "Dünya'nın her yerinde gece ve gündüz ne zaman yaklaşık eşit uzunluktadır?",
+      "answer": "Mart ve eylülde",
+      "wrong": [
+       "Sadece 1 Ocak'ta",
+       "Haziranda",
+       "Aralıkta"
+      ]
+     },
+     "-YqOIzS6z90a": {
+      "prompt": "Güneş tutulmasında ne olur?",
+      "answer": "Ay, Güneş'in önünden geçer",
+      "wrong": [
+       "Dünya, Güneş'in önünden geçer",
+       "Güneş söner",
+       "Bir bulut Güneş'i kapatır"
+      ]
+     },
+     "OTKb6enhsTbO": {
+      "prompt": "Dünya'nın en dıştaki katı kaya katmanına ne denir?",
+      "answer": "Yer kabuğu",
+      "wrong": [
+       "Çekirdek",
+       "Manto",
+       "Ham petrol"
+      ]
+     },
+     "Xm7M8gm3t2bT": {
+      "prompt": "Ay, Dünya'nın denizlerinde neye yol açar?",
+      "answer": "Gelgite",
+      "wrong": [
+       "Depremlere",
+       "Yağmura",
+       "Gece ve gündüze"
+      ]
+     },
+     "RrU67I-rTHl1": {
+      "prompt": "Dünya'yı kuzey ve güney yarıya ayıran hayali çizgiye ne denir?",
+      "answer": "Ekvator",
+      "wrong": [
+       "Başlangıç meridyeni",
+       "Kutup dairesi",
+       "Tarih değiştirme çizgisi"
+      ]
+     },
+     "fJvkI30xE-1A": {
+      "prompt": "Burada kış olduğunda Avustralya'da hangi mevsimdir?",
+      "answer": "Yaz",
+      "wrong": [
+       "Kış",
+       "Sonbahar",
+       "İlkbahar"
+      ]
+     },
+     "e_sqn_EzlmLE": {
+      "prompt": "Hangi yıldız neredeyse tam Kuzey Kutbu'nun üstündedir?",
+      "answer": "Kutup Yıldızı",
+      "wrong": [
+       "Sirius",
+       "Akşam Yıldızı",
+       "Güneş"
+      ]
+     },
+     "njOc7ngIeZ-W": {
+      "prompt": "Elma neden ağaçtan aşağı düşer?",
+      "answer": "Yer çekimi yüzünden",
+      "wrong": [
+       "Rüzgâr yüzünden",
+       "Manyetizma yüzünden",
+       "Işık yüzünden"
+      ]
+     },
+     "fOXdt2h5Wu2d": {
+      "prompt": "En büyük okyanus hangisidir?",
+      "answer": "Pasifik Okyanusu",
+      "wrong": [
+       "Atlas Okyanusu",
+       "Hint Okyanusu",
+       "Arktik Okyanusu"
+      ]
+     },
+     "4PCTvgSJWjFN": {
+      "prompt": "En büyük kıta hangisidir?",
+      "answer": "Asya",
+      "wrong": [
+       "Afrika",
+       "Avrupa",
+       "Avustralya"
+      ]
+     },
+     "dr86Qhxu4ks8": {
+      "prompt": "Dünya yüzeyinin yaklaşık ne kadarı suyla kaplıdır?",
+      "answer": "Yaklaşık %70",
+      "wrong": [
+       "Yaklaşık %10",
+       "Yaklaşık %30",
+       "Yaklaşık %50"
+      ]
+     },
+     "cmMHU61V048x": {
+      "prompt": "Bir yanardağdan akan sıcak, sıvı kayaya ne denir?",
+      "answer": "Lav",
+      "wrong": [
+       "Granit",
+       "Kireç taşı",
+       "Kum"
+      ]
+     },
+     "BS-J3HBtz8I2": {
+      "prompt": "Bir işletmede meslek okuluyla birlikte yapılan eğitime ne denir?",
+      "answer": "Çıraklık",
+      "wrong": [
+       "Lise",
+       "Anaokulu",
+       "Üniversite"
+      ]
+     },
+     "AGspY-YrKv2j": {
+      "prompt": "Dünyadaki kakao çekirdeklerinin çoğu nereden gelir?",
+      "answer": "Batı Afrika'dan",
+      "wrong": [
+       "Kuzey Avrupa'dan",
+       "Kanada'dan",
+       "Grönland'dan"
+      ]
+     },
+     "ad774GXubftH": {
+      "prompt": "İsviçre yurt dışına büyük miktarlarda ne satar?",
+      "answer": "İlaç",
+      "wrong": [
+       "Muz",
+       "Ham petrol",
+       "Pirinç"
+      ]
+     },
+     "fj09bteMRd-g": {
+      "prompt": "Bir ülkenin yurt dışına mal satmasına ne denir?",
+      "answer": "İhracat",
+      "wrong": [
+       "İthalat",
+       "Geri dönüşüm",
+       "Vergi"
+      ]
+     },
+     "wfGfQVY7sPF7": {
+      "prompt": "Bunlardan hangisi bir hizmettir?",
+      "answer": "Kuaförde saç kestirmek",
+      "wrong": [
+       "Bir elma",
+       "Bir bisiklet",
+       "Bir masa"
+      ]
+     },
+     "PY4-HEAZhMbY": {
+      "prompt": "\"Fairtrade\" etiketi ne anlama gelir?",
+      "answer": "Çiftçiler adil bir fiyat alır",
+      "wrong": [
+       "Ürün bedavadır",
+       "Ürün İsviçre'den gelir",
+       "Ürün çok tatlıdır"
+      ]
+     },
+     "vTB1-46j6tUn": {
+      "prompt": "\"Mevsiminde satın almak\" ne demektir?",
+      "answer": "Meyve ve sebzeyi burada olgunlaştıklarında almak",
+      "wrong": [
+       "Sadece yazın alışveriş yapmak",
+       "Sadece dondurulmuş yiyecek almak",
+       "Her gün alışveriş yapmak"
+      ]
+     },
+     "nWmBcNPjAGxg": {
+      "prompt": "İsviçre'de hangi ayda tarladan taze çilek toplayabilirsin?",
+      "answer": "Haziran",
+      "wrong": [
+       "Ocak",
+       "Kasım",
+       "Aralık"
+      ]
+     },
+     "Wi2t1zUNDJ6Q": {
+      "prompt": "Reklam en çok neyi amaçlar?",
+      "answer": "Bir şey satın almanı",
+      "wrong": [
+       "Tarafsız bilgi almanı",
+       "Daha erken yatmanı",
+       "Daha az satın almanı"
+      ]
+     },
+     "w1HNLXgdm_pt": {
+      "prompt": "İnternetteki bir haberin doğru olup olmadığını kontrol etmenin en iyi yolu nedir?",
+      "answer": "Birkaç kaynağı karşılaştırmak",
+      "wrong": [
+       "Beğenileri saymak",
+       "Komik olup olmadığına bakmak",
+       "İlk sayfaya inanmak"
+      ]
+     },
+     "Zlub2hEB4LLt": {
+      "prompt": "İnternette bir yabancıya asla ne söylememelisin?",
+      "answer": "Şifreni",
+      "wrong": [
+       "En sevdiğin rengi",
+       "En sevdiğin hayvanı",
+       "En sevdiğin mevsimi"
+      ]
+     },
+     "_5e59F2qRdt8": {
+      "prompt": "Fake news nedir?",
+      "answer": "Bilerek yanlış verilen haber",
+      "wrong": [
+       "Eski bir gazete",
+       "Bir hava durumu haritası",
+       "Bir çocuk kitabı"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 5ª classe · Quiz 3",
+    "description": "60 domande per la 5ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-5-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "FnxcbCqYZxFT": {
+      "prompt": "Qual è il capoluogo del Cantone dei Grigioni?",
+      "answer": "Coira",
+      "wrong": [
+       "Davos",
+       "St. Moritz",
+       "Sion"
+      ]
+     },
+     "e0pwJvMFHGVr": {
+      "prompt": "Qual è il capoluogo del Cantone Vallese?",
+      "answer": "Sion",
+      "wrong": [
+       "Briga",
+       "Zermatt",
+       "Coira"
+      ]
+     },
+     "jpic17WAb3N1": {
+      "prompt": "Qual è il capoluogo del Cantone Ticino?",
+      "answer": "Bellinzona",
+      "wrong": [
+       "Lugano",
+       "Locarno",
+       "Ascona"
+      ]
+     },
+     "Co4Y_nssV6DJ": {
+      "prompt": "In quale città ha sede il Comitato internazionale della Croce Rossa?",
+      "answer": "Ginevra",
+      "wrong": [
+       "Zurigo",
+       "Basilea",
+       "Lucerna"
+      ]
+     },
+     "K_2B1_uDQNpN": {
+      "prompt": "Quale città si trova sul Reno, al confine con la Germania e la Francia?",
+      "answer": "Basilea",
+      "wrong": [
+       "Ginevra",
+       "Lugano",
+       "Coira"
+      ]
+     },
+     "hvlvJC8pRLes": {
+      "prompt": "Dove fa in media più caldo in Svizzera?",
+      "answer": "In Ticino",
+      "wrong": [
+       "Nel Giura",
+       "In Engadina",
+       "Nell'Oberland bernese"
+      ]
+     },
+     "6RNM3taupnT3": {
+      "prompt": "Perché su una montagna alta fa più freddo che in valle?",
+      "answer": "Più si sale, più l'aria è fredda",
+      "wrong": [
+       "La montagna è più lontana dal sole",
+       "In montagna il sole non splende mai",
+       "In montagna non c'è aria"
+      ]
+     },
+     "91rnRot6NGHO": {
+      "prompt": "Che cos'è un'«alpe» in Svizzera?",
+      "answer": "Un pascolo estivo in montagna",
+      "wrong": [
+       "Un ghiacciaio",
+       "Un lago nel Giura",
+       "Una valle dell'Altopiano"
+      ]
+     },
+     "Vp3oF063RUL0": {
+      "prompt": "Sopra quale altitudine circa gli alberi smettono di crescere nelle Alpi svizzere?",
+      "answer": "Circa 2000 m",
+      "wrong": [
+       "Circa 500 m",
+       "Circa 4000 m",
+       "Circa 6000 m"
+      ]
+     },
+     "gAiRDgxGaE8h": {
+      "prompt": "Vicino a quale villaggio vallesano si trova il Cervino?",
+      "answer": "Zermatt",
+      "wrong": [
+       "Davos",
+       "Grindelwald",
+       "Engelberg"
+      ]
+     },
+     "1wDoviZj6jhK": {
+      "prompt": "Quale ghiacciaio delle Alpi è il più esteso?",
+      "answer": "Il grande ghiacciaio dell'Aletsch",
+      "wrong": [
+       "Il ghiacciaio del Rodano",
+       "Il ghiacciaio del Morteratsch",
+       "Il ghiacciaio del Gorner"
+      ]
+     },
+     "KST50h_EKMOj": {
+      "prompt": "Come si chiamano i detriti che un ghiacciaio spinge davanti a sé e lascia indietro?",
+      "answer": "La morena",
+      "wrong": [
+       "La lava",
+       "Il delta",
+       "La duna"
+      ]
+     },
+     "pmILBslmUM-q": {
+      "prompt": "Come si chiamano le piccole sacche nei polmoni dove l'ossigeno passa nel sangue?",
+      "answer": "Gli alveoli",
+      "wrong": [
+       "Le sacche dello stomaco",
+       "I pori della pelle",
+       "Le ghiandole sudoripare"
+      ]
+     },
+     "IdlPCevMwUjM": {
+      "prompt": "Quale gas espiriamo perché il corpo non ne ha più bisogno?",
+      "answer": "L'anidride carbonica",
+      "wrong": [
+       "L'ossigeno",
+       "L'elio",
+       "L'idrogeno"
+      ]
+     },
+     "TtmK2cKqKTWe": {
+      "prompt": "Attraverso quale tubo l'aria arriva ai polmoni?",
+      "answer": "La trachea",
+      "wrong": [
+       "L'esofago",
+       "Un vaso sanguigno",
+       "L'intestino"
+      ]
+     },
+     "cl2kdwLdX_qC": {
+      "prompt": "Quale muscolo ci aiuta di più a inspirare?",
+      "answer": "Il diaframma",
+      "wrong": [
+       "Il bicipite",
+       "Il polpaccio",
+       "Il gluteo"
+      ]
+     },
+     "-ljO0CUnKfzK": {
+      "prompt": "Come si chiama il periodo in cui i bambini diventano adolescenti?",
+      "answer": "La pubertà",
+      "wrong": [
+       "La prima infanzia",
+       "La pensione",
+       "L'età della pietra"
+      ]
+     },
+     "loMcTklwgl3K": {
+      "prompt": "Che cosa succede a molti ragazzi durante la pubertà?",
+      "answer": "Crescono in fretta",
+      "wrong": [
+       "Diventano più piccoli",
+       "Perdono tutti i denti",
+       "Non hanno più bisogno di dormire"
+      ]
+     },
+     "GuK3YHTepUKL": {
+      "prompt": "Che cosa guida i cambiamenti della pubertà?",
+      "answer": "Gli ormoni",
+      "wrong": [
+       "Le vitamine",
+       "I muscoli",
+       "I denti"
+      ]
+     },
+     "EQBn2Nb5sHWy": {
+      "prompt": "Perché l'igiene quotidiana è particolarmente importante durante la pubertà?",
+      "answer": "Sudi di più",
+      "wrong": [
+       "Ti cadono i capelli",
+       "La pelle diventa blu",
+       "Diventi più piccolo"
+      ]
+     },
+     "VojQaYvad1aH": {
+      "prompt": "Quale articolazione permette movimenti in tutte le direzioni, come alla spalla?",
+      "answer": "L'articolazione sferica",
+      "wrong": [
+       "L'articolazione a cerniera",
+       "L'articolazione a sella",
+       "Nessuna"
+      ]
+     },
+     "AQ2rGUW41bhM": {
+      "prompt": "Che cosa collega i muscoli alle ossa?",
+      "answer": "I tendini",
+      "wrong": [
+       "I nervi",
+       "I vasi sanguigni",
+       "I peli"
+      ]
+     },
+     "-3cGbOkZo38R": {
+      "prompt": "Quale muscolo lavora senza che dobbiamo pensarci?",
+      "answer": "Il muscolo del cuore",
+      "wrong": [
+       "Il bicipite",
+       "Il polpaccio",
+       "Gli addominali"
+      ]
+     },
+     "a7n8-nGX5_dr": {
+      "prompt": "Perché è bene inspirare dal naso?",
+      "answer": "Riscalda e pulisce l'aria",
+      "wrong": [
+       "Trasforma l'aria in ossigeno",
+       "Manda l'aria nello stomaco",
+       "Rende l'aria più secca"
+      ]
+     },
+     "1hLMBu35-0JN": {
+      "prompt": "Quale animale vive nelle Alpi sopra il limite del bosco?",
+      "answer": "Lo stambecco",
+      "wrong": [
+       "Il cinghiale",
+       "La lepre comune",
+       "Il riccio"
+      ]
+     },
+     "E8V_v0-fRtcE": {
+      "prompt": "Come passa l'inverno la marmotta?",
+      "answer": "Va in letargo",
+      "wrong": [
+       "Vola verso sud",
+       "Mangia la neve",
+       "Si trasferisce al mare"
+      ]
+     },
+     "NM69X7zlNWQ3": {
+      "prompt": "Quale uccello delle Alpi diventa bianco d'inverno?",
+      "answer": "Il lagopo",
+      "wrong": [
+       "Il merlo",
+       "Il passero",
+       "La cicogna"
+      ]
+     },
+     "YJQOHKNl6iH-": {
+      "prompt": "Quale fiore protetto cresce in alta montagna?",
+      "answer": "La stella alpina",
+      "wrong": [
+       "Il tulipano",
+       "Il girasole",
+       "La ninfea"
+      ]
+     },
+     "PMEfbrqL4N-8": {
+      "prompt": "Che cosa peggiora di più il cambiamento climatico?",
+      "answer": "Bruciare petrolio, gas e carbone",
+      "wrong": [
+       "Piantare alberi",
+       "Andare in bicicletta",
+       "La pioggia"
+      ]
+     },
+     "VRFo245sAFqu": {
+      "prompt": "Che cosa vuol dire «sostenibile»?",
+      "answer": "Vivere in modo che ci sia abbastanza per tutti anche in futuro",
+      "wrong": [
+       "Comprare il più possibile",
+       "Buttare via tutto in fretta",
+       "Lavorare solo d'estate"
+      ]
+     },
+     "MJEur0NAaP7s": {
+      "prompt": "Come si chiama una zona dove animali e piante sono protetti in modo speciale?",
+      "answer": "Una riserva naturale",
+      "wrong": [
+       "Una zona industriale",
+       "Un comprensorio sciistico",
+       "Un centro commerciale"
+      ]
+     },
+     "6TtJA8wrXasJ": {
+      "prompt": "Quale frutta fa il viaggio più corto fino a Zurigo?",
+      "answer": "Mele dalla Turgovia",
+      "wrong": [
+       "Banane dall'Ecuador",
+       "Ananas dal Costa Rica",
+       "Mango dal Perù"
+      ]
+     },
+     "SMOEFYh27S9Z": {
+      "prompt": "Che cos'è il littering?",
+      "answer": "Lasciare in giro i rifiuti",
+      "wrong": [
+       "Separare i rifiuti",
+       "Riciclare i rifiuti",
+       "Evitare i rifiuti"
+      ]
+     },
+     "Z9wu7Vqg0SXb": {
+      "prompt": "Quanto tempo ci mette una bottiglia di plastica a decomporsi nella natura?",
+      "answer": "Diverse centinaia di anni",
+      "wrong": [
+       "Una settimana",
+       "Un anno",
+       "Dieci minuti"
+      ]
+     },
+     "pcDDrQSQJM_o": {
+      "prompt": "Perché i ruscelli e i fiumi raddrizzati vengono resi di nuovo naturali?",
+      "answer": "Perché animali e piante abbiano di nuovo una casa",
+      "wrong": [
+       "Perché le navi vadano più veloci",
+       "Perché diventino ancora più dritti",
+       "Perché si prosciughino"
+      ]
+     },
+     "Irhk48axDFrq": {
+      "prompt": "Che cosa significa biodiversità?",
+      "answer": "La varietà degli esseri viventi",
+      "wrong": [
+       "Un negozio bio",
+       "Una malattia",
+       "Un bollettino meteo"
+      ]
+     },
+     "UE7FQAIFEHjS": {
+      "prompt": "Quando il giorno e la notte durano circa uguale ovunque sulla Terra?",
+      "answer": "A marzo e a settembre",
+      "wrong": [
+       "Solo il 1° gennaio",
+       "A giugno",
+       "A dicembre"
+      ]
+     },
+     "-YqOIzS6z90a": {
+      "prompt": "Che cosa succede durante un'eclissi di sole?",
+      "answer": "La luna passa davanti al sole",
+      "wrong": [
+       "La Terra passa davanti al sole",
+       "Il sole si spegne",
+       "Una nuvola copre il sole"
+      ]
+     },
+     "OTKb6enhsTbO": {
+      "prompt": "Come si chiama lo strato di roccia solida più esterno della Terra?",
+      "answer": "La crosta",
+      "wrong": [
+       "Il nucleo",
+       "Il mantello",
+       "Il petrolio"
+      ]
+     },
+     "Xm7M8gm3t2bT": {
+      "prompt": "Che cosa provoca la luna nei mari della Terra?",
+      "answer": "La bassa e l'alta marea",
+      "wrong": [
+       "I terremoti",
+       "La pioggia",
+       "Il giorno e la notte"
+      ]
+     },
+     "RrU67I-rTHl1": {
+      "prompt": "Come si chiama la linea immaginaria che divide la Terra in una metà nord e una metà sud?",
+      "answer": "L'equatore",
+      "wrong": [
+       "Il meridiano fondamentale",
+       "Il circolo polare",
+       "La linea del cambiamento di data"
+      ]
+     },
+     "fJvkI30xE-1A": {
+      "prompt": "Che stagione è in Australia quando qui è inverno?",
+      "answer": "L'estate",
+      "wrong": [
+       "L'inverno",
+       "L'autunno",
+       "La primavera"
+      ]
+     },
+     "e_sqn_EzlmLE": {
+      "prompt": "Quale stella si trova quasi esattamente sopra il Polo Nord?",
+      "answer": "La stella polare",
+      "wrong": [
+       "Sirio",
+       "La stella della sera",
+       "Il sole"
+      ]
+     },
+     "njOc7ngIeZ-W": {
+      "prompt": "Perché una mela cade giù dall'albero?",
+      "answer": "Per la forza di gravità",
+      "wrong": [
+       "Per il vento",
+       "Per il magnetismo",
+       "Per la luce"
+      ]
+     },
+     "fOXdt2h5Wu2d": {
+      "prompt": "Qual è l'oceano più grande?",
+      "answer": "Il Pacifico",
+      "wrong": [
+       "L'Atlantico",
+       "L'oceano Indiano",
+       "Il Mar Glaciale Artico"
+      ]
+     },
+     "4PCTvgSJWjFN": {
+      "prompt": "Qual è il continente più grande?",
+      "answer": "L'Asia",
+      "wrong": [
+       "L'Africa",
+       "L'Europa",
+       "L'Australia"
+      ]
+     },
+     "dr86Qhxu4ks8": {
+      "prompt": "Circa quanta parte della superficie terrestre è coperta d'acqua?",
+      "answer": "Circa il 70 %",
+      "wrong": [
+       "Circa il 10 %",
+       "Circa il 30 %",
+       "Circa il 50 %"
+      ]
+     },
+     "cmMHU61V048x": {
+      "prompt": "Come si chiama la roccia calda e liquida che esce da un vulcano?",
+      "answer": "La lava",
+      "wrong": [
+       "Il granito",
+       "Il calcare",
+       "La sabbia"
+      ]
+     },
+     "BS-J3HBtz8I2": {
+      "prompt": "Come si chiama la formazione in un'azienda insieme alla scuola professionale?",
+      "answer": "L'apprendistato",
+      "wrong": [
+       "Il liceo",
+       "La scuola dell'infanzia",
+       "L'università"
+      ]
+     },
+     "AGspY-YrKv2j": {
+      "prompt": "Da dove viene la maggior parte delle fave di cacao del mondo?",
+      "answer": "Dall'Africa occidentale",
+      "wrong": [
+       "Dal Nord Europa",
+       "Dal Canada",
+       "Dalla Groenlandia"
+      ]
+     },
+     "ad774GXubftH": {
+      "prompt": "Che cosa vende la Svizzera all'estero in grandi quantità?",
+      "answer": "Medicinali",
+      "wrong": [
+       "Banane",
+       "Petrolio",
+       "Riso"
+      ]
+     },
+     "fj09bteMRd-g": {
+      "prompt": "Come si chiama quando un Paese vende merci all'estero?",
+      "answer": "Esportazione",
+      "wrong": [
+       "Importazione",
+       "Riciclaggio",
+       "Imposta"
+      ]
+     },
+     "wfGfQVY7sPF7": {
+      "prompt": "Quale di questi è un servizio?",
+      "answer": "Un taglio dal parrucchiere",
+      "wrong": [
+       "Una mela",
+       "Una bicicletta",
+       "Un tavolo"
+      ]
+     },
+     "PY4-HEAZhMbY": {
+      "prompt": "Che cosa significa il marchio «Fairtrade»?",
+      "answer": "I contadini ricevono un prezzo giusto",
+      "wrong": [
+       "Il prodotto è gratis",
+       "Il prodotto viene dalla Svizzera",
+       "Il prodotto è dolcissimo"
+      ]
+     },
+     "vTB1-46j6tUn": {
+      "prompt": "Che cosa vuol dire «comprare di stagione»?",
+      "answer": "Comprare frutta e verdura quando qui sono mature",
+      "wrong": [
+       "Fare la spesa solo d'estate",
+       "Comprare solo surgelati",
+       "Fare la spesa ogni giorno"
+      ]
+     },
+     "nWmBcNPjAGxg": {
+      "prompt": "In quale mese in Svizzera puoi raccogliere fragole fresche nei campi?",
+      "answer": "Giugno",
+      "wrong": [
+       "Gennaio",
+       "Novembre",
+       "Dicembre"
+      ]
+     },
+     "Wi2t1zUNDJ6Q": {
+      "prompt": "Che cosa vuole ottenere soprattutto la pubblicità?",
+      "answer": "Che tu compri qualcosa",
+      "wrong": [
+       "Che tu riceva informazioni neutrali",
+       "Che tu vada a letto prima",
+       "Che tu compri meno"
+      ]
+     },
+     "w1HNLXgdm_pt": {
+      "prompt": "Qual è il modo migliore per verificare se una notizia su internet è vera?",
+      "answer": "Confrontare più fonti",
+      "wrong": [
+       "Contare i like",
+       "Vedere se è divertente",
+       "Credere alla prima pagina"
+      ]
+     },
+     "Zlub2hEB4LLt": {
+      "prompt": "Che cosa non devi mai dire a uno sconosciuto su internet?",
+      "answer": "La tua password",
+      "wrong": [
+       "Il tuo colore preferito",
+       "Il tuo animale preferito",
+       "La tua stagione preferita"
+      ]
+     },
+     "_5e59F2qRdt8": {
+      "prompt": "Che cos'è una fake news?",
+      "answer": "Una notizia falsa di proposito",
+      "wrong": [
+       "Un vecchio giornale",
+       "Una carta meteo",
+       "Un libro per bambini"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 5.º curso · Quiz 3",
+    "description": "60 preguntas para el 5.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-5-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "FnxcbCqYZxFT": {
+      "prompt": "¿Qué ciudad es la capital del cantón de los Grisones?",
+      "answer": "Coira",
+      "wrong": [
+       "Davos",
+       "St. Moritz",
+       "Sion"
+      ]
+     },
+     "e0pwJvMFHGVr": {
+      "prompt": "¿Qué ciudad es la capital del cantón del Valais?",
+      "answer": "Sion",
+      "wrong": [
+       "Brig",
+       "Zermatt",
+       "Coira"
+      ]
+     },
+     "jpic17WAb3N1": {
+      "prompt": "¿Qué ciudad es la capital del cantón del Tesino?",
+      "answer": "Bellinzona",
+      "wrong": [
+       "Lugano",
+       "Locarno",
+       "Ascona"
+      ]
+     },
+     "Co4Y_nssV6DJ": {
+      "prompt": "¿En qué ciudad tiene su sede el Comité Internacional de la Cruz Roja?",
+      "answer": "Ginebra",
+      "wrong": [
+       "Zúrich",
+       "Basilea",
+       "Lucerna"
+      ]
+     },
+     "K_2B1_uDQNpN": {
+      "prompt": "¿Qué ciudad está junto al Rin, en la frontera con Alemania y Francia?",
+      "answer": "Basilea",
+      "wrong": [
+       "Ginebra",
+       "Lugano",
+       "Coira"
+      ]
+     },
+     "hvlvJC8pRLes": {
+      "prompt": "¿Dónde hace más calor de media en Suiza?",
+      "answer": "En el Tesino",
+      "wrong": [
+       "En el Jura",
+       "En la Engadina",
+       "En el Oberland bernés"
+      ]
+     },
+     "6RNM3taupnT3": {
+      "prompt": "¿Por qué hace más frío en una montaña alta que en el valle?",
+      "answer": "El aire se enfría con la altura",
+      "wrong": [
+       "La montaña está más lejos del sol",
+       "En las montañas nunca brilla el sol",
+       "En las montañas no hay aire"
+      ]
+     },
+     "91rnRot6NGHO": {
+      "prompt": "¿Qué es un «Alp» en Suiza?",
+      "answer": "Un pasto de verano en la montaña",
+      "wrong": [
+       "Un glaciar",
+       "Un lago del Jura",
+       "Un valle de la Meseta Central"
+      ]
+     },
+     "Vp3oF063RUL0": {
+      "prompt": "¿A partir de qué altura, más o menos, dejan de crecer árboles en los Alpes suizos?",
+      "answer": "Unos 2000 m",
+      "wrong": [
+       "Unos 500 m",
+       "Unos 4000 m",
+       "Unos 6000 m"
+      ]
+     },
+     "gAiRDgxGaE8h": {
+      "prompt": "¿Cerca de qué pueblo del Valais se alza el Cervino?",
+      "answer": "Zermatt",
+      "wrong": [
+       "Davos",
+       "Grindelwald",
+       "Engelberg"
+      ]
+     },
+     "1wDoviZj6jhK": {
+      "prompt": "¿Cuál es el glaciar más extenso de los Alpes?",
+      "answer": "El gran glaciar Aletsch",
+      "wrong": [
+       "El glaciar del Ródano",
+       "El glaciar Morteratsch",
+       "El glaciar Gorner"
+      ]
+     },
+     "KST50h_EKMOj": {
+      "prompt": "¿Cómo se llaman las piedras que un glaciar empuja delante y deja atrás?",
+      "answer": "Morrena",
+      "wrong": [
+       "Lava",
+       "Delta",
+       "Duna"
+      ]
+     },
+     "pmILBslmUM-q": {
+      "prompt": "¿Cómo se llaman las bolsitas diminutas de los pulmones donde el oxígeno pasa a la sangre?",
+      "answer": "Alvéolos",
+      "wrong": [
+       "Bolsitas del estómago",
+       "Poros de la piel",
+       "Glándulas del sudor"
+      ]
+     },
+     "IdlPCevMwUjM": {
+      "prompt": "¿Qué gas expulsamos al respirar porque el cuerpo ya no lo necesita?",
+      "answer": "Dióxido de carbono",
+      "wrong": [
+       "Oxígeno",
+       "Helio",
+       "Hidrógeno"
+      ]
+     },
+     "TtmK2cKqKTWe": {
+      "prompt": "¿Por qué tubo llega el aire a los pulmones?",
+      "answer": "La tráquea",
+      "wrong": [
+       "El esófago",
+       "Un vaso sanguíneo",
+       "El intestino"
+      ]
+     },
+     "cl2kdwLdX_qC": {
+      "prompt": "¿Qué músculo nos ayuda más a inspirar?",
+      "answer": "El diafragma",
+      "wrong": [
+       "El bíceps",
+       "El gemelo",
+       "El glúteo"
+      ]
+     },
+     "-ljO0CUnKfzK": {
+      "prompt": "¿Cómo se llama la época en que los niños se convierten en adolescentes?",
+      "answer": "La pubertad",
+      "wrong": [
+       "La primera infancia",
+       "La jubilación",
+       "La Edad de Piedra"
+      ]
+     },
+     "loMcTklwgl3K": {
+      "prompt": "¿Qué les pasa a muchos jóvenes en la pubertad?",
+      "answer": "Crecen rápido",
+      "wrong": [
+       "Se hacen más pequeños",
+       "Pierden todos los dientes",
+       "Ya no necesitan dormir"
+      ]
+     },
+     "GuK3YHTepUKL": {
+      "prompt": "¿Qué dirige los cambios de la pubertad?",
+      "answer": "Las hormonas",
+      "wrong": [
+       "Las vitaminas",
+       "Los músculos",
+       "Los dientes"
+      ]
+     },
+     "EQBn2Nb5sHWy": {
+      "prompt": "¿Por qué la higiene diaria es muy importante en la pubertad?",
+      "answer": "Sudas más",
+      "wrong": [
+       "Se te cae el pelo",
+       "La piel se te pone azul",
+       "Te haces más pequeño"
+      ]
+     },
+     "VojQaYvad1aH": {
+      "prompt": "¿Qué articulación permite moverse en todas las direcciones, como en el hombro?",
+      "answer": "La articulación esférica",
+      "wrong": [
+       "La articulación en bisagra",
+       "La articulación en silla de montar",
+       "Ninguna"
+      ]
+     },
+     "AQ2rGUW41bhM": {
+      "prompt": "¿Qué une los músculos a los huesos?",
+      "answer": "Los tendones",
+      "wrong": [
+       "Los nervios",
+       "Los vasos sanguíneos",
+       "Los pelos"
+      ]
+     },
+     "-3cGbOkZo38R": {
+      "prompt": "¿Qué músculo trabaja sin que tengamos que pensar en ello?",
+      "answer": "El músculo del corazón",
+      "wrong": [
+       "El bíceps",
+       "El gemelo",
+       "Los abdominales"
+      ]
+     },
+     "a7n8-nGX5_dr": {
+      "prompt": "¿Por qué es bueno inspirar por la nariz?",
+      "answer": "Calienta y limpia el aire",
+      "wrong": [
+       "Convierte el aire en oxígeno",
+       "Manda el aire al estómago",
+       "Seca el aire"
+      ]
+     },
+     "1hLMBu35-0JN": {
+      "prompt": "¿Qué animal vive en los Alpes por encima del límite del bosque?",
+      "answer": "El íbice",
+      "wrong": [
+       "El jabalí",
+       "La liebre europea",
+       "El erizo"
+      ]
+     },
+     "E8V_v0-fRtcE": {
+      "prompt": "¿Cómo pasa el invierno la marmota?",
+      "answer": "Hiberna",
+      "wrong": [
+       "Vuela al sur",
+       "Come nieve",
+       "Se va al mar"
+      ]
+     },
+     "NM69X7zlNWQ3": {
+      "prompt": "¿Qué ave de los Alpes se vuelve blanca en invierno?",
+      "answer": "La perdiz nival",
+      "wrong": [
+       "El mirlo",
+       "El gorrión",
+       "La cigüeña"
+      ]
+     },
+     "YJQOHKNl6iH-": {
+      "prompt": "¿Qué flor protegida crece en lo alto de los Alpes?",
+      "answer": "El edelweiss",
+      "wrong": [
+       "El tulipán",
+       "El girasol",
+       "El nenúfar"
+      ]
+     },
+     "PMEfbrqL4N-8": {
+      "prompt": "¿Qué empeora más el cambio climático?",
+      "answer": "Quemar petróleo, gas y carbón",
+      "wrong": [
+       "Plantar árboles",
+       "Ir en bicicleta",
+       "La lluvia"
+      ]
+     },
+     "VRFo245sAFqu": {
+      "prompt": "¿Qué significa «sostenible»?",
+      "answer": "Vivir de forma que también haya suficiente para todos más adelante",
+      "wrong": [
+       "Comprar lo más posible",
+       "Tirarlo todo rápido",
+       "Trabajar solo en verano"
+      ]
+     },
+     "MJEur0NAaP7s": {
+      "prompt": "¿Cómo se llama una zona donde los animales y las plantas están especialmente protegidos?",
+      "answer": "Una reserva natural",
+      "wrong": [
+       "Una zona industrial",
+       "Una estación de esquí",
+       "Un centro comercial"
+      ]
+     },
+     "6TtJA8wrXasJ": {
+      "prompt": "¿Qué fruta hace el viaje más corto hasta Zúrich?",
+      "answer": "Manzanas de Turgovia",
+      "wrong": [
+       "Bananas de Ecuador",
+       "Piñas de Costa Rica",
+       "Mangos de Perú"
+      ]
+     },
+     "SMOEFYh27S9Z": {
+      "prompt": "¿Qué es el littering?",
+      "answer": "Dejar la basura tirada en cualquier sitio",
+      "wrong": [
+       "Separar la basura",
+       "Reciclar la basura",
+       "Evitar la basura"
+      ]
+     },
+     "Z9wu7Vqg0SXb": {
+      "prompt": "¿Cuánto tarda una botella de plástico en descomponerse en la naturaleza?",
+      "answer": "Varios cientos de años",
+      "wrong": [
+       "Una semana",
+       "Un año",
+       "Diez minutos"
+      ]
+     },
+     "pcDDrQSQJM_o": {
+      "prompt": "¿Por qué se devuelven a su estado natural los arroyos y ríos que fueron enderezados?",
+      "answer": "Para que animales y plantas vuelvan a tener un hogar",
+      "wrong": [
+       "Para que los barcos vayan más rápido",
+       "Para que queden aún más rectos",
+       "Para que se sequen"
+      ]
+     },
+     "Irhk48axDFrq": {
+      "prompt": "¿Qué significa biodiversidad?",
+      "answer": "La variedad de seres vivos",
+      "wrong": [
+       "Una tienda bio",
+       "Una enfermedad",
+       "Un parte meteorológico"
+      ]
+     },
+     "UE7FQAIFEHjS": {
+      "prompt": "¿Cuándo duran el día y la noche más o menos lo mismo en toda la Tierra?",
+      "answer": "En marzo y en septiembre",
+      "wrong": [
+       "Solo el 1 de enero",
+       "En junio",
+       "En diciembre"
+      ]
+     },
+     "-YqOIzS6z90a": {
+      "prompt": "¿Qué pasa en un eclipse de sol?",
+      "answer": "La luna pasa por delante del sol",
+      "wrong": [
+       "La Tierra pasa por delante del sol",
+       "El sol se apaga",
+       "Una nube tapa el sol"
+      ]
+     },
+     "OTKb6enhsTbO": {
+      "prompt": "¿Cómo se llama la capa de roca sólida más externa de la Tierra?",
+      "answer": "La corteza",
+      "wrong": [
+       "El núcleo",
+       "El manto",
+       "El petróleo"
+      ]
+     },
+     "Xm7M8gm3t2bT": {
+      "prompt": "¿Qué provoca la luna en los mares de la Tierra?",
+      "answer": "La marea baja y la marea alta",
+      "wrong": [
+       "Los terremotos",
+       "La lluvia",
+       "El día y la noche"
+      ]
+     },
+     "RrU67I-rTHl1": {
+      "prompt": "¿Cómo se llama la línea imaginaria que divide la Tierra en una mitad norte y una mitad sur?",
+      "answer": "El ecuador",
+      "wrong": [
+       "El meridiano cero",
+       "El círculo polar",
+       "La línea de cambio de fecha"
+      ]
+     },
+     "fJvkI30xE-1A": {
+      "prompt": "¿Qué estación es en Australia cuando aquí es invierno?",
+      "answer": "Verano",
+      "wrong": [
+       "Invierno",
+       "Otoño",
+       "Primavera"
+      ]
+     },
+     "e_sqn_EzlmLE": {
+      "prompt": "¿Qué estrella está casi exactamente encima del Polo Norte?",
+      "answer": "La estrella polar",
+      "wrong": [
+       "Sirio",
+       "El lucero de la tarde",
+       "El sol"
+      ]
+     },
+     "njOc7ngIeZ-W": {
+      "prompt": "¿Por qué cae una manzana del árbol hacia abajo?",
+      "answer": "Por la gravedad",
+      "wrong": [
+       "Por el viento",
+       "Por el magnetismo",
+       "Por la luz"
+      ]
+     },
+     "fOXdt2h5Wu2d": {
+      "prompt": "¿Cuál es el océano más grande?",
+      "answer": "El Pacífico",
+      "wrong": [
+       "El Atlántico",
+       "El océano Índico",
+       "El océano Ártico"
+      ]
+     },
+     "4PCTvgSJWjFN": {
+      "prompt": "¿Cuál es el continente más grande?",
+      "answer": "Asia",
+      "wrong": [
+       "África",
+       "Europa",
+       "Australia"
+      ]
+     },
+     "dr86Qhxu4ks8": {
+      "prompt": "¿Qué parte de la superficie de la Tierra está cubierta de agua, más o menos?",
+      "answer": "Alrededor del 70 %",
+      "wrong": [
+       "Alrededor del 10 %",
+       "Alrededor del 30 %",
+       "Alrededor del 50 %"
+      ]
+     },
+     "cmMHU61V048x": {
+      "prompt": "¿Cómo se llama la roca caliente y líquida que sale de un volcán?",
+      "answer": "Lava",
+      "wrong": [
+       "Granito",
+       "Caliza",
+       "Arena"
+      ]
+     },
+     "BS-J3HBtz8I2": {
+      "prompt": "¿Cómo se llama la formación en una empresa junto con la escuela profesional?",
+      "answer": "El aprendizaje de un oficio",
+      "wrong": [
+       "El bachillerato",
+       "El jardín de infancia",
+       "La universidad"
+      ]
+     },
+     "AGspY-YrKv2j": {
+      "prompt": "¿De dónde vienen la mayoría de los granos de cacao del mundo?",
+      "answer": "De África occidental",
+      "wrong": [
+       "Del norte de Europa",
+       "De Canadá",
+       "De Groenlandia"
+      ]
+     },
+     "ad774GXubftH": {
+      "prompt": "¿Qué vende Suiza al extranjero en grandes cantidades?",
+      "answer": "Medicamentos",
+      "wrong": [
+       "Bananas",
+       "Petróleo",
+       "Arroz"
+      ]
+     },
+     "fj09bteMRd-g": {
+      "prompt": "¿Cómo se llama cuando un país vende mercancías al extranjero?",
+      "answer": "Exportación",
+      "wrong": [
+       "Importación",
+       "Reciclaje",
+       "Impuesto"
+      ]
+     },
+     "wfGfQVY7sPF7": {
+      "prompt": "¿Cuál de estos es un servicio?",
+      "answer": "Un corte de pelo en la peluquería",
+      "wrong": [
+       "Una manzana",
+       "Una bicicleta",
+       "Una mesa"
+      ]
+     },
+     "PY4-HEAZhMbY": {
+      "prompt": "¿Qué significa el sello «Fairtrade»?",
+      "answer": "Los campesinos reciben un precio justo",
+      "wrong": [
+       "El producto es gratis",
+       "El producto viene de Suiza",
+       "El producto es muy dulce"
+      ]
+     },
+     "vTB1-46j6tUn": {
+      "prompt": "¿Qué significa «comprar de temporada»?",
+      "answer": "Comprar fruta y verdura cuando maduran aquí",
+      "wrong": [
+       "Comprar solo en verano",
+       "Comprar solo comida congelada",
+       "Ir de compras cada día"
+      ]
+     },
+     "nWmBcNPjAGxg": {
+      "prompt": "¿En qué mes puedes recoger fresas frescas del campo en Suiza?",
+      "answer": "Junio",
+      "wrong": [
+       "Enero",
+       "Noviembre",
+       "Diciembre"
+      ]
+     },
+     "Wi2t1zUNDJ6Q": {
+      "prompt": "¿Qué quiere conseguir sobre todo la publicidad?",
+      "answer": "Que compres algo",
+      "wrong": [
+       "Que recibas información neutral",
+       "Que te acuestes antes",
+       "Que compres menos"
+      ]
+     },
+     "w1HNLXgdm_pt": {
+      "prompt": "¿Cuál es la mejor manera de comprobar si una noticia de internet es verdad?",
+      "answer": "Comparar varias fuentes",
+      "wrong": [
+       "Contar los «me gusta»",
+       "Ver si es graciosa",
+       "Creer la primera página"
+      ]
+     },
+     "Zlub2hEB4LLt": {
+      "prompt": "¿Qué no debes decir nunca a un desconocido en internet?",
+      "answer": "Tu contraseña",
+      "wrong": [
+       "Tu color favorito",
+       "Tu animal favorito",
+       "Tu estación favorita"
+      ]
+     },
+     "_5e59F2qRdt8": {
+      "prompt": "¿Qué es una fake news?",
+      "answer": "Una noticia falsa a propósito",
+      "wrong": [
+       "Un periódico viejo",
+       "Un mapa del tiempo",
+       "Un libro infantil"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 5 класс · Викторина 3",
+    "description": "60 вопросов для 5 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-5-3-quiz": "Викторина 3"
+    },
+    "cards": {
+     "FnxcbCqYZxFT": {
+      "prompt": "Какой город является столицей кантона Граубюнден?",
+      "answer": "Кур",
+      "wrong": [
+       "Давос",
+       "Санкт-Мориц",
+       "Сьон"
+      ]
+     },
+     "e0pwJvMFHGVr": {
+      "prompt": "Какой город является столицей кантона Вале?",
+      "answer": "Сьон",
+      "wrong": [
+       "Бриг",
+       "Церматт",
+       "Кур"
+      ]
+     },
+     "jpic17WAb3N1": {
+      "prompt": "Какой город является столицей кантона Тичино?",
+      "answer": "Беллинцона",
+      "wrong": [
+       "Лугано",
+       "Локарно",
+       "Аскона"
+      ]
+     },
+     "Co4Y_nssV6DJ": {
+      "prompt": "В каком городе находится Международный комитет Красного Креста?",
+      "answer": "Женева",
+      "wrong": [
+       "Цюрих",
+       "Базель",
+       "Люцерн"
+      ]
+     },
+     "K_2B1_uDQNpN": {
+      "prompt": "Какой город стоит на Рейне, на границе с Германией и Францией?",
+      "answer": "Базель",
+      "wrong": [
+       "Женева",
+       "Лугано",
+       "Кур"
+      ]
+     },
+     "hvlvJC8pRLes": {
+      "prompt": "Где в Швейцарии в среднем теплее всего?",
+      "answer": "В Тичино",
+      "wrong": [
+       "В Юре",
+       "В Энгадине",
+       "В Бернском Оберланде"
+      ]
+     },
+     "6RNM3taupnT3": {
+      "prompt": "Почему на высокой горе холоднее, чем в долине?",
+      "answer": "С высотой воздух становится холоднее",
+      "wrong": [
+       "Гора дальше от Солнца",
+       "На горах никогда не светит солнце",
+       "На горах нет воздуха"
+      ]
+     },
+     "91rnRot6NGHO": {
+      "prompt": "Что в Швейцарии называют словом «Alp»?",
+      "answer": "Летнее пастбище в горах",
+      "wrong": [
+       "Ледник",
+       "Озеро в Юре",
+       "Долину на Швейцарском плато"
+      ]
+     },
+     "Vp3oF063RUL0": {
+      "prompt": "Выше какой высоты примерно перестают расти деревья в Швейцарских Альпах?",
+      "answer": "Около 2000 м",
+      "wrong": [
+       "Около 500 м",
+       "Около 4000 м",
+       "Около 6000 м"
+      ]
+     },
+     "gAiRDgxGaE8h": {
+      "prompt": "Возле какой деревни в кантоне Вале стоит Маттерхорн?",
+      "answer": "Церматт",
+      "wrong": [
+       "Давос",
+       "Гриндельвальд",
+       "Энгельберг"
+      ]
+     },
+     "1wDoviZj6jhK": {
+      "prompt": "Какой ледник самый крупный в Альпах?",
+      "answer": "Большой Алечский ледник",
+      "wrong": [
+       "Ронский ледник",
+       "Ледник Мортерач",
+       "Горнерский ледник"
+      ]
+     },
+     "KST50h_EKMOj": {
+      "prompt": "Как называются обломки, которые ледник толкает перед собой и оставляет позади?",
+      "answer": "Морена",
+      "wrong": [
+       "Лава",
+       "Дельта",
+       "Дюна"
+      ]
+     },
+     "pmILBslmUM-q": {
+      "prompt": "Как называются крошечные пузырьки в лёгких, где кислород переходит в кровь?",
+      "answer": "Альвеолы",
+      "wrong": [
+       "Пузырьки желудка",
+       "Поры кожи",
+       "Потовые железы"
+      ]
+     },
+     "IdlPCevMwUjM": {
+      "prompt": "Что мы выдыхаем такого, что телу больше не нужно?",
+      "answer": "Углекислый газ",
+      "wrong": [
+       "Кислород",
+       "Гелий",
+       "Водород"
+      ]
+     },
+     "TtmK2cKqKTWe": {
+      "prompt": "По какой трубке воздух попадает в лёгкие?",
+      "answer": "Трахея",
+      "wrong": [
+       "Пищевод",
+       "Кровеносный сосуд",
+       "Кишка"
+      ]
+     },
+     "cl2kdwLdX_qC": {
+      "prompt": "Какая мышца больше всего помогает нам делать вдох?",
+      "answer": "Диафрагма",
+      "wrong": [
+       "Бицепс",
+       "Икроножная мышца",
+       "Ягодичная мышца"
+      ]
+     },
+     "-ljO0CUnKfzK": {
+      "prompt": "Как называется время, когда дети становятся подростками?",
+      "answer": "Половое созревание",
+      "wrong": [
+       "Раннее детство",
+       "Пенсия",
+       "Каменный век"
+      ]
+     },
+     "loMcTklwgl3K": {
+      "prompt": "Что происходит со многими подростками в период полового созревания?",
+      "answer": "Они быстро растут",
+      "wrong": [
+       "Они становятся меньше",
+       "Они теряют все зубы",
+       "Им больше не нужен сон"
+      ]
+     },
+     "GuK3YHTepUKL": {
+      "prompt": "Что управляет изменениями в период полового созревания?",
+      "answer": "Гормоны",
+      "wrong": [
+       "Витамины",
+       "Мышцы",
+       "Зубы"
+      ]
+     },
+     "EQBn2Nb5sHWy": {
+      "prompt": "Почему в период полового созревания особенно важен ежедневный уход за телом?",
+      "answer": "Ты больше потеешь",
+      "wrong": [
+       "У тебя выпадают волосы",
+       "Кожа становится синей",
+       "Ты становишься меньше"
+      ]
+     },
+     "VojQaYvad1aH": {
+      "prompt": "Какой сустав позволяет двигаться во все стороны, как в плече?",
+      "answer": "Шаровидный сустав",
+      "wrong": [
+       "Блоковидный сустав",
+       "Седловидный сустав",
+       "Никакой"
+      ]
+     },
+     "AQ2rGUW41bhM": {
+      "prompt": "Что соединяет мышцы с костями?",
+      "answer": "Сухожилия",
+      "wrong": [
+       "Нервы",
+       "Кровеносные сосуды",
+       "Волосы"
+      ]
+     },
+     "-3cGbOkZo38R": {
+      "prompt": "Какая мышца работает, хотя мы о ней не думаем?",
+      "answer": "Сердечная мышца",
+      "wrong": [
+       "Бицепс",
+       "Икроножная мышца",
+       "Мышцы живота"
+      ]
+     },
+     "a7n8-nGX5_dr": {
+      "prompt": "Почему полезно вдыхать через нос?",
+      "answer": "Он согревает и очищает воздух",
+      "wrong": [
+       "Он превращает воздух в кислород",
+       "Он отправляет воздух в желудок",
+       "Он делает воздух суше"
+      ]
+     },
+     "1hLMBu35-0JN": {
+      "prompt": "Какое животное живёт в Альпах выше границы леса?",
+      "answer": "Козерог",
+      "wrong": [
+       "Кабан",
+       "Заяц-русак",
+       "Ёж"
+      ]
+     },
+     "E8V_v0-fRtcE": {
+      "prompt": "Как сурок переживает зиму?",
+      "answer": "Впадает в спячку",
+      "wrong": [
+       "Улетает на юг",
+       "Ест снег",
+       "Переселяется к морю"
+      ]
+     },
+     "NM69X7zlNWQ3": {
+      "prompt": "Какая птица в Альпах зимой становится белой?",
+      "answer": "Тундряная куропатка",
+      "wrong": [
+       "Чёрный дрозд",
+       "Воробей",
+       "Аист"
+      ]
+     },
+     "YJQOHKNl6iH-": {
+      "prompt": "Какой охраняемый цветок растёт высоко в Альпах?",
+      "answer": "Эдельвейс",
+      "wrong": [
+       "Тюльпан",
+       "Подсолнух",
+       "Кувшинка"
+      ]
+     },
+     "PMEfbrqL4N-8": {
+      "prompt": "Что сильнее всего ухудшает изменение климата?",
+      "answer": "Сжигание нефти, газа и угля",
+      "wrong": [
+       "Посадка деревьев",
+       "Езда на велосипеде",
+       "Дождь"
+      ]
+     },
+     "VRFo245sAFqu": {
+      "prompt": "Что значит «устойчивый»?",
+      "answer": "Жить так, чтобы и потом всем хватало",
+      "wrong": [
+       "Покупать как можно больше",
+       "Всё быстро выбрасывать",
+       "Работать только летом"
+      ]
+     },
+     "MJEur0NAaP7s": {
+      "prompt": "Как называется территория, где животные и растения находятся под особой охраной?",
+      "answer": "Заповедник",
+      "wrong": [
+       "Промзона",
+       "Горнолыжный курорт",
+       "Торговый центр"
+      ]
+     },
+     "6TtJA8wrXasJ": {
+      "prompt": "Какие фрукты проделывают самый короткий путь до Цюриха?",
+      "answer": "Яблоки из Тургау",
+      "wrong": [
+       "Бананы из Эквадора",
+       "Ананасы из Коста-Рики",
+       "Манго из Перу"
+      ]
+     },
+     "SMOEFYh27S9Z": {
+      "prompt": "Что такое littering?",
+      "answer": "Бросать мусор где попало",
+      "wrong": [
+       "Сортировать мусор",
+       "Перерабатывать мусор",
+       "Избегать мусора"
+      ]
+     },
+     "Z9wu7Vqg0SXb": {
+      "prompt": "Сколько времени пластиковая бутылка разлагается в природе?",
+      "answer": "Несколько сотен лет",
+      "wrong": [
+       "Одну неделю",
+       "Один год",
+       "Десять минут"
+      ]
+     },
+     "pcDDrQSQJM_o": {
+      "prompt": "Зачем выпрямленным ручьям и рекам возвращают природный вид?",
+      "answer": "Чтобы у животных и растений снова был дом",
+      "wrong": [
+       "Чтобы корабли плыли быстрее",
+       "Чтобы они стали ещё прямее",
+       "Чтобы они высохли"
+      ]
+     },
+     "Irhk48axDFrq": {
+      "prompt": "Что значит биоразнообразие?",
+      "answer": "Большое число видов живых существ",
+      "wrong": [
+       "Биомагазин",
+       "Болезнь",
+       "Прогноз погоды"
+      ]
+     },
+     "UE7FQAIFEHjS": {
+      "prompt": "Когда день и ночь примерно равны по всей Земле?",
+      "answer": "В марте и в сентябре",
+      "wrong": [
+       "Только 1 января",
+       "В июне",
+       "В декабре"
+      ]
+     },
+     "-YqOIzS6z90a": {
+      "prompt": "Что происходит при солнечном затмении?",
+      "answer": "Луна проходит перед Солнцем",
+      "wrong": [
+       "Земля проходит перед Солнцем",
+       "Солнце гаснет",
+       "Облако закрывает Солнце"
+      ]
+     },
+     "OTKb6enhsTbO": {
+      "prompt": "Как называется самый внешний слой твёрдых пород Земли?",
+      "answer": "Кора",
+      "wrong": [
+       "Ядро",
+       "Мантия",
+       "Нефть"
+      ]
+     },
+     "Xm7M8gm3t2bT": {
+      "prompt": "Что вызывает Луна в морях Земли?",
+      "answer": "Отливы и приливы",
+      "wrong": [
+       "Землетрясения",
+       "Дожди",
+       "День и ночь"
+      ]
+     },
+     "RrU67I-rTHl1": {
+      "prompt": "Как называется воображаемая линия, которая делит Землю на северную и южную половины?",
+      "answer": "Экватор",
+      "wrong": [
+       "Нулевой меридиан",
+       "Полярный круг",
+       "Линия перемены дат"
+      ]
+     },
+     "fJvkI30xE-1A": {
+      "prompt": "Какое время года в Австралии, когда у нас зима?",
+      "answer": "Лето",
+      "wrong": [
+       "Зима",
+       "Осень",
+       "Весна"
+      ]
+     },
+     "e_sqn_EzlmLE": {
+      "prompt": "Какая звезда находится почти точно над Северным полюсом?",
+      "answer": "Полярная звезда",
+      "wrong": [
+       "Сириус",
+       "Вечерняя звезда",
+       "Солнце"
+      ]
+     },
+     "njOc7ngIeZ-W": {
+      "prompt": "Почему яблоко падает с дерева вниз?",
+      "answer": "Из-за силы тяжести",
+      "wrong": [
+       "Из-за ветра",
+       "Из-за магнетизма",
+       "Из-за света"
+      ]
+     },
+     "fOXdt2h5Wu2d": {
+      "prompt": "Какой океан самый большой?",
+      "answer": "Тихий",
+      "wrong": [
+       "Атлантический",
+       "Индийский",
+       "Северный Ледовитый"
+      ]
+     },
+     "4PCTvgSJWjFN": {
+      "prompt": "Какая часть света самая большая?",
+      "answer": "Азия",
+      "wrong": [
+       "Африка",
+       "Европа",
+       "Австралия"
+      ]
+     },
+     "dr86Qhxu4ks8": {
+      "prompt": "Какая часть поверхности Земли примерно покрыта водой?",
+      "answer": "Около 70 %",
+      "wrong": [
+       "Около 10 %",
+       "Около 30 %",
+       "Около 50 %"
+      ]
+     },
+     "cmMHU61V048x": {
+      "prompt": "Как называется горячая жидкая порода, которая вытекает из вулкана?",
+      "answer": "Лава",
+      "wrong": [
+       "Гранит",
+       "Известняк",
+       "Песок"
+      ]
+     },
+     "BS-J3HBtz8I2": {
+      "prompt": "Как называется подготовка на фирме вместе с профессиональной школой?",
+      "answer": "Ученичество",
+      "wrong": [
+       "Гимназия",
+       "Детский сад",
+       "Университет"
+      ]
+     },
+     "AGspY-YrKv2j": {
+      "prompt": "Откуда поступает большая часть какао-бобов в мире?",
+      "answer": "Из Западной Африки",
+      "wrong": [
+       "Из Северной Европы",
+       "Из Канады",
+       "Из Гренландии"
+      ]
+     },
+     "ad774GXubftH": {
+      "prompt": "Что Швейцария продаёт за границу в больших количествах?",
+      "answer": "Лекарства",
+      "wrong": [
+       "Бананы",
+       "Нефть",
+       "Рис"
+      ]
+     },
+     "fj09bteMRd-g": {
+      "prompt": "Как называется продажа товаров страной за границу?",
+      "answer": "Экспорт",
+      "wrong": [
+       "Импорт",
+       "Переработка отходов",
+       "Налог"
+      ]
+     },
+     "wfGfQVY7sPF7": {
+      "prompt": "Что из этого является услугой?",
+      "answer": "Стрижка в парикмахерской",
+      "wrong": [
+       "Яблоко",
+       "Велосипед",
+       "Стол"
+      ]
+     },
+     "PY4-HEAZhMbY": {
+      "prompt": "Что означает знак «Fairtrade»?",
+      "answer": "Фермеры получают справедливую цену",
+      "wrong": [
+       "Товар бесплатный",
+       "Товар из Швейцарии",
+       "Товар очень сладкий"
+      ]
+     },
+     "vTB1-46j6tUn": {
+      "prompt": "Что значит «покупать по сезону»?",
+      "answer": "Покупать фрукты и овощи, когда они созрели у нас",
+      "wrong": [
+       "Ходить за покупками только летом",
+       "Покупать только замороженную еду",
+       "Ходить за покупками каждый день"
+      ]
+     },
+     "nWmBcNPjAGxg": {
+      "prompt": "В каком месяце в Швейцарии можно собирать свежую клубнику прямо с поля?",
+      "answer": "Июнь",
+      "wrong": [
+       "Январь",
+       "Ноябрь",
+       "Декабрь"
+      ]
+     },
+     "Wi2t1zUNDJ6Q": {
+      "prompt": "Чего в первую очередь хочет добиться реклама?",
+      "answer": "Чтобы ты что-то купил",
+      "wrong": [
+       "Чтобы ты получил нейтральную информацию",
+       "Чтобы ты раньше ложился спать",
+       "Чтобы ты покупал меньше"
+      ]
+     },
+     "w1HNLXgdm_pt": {
+      "prompt": "Как лучше всего проверить, правдива ли новость в интернете?",
+      "answer": "Сравнить несколько источников",
+      "wrong": [
+       "Посчитать лайки",
+       "Посмотреть, смешная ли она",
+       "Поверить первой странице"
+      ]
+     },
+     "Zlub2hEB4LLt": {
+      "prompt": "Что никогда нельзя говорить незнакомцу в интернете?",
+      "answer": "Свой пароль",
+      "wrong": [
+       "Свой любимый цвет",
+       "Своё любимое животное",
+       "Своё любимое время года"
+      ]
+     },
+     "_5e59F2qRdt8": {
+      "prompt": "Что такое fake news?",
+      "answer": "Нарочно ложная новость",
+      "wrong": [
+       "Старая газета",
+       "Погодная карта",
+       "Детская книга"
+      ]
+     }
+    }
    }
   }
  }

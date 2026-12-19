@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 2. razred · Kviz 1",
+    "description": "60 pitanja za 2. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-2-1-quiz": "Kviz 1"
+    },
+    "cards": {
+     "bc9Rg_FwVgAN": {
+      "prompt": "Koji kukac ima crvena krila s crnim točkicama?",
+      "answer": "Bubamara",
+      "wrong": [
+       "Hrušt",
+       "Jelenak",
+       "Balegar"
+      ]
+     },
+     "vpgpmt-9GZc1": {
+      "prompt": "Koja životinja ima tvrd oklop?",
+      "answer": "Kornjača",
+      "wrong": [
+       "Žaba",
+       "Miš",
+       "Patka"
+      ]
+     },
+     "GZ094n8KOmno": {
+      "prompt": "Čime se mačka penje na drvo?",
+      "answer": "Kandžama",
+      "wrong": [
+       "Nosom",
+       "Brkovima",
+       "Ušima"
+      ]
+     },
+     "yVCWtN2Jnje_": {
+      "prompt": "Koja je životinja riba?",
+      "answer": "Pastrva",
+      "wrong": [
+       "Žaba",
+       "Patka",
+       "Dabar"
+      ]
+     },
+     "xlKv_P3ZKvoO": {
+      "prompt": "Koja životinja ima perje?",
+      "answer": "Patka",
+      "wrong": [
+       "Žaba",
+       "Zec",
+       "Puž"
+      ]
+     },
+     "eYlf3-KXWKTb": {
+      "prompt": "Koja životinja ima kopita?",
+      "answer": "Konj",
+      "wrong": [
+       "Mačka",
+       "Pas",
+       "Zec"
+      ]
+     },
+     "G-0S2Ke2HbOY": {
+      "prompt": "Koja životinja živi i u vodi i na kopnu?",
+      "answer": "Žaba",
+      "wrong": [
+       "Pastrva",
+       "Miš",
+       "Kos"
+      ]
+     },
+     "Ealxty6h2lvy": {
+      "prompt": "Kako zovemo životinju koja ne jede meso, nego samo travu i lišće?",
+      "answer": "Biljojed",
+      "wrong": [
+       "Mesojed",
+       "Svejed",
+       "Kukcojed"
+      ]
+     },
+     "P7BbXWEEGQc-": {
+      "prompt": "Koji kućni ljubimac prede kad je sretan?",
+      "answer": "Mačka",
+      "wrong": [
+       "Pas",
+       "Hrčak",
+       "Zlatna ribica"
+      ]
+     },
+     "ogOOtPRv1KJA": {
+      "prompt": "Što jež rado jede?",
+      "answer": "Kornjaše i puževe",
+      "wrong": [
+       "Travu",
+       "Šišarke",
+       "Kamenje"
+      ]
+     },
+     "sfnJav3GGArZ": {
+      "prompt": "Koja životinja živi u jazbini pod zemljom?",
+      "answer": "Jazavac",
+      "wrong": [
+       "Kos",
+       "Vjeverica",
+       "Srna"
+      ]
+     },
+     "JYB_OjAyP-oc": {
+      "prompt": "Što jede gusjenica?",
+      "answer": "Lišće",
+      "wrong": [
+       "Meso",
+       "Kamenje",
+       "Pijesak"
+      ]
+     },
+     "ozrtj1qDmZVW": {
+      "prompt": "Kuda zrak ulazi u tvoje tijelo?",
+      "answer": "Kroz nos i usta",
+      "wrong": [
+       "Kroz uši",
+       "Kroz oči",
+       "Kroz pupak"
+      ]
+     },
+     "ADdWHRflntyC": {
+      "prompt": "Što ti kapa iz očiju kad plačeš?",
+      "answer": "Suze",
+      "wrong": [
+       "Znoj",
+       "Slina",
+       "Krv"
+      ]
+     },
+     "Lm-W6vhh53oJ": {
+      "prompt": "Što dobiješ na koži kad ti je hladno?",
+      "answer": "Guščju kožu",
+      "wrong": [
+       "Opekline od sunca",
+       "Pjegice",
+       "Ubode komaraca"
+      ]
+     },
+     "ccHEToviRYOK": {
+      "prompt": "Koje ti osjetilo bez gledanja kaže je li nešto mekano ili tvrdo?",
+      "answer": "Dodir",
+      "wrong": [
+       "Sluh",
+       "Njuh",
+       "Okus"
+      ]
+     },
+     "JIybIUPL5RUI": {
+      "prompt": "Što štiti oči od prašine i znoja?",
+      "answer": "Trepavice i obrve",
+      "wrong": [
+       "Uši",
+       "Usne",
+       "Nokti"
+      ]
+     },
+     "OTrjaTB2QMFJ": {
+      "prompt": "Što raste kad ispadnu mliječni zubi?",
+      "answer": "Stalni zubi",
+      "wrong": [
+       "Novi mliječni zubi",
+       "Aparatić za zube",
+       "Baš ništa"
+      ]
+     },
+     "x7JVlehXkq4f": {
+      "prompt": "Kada ti treba nova četkica za zube?",
+      "answer": "Kad su joj vlakna savijena",
+      "wrong": [
+       "Kad je mokra",
+       "Svaki dan",
+       "Nikad"
+      ]
+     },
+     "LK6R92grJOEX": {
+      "prompt": "Što je loše za tvoje zube?",
+      "answer": "Puno slatkiša",
+      "wrong": [
+       "Voda",
+       "Mrkva",
+       "Integralni kruh"
+      ]
+     },
+     "AWecLAbN1j9j": {
+      "prompt": "Po čemu često primijetiš da si umoran?",
+      "answer": "Zijevaš",
+      "wrong": [
+       "Kišeš",
+       "Štucaš",
+       "Kašlješ"
+      ]
+     },
+     "ZVHfRjcyKmsn": {
+      "prompt": "Gdje ti je srce?",
+      "answer": "U prsima",
+      "wrong": [
+       "U glavi",
+       "U nozi",
+       "U ruci"
+      ]
+     },
+     "kbI_jh5pjE0H": {
+      "prompt": "Kada ti srce kuca brže?",
+      "answer": "Kad trčiš",
+      "wrong": [
+       "Kad spavaš",
+       "Kad sjediš",
+       "Kad ležiš"
+      ]
+     },
+     "oHTLDJcB5TOW": {
+      "prompt": "Što ti trbuh često radi kad si gladan?",
+      "answer": "Kruli",
+      "wrong": [
+       "Svrbi",
+       "Zviždi",
+       "Svijetli"
+      ]
+     },
+     "4dAzN2fSWRfB": {
+      "prompt": "Koje doba dana dolazi poslije večeri?",
+      "answer": "Noć",
+      "wrong": [
+       "Jutro",
+       "Podne",
+       "Poslijepodne"
+      ]
+     },
+     "QmPpQeuXGg_A": {
+      "prompt": "Koji dan dolazi dva dana poslije ponedjeljka?",
+      "answer": "Srijeda",
+      "wrong": [
+       "Utorak",
+       "Četvrtak",
+       "Petak"
+      ]
+     },
+     "7sy52TXQVZQ_": {
+      "prompt": "Koliko dana obično ima godina?",
+      "answer": "365",
+      "wrong": [
+       "100",
+       "52",
+       "1000"
+      ]
+     },
+     "k0r1atvvtbRH": {
+      "prompt": "Koji mjesec dolazi poslije juna?",
+      "answer": "Juli",
+      "wrong": [
+       "Maj",
+       "August",
+       "Septembar"
+      ]
+     },
+     "-LS6Rs08YN7K": {
+      "prompt": "Otprilike koliko mjeseci traje jedno godišnje doba?",
+      "answer": "3",
+      "wrong": [
+       "1",
+       "6",
+       "12"
+      ]
+     },
+     "87B2WSTfn2eB": {
+      "prompt": "U koje godišnje doba skupljaš kestene u šumi?",
+      "answer": "U jesen",
+      "wrong": [
+       "U proljeće",
+       "Ljeti",
+       "Zimi"
+      ]
+     },
+     "9TUH5IvnK3ry": {
+      "prompt": "Koliko dana ima januar?",
+      "answer": "31",
+      "wrong": [
+       "28",
+       "30",
+       "24"
+      ]
+     },
+     "OHBzdzW0xPFj": {
+      "prompt": "Koliko minuta ima jedan sat?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "24",
+       "30"
+      ]
+     },
+     "q-1jo3YpIPxN": {
+      "prompt": "Mala kazaljka pokazuje 3, velika 12. Koliko je sati?",
+      "answer": "3 sata",
+      "wrong": [
+       "12 sati",
+       "Pola 3",
+       "12 i četvrt"
+      ]
+     },
+     "5vjDx6MJchBY": {
+      "prompt": "Sat pokazuje 7:30. Kako se to još kaže?",
+      "answer": "Pola osam",
+      "wrong": [
+       "Pola sedam",
+       "Sedam i četvrt",
+       "Sedam sati"
+      ]
+     },
+     "hsbmlSmHJEZr": {
+      "prompt": "Koji je redoslijed godišnjih doba ispravan?",
+      "answer": "Proljeće, ljeto, jesen, zima",
+      "wrong": [
+       "Proljeće, jesen, ljeto, zima",
+       "Ljeto, proljeće, zima, jesen",
+       "Zima, jesen, ljeto, proljeće"
+      ]
+     },
+     "5pRCVswuMh2J": {
+      "prompt": "Kada je sunce najviše na nebu?",
+      "answer": "U podne",
+      "wrong": [
+       "Ujutro",
+       "Navečer",
+       "Noću"
+      ]
+     },
+     "iyAihCuja8p2": {
+      "prompt": "Što je napravljeno od papira?",
+      "answer": "Bilježnica",
+      "wrong": [
+       "Čavao",
+       "Čaša",
+       "Vilica"
+      ]
+     },
+     "1Ro0XB1Krrax": {
+      "prompt": "Što tone u vodi?",
+      "answer": "Ključ",
+      "wrong": [
+       "Čep od pluta",
+       "Loptica za stolni tenis",
+       "Komad drveta"
+      ]
+     },
+     "Y_YXTgmB9kbl": {
+      "prompt": "Gdje se magnet zalijepi?",
+      "answer": "Na vrata hladnjaka",
+      "wrong": [
+       "Na drvena vrata",
+       "Na prozorsko staklo",
+       "Na zid od cigle"
+      ]
+     },
+     "8rD3AU6Bq5zL": {
+      "prompt": "Od čega je napravljen pneumatik bicikla?",
+      "answer": "Od gume",
+      "wrong": [
+       "Od stakla",
+       "Od drva",
+       "Od papira"
+      ]
+     },
+     "aOmyj2wyujRE": {
+      "prompt": "Što je hrapavo na dodir?",
+      "answer": "Brusni papir",
+      "wrong": [
+       "Prozorsko staklo",
+       "Ogledalo",
+       "Svileni šal"
+      ]
+     },
+     "ehGOS-8AkzH8": {
+      "prompt": "Što se dogodi s balonom ako u njega upuhneš previše zraka?",
+      "answer": "Pukne",
+      "wrong": [
+       "Postane težak",
+       "Pretvori se u vodu",
+       "Smanji se"
+      ]
+     },
+     "uLQDgeuQipvI": {
+      "prompt": "Što ostane od snjegovića kad ga toplo sunce dugo grije?",
+      "answer": "Voda",
+      "wrong": [
+       "Pijesak",
+       "Mlijeko",
+       "Šećer"
+      ]
+     },
+     "VCX95yO3AeWh": {
+      "prompt": "Od čega se prave daske?",
+      "answer": "Od stabala",
+      "wrong": [
+       "Od kamenja",
+       "Od ovaca",
+       "Od nafte"
+      ]
+     },
+     "7GJSrpba_pHK": {
+      "prompt": "Od čega je napravljena PET boca?",
+      "answer": "Od plastike",
+      "wrong": [
+       "Od stakla",
+       "Od drva",
+       "Od papira"
+      ]
+     },
+     "K8JbJucONyyi": {
+      "prompt": "Što dobro upija vodu?",
+      "answer": "Spužva",
+      "wrong": [
+       "Plastična vrećica",
+       "Čaša",
+       "Kamen"
+      ]
+     },
+     "rQQaMy_QPfgc": {
+      "prompt": "Što zahrđa ako dugo leži na kiši?",
+      "answer": "Željezni čavao",
+      "wrong": [
+       "Komad drveta",
+       "Plastična čaša",
+       "Staklena čaša"
+      ]
+     },
+     "bJGqQyc_J9-N": {
+      "prompt": "Čime spajaš dva lista papira?",
+      "answer": "Ljepilom",
+      "wrong": [
+       "Vodom",
+       "Pijeskom",
+       "Solju"
+      ]
+     },
+     "K_uKdT9XMCC1": {
+      "prompt": "Stojiš u tramvaju koji vozi. Što radiš?",
+      "answer": "Čvrsto se držiš",
+      "wrong": [
+       "Trčiš okolo",
+       "Penješ se na sjedalo",
+       "Otvaraš vrata"
+      ]
+     },
+     "XzFrW6Opf0LS": {
+      "prompt": "Lopta ti se otkotrlja na cestu. Što radiš?",
+      "answer": "Staneš i pogledaš",
+      "wrong": [
+       "Odmah potrčiš za njom",
+       "Zatvoriš oči",
+       "Skočiš za njom"
+      ]
+     },
+     "E7RDi0zHya8I": {
+      "prompt": "Što ljudi u Zürichu kažu kad nekoga pozdravljaju?",
+      "answer": "Grüezi",
+      "wrong": [
+       "En Guete",
+       "Laku noć",
+       "Nazdravlje"
+      ]
+     },
+     "pM71ZGlqJMGT": {
+      "prompt": "Što mnoge obitelji u decembru peku za Božić?",
+      "answer": "Kekse",
+      "wrong": [
+       "Pizzu",
+       "Pomfrit",
+       "Fondue"
+      ]
+     },
+     "YsQKtKteOP_P": {
+      "prompt": "Tko prati Svetog Nikolu?",
+      "answer": "Schmutzli, njegov pomoćnik",
+      "wrong": [
+       "Uskršnji zeko",
+       "Zubić vila",
+       "Poštar"
+      ]
+     },
+     "yX-LxYyNPUna": {
+      "prompt": "Što ljudi bacaju u zrak na karnevalu?",
+      "answer": "Konfete",
+      "wrong": [
+       "Grude snijega",
+       "Uskršnja jaja",
+       "Kestene"
+      ]
+     },
+     "yGEtcBCRJQQP": {
+      "prompt": "Što mnoga djeca u decembru otvaraju svaki dan do Božića?",
+      "answer": "Vratašca adventskog kalendara",
+      "wrong": [
+       "Uskršnje gnijezdo",
+       "Džepni nožić",
+       "Kišobran"
+      ]
+     },
+     "mU12XgWMjibf": {
+      "prompt": "Koje su boje obično vatrogasna vozila?",
+      "answer": "Crvene",
+      "wrong": [
+       "Zelene",
+       "Plave",
+       "Žute"
+      ]
+     },
+     "DwgCScOYuq3Z": {
+      "prompt": "Što pravi pekar?",
+      "answer": "Kruh",
+      "wrong": [
+       "Sir",
+       "Cipele",
+       "Namještaj"
+      ]
+     },
+     "PuNe3e8VHV2K": {
+      "prompt": "Tko je sestra tvoje mame?",
+      "answer": "Tvoja tetka",
+      "wrong": [
+       "Tvoja rođakinja",
+       "Tvoja baka",
+       "Tvoja nećakinja"
+      ]
+     },
+     "YVzw4R4DVi9W": {
+      "prompt": "Tko odvozi vreće sa smećem ispred kuće?",
+      "answer": "Komunalni radnici",
+      "wrong": [
+       "Vatrogasci",
+       "Pošta",
+       "Policija"
+      ]
+     },
+     "4liRbC5f0i6Z": {
+      "prompt": "Gdje kupuješ kartu za tramvaj?",
+      "answer": "Na automatu",
+      "wrong": [
+       "Kod frizera",
+       "U knjižnici",
+       "U poštanskom sandučiću"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 2-të · Kuiz 1",
+    "description": "60 pyetje për klasën e 2-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-2-1-quiz": "Kuiz 1"
+    },
+    "cards": {
+     "bc9Rg_FwVgAN": {
+      "prompt": "Cili insekt ka krahë të kuq me pika të zeza?",
+      "answer": "Nusepashka",
+      "wrong": [
+       "Zhuzhaku i majit",
+       "Brumbulli dre",
+       "Brumbulli i plehut"
+      ]
+     },
+     "vpgpmt-9GZc1": {
+      "prompt": "Cila kafshë ka një guaskë të fortë?",
+      "answer": "Breshka",
+      "wrong": [
+       "Bretkosa",
+       "Miu",
+       "Rosa"
+      ]
+     },
+     "GZ094n8KOmno": {
+      "prompt": "Me çfarë ngjitet macja në pemë?",
+      "answer": "Me kthetrat",
+      "wrong": [
+       "Me hundën",
+       "Me mustaqet",
+       "Me veshët"
+      ]
+     },
+     "yVCWtN2Jnje_": {
+      "prompt": "Cila kafshë është peshk?",
+      "answer": "Trofta",
+      "wrong": [
+       "Bretkosa",
+       "Rosa",
+       "Kastori"
+      ]
+     },
+     "xlKv_P3ZKvoO": {
+      "prompt": "Cila kafshë ka pupla?",
+      "answer": "Rosa",
+      "wrong": [
+       "Bretkosa",
+       "Lepuri",
+       "Kërmilli"
+      ]
+     },
+     "eYlf3-KXWKTb": {
+      "prompt": "Cila kafshë ka thundra?",
+      "answer": "Kali",
+      "wrong": [
+       "Macja",
+       "Qeni",
+       "Lepuri"
+      ]
+     },
+     "G-0S2Ke2HbOY": {
+      "prompt": "Cila kafshë jeton edhe në ujë, edhe në tokë?",
+      "answer": "Bretkosa",
+      "wrong": [
+       "Trofta",
+       "Miu",
+       "Mëllenja"
+      ]
+     },
+     "Ealxty6h2lvy": {
+      "prompt": "Si quhet një kafshë që ha vetëm bimë?",
+      "answer": "Barngrënëse",
+      "wrong": [
+       "Mishngrënëse",
+       "Gjithçkangrënëse",
+       "Insektngrënëse"
+      ]
+     },
+     "P7BbXWEEGQc-": {
+      "prompt": "Cila kafshë shtëpiake kërrlet kur është e lumtur?",
+      "answer": "Macja",
+      "wrong": [
+       "Qeni",
+       "Hamsteri",
+       "Peshku i kuq"
+      ]
+     },
+     "ogOOtPRv1KJA": {
+      "prompt": "Çfarë i pëlqen të hajë iriqit?",
+      "answer": "Brumbuj dhe kërmij",
+      "wrong": [
+       "Bar",
+       "Boçe pishe",
+       "Gurë"
+      ]
+     },
+     "sfnJav3GGArZ": {
+      "prompt": "Cila kafshë jeton në një strofkë nën tokë?",
+      "answer": "Vjedulla",
+      "wrong": [
+       "Mëllenja",
+       "Ketri",
+       "Kaprolli"
+      ]
+     },
+     "JYB_OjAyP-oc": {
+      "prompt": "Çfarë ha vemja?",
+      "answer": "Gjethe",
+      "wrong": [
+       "Mish",
+       "Gurë",
+       "Rërë"
+      ]
+     },
+     "ozrtj1qDmZVW": {
+      "prompt": "Nga hyn ajri në trupin tënd?",
+      "answer": "Nga hunda dhe goja",
+      "wrong": [
+       "Nga veshët",
+       "Nga sytë",
+       "Nga kërthiza"
+      ]
+     },
+     "ADdWHRflntyC": {
+      "prompt": "Çfarë të pikon nga sytë kur qan?",
+      "answer": "Lot",
+      "wrong": [
+       "Djersë",
+       "Pështymë",
+       "Gjak"
+      ]
+     },
+     "Lm-W6vhh53oJ": {
+      "prompt": "Çfarë të del në lëkurë kur ke ftohtë?",
+      "answer": "Mish pule",
+      "wrong": [
+       "Djegie nga dielli",
+       "Pika në fytyrë",
+       "Pickime mushkonjash"
+      ]
+     },
+     "ccHEToviRYOK": {
+      "prompt": "Cila shqisë të tregon, pa parë, nëse diçka është e butë apo e fortë?",
+      "answer": "Prekja",
+      "wrong": [
+       "Dëgjimi",
+       "Nuhatja",
+       "Shija"
+      ]
+     },
+     "JIybIUPL5RUI": {
+      "prompt": "Çfarë i mbron sytë nga pluhuri dhe djersa?",
+      "answer": "Qerpikët dhe vetullat",
+      "wrong": [
+       "Veshët",
+       "Buzët",
+       "Thonjtë"
+      ]
+     },
+     "OTrjaTB2QMFJ": {
+      "prompt": "Çfarë rritet kur bien dhëmbët e qumështit?",
+      "answer": "Dhëmbët e përhershëm",
+      "wrong": [
+       "Dhëmbë të rinj qumështi",
+       "Një aparat dentar",
+       "Asgjë fare"
+      ]
+     },
+     "x7JVlehXkq4f": {
+      "prompt": "Kur të duhet një furçë e re dhëmbësh?",
+      "answer": "Kur qimet janë përkulur",
+      "wrong": [
+       "Kur është e lagur",
+       "Çdo ditë",
+       "Kurrë"
+      ]
+     },
+     "LK6R92grJOEX": {
+      "prompt": "Çfarë është e dëmshme për dhëmbët?",
+      "answer": "Shumë ëmbëlsira",
+      "wrong": [
+       "Uji",
+       "Karotat",
+       "Buka integrale"
+      ]
+     },
+     "AWecLAbN1j9j": {
+      "prompt": "Si e kupton shpesh që je i lodhur?",
+      "answer": "Gogëson",
+      "wrong": [
+       "Teshtin",
+       "Ke lemzë",
+       "Kollitesh"
+      ]
+     },
+     "ZVHfRjcyKmsn": {
+      "prompt": "Ku e ke zemrën?",
+      "answer": "Në kraharor",
+      "wrong": [
+       "Në kokë",
+       "Në këmbë",
+       "Në krah"
+      ]
+     },
+     "kbI_jh5pjE0H": {
+      "prompt": "Kur të rreh zemra më shpejt?",
+      "answer": "Kur vrapon",
+      "wrong": [
+       "Kur fle",
+       "Kur rri ulur",
+       "Kur rri shtrirë"
+      ]
+     },
+     "oHTLDJcB5TOW": {
+      "prompt": "Çfarë bën shpesh barku kur ke uri?",
+      "answer": "Gurgullon",
+      "wrong": [
+       "Të ha",
+       "Fërshëllen",
+       "Ndriçon"
+      ]
+     },
+     "4dAzN2fSWRfB": {
+      "prompt": "Cila pjesë e ditës vjen pas mbrëmjes?",
+      "answer": "Nata",
+      "wrong": [
+       "Mëngjesi",
+       "Mesdita",
+       "Pasditja"
+      ]
+     },
+     "QmPpQeuXGg_A": {
+      "prompt": "Cila ditë vjen dy ditë pas së hënës?",
+      "answer": "E mërkura",
+      "wrong": [
+       "E marta",
+       "E enjtja",
+       "E premtja"
+      ]
+     },
+     "7sy52TXQVZQ_": {
+      "prompt": "Sa ditë ka zakonisht një vit?",
+      "answer": "365",
+      "wrong": [
+       "100",
+       "52",
+       "1000"
+      ]
+     },
+     "k0r1atvvtbRH": {
+      "prompt": "Cili muaj vjen pas qershorit?",
+      "answer": "Korriku",
+      "wrong": [
+       "Maji",
+       "Gushti",
+       "Shtatori"
+      ]
+     },
+     "-LS6Rs08YN7K": {
+      "prompt": "Afërsisht sa muaj zgjat një stinë?",
+      "answer": "3",
+      "wrong": [
+       "1",
+       "6",
+       "12"
+      ]
+     },
+     "87B2WSTfn2eB": {
+      "prompt": "Në cilën stinë mbledh gështenja në pyll?",
+      "answer": "Në vjeshtë",
+      "wrong": [
+       "Në pranverë",
+       "Në verë",
+       "Në dimër"
+      ]
+     },
+     "9TUH5IvnK3ry": {
+      "prompt": "Sa ditë ka janari?",
+      "answer": "31",
+      "wrong": [
+       "28",
+       "30",
+       "24"
+      ]
+     },
+     "OHBzdzW0xPFj": {
+      "prompt": "Sa minuta ka një orë?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "24",
+       "30"
+      ]
+     },
+     "q-1jo3YpIPxN": {
+      "prompt": "Akrepi i shkurtër tregon 3, ai i gjati 12. Sa është ora?",
+      "answer": "Ora 3",
+      "wrong": [
+       "Ora 12",
+       "2 e gjysmë",
+       "12 e një çerek"
+      ]
+     },
+     "5vjDx6MJchBY": {
+      "prompt": "Ora tregon 7:30. Si thuhet ndryshe?",
+      "answer": "Shtatë e gjysmë",
+      "wrong": [
+       "Gjashtë e gjysmë",
+       "Shtatë e një çerek",
+       "Ora shtatë"
+      ]
+     },
+     "hsbmlSmHJEZr": {
+      "prompt": "Cila radhë e stinëve është e saktë?",
+      "answer": "Pranverë, verë, vjeshtë, dimër",
+      "wrong": [
+       "Pranverë, vjeshtë, verë, dimër",
+       "Verë, pranverë, dimër, vjeshtë",
+       "Dimër, vjeshtë, verë, pranverë"
+      ]
+     },
+     "5pRCVswuMh2J": {
+      "prompt": "Kur është dielli më lart në qiell?",
+      "answer": "Në mesditë",
+      "wrong": [
+       "Në mëngjes",
+       "Në mbrëmje",
+       "Natën"
+      ]
+     },
+     "iyAihCuja8p2": {
+      "prompt": "Çfarë është bërë prej letre?",
+      "answer": "Një fletore",
+      "wrong": [
+       "Një gozhdë",
+       "Një gotë",
+       "Një pirun"
+      ]
+     },
+     "1Ro0XB1Krrax": {
+      "prompt": "Çfarë fundoset në ujë?",
+      "answer": "Një çelës",
+      "wrong": [
+       "Një tapë",
+       "Një top pingpongu",
+       "Një copë druri"
+      ]
+     },
+     "Y_YXTgmB9kbl": {
+      "prompt": "Ku ngjitet magneti?",
+      "answer": "Te dera e frigoriferit",
+      "wrong": [
+       "Te një derë druri",
+       "Te xhami i dritares",
+       "Te një mur me tulla"
+      ]
+     },
+     "8rD3AU6Bq5zL": {
+      "prompt": "Prej çfarë është bërë goma e biçikletës?",
+      "answer": "Prej kauçuku",
+      "wrong": [
+       "Prej xhami",
+       "Prej druri",
+       "Prej letre"
+      ]
+     },
+     "aOmyj2wyujRE": {
+      "prompt": "Çfarë ndihet e ashpër?",
+      "answer": "Letra zmerile",
+      "wrong": [
+       "Xhami i dritares",
+       "Një pasqyrë",
+       "Një shall mëndafshi"
+      ]
+     },
+     "ehGOS-8AkzH8": {
+      "prompt": "Çfarë i ndodh një balone nëse fryn shumë ajër në të?",
+      "answer": "Plas",
+      "wrong": [
+       "Bëhet e rëndë",
+       "Bëhet ujë",
+       "Zvogëlohet"
+      ]
+     },
+     "uLQDgeuQipvI": {
+      "prompt": "Çfarë mbetet nga burri prej bore pasi dielli i ngrohtë e ka ndriçuar gjatë?",
+      "answer": "Ujë",
+      "wrong": [
+       "Rërë",
+       "Qumësht",
+       "Sheqer"
+      ]
+     },
+     "VCX95yO3AeWh": {
+      "prompt": "Nga vjen druri?",
+      "answer": "Nga pemët",
+      "wrong": [
+       "Nga gurët",
+       "Nga delet",
+       "Nga nafta"
+      ]
+     },
+     "7GJSrpba_pHK": {
+      "prompt": "Prej çfarë është bërë një shishe PET?",
+      "answer": "Prej plastike",
+      "wrong": [
+       "Prej xhami",
+       "Prej druri",
+       "Prej letre"
+      ]
+     },
+     "K8JbJucONyyi": {
+      "prompt": "Çfarë e thith mirë ujin?",
+      "answer": "Një sfungjer",
+      "wrong": [
+       "Një qese plastike",
+       "Një gotë",
+       "Një gur"
+      ]
+     },
+     "rQQaMy_QPfgc": {
+      "prompt": "Çfarë ndryshket nëse rri gjatë në shi?",
+      "answer": "Një gozhdë hekuri",
+      "wrong": [
+       "Një copë druri",
+       "Një gotë plastike",
+       "Një gotë xhami"
+      ]
+     },
+     "bJGqQyc_J9-N": {
+      "prompt": "Me çfarë i ngjit dy fletë letre?",
+      "answer": "Me zamkë",
+      "wrong": [
+       "Me ujë",
+       "Me rërë",
+       "Me kripë"
+      ]
+     },
+     "K_uKdT9XMCC1": {
+      "prompt": "Je në këmbë në një tramvaj që lëviz. Çfarë bën?",
+      "answer": "Mbahesh fort",
+      "wrong": [
+       "Vrapon andej-këtej",
+       "Hipën mbi ndenjëse",
+       "Hap derën"
+      ]
+     },
+     "XzFrW6Opf0LS": {
+      "prompt": "Topi yt rrokulliset në rrugë. Çfarë bën?",
+      "answer": "Ndalon dhe shikon",
+      "wrong": [
+       "Vrapon menjëherë pas tij",
+       "Mbyll sytë",
+       "Hidhesh pas tij"
+      ]
+     },
+     "E7RDi0zHya8I": {
+      "prompt": "Çfarë thonë njerëzit në Cyrih për të përshëndetur dikë?",
+      "answer": "Grüezi",
+      "wrong": [
+       "En Guete",
+       "Natën e mirë",
+       "Shëndet"
+      ]
+     },
+     "pM71ZGlqJMGT": {
+      "prompt": "Çfarë pjekin shumë familje në dhjetor për Krishtlindje?",
+      "answer": "Biskota",
+      "wrong": [
+       "Pica",
+       "Patate të skuqura",
+       "Fondue"
+      ]
+     },
+     "YsQKtKteOP_P": {
+      "prompt": "Kush e shoqëron Shën Nikollën?",
+      "answer": "Schmutzli, ndihmësi i tij",
+      "wrong": [
+       "Lepuri i Pashkëve",
+       "Zana e dhëmbëve",
+       "Postieri"
+      ]
+     },
+     "yX-LxYyNPUna": {
+      "prompt": "Çfarë hedhin njerëzit në ajër në karnaval?",
+      "answer": "Konfeti",
+      "wrong": [
+       "Topa bore",
+       "Vezë Pashke",
+       "Gështenja"
+      ]
+     },
+     "yGEtcBCRJQQP": {
+      "prompt": "Çfarë hapin shumë fëmijë çdo ditë në dhjetor deri në Krishtlindje?",
+      "answer": "Një dritare të kalendarit të Adventit",
+      "wrong": [
+       "Një fole Pashke",
+       "Një biçak xhepi",
+       "Një çadër"
+      ]
+     },
+     "mU12XgWMjibf": {
+      "prompt": "Çfarë ngjyre janë zakonisht makinat e zjarrfikësve?",
+      "answer": "Të kuqe",
+      "wrong": [
+       "Të gjelbra",
+       "Blu",
+       "Të verdha"
+      ]
+     },
+     "DwgCScOYuq3Z": {
+      "prompt": "Çfarë bën furrtari?",
+      "answer": "Bukë",
+      "wrong": [
+       "Djathë",
+       "Këpucë",
+       "Mobilje"
+      ]
+     },
+     "PuNe3e8VHV2K": {
+      "prompt": "Kush është motra e nënës sate?",
+      "answer": "Tezja jote",
+      "wrong": [
+       "Kushërira jote",
+       "Gjyshja jote",
+       "Mbesa jote"
+      ]
+     },
+     "YVzw4R4DVi9W": {
+      "prompt": "Kush i merr qeset e plehrave para shtëpisë?",
+      "answer": "Punëtorët e pastrimit",
+      "wrong": [
+       "Zjarrfikësit",
+       "Posta",
+       "Policia"
+      ]
+     },
+     "4liRbC5f0i6Z": {
+      "prompt": "Ku e blen biletën e tramvajit?",
+      "answer": "Te automati",
+      "wrong": [
+       "Te berberi",
+       "Në bibliotekë",
+       "Në kutinë e postës"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 2. sınıf · Test 1",
+    "description": "Zürih kantonunda 2. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-2-1-quiz": "Test 1"
+    },
+    "cards": {
+     "bc9Rg_FwVgAN": {
+      "prompt": "Hangi böceğin kırmızı kanatlarında siyah benekler vardır?",
+      "answer": "Uğur böceği",
+      "wrong": [
+       "Mayıs böceği",
+       "Geyik böceği",
+       "Bok böceği"
+      ]
+     },
+     "vpgpmt-9GZc1": {
+      "prompt": "Hangi hayvanın sert bir kabuğu vardır?",
+      "answer": "Kaplumbağa",
+      "wrong": [
+       "Kurbağa",
+       "Fare",
+       "Ördek"
+      ]
+     },
+     "GZ094n8KOmno": {
+      "prompt": "Kedi ağaca neyle tırmanır?",
+      "answer": "Pençeleriyle",
+      "wrong": [
+       "Burnuyla",
+       "Bıyıklarıyla",
+       "Kulaklarıyla"
+      ]
+     },
+     "yVCWtN2Jnje_": {
+      "prompt": "Hangi hayvanın yüzgeçleri ve pulları vardır?",
+      "answer": "Alabalık",
+      "wrong": [
+       "Kurbağa",
+       "Ördek",
+       "Kunduz"
+      ]
+     },
+     "xlKv_P3ZKvoO": {
+      "prompt": "Hangi hayvanın tüyleri vardır?",
+      "answer": "Ördek",
+      "wrong": [
+       "Kurbağa",
+       "Tavşan",
+       "Salyangoz"
+      ]
+     },
+     "eYlf3-KXWKTb": {
+      "prompt": "Hangi hayvanın toynakları vardır?",
+      "answer": "At",
+      "wrong": [
+       "Kedi",
+       "Köpek",
+       "Tavşan"
+      ]
+     },
+     "G-0S2Ke2HbOY": {
+      "prompt": "Hangi hayvan hem suda hem karada yaşar?",
+      "answer": "Kurbağa",
+      "wrong": [
+       "Alabalık",
+       "Fare",
+       "Karatavuk"
+      ]
+     },
+     "Ealxty6h2lvy": {
+      "prompt": "Sadece bitki yiyen hayvana ne denir?",
+      "answer": "Otçul",
+      "wrong": [
+       "Etçil",
+       "Hepçil",
+       "Böcekçil"
+      ]
+     },
+     "P7BbXWEEGQc-": {
+      "prompt": "Hangi evcil hayvan mutlu olunca mırlar?",
+      "answer": "Kedi",
+      "wrong": [
+       "Köpek",
+       "Hamster",
+       "Japon balığı"
+      ]
+     },
+     "ogOOtPRv1KJA": {
+      "prompt": "Kirpi ne yemeyi sever?",
+      "answer": "Böcek ve salyangoz",
+      "wrong": [
+       "Ot",
+       "Çam kozalağı",
+       "Taş"
+      ]
+     },
+     "sfnJav3GGArZ": {
+      "prompt": "Hangi hayvan yerin altındaki bir inde yaşar?",
+      "answer": "Porsuk",
+      "wrong": [
+       "Karatavuk",
+       "Sincap",
+       "Karaca"
+      ]
+     },
+     "JYB_OjAyP-oc": {
+      "prompt": "Tırtıl ne yer?",
+      "answer": "Yaprak",
+      "wrong": [
+       "Et",
+       "Taş",
+       "Kum"
+      ]
+     },
+     "ozrtj1qDmZVW": {
+      "prompt": "Hava vücuduna nereden girer?",
+      "answer": "Burun ve ağızdan",
+      "wrong": [
+       "Kulaklardan",
+       "Gözlerden",
+       "Göbekten"
+      ]
+     },
+     "ADdWHRflntyC": {
+      "prompt": "Ağladığında yüzünden aşağı ne akar?",
+      "answer": "Gözyaşı",
+      "wrong": [
+       "Ter",
+       "Tükürük",
+       "Kan"
+      ]
+     },
+     "Lm-W6vhh53oJ": {
+      "prompt": "Üşüdüğünde derinde ne olur?",
+      "answer": "Tavuk derisi",
+      "wrong": [
+       "Güneş yanığı",
+       "Çil",
+       "Sivrisinek ısırığı"
+      ]
+     },
+     "ccHEToviRYOK": {
+      "prompt": "Bakmadan bir şeyin yumuşak mı sert mi olduğunu hangi duyu söyler?",
+      "answer": "Dokunma",
+      "wrong": [
+       "İşitme",
+       "Koku alma",
+       "Tat alma"
+      ]
+     },
+     "JIybIUPL5RUI": {
+      "prompt": "Gözleri tozdan ve terden ne korur?",
+      "answer": "Kirpikler ve kaşlar",
+      "wrong": [
+       "Kulaklar",
+       "Dudaklar",
+       "Tırnaklar"
+      ]
+     },
+     "OTrjaTB2QMFJ": {
+      "prompt": "Süt dişleri düşünce ne çıkar?",
+      "answer": "Kalıcı dişler",
+      "wrong": [
+       "Yeni süt dişleri",
+       "Diş teli",
+       "Hiçbir şey"
+      ]
+     },
+     "x7JVlehXkq4f": {
+      "prompt": "Ne zaman yeni bir diş fırçasına ihtiyacın olur?",
+      "answer": "Kılları eğrildiğinde",
+      "wrong": [
+       "Islak olduğunda",
+       "Her gün",
+       "Hiçbir zaman"
+      ]
+     },
+     "LK6R92grJOEX": {
+      "prompt": "Dişlerin için ne kötüdür?",
+      "answer": "Çok fazla şeker",
+      "wrong": [
+       "Su",
+       "Havuç",
+       "Tam buğday ekmeği"
+      ]
+     },
+     "AWecLAbN1j9j": {
+      "prompt": "Yorgun olduğunu çoğu zaman nasıl anlarsın?",
+      "answer": "Esnersin",
+      "wrong": [
+       "Hapşırırsın",
+       "Hıçkırırsın",
+       "Öksürürsün"
+      ]
+     },
+     "ZVHfRjcyKmsn": {
+      "prompt": "Kalbin nerededir?",
+      "answer": "Göğsünde",
+      "wrong": [
+       "Kafanda",
+       "Bacağında",
+       "Kolunda"
+      ]
+     },
+     "kbI_jh5pjE0H": {
+      "prompt": "Kalbin ne zaman daha hızlı atar?",
+      "answer": "Koşarken",
+      "wrong": [
+       "Uyurken",
+       "Otururken",
+       "Yatarken"
+      ]
+     },
+     "oHTLDJcB5TOW": {
+      "prompt": "Acıktığında karnın çoğu zaman ne yapar?",
+      "answer": "Guruldar",
+      "wrong": [
+       "Kaşınır",
+       "Islık çalar",
+       "Parlar"
+      ]
+     },
+     "4dAzN2fSWRfB": {
+      "prompt": "Akşamdan sonra günün hangi vakti gelir?",
+      "answer": "Gece",
+      "wrong": [
+       "Sabah",
+       "Öğle",
+       "Öğleden sonra"
+      ]
+     },
+     "QmPpQeuXGg_A": {
+      "prompt": "Pazartesiden iki gün sonra hangi gün gelir?",
+      "answer": "Çarşamba",
+      "wrong": [
+       "Salı",
+       "Perşembe",
+       "Cuma"
+      ]
+     },
+     "7sy52TXQVZQ_": {
+      "prompt": "Bir yıl genellikle kaç gündür?",
+      "answer": "365",
+      "wrong": [
+       "100",
+       "52",
+       "1000"
+      ]
+     },
+     "k0r1atvvtbRH": {
+      "prompt": "Hazirandan sonra hangi ay gelir?",
+      "answer": "Temmuz",
+      "wrong": [
+       "Mayıs",
+       "Ağustos",
+       "Eylül"
+      ]
+     },
+     "-LS6Rs08YN7K": {
+      "prompt": "Bir mevsim yaklaşık kaç ay sürer?",
+      "answer": "3",
+      "wrong": [
+       "1",
+       "6",
+       "12"
+      ]
+     },
+     "87B2WSTfn2eB": {
+      "prompt": "Ormanda hangi mevsimde kestane toplarsın?",
+      "answer": "Sonbaharda",
+      "wrong": [
+       "İlkbaharda",
+       "Yazın",
+       "Kışın"
+      ]
+     },
+     "9TUH5IvnK3ry": {
+      "prompt": "Ocak ayı kaç gündür?",
+      "answer": "31",
+      "wrong": [
+       "28",
+       "30",
+       "24"
+      ]
+     },
+     "OHBzdzW0xPFj": {
+      "prompt": "Bir saatte kaç dakika vardır?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "24",
+       "30"
+      ]
+     },
+     "q-1jo3YpIPxN": {
+      "prompt": "Kısa ibre 3'ü, uzun ibre 12'yi gösteriyor. Saat kaç?",
+      "answer": "Saat 3",
+      "wrong": [
+       "Saat 12",
+       "2 buçuk",
+       "12'yi çeyrek geçiyor"
+      ]
+     },
+     "5vjDx6MJchBY": {
+      "prompt": "Saat 7.30'u gösteriyor. Bunu başka nasıl söylersin?",
+      "answer": "Yedi buçuk",
+      "wrong": [
+       "Altı buçuk",
+       "Yediyi çeyrek geçiyor",
+       "Saat yedi"
+      ]
+     },
+     "hsbmlSmHJEZr": {
+      "prompt": "Mevsimlerin hangi sırası doğrudur?",
+      "answer": "İlkbahar, yaz, sonbahar, kış",
+      "wrong": [
+       "İlkbahar, sonbahar, yaz, kış",
+       "Yaz, ilkbahar, kış, sonbahar",
+       "Kış, sonbahar, yaz, ilkbahar"
+      ]
+     },
+     "5pRCVswuMh2J": {
+      "prompt": "Güneş gökyüzünde en yüksekte ne zaman olur?",
+      "answer": "Öğlen",
+      "wrong": [
+       "Sabah",
+       "Akşam",
+       "Gece"
+      ]
+     },
+     "iyAihCuja8p2": {
+      "prompt": "Hangisi kâğıttan yapılmıştır?",
+      "answer": "Defter",
+      "wrong": [
+       "Çivi",
+       "Bardak",
+       "Çatal"
+      ]
+     },
+     "1Ro0XB1Krrax": {
+      "prompt": "Hangisi suda batar?",
+      "answer": "Anahtar",
+      "wrong": [
+       "Mantar tıpa",
+       "Masa tenisi topu",
+       "Tahta parçası"
+      ]
+     },
+     "Y_YXTgmB9kbl": {
+      "prompt": "Mıknatıs nereye yapışır?",
+      "answer": "Buzdolabı kapısına",
+      "wrong": [
+       "Tahta kapıya",
+       "Pencere camına",
+       "Tuğla duvara"
+      ]
+     },
+     "8rD3AU6Bq5zL": {
+      "prompt": "Bisikletin tekerleği hangi malzemeden yapılır?",
+      "answer": "Kauçuk",
+      "wrong": [
+       "Cam",
+       "Tahta",
+       "Kâğıt"
+      ]
+     },
+     "aOmyj2wyujRE": {
+      "prompt": "Hangisi pürüzlü hissettirir?",
+      "answer": "Zımpara kâğıdı",
+      "wrong": [
+       "Pencere camı",
+       "Ayna",
+       "İpek eşarp"
+      ]
+     },
+     "ehGOS-8AkzH8": {
+      "prompt": "Bir balonu çok fazla şişirirsen ne olur?",
+      "answer": "Patlar",
+      "wrong": [
+       "Ağırlaşır",
+       "Suya dönüşür",
+       "Küçülür"
+      ]
+     },
+     "uLQDgeuQipvI": {
+      "prompt": "Sıcak güneş uzun süre üstüne parlayınca kardan adamdan geriye ne kalır?",
+      "answer": "Su",
+      "wrong": [
+       "Kum",
+       "Süt",
+       "Şeker"
+      ]
+     },
+     "VCX95yO3AeWh": {
+      "prompt": "Tahta nereden gelir?",
+      "answer": "Ağaçlardan",
+      "wrong": [
+       "Taşlardan",
+       "Koyunlardan",
+       "Petrolden"
+      ]
+     },
+     "7GJSrpba_pHK": {
+      "prompt": "PET şişe neden yapılır?",
+      "answer": "Plastik",
+      "wrong": [
+       "Cam",
+       "Tahta",
+       "Kâğıt"
+      ]
+     },
+     "K8JbJucONyyi": {
+      "prompt": "Hangisi suyu iyi emer?",
+      "answer": "Sünger",
+      "wrong": [
+       "Naylon poşet",
+       "Bardak",
+       "Taş"
+      ]
+     },
+     "rQQaMy_QPfgc": {
+      "prompt": "Yağmurda uzun süre kalırsa ne paslanır?",
+      "answer": "Demir çivi",
+      "wrong": [
+       "Tahta parçası",
+       "Plastik bardak",
+       "Cam bardak"
+      ]
+     },
+     "bJGqQyc_J9-N": {
+      "prompt": "İki kâğıdı birbirine tutturmak için ne kullanırsın?",
+      "answer": "Yapıştırıcı",
+      "wrong": [
+       "Su",
+       "Kum",
+       "Tuz"
+      ]
+     },
+     "K_uKdT9XMCC1": {
+      "prompt": "Hareket eden bir tramvayda ayakta duruyorsun. Ne yaparsın?",
+      "answer": "Sıkıca tutunurum",
+      "wrong": [
+       "Etrafta koşarım",
+       "Koltuğa tırmanırım",
+       "Kapıyı açarım"
+      ]
+     },
+     "XzFrW6Opf0LS": {
+      "prompt": "Topun yola yuvarlanıyor. Ne yaparsın?",
+      "answer": "Durup bakarım",
+      "wrong": [
+       "Hemen peşinden koşarım",
+       "Gözlerimi kaparım",
+       "Peşinden atlarım"
+      ]
+     },
+     "E7RDi0zHya8I": {
+      "prompt": "Zürih'te biriyle selamlaşırken ne denir?",
+      "answer": "Grüezi",
+      "wrong": [
+       "En Guete",
+       "İyi geceler",
+       "Çok yaşa"
+      ]
+     },
+     "pM71ZGlqJMGT": {
+      "prompt": "Birçok aile aralıkta Noel için ne pişirir?",
+      "answer": "Kurabiye",
+      "wrong": [
+       "Pizza",
+       "Patates kızartması",
+       "Fondue"
+      ]
+     },
+     "YsQKtKteOP_P": {
+      "prompt": "Aziz Nikolaos'a kim eşlik eder?",
+      "answer": "Yardımcısı Schmutzli",
+      "wrong": [
+       "Paskalya tavşanı",
+       "Diş perisi",
+       "Postacı"
+      ]
+     },
+     "yX-LxYyNPUna": {
+      "prompt": "Karnavalda insanlar havaya ne atar?",
+      "answer": "Konfeti",
+      "wrong": [
+       "Kartopu",
+       "Paskalya yumurtası",
+       "Kestane"
+      ]
+     },
+     "yGEtcBCRJQQP": {
+      "prompt": "Birçok çocuk aralıkta Noel'e kadar her gün ne açar?",
+      "answer": "Advent takviminin küçük kapısı",
+      "wrong": [
+       "Bir Paskalya yuvası",
+       "Bir çakı",
+       "Bir şemsiye"
+      ]
+     },
+     "mU12XgWMjibf": {
+      "prompt": "İtfaiye araçları genellikle ne renktir?",
+      "answer": "Kırmızı",
+      "wrong": [
+       "Yeşil",
+       "Mavi",
+       "Sarı"
+      ]
+     },
+     "DwgCScOYuq3Z": {
+      "prompt": "Fırıncı ne yapar?",
+      "answer": "Ekmek",
+      "wrong": [
+       "Peynir",
+       "Ayakkabı",
+       "Mobilya"
+      ]
+     },
+     "PuNe3e8VHV2K": {
+      "prompt": "Annenin kız kardeşi kimdir?",
+      "answer": "Teyzen",
+      "wrong": [
+       "Kuzenin",
+       "Büyükannen",
+       "Yeğenin"
+      ]
+     },
+     "YVzw4R4DVi9W": {
+      "prompt": "Evin önündeki çöp torbalarını kim toplar?",
+      "answer": "Temizlik işçileri",
+      "wrong": [
+       "İtfaiyeciler",
+       "Postane",
+       "Polis"
+      ]
+     },
+     "4liRbC5f0i6Z": {
+      "prompt": "Tramvay biletini nereden alırsın?",
+      "answer": "Otomattan",
+      "wrong": [
+       "Kuaförden",
+       "Kütüphaneden",
+       "Posta kutusundan"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 2ª classe · Quiz 1",
+    "description": "60 domande per la 2ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-2-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "bc9Rg_FwVgAN": {
+      "prompt": "Quale insetto ha le ali rosse con i puntini neri?",
+      "answer": "La coccinella",
+      "wrong": [
+       "Il maggiolino",
+       "Il cervo volante",
+       "Lo scarabeo stercorario"
+      ]
+     },
+     "vpgpmt-9GZc1": {
+      "prompt": "Quale animale ha un guscio duro?",
+      "answer": "La tartaruga",
+      "wrong": [
+       "La rana",
+       "Il topo",
+       "L'anatra"
+      ]
+     },
+     "GZ094n8KOmno": {
+      "prompt": "Con che cosa si arrampica il gatto su un albero?",
+      "answer": "Con gli artigli",
+      "wrong": [
+       "Con il naso",
+       "Con i baffi",
+       "Con le orecchie"
+      ]
+     },
+     "yVCWtN2Jnje_": {
+      "prompt": "Quale animale è un pesce?",
+      "answer": "La trota",
+      "wrong": [
+       "La rana",
+       "L'anatra",
+       "Il castoro"
+      ]
+     },
+     "xlKv_P3ZKvoO": {
+      "prompt": "Quale animale ha le piume?",
+      "answer": "L'anatra",
+      "wrong": [
+       "La rana",
+       "La lepre",
+       "La lumaca"
+      ]
+     },
+     "eYlf3-KXWKTb": {
+      "prompt": "Quale animale ha gli zoccoli?",
+      "answer": "Il cavallo",
+      "wrong": [
+       "Il gatto",
+       "Il cane",
+       "La lepre"
+      ]
+     },
+     "G-0S2Ke2HbOY": {
+      "prompt": "Quale animale vive sia in acqua sia sulla terra?",
+      "answer": "La rana",
+      "wrong": [
+       "La trota",
+       "Il topo",
+       "Il merlo"
+      ]
+     },
+     "Ealxty6h2lvy": {
+      "prompt": "Come si chiama un animale che mangia solo piante?",
+      "answer": "Erbivoro",
+      "wrong": [
+       "Carnivoro",
+       "Onnivoro",
+       "Insettivoro"
+      ]
+     },
+     "P7BbXWEEGQc-": {
+      "prompt": "Quale animale domestico fa le fusa quando è contento?",
+      "answer": "Il gatto",
+      "wrong": [
+       "Il cane",
+       "Il criceto",
+       "Il pesce rosso"
+      ]
+     },
+     "ogOOtPRv1KJA": {
+      "prompt": "Che cosa mangia volentieri il riccio?",
+      "answer": "Scarabei e lumache",
+      "wrong": [
+       "Erba",
+       "Pigne",
+       "Sassi"
+      ]
+     },
+     "sfnJav3GGArZ": {
+      "prompt": "Quale animale vive in una tana sotto terra?",
+      "answer": "Il tasso",
+      "wrong": [
+       "Il merlo",
+       "Lo scoiattolo",
+       "Il capriolo"
+      ]
+     },
+     "JYB_OjAyP-oc": {
+      "prompt": "Che cosa mangia un bruco?",
+      "answer": "Foglie",
+      "wrong": [
+       "Carne",
+       "Sassi",
+       "Sabbia"
+      ]
+     },
+     "ozrtj1qDmZVW": {
+      "prompt": "Da dove entra l'aria nel tuo corpo?",
+      "answer": "Dal naso e dalla bocca",
+      "wrong": [
+       "Dalle orecchie",
+       "Dagli occhi",
+       "Dall'ombelico"
+      ]
+     },
+     "ADdWHRflntyC": {
+      "prompt": "Che cosa ti scende dagli occhi quando piangi?",
+      "answer": "Lacrime",
+      "wrong": [
+       "Sudore",
+       "Saliva",
+       "Sangue"
+      ]
+     },
+     "Lm-W6vhh53oJ": {
+      "prompt": "Che cosa ti viene sulla pelle quando hai freddo?",
+      "answer": "La pelle d'oca",
+      "wrong": [
+       "Una scottatura",
+       "Le lentiggini",
+       "Punture di zanzara"
+      ]
+     },
+     "ccHEToviRYOK": {
+      "prompt": "Quale senso ti dice, senza guardare, se una cosa è morbida o dura?",
+      "answer": "Il tatto",
+      "wrong": [
+       "L'udito",
+       "L'olfatto",
+       "Il gusto"
+      ]
+     },
+     "JIybIUPL5RUI": {
+      "prompt": "Che cosa protegge gli occhi dalla polvere e dal sudore?",
+      "answer": "Ciglia e sopracciglia",
+      "wrong": [
+       "Orecchie",
+       "Labbra",
+       "Unghie"
+      ]
+     },
+     "OTrjaTB2QMFJ": {
+      "prompt": "Che cosa cresce quando cadono i denti da latte?",
+      "answer": "I denti definitivi",
+      "wrong": [
+       "Nuovi denti da latte",
+       "Un apparecchio",
+       "Proprio niente"
+      ]
+     },
+     "x7JVlehXkq4f": {
+      "prompt": "Quando ti serve un nuovo spazzolino?",
+      "answer": "Quando le setole sono piegate",
+      "wrong": [
+       "Quando è bagnato",
+       "Ogni giorno",
+       "Mai"
+      ]
+     },
+     "LK6R92grJOEX": {
+      "prompt": "Che cosa fa male ai denti?",
+      "answer": "Tanti dolciumi",
+      "wrong": [
+       "L'acqua",
+       "Le carote",
+       "Il pane integrale"
+      ]
+     },
+     "AWecLAbN1j9j": {
+      "prompt": "Come capisci spesso che sei stanco?",
+      "answer": "Sbadigli",
+      "wrong": [
+       "Starnutisci",
+       "Hai il singhiozzo",
+       "Tossisci"
+      ]
+     },
+     "ZVHfRjcyKmsn": {
+      "prompt": "Dov'è il tuo cuore?",
+      "answer": "Nel petto",
+      "wrong": [
+       "Nella testa",
+       "Nella gamba",
+       "Nel braccio"
+      ]
+     },
+     "kbI_jh5pjE0H": {
+      "prompt": "Quando batte più veloce il tuo cuore?",
+      "answer": "Quando corri",
+      "wrong": [
+       "Quando dormi",
+       "Quando stai seduto",
+       "Quando stai sdraiato"
+      ]
+     },
+     "oHTLDJcB5TOW": {
+      "prompt": "Che cosa fa spesso la tua pancia quando hai fame?",
+      "answer": "Brontola",
+      "wrong": [
+       "Prude",
+       "Fischia",
+       "Brilla"
+      ]
+     },
+     "4dAzN2fSWRfB": {
+      "prompt": "Quale parte del giorno viene dopo la sera?",
+      "answer": "La notte",
+      "wrong": [
+       "Il mattino",
+       "Il mezzogiorno",
+       "Il pomeriggio"
+      ]
+     },
+     "QmPpQeuXGg_A": {
+      "prompt": "Quale giorno viene due giorni dopo il lunedì?",
+      "answer": "Mercoledì",
+      "wrong": [
+       "Martedì",
+       "Giovedì",
+       "Venerdì"
+      ]
+     },
+     "7sy52TXQVZQ_": {
+      "prompt": "Quanti giorni ha di solito un anno?",
+      "answer": "365",
+      "wrong": [
+       "100",
+       "52",
+       "1000"
+      ]
+     },
+     "k0r1atvvtbRH": {
+      "prompt": "Quale mese viene dopo giugno?",
+      "answer": "Luglio",
+      "wrong": [
+       "Maggio",
+       "Agosto",
+       "Settembre"
+      ]
+     },
+     "-LS6Rs08YN7K": {
+      "prompt": "Circa quanti mesi dura una stagione?",
+      "answer": "3",
+      "wrong": [
+       "1",
+       "6",
+       "12"
+      ]
+     },
+     "87B2WSTfn2eB": {
+      "prompt": "In quale stagione raccogli le castagne nel bosco?",
+      "answer": "In autunno",
+      "wrong": [
+       "In primavera",
+       "In estate",
+       "In inverno"
+      ]
+     },
+     "9TUH5IvnK3ry": {
+      "prompt": "Quanti giorni ha gennaio?",
+      "answer": "31",
+      "wrong": [
+       "28",
+       "30",
+       "24"
+      ]
+     },
+     "OHBzdzW0xPFj": {
+      "prompt": "Quanti minuti ci sono in un'ora?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "24",
+       "30"
+      ]
+     },
+     "q-1jo3YpIPxN": {
+      "prompt": "La lancetta corta indica il 3, quella lunga il 12. Che ore sono?",
+      "answer": "Le 3",
+      "wrong": [
+       "Le 12",
+       "Le 2 e mezza",
+       "Le 12 e un quarto"
+      ]
+     },
+     "5vjDx6MJchBY": {
+      "prompt": "L'orologio segna le 7:30. Come si dice anche?",
+      "answer": "Le sette e mezza",
+      "wrong": [
+       "Le sei e mezza",
+       "Le sette e un quarto",
+       "Le sette in punto"
+      ]
+     },
+     "hsbmlSmHJEZr": {
+      "prompt": "Qual è l'ordine giusto delle stagioni?",
+      "answer": "Primavera, estate, autunno, inverno",
+      "wrong": [
+       "Primavera, autunno, estate, inverno",
+       "Estate, primavera, inverno, autunno",
+       "Inverno, autunno, estate, primavera"
+      ]
+     },
+     "5pRCVswuMh2J": {
+      "prompt": "Quando è più alto il sole nel cielo?",
+      "answer": "A mezzogiorno",
+      "wrong": [
+       "Al mattino",
+       "Di sera",
+       "Di notte"
+      ]
+     },
+     "iyAihCuja8p2": {
+      "prompt": "Che cosa è fatto di carta?",
+      "answer": "Un quaderno",
+      "wrong": [
+       "Un chiodo",
+       "Un bicchiere",
+       "Una forchetta"
+      ]
+     },
+     "1Ro0XB1Krrax": {
+      "prompt": "Che cosa va a fondo nell'acqua?",
+      "answer": "Una chiave",
+      "wrong": [
+       "Un tappo di sughero",
+       "Una pallina da ping-pong",
+       "Un pezzo di legno"
+      ]
+     },
+     "Y_YXTgmB9kbl": {
+      "prompt": "Dove si attacca una calamita?",
+      "answer": "Sulla porta del frigorifero",
+      "wrong": [
+       "Su una porta di legno",
+       "Sul vetro della finestra",
+       "Su un muro di mattoni"
+      ]
+     },
+     "8rD3AU6Bq5zL": {
+      "prompt": "Di che cosa è fatto lo pneumatico della bici?",
+      "answer": "Di gomma",
+      "wrong": [
+       "Di vetro",
+       "Di legno",
+       "Di carta"
+      ]
+     },
+     "aOmyj2wyujRE": {
+      "prompt": "Che cosa è ruvido al tatto?",
+      "answer": "La carta vetrata",
+      "wrong": [
+       "Il vetro della finestra",
+       "Uno specchio",
+       "Un foulard di seta"
+      ]
+     },
+     "ehGOS-8AkzH8": {
+      "prompt": "Che cosa succede a un palloncino se ci soffi dentro troppa aria?",
+      "answer": "Scoppia",
+      "wrong": [
+       "Diventa pesante",
+       "Diventa acqua",
+       "Si rimpicciolisce"
+      ]
+     },
+     "uLQDgeuQipvI": {
+      "prompt": "Che cosa resta di un pupazzo di neve dopo che il sole caldo l'ha scaldato a lungo?",
+      "answer": "Acqua",
+      "wrong": [
+       "Sabbia",
+       "Latte",
+       "Zucchero"
+      ]
+     },
+     "VCX95yO3AeWh": {
+      "prompt": "Da dove viene il legno?",
+      "answer": "Dagli alberi",
+      "wrong": [
+       "Dalle pietre",
+       "Dalle pecore",
+       "Dal petrolio"
+      ]
+     },
+     "7GJSrpba_pHK": {
+      "prompt": "Di che cosa è fatta una bottiglia in PET?",
+      "answer": "Di plastica",
+      "wrong": [
+       "Di vetro",
+       "Di legno",
+       "Di carta"
+      ]
+     },
+     "K8JbJucONyyi": {
+      "prompt": "Che cosa assorbe bene l'acqua?",
+      "answer": "Una spugna",
+      "wrong": [
+       "Un sacchetto di plastica",
+       "Un bicchiere",
+       "Un sasso"
+      ]
+     },
+     "rQQaMy_QPfgc": {
+      "prompt": "Che cosa arrugginisce se resta a lungo sotto la pioggia?",
+      "answer": "Un chiodo di ferro",
+      "wrong": [
+       "Un pezzo di legno",
+       "Un bicchiere di plastica",
+       "Un bicchiere di vetro"
+      ]
+     },
+     "bJGqQyc_J9-N": {
+      "prompt": "Che cosa usi per attaccare insieme due fogli di carta?",
+      "answer": "La colla",
+      "wrong": [
+       "L'acqua",
+       "La sabbia",
+       "Il sale"
+      ]
+     },
+     "K_uKdT9XMCC1": {
+      "prompt": "Sei in piedi su un tram in movimento. Che cosa fai?",
+      "answer": "Ti tieni forte",
+      "wrong": [
+       "Corri in giro",
+       "Sali su un sedile",
+       "Apri la porta"
+      ]
+     },
+     "XzFrW6Opf0LS": {
+      "prompt": "La tua palla rotola sulla strada. Che cosa fai?",
+      "answer": "Ti fermi e guardi",
+      "wrong": [
+       "Le corri subito dietro",
+       "Chiudi gli occhi",
+       "Le salti dietro"
+      ]
+     },
+     "E7RDi0zHya8I": {
+      "prompt": "Che cosa si dice a Zurigo per salutare qualcuno?",
+      "answer": "Grüezi",
+      "wrong": [
+       "En Guete",
+       "Buona notte",
+       "Salute"
+      ]
+     },
+     "pM71ZGlqJMGT": {
+      "prompt": "Che cosa preparano in forno molte famiglie a dicembre per Natale?",
+      "answer": "Biscotti",
+      "wrong": [
+       "Pizza",
+       "Patatine fritte",
+       "Fondue"
+      ]
+     },
+     "YsQKtKteOP_P": {
+      "prompt": "Chi accompagna San Nicolao?",
+      "answer": "Schmutzli, il suo aiutante",
+      "wrong": [
+       "Il coniglio pasquale",
+       "La fatina dei denti",
+       "Il postino"
+      ]
+     },
+     "yX-LxYyNPUna": {
+      "prompt": "Che cosa si lancia in aria a carnevale?",
+      "answer": "Coriandoli",
+      "wrong": [
+       "Palle di neve",
+       "Uova di Pasqua",
+       "Castagne"
+      ]
+     },
+     "yGEtcBCRJQQP": {
+      "prompt": "Che cosa aprono molti bambini ogni giorno a dicembre fino a Natale?",
+      "answer": "Una finestrella del calendario dell'Avvento",
+      "wrong": [
+       "Un nido pasquale",
+       "Un coltellino tascabile",
+       "Un ombrello"
+      ]
+     },
+     "mU12XgWMjibf": {
+      "prompt": "Di che colore sono di solito i camion dei pompieri?",
+      "answer": "Rossi",
+      "wrong": [
+       "Verdi",
+       "Blu",
+       "Gialli"
+      ]
+     },
+     "DwgCScOYuq3Z": {
+      "prompt": "Che cosa fa il fornaio?",
+      "answer": "Il pane",
+      "wrong": [
+       "Il formaggio",
+       "Le scarpe",
+       "I mobili"
+      ]
+     },
+     "PuNe3e8VHV2K": {
+      "prompt": "Chi è la sorella della tua mamma?",
+      "answer": "Tua zia",
+      "wrong": [
+       "Tua cugina",
+       "Tua nonna",
+       "Tua nipote"
+      ]
+     },
+     "YVzw4R4DVi9W": {
+      "prompt": "Chi ritira i sacchi della spazzatura davanti a casa?",
+      "answer": "Gli spazzini",
+      "wrong": [
+       "I pompieri",
+       "La posta",
+       "La polizia"
+      ]
+     },
+     "4liRbC5f0i6Z": {
+      "prompt": "Dove compri il biglietto per il tram?",
+      "answer": "Al distributore automatico",
+      "wrong": [
+       "Dal parrucchiere",
+       "In biblioteca",
+       "Nella buca delle lettere"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 2.º curso · Quiz 1",
+    "description": "60 preguntas para el 2.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-2-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "bc9Rg_FwVgAN": {
+      "prompt": "¿Qué insecto tiene las alas rojas con puntos negros?",
+      "answer": "La mariquita",
+      "wrong": [
+       "El escarabajo sanjuanero",
+       "El ciervo volante",
+       "El escarabajo pelotero"
+      ]
+     },
+     "vpgpmt-9GZc1": {
+      "prompt": "¿Qué animal tiene un caparazón duro?",
+      "answer": "La tortuga",
+      "wrong": [
+       "La rana",
+       "El ratón",
+       "El pato"
+      ]
+     },
+     "GZ094n8KOmno": {
+      "prompt": "¿Con qué trepa un gato a un árbol?",
+      "answer": "Con las garras",
+      "wrong": [
+       "Con la nariz",
+       "Con los bigotes",
+       "Con las orejas"
+      ]
+     },
+     "yVCWtN2Jnje_": {
+      "prompt": "¿Qué animal es un pez?",
+      "answer": "La trucha",
+      "wrong": [
+       "La rana",
+       "El pato",
+       "El castor"
+      ]
+     },
+     "xlKv_P3ZKvoO": {
+      "prompt": "¿Qué animal tiene plumas?",
+      "answer": "El pato",
+      "wrong": [
+       "La rana",
+       "La liebre",
+       "El caracol"
+      ]
+     },
+     "eYlf3-KXWKTb": {
+      "prompt": "¿Qué animal tiene pezuñas?",
+      "answer": "El caballo",
+      "wrong": [
+       "El gato",
+       "El perro",
+       "La liebre"
+      ]
+     },
+     "G-0S2Ke2HbOY": {
+      "prompt": "¿Qué animal vive en el agua y también en la tierra?",
+      "answer": "La rana",
+      "wrong": [
+       "La trucha",
+       "El ratón",
+       "El mirlo"
+      ]
+     },
+     "Ealxty6h2lvy": {
+      "prompt": "¿Cómo se llama un animal que solo come plantas?",
+      "answer": "Herbívoro",
+      "wrong": [
+       "Carnívoro",
+       "Omnívoro",
+       "Insectívoro"
+      ]
+     },
+     "P7BbXWEEGQc-": {
+      "prompt": "¿Qué mascota ronronea cuando está contenta?",
+      "answer": "El gato",
+      "wrong": [
+       "El perro",
+       "El hámster",
+       "El pez de colores"
+      ]
+     },
+     "ogOOtPRv1KJA": {
+      "prompt": "¿Qué le gusta comer al erizo?",
+      "answer": "Escarabajos y caracoles",
+      "wrong": [
+       "Hierba",
+       "Piñas",
+       "Piedras"
+      ]
+     },
+     "sfnJav3GGArZ": {
+      "prompt": "¿Qué animal vive en una madriguera bajo tierra?",
+      "answer": "El tejón",
+      "wrong": [
+       "El mirlo",
+       "La ardilla",
+       "El corzo"
+      ]
+     },
+     "JYB_OjAyP-oc": {
+      "prompt": "¿Qué come una oruga?",
+      "answer": "Hojas",
+      "wrong": [
+       "Carne",
+       "Piedras",
+       "Arena"
+      ]
+     },
+     "ozrtj1qDmZVW": {
+      "prompt": "¿Por dónde entra el aire en tu cuerpo?",
+      "answer": "Por la nariz y la boca",
+      "wrong": [
+       "Por las orejas",
+       "Por los ojos",
+       "Por el ombligo"
+      ]
+     },
+     "ADdWHRflntyC": {
+      "prompt": "¿Qué te cae de los ojos cuando lloras?",
+      "answer": "Lágrimas",
+      "wrong": [
+       "Sudor",
+       "Saliva",
+       "Sangre"
+      ]
+     },
+     "Lm-W6vhh53oJ": {
+      "prompt": "¿Qué te sale en la piel cuando tienes frío?",
+      "answer": "Piel de gallina",
+      "wrong": [
+       "Quemaduras de sol",
+       "Pecas",
+       "Picaduras de mosquito"
+      ]
+     },
+     "ccHEToviRYOK": {
+      "prompt": "¿Qué sentido te dice, sin mirar, si algo es blando o duro?",
+      "answer": "El tacto",
+      "wrong": [
+       "El oído",
+       "El olfato",
+       "El gusto"
+      ]
+     },
+     "JIybIUPL5RUI": {
+      "prompt": "¿Qué protege los ojos del polvo y del sudor?",
+      "answer": "Las pestañas y las cejas",
+      "wrong": [
+       "Las orejas",
+       "Los labios",
+       "Las uñas"
+      ]
+     },
+     "OTrjaTB2QMFJ": {
+      "prompt": "¿Qué crece cuando se caen los dientes de leche?",
+      "answer": "Los dientes definitivos",
+      "wrong": [
+       "Nuevos dientes de leche",
+       "Un aparato dental",
+       "Nada de nada"
+      ]
+     },
+     "x7JVlehXkq4f": {
+      "prompt": "¿Cuándo necesitas un cepillo de dientes nuevo?",
+      "answer": "Cuando las cerdas están dobladas",
+      "wrong": [
+       "Cuando está mojado",
+       "Cada día",
+       "Nunca"
+      ]
+     },
+     "LK6R92grJOEX": {
+      "prompt": "¿Qué es malo para tus dientes?",
+      "answer": "Muchas golosinas",
+      "wrong": [
+       "El agua",
+       "Las zanahorias",
+       "El pan integral"
+      ]
+     },
+     "AWecLAbN1j9j": {
+      "prompt": "¿Cómo notas muchas veces que estás cansado?",
+      "answer": "Bostezas",
+      "wrong": [
+       "Estornudas",
+       "Tienes hipo",
+       "Toses"
+      ]
+     },
+     "ZVHfRjcyKmsn": {
+      "prompt": "¿Dónde está tu corazón?",
+      "answer": "En el pecho",
+      "wrong": [
+       "En la cabeza",
+       "En la pierna",
+       "En el brazo"
+      ]
+     },
+     "kbI_jh5pjE0H": {
+      "prompt": "¿Cuándo late más rápido tu corazón?",
+      "answer": "Al correr",
+      "wrong": [
+       "Al dormir",
+       "Al estar sentado",
+       "Al estar acostado"
+      ]
+     },
+     "oHTLDJcB5TOW": {
+      "prompt": "¿Qué hace muchas veces tu barriga cuando tienes hambre?",
+      "answer": "Hace ruidos",
+      "wrong": [
+       "Pica",
+       "Silba",
+       "Brilla"
+      ]
+     },
+     "4dAzN2fSWRfB": {
+      "prompt": "Después de la puesta de sol, ¿qué parte del día llega?",
+      "answer": "La noche",
+      "wrong": [
+       "La mañana",
+       "El mediodía",
+       "La tarde"
+      ]
+     },
+     "QmPpQeuXGg_A": {
+      "prompt": "¿Qué día viene dos días después del lunes?",
+      "answer": "El miércoles",
+      "wrong": [
+       "El martes",
+       "El jueves",
+       "El viernes"
+      ]
+     },
+     "7sy52TXQVZQ_": {
+      "prompt": "¿Cuántos días tiene normalmente un año?",
+      "answer": "365",
+      "wrong": [
+       "100",
+       "52",
+       "1000"
+      ]
+     },
+     "k0r1atvvtbRH": {
+      "prompt": "¿Qué mes viene después de junio?",
+      "answer": "Julio",
+      "wrong": [
+       "Mayo",
+       "Agosto",
+       "Septiembre"
+      ]
+     },
+     "-LS6Rs08YN7K": {
+      "prompt": "¿Más o menos cuántos meses dura una estación?",
+      "answer": "3",
+      "wrong": [
+       "1",
+       "6",
+       "12"
+      ]
+     },
+     "87B2WSTfn2eB": {
+      "prompt": "¿En qué estación recoges castañas en el bosque?",
+      "answer": "En otoño",
+      "wrong": [
+       "En primavera",
+       "En verano",
+       "En invierno"
+      ]
+     },
+     "9TUH5IvnK3ry": {
+      "prompt": "¿Cuántos días tiene enero?",
+      "answer": "31",
+      "wrong": [
+       "28",
+       "30",
+       "24"
+      ]
+     },
+     "OHBzdzW0xPFj": {
+      "prompt": "¿Cuántos minutos tiene una hora?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "24",
+       "30"
+      ]
+     },
+     "q-1jo3YpIPxN": {
+      "prompt": "La aguja corta señala el 3 y la larga el 12. ¿Qué hora es?",
+      "answer": "Las 3 en punto",
+      "wrong": [
+       "Las 12 en punto",
+       "Las 2 y media",
+       "Las 12 y cuarto"
+      ]
+     },
+     "5vjDx6MJchBY": {
+      "prompt": "El reloj marca las 7:30. ¿Cómo se dice también?",
+      "answer": "Las siete y media",
+      "wrong": [
+       "Las seis y media",
+       "Las siete y cuarto",
+       "Las siete en punto"
+      ]
+     },
+     "hsbmlSmHJEZr": {
+      "prompt": "¿Qué orden de las estaciones es correcto?",
+      "answer": "Primavera, verano, otoño, invierno",
+      "wrong": [
+       "Primavera, otoño, verano, invierno",
+       "Verano, primavera, invierno, otoño",
+       "Invierno, otoño, verano, primavera"
+      ]
+     },
+     "5pRCVswuMh2J": {
+      "prompt": "¿Cuándo está el sol más alto en el cielo?",
+      "answer": "Al mediodía",
+      "wrong": [
+       "Por la mañana",
+       "Por la tarde",
+       "Por la noche"
+      ]
+     },
+     "iyAihCuja8p2": {
+      "prompt": "¿Qué está hecho de papel?",
+      "answer": "Un cuaderno",
+      "wrong": [
+       "Un clavo",
+       "Un vaso",
+       "Un tenedor"
+      ]
+     },
+     "1Ro0XB1Krrax": {
+      "prompt": "¿Qué se hunde en el agua?",
+      "answer": "Una llave",
+      "wrong": [
+       "Un corcho",
+       "Una pelota de ping-pong",
+       "Un trozo de madera"
+      ]
+     },
+     "Y_YXTgmB9kbl": {
+      "prompt": "¿Dónde se pega un imán?",
+      "answer": "En la puerta de la nevera",
+      "wrong": [
+       "En una puerta de madera",
+       "En el cristal de la ventana",
+       "En una pared de ladrillo"
+      ]
+     },
+     "8rD3AU6Bq5zL": {
+      "prompt": "¿De qué está hecho el neumático de una bici?",
+      "answer": "De caucho",
+      "wrong": [
+       "De vidrio",
+       "De madera",
+       "De papel"
+      ]
+     },
+     "aOmyj2wyujRE": {
+      "prompt": "¿Qué es áspero al tacto?",
+      "answer": "La lija",
+      "wrong": [
+       "El cristal de la ventana",
+       "Un espejo",
+       "Un pañuelo de seda"
+      ]
+     },
+     "ehGOS-8AkzH8": {
+      "prompt": "¿Qué le pasa a un globo si soplas demasiado aire dentro?",
+      "answer": "Explota",
+      "wrong": [
+       "Se vuelve pesado",
+       "Se convierte en agua",
+       "Se encoge"
+      ]
+     },
+     "uLQDgeuQipvI": {
+      "prompt": "¿Qué queda de un muñeco de nieve cuando el sol caliente lo ha calentado mucho rato?",
+      "answer": "Agua",
+      "wrong": [
+       "Arena",
+       "Leche",
+       "Azúcar"
+      ]
+     },
+     "VCX95yO3AeWh": {
+      "prompt": "¿De dónde viene la madera?",
+      "answer": "De los árboles",
+      "wrong": [
+       "De las piedras",
+       "De las ovejas",
+       "Del petróleo"
+      ]
+     },
+     "7GJSrpba_pHK": {
+      "prompt": "¿De qué está hecha una botella de PET?",
+      "answer": "De plástico",
+      "wrong": [
+       "De vidrio",
+       "De madera",
+       "De papel"
+      ]
+     },
+     "K8JbJucONyyi": {
+      "prompt": "¿Qué absorbe bien el agua?",
+      "answer": "Una esponja",
+      "wrong": [
+       "Una bolsa de plástico",
+       "Un vaso",
+       "Una piedra"
+      ]
+     },
+     "rQQaMy_QPfgc": {
+      "prompt": "¿Qué se oxida si se queda mucho tiempo bajo la lluvia?",
+      "answer": "Un clavo de hierro",
+      "wrong": [
+       "Un trozo de madera",
+       "Un vaso de plástico",
+       "Un vaso de cristal"
+      ]
+     },
+     "bJGqQyc_J9-N": {
+      "prompt": "¿Qué usas para unir dos hojas de papel?",
+      "answer": "Pegamento",
+      "wrong": [
+       "Agua",
+       "Arena",
+       "Sal"
+      ]
+     },
+     "K_uKdT9XMCC1": {
+      "prompt": "Estás de pie en un tranvía en marcha. ¿Qué haces?",
+      "answer": "Te agarras fuerte",
+      "wrong": [
+       "Corres por ahí",
+       "Te subes a un asiento",
+       "Abres la puerta"
+      ]
+     },
+     "XzFrW6Opf0LS": {
+      "prompt": "Tu pelota rueda hacia la calle. ¿Qué haces?",
+      "answer": "Te paras y miras",
+      "wrong": [
+       "Corres tras ella enseguida",
+       "Cierras los ojos",
+       "Saltas tras ella"
+      ]
+     },
+     "E7RDi0zHya8I": {
+      "prompt": "¿Qué dice la gente en Zúrich para saludar?",
+      "answer": "Grüezi",
+      "wrong": [
+       "En Guete",
+       "Buenas noches",
+       "Salud"
+      ]
+     },
+     "pM71ZGlqJMGT": {
+      "prompt": "¿Qué hornean muchas familias en diciembre para Navidad?",
+      "answer": "Galletas",
+      "wrong": [
+       "Pizza",
+       "Patatas fritas",
+       "Fondue"
+      ]
+     },
+     "YsQKtKteOP_P": {
+      "prompt": "¿Quién acompaña a San Nicolás?",
+      "answer": "Schmutzli, su ayudante",
+      "wrong": [
+       "El conejo de Pascua",
+       "El ratoncito Pérez",
+       "El cartero"
+      ]
+     },
+     "yX-LxYyNPUna": {
+      "prompt": "¿Qué lanza la gente al aire en carnaval?",
+      "answer": "Confeti",
+      "wrong": [
+       "Bolas de nieve",
+       "Huevos de Pascua",
+       "Castañas"
+      ]
+     },
+     "yGEtcBCRJQQP": {
+      "prompt": "¿Qué abren muchos niños cada día de diciembre hasta Navidad?",
+      "answer": "Una ventanita del calendario de Adviento",
+      "wrong": [
+       "Un nido de Pascua",
+       "Una navaja",
+       "Un paraguas"
+      ]
+     },
+     "mU12XgWMjibf": {
+      "prompt": "¿De qué color suelen ser los camiones de bomberos?",
+      "answer": "Rojos",
+      "wrong": [
+       "Verdes",
+       "Azules",
+       "Amarillos"
+      ]
+     },
+     "DwgCScOYuq3Z": {
+      "prompt": "¿Qué hace el hornero en su horno?",
+      "answer": "Pan",
+      "wrong": [
+       "Queso",
+       "Zapatos",
+       "Muebles"
+      ]
+     },
+     "PuNe3e8VHV2K": {
+      "prompt": "¿Quién es la hermana de tu madre?",
+      "answer": "Tu tía",
+      "wrong": [
+       "Tu prima",
+       "Tu abuela",
+       "Tu sobrina"
+      ]
+     },
+     "YVzw4R4DVi9W": {
+      "prompt": "¿Quién recoge las bolsas de residuos delante de casa?",
+      "answer": "Los basureros",
+      "wrong": [
+       "Los bomberos",
+       "Correos",
+       "La policía"
+      ]
+     },
+     "4liRbC5f0i6Z": {
+      "prompt": "¿Dónde compras el billete del tranvía?",
+      "answer": "En la máquina expendedora",
+      "wrong": [
+       "En la peluquería",
+       "En la biblioteca",
+       "En el buzón"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 2 класс · Викторина 1",
+    "description": "60 вопросов для 2 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-2-1-quiz": "Викторина 1"
+    },
+    "cards": {
+     "bc9Rg_FwVgAN": {
+      "prompt": "У какого насекомого красные крылья с чёрными точками?",
+      "answer": "Божья коровка",
+      "wrong": [
+       "Майский жук",
+       "Жук-олень",
+       "Навозный жук"
+      ]
+     },
+     "vpgpmt-9GZc1": {
+      "prompt": "У какого животного твёрдый панцирь?",
+      "answer": "Черепаха",
+      "wrong": [
+       "Лягушка",
+       "Мышь",
+       "Утка"
+      ]
+     },
+     "GZ094n8KOmno": {
+      "prompt": "Чем кошка цепляется, когда лезет на дерево?",
+      "answer": "Когтями",
+      "wrong": [
+       "Носом",
+       "Усами",
+       "Ушами"
+      ]
+     },
+     "yVCWtN2Jnje_": {
+      "prompt": "Какое из этих животных рыба?",
+      "answer": "Форель",
+      "wrong": [
+       "Лягушка",
+       "Утка",
+       "Бобр"
+      ]
+     },
+     "xlKv_P3ZKvoO": {
+      "prompt": "У какого животного есть перья?",
+      "answer": "Утка",
+      "wrong": [
+       "Лягушка",
+       "Заяц",
+       "Улитка"
+      ]
+     },
+     "eYlf3-KXWKTb": {
+      "prompt": "У какого животного есть копыта?",
+      "answer": "Лошадь",
+      "wrong": [
+       "Кошка",
+       "Собака",
+       "Заяц"
+      ]
+     },
+     "G-0S2Ke2HbOY": {
+      "prompt": "Какое животное живёт и в воде, и на суше?",
+      "answer": "Лягушка",
+      "wrong": [
+       "Форель",
+       "Мышь",
+       "Дрозд"
+      ]
+     },
+     "Ealxty6h2lvy": {
+      "prompt": "Как называют животное, которое ест только растения?",
+      "answer": "Травоядное",
+      "wrong": [
+       "Хищное",
+       "Всеядное",
+       "Насекомоядное"
+      ]
+     },
+     "P7BbXWEEGQc-": {
+      "prompt": "Какой домашний питомец мурлычет, когда ему хорошо?",
+      "answer": "Кошка",
+      "wrong": [
+       "Собака",
+       "Хомяк",
+       "Золотая рыбка"
+      ]
+     },
+     "ogOOtPRv1KJA": {
+      "prompt": "Что любит есть ёж?",
+      "answer": "Жуков и улиток",
+      "wrong": [
+       "Траву",
+       "Шишки",
+       "Камни"
+      ]
+     },
+     "sfnJav3GGArZ": {
+      "prompt": "Какое животное живёт в норе под землёй?",
+      "answer": "Барсук",
+      "wrong": [
+       "Дрозд",
+       "Белка",
+       "Косуля"
+      ]
+     },
+     "JYB_OjAyP-oc": {
+      "prompt": "Что ест гусеница?",
+      "answer": "Листья",
+      "wrong": [
+       "Мясо",
+       "Камни",
+       "Песок"
+      ]
+     },
+     "ozrtj1qDmZVW": {
+      "prompt": "Через что воздух попадает в твоё тело?",
+      "answer": "Через нос и рот",
+      "wrong": [
+       "Через уши",
+       "Через глаза",
+       "Через пупок"
+      ]
+     },
+     "ADdWHRflntyC": {
+      "prompt": "Что капает из глаз, когда ты плачешь?",
+      "answer": "Слёзы",
+      "wrong": [
+       "Пот",
+       "Слюна",
+       "Кровь"
+      ]
+     },
+     "Lm-W6vhh53oJ": {
+      "prompt": "Что появляется на коже, когда тебе холодно?",
+      "answer": "Мурашки",
+      "wrong": [
+       "Солнечный ожог",
+       "Веснушки",
+       "Комариные укусы"
+      ]
+     },
+     "ccHEToviRYOK": {
+      "prompt": "Какое чувство, без помощи глаз, говорит тебе, мягкая вещь или твёрдая?",
+      "answer": "Осязание",
+      "wrong": [
+       "Слух",
+       "Обоняние",
+       "Вкус"
+      ]
+     },
+     "JIybIUPL5RUI": {
+      "prompt": "Что защищает глаза от пыли и пота?",
+      "answer": "Ресницы и брови",
+      "wrong": [
+       "Уши",
+       "Губы",
+       "Ногти"
+      ]
+     },
+     "OTrjaTB2QMFJ": {
+      "prompt": "Что вырастает, когда выпадают молочные зубы?",
+      "answer": "Постоянные зубы",
+      "wrong": [
+       "Новые молочные зубы",
+       "Брекеты",
+       "Совсем ничего"
+      ]
+     },
+     "x7JVlehXkq4f": {
+      "prompt": "Когда нужна новая зубная щётка?",
+      "answer": "Когда щетинки погнулись",
+      "wrong": [
+       "Когда она мокрая",
+       "Каждый день",
+       "Никогда"
+      ]
+     },
+     "LK6R92grJOEX": {
+      "prompt": "Что вредно для зубов?",
+      "answer": "Много сладостей",
+      "wrong": [
+       "Вода",
+       "Морковь",
+       "Цельнозерновой хлеб"
+      ]
+     },
+     "AWecLAbN1j9j": {
+      "prompt": "Как ты часто замечаешь, что устал?",
+      "answer": "Зеваешь",
+      "wrong": [
+       "Чихаешь",
+       "Икаешь",
+       "Кашляешь"
+      ]
+     },
+     "ZVHfRjcyKmsn": {
+      "prompt": "Где находится твоё сердце?",
+      "answer": "В груди",
+      "wrong": [
+       "В голове",
+       "В ноге",
+       "В руке"
+      ]
+     },
+     "kbI_jh5pjE0H": {
+      "prompt": "Когда твоё сердце бьётся быстрее?",
+      "answer": "Когда бегаешь",
+      "wrong": [
+       "Когда спишь",
+       "Когда сидишь",
+       "Когда лежишь"
+      ]
+     },
+     "oHTLDJcB5TOW": {
+      "prompt": "Что часто делает живот, когда ты голоден?",
+      "answer": "Урчит",
+      "wrong": [
+       "Чешется",
+       "Свистит",
+       "Светится"
+      ]
+     },
+     "4dAzN2fSWRfB": {
+      "prompt": "Какое время суток наступает после вечера?",
+      "answer": "Ночь",
+      "wrong": [
+       "Утро",
+       "Полдень",
+       "День"
+      ]
+     },
+     "QmPpQeuXGg_A": {
+      "prompt": "Какой день наступает через два дня после понедельника?",
+      "answer": "Среда",
+      "wrong": [
+       "Вторник",
+       "Четверг",
+       "Пятница"
+      ]
+     },
+     "7sy52TXQVZQ_": {
+      "prompt": "Сколько дней обычно в году?",
+      "answer": "365",
+      "wrong": [
+       "100",
+       "52",
+       "1000"
+      ]
+     },
+     "k0r1atvvtbRH": {
+      "prompt": "Какой месяц идёт после июня?",
+      "answer": "Июль",
+      "wrong": [
+       "Май",
+       "Август",
+       "Сентябрь"
+      ]
+     },
+     "-LS6Rs08YN7K": {
+      "prompt": "Примерно сколько месяцев длится одно время года?",
+      "answer": "3",
+      "wrong": [
+       "1",
+       "6",
+       "12"
+      ]
+     },
+     "87B2WSTfn2eB": {
+      "prompt": "В какое время года собирают каштаны в лесу?",
+      "answer": "Осенью",
+      "wrong": [
+       "Весной",
+       "Летом",
+       "Зимой"
+      ]
+     },
+     "9TUH5IvnK3ry": {
+      "prompt": "Сколько дней в январе?",
+      "answer": "31",
+      "wrong": [
+       "28",
+       "30",
+       "24"
+      ]
+     },
+     "OHBzdzW0xPFj": {
+      "prompt": "Сколько минут в одном часе?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "24",
+       "30"
+      ]
+     },
+     "q-1jo3YpIPxN": {
+      "prompt": "Короткая стрелка показывает на 3, длинная на 12. Который час?",
+      "answer": "3 часа",
+      "wrong": [
+       "12 часов",
+       "Половина третьего",
+       "Четверть первого"
+      ]
+     },
+     "5vjDx6MJchBY": {
+      "prompt": "Часы показывают 7:30. Как это ещё можно сказать?",
+      "answer": "Половина восьмого",
+      "wrong": [
+       "Половина седьмого",
+       "Четверть восьмого",
+       "Ровно семь"
+      ]
+     },
+     "hsbmlSmHJEZr": {
+      "prompt": "Какой порядок времён года правильный?",
+      "answer": "Весна, лето, осень, зима",
+      "wrong": [
+       "Весна, осень, лето, зима",
+       "Лето, весна, зима, осень",
+       "Зима, осень, лето, весна"
+      ]
+     },
+     "5pRCVswuMh2J": {
+      "prompt": "Когда солнце стоит выше всего на небе?",
+      "answer": "В полдень",
+      "wrong": [
+       "Утром",
+       "Вечером",
+       "Ночью"
+      ]
+     },
+     "iyAihCuja8p2": {
+      "prompt": "Что сделано из бумаги?",
+      "answer": "Тетрадь",
+      "wrong": [
+       "Гвоздь",
+       "Стакан",
+       "Вилка"
+      ]
+     },
+     "1Ro0XB1Krrax": {
+      "prompt": "Что тонет в воде?",
+      "answer": "Ключ",
+      "wrong": [
+       "Пробка",
+       "Мячик для настольного тенниса",
+       "Кусок дерева"
+      ]
+     },
+     "Y_YXTgmB9kbl": {
+      "prompt": "К чему прилипает магнит?",
+      "answer": "К дверце холодильника",
+      "wrong": [
+       "К деревянной двери",
+       "К оконному стеклу",
+       "К кирпичной стене"
+      ]
+     },
+     "8rD3AU6Bq5zL": {
+      "prompt": "Из чего сделана велосипедная шина?",
+      "answer": "Из резины",
+      "wrong": [
+       "Из стекла",
+       "Из дерева",
+       "Из бумаги"
+      ]
+     },
+     "aOmyj2wyujRE": {
+      "prompt": "Что шершавое на ощупь?",
+      "answer": "Наждачная бумага",
+      "wrong": [
+       "Оконное стекло",
+       "Зеркало",
+       "Шёлковый шарф"
+      ]
+     },
+     "ehGOS-8AkzH8": {
+      "prompt": "Что будет с воздушным шариком, если надуть в него слишком много воздуха?",
+      "answer": "Лопнет",
+      "wrong": [
+       "Станет тяжёлым",
+       "Превратится в воду",
+       "Сожмётся"
+      ]
+     },
+     "uLQDgeuQipvI": {
+      "prompt": "Что останется от снеговика, если тёплое солнце долго на него светит?",
+      "answer": "Вода",
+      "wrong": [
+       "Песок",
+       "Молоко",
+       "Сахар"
+      ]
+     },
+     "VCX95yO3AeWh": {
+      "prompt": "Из чего делают доски?",
+      "answer": "Из деревьев",
+      "wrong": [
+       "Из камней",
+       "Из овец",
+       "Из нефти"
+      ]
+     },
+     "7GJSrpba_pHK": {
+      "prompt": "Из чего сделана ПЭТ-бутылка?",
+      "answer": "Из пластика",
+      "wrong": [
+       "Из стекла",
+       "Из дерева",
+       "Из бумаги"
+      ]
+     },
+     "K8JbJucONyyi": {
+      "prompt": "Что хорошо впитывает воду?",
+      "answer": "Губка",
+      "wrong": [
+       "Полиэтиленовый пакет",
+       "Стакан",
+       "Камень"
+      ]
+     },
+     "rQQaMy_QPfgc": {
+      "prompt": "Что заржавеет, если долго лежит под дождём?",
+      "answer": "Железный гвоздь",
+      "wrong": [
+       "Кусок дерева",
+       "Пластиковый стаканчик",
+       "Стеклянный стакан"
+      ]
+     },
+     "bJGqQyc_J9-N": {
+      "prompt": "Чем соединить два листа бумаги?",
+      "answer": "Клеем",
+      "wrong": [
+       "Водой",
+       "Песком",
+       "Солью"
+      ]
+     },
+     "K_uKdT9XMCC1": {
+      "prompt": "Ты стоишь в едущем трамвае. Что ты делаешь?",
+      "answer": "Крепко держусь",
+      "wrong": [
+       "Бегаю туда-сюда",
+       "Залезаю на сиденье",
+       "Открываю дверь"
+      ]
+     },
+     "XzFrW6Opf0LS": {
+      "prompt": "Твой мяч катится на дорогу. Что ты делаешь?",
+      "answer": "Останавливаюсь и смотрю",
+      "wrong": [
+       "Сразу бегу за ним",
+       "Закрываю глаза",
+       "Прыгаю за ним"
+      ]
+     },
+     "E7RDi0zHya8I": {
+      "prompt": "Что говорят в Цюрихе, когда здороваются?",
+      "answer": "Grüezi",
+      "wrong": [
+       "En Guete",
+       "Спокойной ночи",
+       "Будь здоров"
+      ]
+     },
+     "pM71ZGlqJMGT": {
+      "prompt": "Что пекут многие семьи в декабре к Рождеству?",
+      "answer": "Печенье",
+      "wrong": [
+       "Пиццу",
+       "Картошку фри",
+       "Fondue"
+      ]
+     },
+     "YsQKtKteOP_P": {
+      "prompt": "Кто сопровождает Святого Николая?",
+      "answer": "Schmutzli, его помощник",
+      "wrong": [
+       "Пасхальный кролик",
+       "Зубная фея",
+       "Почтальон"
+      ]
+     },
+     "yX-LxYyNPUna": {
+      "prompt": "Что бросают в воздух на карнавале?",
+      "answer": "Конфетти",
+      "wrong": [
+       "Снежки",
+       "Пасхальные яйца",
+       "Каштаны"
+      ]
+     },
+     "yGEtcBCRJQQP": {
+      "prompt": "Что многие дети открывают каждый день в декабре до Рождества?",
+      "answer": "Окошко адвент-календаря",
+      "wrong": [
+       "Пасхальное гнёздышко",
+       "Перочинный нож",
+       "Зонтик"
+      ]
+     },
+     "mU12XgWMjibf": {
+      "prompt": "Какого цвета обычно пожарные машины?",
+      "answer": "Красные",
+      "wrong": [
+       "Зелёные",
+       "Синие",
+       "Жёлтые"
+      ]
+     },
+     "DwgCScOYuq3Z": {
+      "prompt": "Что делает пекарь?",
+      "answer": "Хлеб",
+      "wrong": [
+       "Сыр",
+       "Обувь",
+       "Мебель"
+      ]
+     },
+     "PuNe3e8VHV2K": {
+      "prompt": "Кто сестра твоей мамы?",
+      "answer": "Твоя тётя",
+      "wrong": [
+       "Твоя кузина",
+       "Твоя бабушка",
+       "Твоя племянница"
+      ]
+     },
+     "YVzw4R4DVi9W": {
+      "prompt": "Кто забирает мешки с отходами у дома?",
+      "answer": "Мусорщики",
+      "wrong": [
+       "Пожарные",
+       "Почта",
+       "Полиция"
+      ]
+     },
+     "4liRbC5f0i6Z": {
+      "prompt": "Где покупают билет на трамвай?",
+      "answer": "В автомате",
+      "wrong": [
+       "В парикмахерской",
+       "В библиотеке",
+       "В почтовом ящике"
+      ]
+     }
+    }
    }
   }
  }

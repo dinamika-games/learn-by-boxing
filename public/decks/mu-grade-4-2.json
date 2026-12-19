@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 4. razred · Kviz 2",
+    "description": "60 pitanja za 4. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-4-2-quiz": "Kviz 2"
+    },
+    "cards": {
+     "AAASMB9eUK6c": {
+      "prompt": "Koja životinja jede samo biljke?",
+      "answer": "Srna",
+      "wrong": [
+       "Lisica",
+       "Ris",
+       "Vuk"
+      ]
+     },
+     "EiEumx_Fjr1D": {
+      "prompt": "Koja divlja mačka ponovo živi u švicarskim šumama?",
+      "answer": "Ris",
+      "wrong": [
+       "Lav",
+       "Tigar",
+       "Gepard"
+      ]
+     },
+     "Tf6kkaj8wSiJ": {
+      "prompt": "Kako možeš saznati starost posječenog drveta?",
+      "answer": "Po godovima",
+      "wrong": [
+       "Po boji kore",
+       "Po broju listova",
+       "Po dužini korijenja"
+      ]
+     },
+     "LxqC88wI5bFO": {
+      "prompt": "Čime dišu ribe?",
+      "answer": "Škrgama",
+      "wrong": [
+       "Plućima",
+       "Perajama",
+       "Krljuštima"
+      ]
+     },
+     "xRF1mc9E4oQK": {
+      "prompt": "Koja je životinja vodozemac?",
+      "answer": "Pjegavi daždevnjak",
+      "wrong": [
+       "Gušter",
+       "Sljepić",
+       "Bjelouška"
+      ]
+     },
+     "ofTZ3g_kKqgZ": {
+      "prompt": "Koja je životinja gmizavac, iako nema noge i nije zmija?",
+      "answer": "Sljepić",
+      "wrong": [
+       "Kišna glista",
+       "Krastača",
+       "Vodenjak"
+      ]
+     },
+     "6QEZqn1XVrh6": {
+      "prompt": "Kako se zovu plodovi hrasta?",
+      "answer": "Žirovi",
+      "wrong": [
+       "Kesteni",
+       "Bukvice",
+       "Jelove šišarke"
+      ]
+     },
+     "j19xu86Lhg5n": {
+      "prompt": "Koliko nogu ima pauk?",
+      "answer": "8",
+      "wrong": [
+       "6",
+       "4",
+       "10"
+      ]
+     },
+     "T9orgxCl1KNF": {
+      "prompt": "Kojim se redom razvija leptir?",
+      "answer": "Jaje → gusjenica → kukuljica → leptir",
+      "wrong": [
+       "Jaje → kukuljica → gusjenica → leptir",
+       "Gusjenica → jaje → kukuljica → leptir",
+       "Kukuljica → jaje → gusjenica → leptir"
+      ]
+     },
+     "HcArAKX1X030": {
+      "prompt": "Koji je lišćar najčešći u švicarskim šumama?",
+      "answer": "Bukva",
+      "wrong": [
+       "Hrast",
+       "Javor",
+       "Lipa"
+      ]
+     },
+     "JQh2THE6pPGG": {
+      "prompt": "Što vjeverica najviše voli jesti?",
+      "answer": "Orahe i sjemenke",
+      "wrong": [
+       "Ribu",
+       "Travu",
+       "Puževe"
+      ]
+     },
+     "T58sm6GqbQ5D": {
+      "prompt": "Što radiš sa šumskim gljivama koje si nabrao prije nego što ih pojedeš?",
+      "answer": "Daš ih na pregled stručnjaku za gljive",
+      "wrong": [
+       "Probaš ih sirove",
+       "Zadržiš samo crvene",
+       "Opereš ih sapunom"
+      ]
+     },
+     "eYwpBHDyiYXh": {
+      "prompt": "Otprilike koliko kostiju ima odrasla osoba?",
+      "answer": "206",
+      "wrong": [
+       "26",
+       "50",
+       "1000"
+      ]
+     },
+     "wq1Xcu_X2ODW": {
+      "prompt": "Gdje se hrana najprije usitnjava?",
+      "answer": "U ustima",
+      "wrong": [
+       "U želucu",
+       "U crijevima",
+       "U jetri"
+      ]
+     },
+     "0_gFI2KhkaxL": {
+      "prompt": "Koji organi čiste krv i stvaraju mokraću?",
+      "answer": "Bubrezi",
+      "wrong": [
+       "Pluća",
+       "Srce",
+       "Želudac"
+      ]
+     },
+     "P7BqRJxVwJhQ": {
+      "prompt": "Što je zdrava užina za jutarnji odmor u školi?",
+      "answer": "Jabuka",
+      "wrong": [
+       "Gumeni medvjedići",
+       "Čips",
+       "Čokoladica"
+      ]
+     },
+     "0i9GBZtuS-xN": {
+      "prompt": "Otprilike koliko sna treba djetetu od 10 godina svake noći?",
+      "answer": "Oko 10 sati",
+      "wrong": [
+       "Oko 4 sata",
+       "Oko 6 sati",
+       "Oko 16 sati"
+      ]
+     },
+     "5cTowhl7KIyd": {
+      "prompt": "Što najviše pomaže da se prehlade ne šire?",
+      "answer": "Pranje ruku sapunom",
+      "wrong": [
+       "Pijenje hladne vode",
+       "Glasno pjevanje",
+       "Prozori koji se nikad ne otvaraju"
+      ]
+     },
+     "FMqGwLEi_3W5": {
+      "prompt": "Koji nam organ čula pomaže da održimo ravnotežu?",
+      "answer": "Uho",
+      "wrong": [
+       "Nos",
+       "Jezik",
+       "Kosa"
+      ]
+     },
+     "Dh_eoLDSxQSu": {
+      "prompt": "Kako se zovu zubi sasvim naprijed, kojima odgrizamo?",
+      "answer": "Sjekutići",
+      "wrong": [
+       "Kutnjaci",
+       "Očnjaci",
+       "Umnjaci"
+      ]
+     },
+     "8X_0xcW_ccg7": {
+      "prompt": "Što radi zjenica u mraku?",
+      "answer": "Poveća se",
+      "wrong": [
+       "Smanji se",
+       "Postane zelena",
+       "Nestane"
+      ]
+     },
+     "4mpXGTXJRYX7": {
+      "prompt": "Otprilike koliko puta u minuti kuca srce djeteta u mirovanju?",
+      "answer": "Oko 80 puta",
+      "wrong": [
+       "Oko 8 puta",
+       "Oko 300 puta",
+       "Oko 1000 puta"
+      ]
+     },
+     "Qt3M2ypWeB62": {
+      "prompt": "Što pluta na vodi?",
+      "answer": "Komad drveta",
+      "wrong": [
+       "Kamen",
+       "Željezni ekser",
+       "Staklena kuglica"
+      ]
+     },
+     "h9Vezqm65OVi": {
+      "prompt": "Zašto led pluta na vodi?",
+      "answer": "Led je lakši od iste količine vode",
+      "wrong": [
+       "Led je topliji od vode",
+       "U ledu su male ribe",
+       "Led je magnetski"
+      ]
+     },
+     "1604NpXhbUee": {
+      "prompt": "Koji izvor energije nikad ne nestaje (obnovljiv je)?",
+      "answer": "Sunce",
+      "wrong": [
+       "Nafta",
+       "Ugljen",
+       "Zemni plin"
+      ]
+     },
+     "61MSWxo_iDig": {
+      "prompt": "Što proizvodi najviše struje u Švicarskoj?",
+      "answer": "Snaga vode",
+      "wrong": [
+       "Ugljen",
+       "Vjetar",
+       "Nafta"
+      ]
+     },
+     "tNDWfZ732mbk": {
+      "prompt": "Koja je sprava na igralištu poluga?",
+      "answer": "Klackalica",
+      "wrong": [
+       "Tobogan",
+       "Pješčanik",
+       "Penjalica"
+      ]
+     },
+     "TOij8kNPFk9m": {
+      "prompt": "Koliko je opasna struja iz utičnice?",
+      "answer": "Može ubiti",
+      "wrong": [
+       "Bezopasna je",
+       "Samo škaklja",
+       "Opasna je samo za životinje"
+      ]
+     },
+     "f2VOWLfY7htq": {
+      "prompt": "Zašto u svemiru ne možeš čuti prasak?",
+      "answer": "Tamo nema zraka",
+      "wrong": [
+       "Tamo je prehladno",
+       "Tamo je premračno",
+       "Zvijezde su preglasne"
+      ]
+     },
+     "nNav8NF1vBFI": {
+      "prompt": "Zašto vidiš munju prije nego što čuješ grom?",
+      "answer": "Svjetlost je brža od zvuka",
+      "wrong": [
+       "Grom čeka",
+       "Oči su bliže nebu",
+       "Grom je teži"
+      ]
+     },
+     "f4TeqwopdAcT": {
+      "prompt": "Što ti treba za dugu?",
+      "answer": "Sunce i kapi kiše",
+      "wrong": [
+       "Mjesec i snijeg",
+       "Samo oblaci",
+       "Vjetar i mrak"
+      ]
+     },
+     "FoLMIvTJI3v7": {
+      "prompt": "Koja lampa troši najmanje struje?",
+      "answer": "LED lampa",
+      "wrong": [
+       "Žarulja sa žarnom niti",
+       "Halogena lampa",
+       "Fluorescentna cijev"
+      ]
+     },
+     "Y49H-CWV-D7a": {
+      "prompt": "Što radi lupa?",
+      "answer": "Stvari izgledaju krupnije",
+      "wrong": [
+       "Stvari izgledaju sitnije",
+       "Stvari postaju šarene",
+       "Stvari postaju tiše"
+      ]
+     },
+     "JofZWn0KQ0GI": {
+      "prompt": "Od čega se pravi staklo?",
+      "answer": "Od pijeska",
+      "wrong": [
+       "Od drveta",
+       "Od vune",
+       "Od nafte"
+      ]
+     },
+     "Jl56rGPM8KvL": {
+      "prompt": "Koliko dana ima prijestupna godina?",
+      "answer": "366",
+      "wrong": [
+       "365",
+       "360",
+       "400"
+      ]
+     },
+     "RxhipE8SE9oF": {
+      "prompt": "Koliko vremena treba Zemlji da se jednom okrene oko sebe?",
+      "answer": "1 dan",
+      "wrong": [
+       "1 sat",
+       "1 sedmica",
+       "1 godina"
+      ]
+     },
+     "fKBxcde-qrcM": {
+      "prompt": "Otprilike koliko traje od jednog punog mjeseca do sljedećeg?",
+      "answer": "Oko 1 mjesec",
+      "wrong": [
+       "Oko 1 dan",
+       "Oko 1 sedmicu",
+       "Oko 1 godinu"
+      ]
+     },
+     "umNJt5u2u4ap": {
+      "prompt": "Brojeći od sunca, koja je po redu planeta Zemlja?",
+      "answer": "Treća",
+      "wrong": [
+       "Prva",
+       "Peta",
+       "Osma"
+      ]
+     },
+     "kbUwbNkk29bO": {
+      "prompt": "Koja se planeta zove „crvena planeta“?",
+      "answer": "Mars",
+      "wrong": [
+       "Venera",
+       "Saturn",
+       "Neptun"
+      ]
+     },
+     "pL1ZtI-EEYAd": {
+      "prompt": "Koja planeta ima najpoznatije prstenove?",
+      "answer": "Saturn",
+      "wrong": [
+       "Mars",
+       "Merkur",
+       "Venera"
+      ]
+     },
+     "NIX8kXA9T8kE": {
+      "prompt": "Koje je doba bilo prvo?",
+      "answer": "Kameno doba",
+      "wrong": [
+       "Rimsko doba",
+       "Srednji vijek",
+       "Novi vijek"
+      ]
+     },
+     "8XPVGNpDPWdJ": {
+      "prompt": "Prema Saveznoj povelji, koje je godine osnovana Švicarska Konfederacija?",
+      "answer": "1291",
+      "wrong": [
+       "1515",
+       "1848",
+       "1991"
+      ]
+     },
+     "4HH5Uzg16BvA": {
+      "prompt": "Koja su tri mjesta tada sklopila savez?",
+      "answer": "Uri, Schwyz i Unterwalden",
+      "wrong": [
+       "Zürich, Bern i Bazel",
+       "Ženeva, Vaud i Valais",
+       "Ticino, Graubünden i Glarus"
+      ]
+     },
+     "NOMBrV6MoyD-": {
+      "prompt": "Tko je u srednjem vijeku živio u dvorcima?",
+      "answer": "Vitezovi i plemići",
+      "wrong": [
+       "Stanovnici sojenica",
+       "Lovci kamenog doba",
+       "Astronauti"
+      ]
+     },
+     "2-_c3rQ_xzw3": {
+      "prompt": "Koja crkva u Zürichu ima dva ista tornja?",
+      "answer": "Grossmünster",
+      "wrong": [
+       "Fraumünster",
+       "St. Peter",
+       "Predigerkirche"
+      ]
+     },
+     "_UxGEnMATFgG": {
+      "prompt": "Koliko članova ima Savezno vijeće?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "9",
+       "26"
+      ]
+     },
+     "4mTe7H3eWSHs": {
+      "prompt": "Od koje godine smiješ glasati na saveznim glasanjima u Švicarskoj?",
+      "answer": "18",
+      "wrong": [
+       "12",
+       "14",
+       "25"
+      ]
+     },
+     "iNZOdPmwuAlO": {
+      "prompt": "Koje je boje rub znaka zabrane?",
+      "answer": "Crvene",
+      "wrong": [
+       "Plave",
+       "Zelene",
+       "Žute"
+      ]
+     },
+     "2kjkQ1OUjG6H": {
+      "prompt": "Što treba biciklu da bi bio siguran u saobraćaju?",
+      "answer": "Kočnice, svjetla i zvonce",
+      "wrong": [
+       "Košara",
+       "Zastavica",
+       "Pomoćni kotači"
+      ]
+     },
+     "VLcnBEU22mho": {
+      "prompt": "Odakle dolazi najveći dio pitke vode grada Züricha?",
+      "answer": "Iz Ciriškog jezera",
+      "wrong": [
+       "Iz mora",
+       "Iz Bodenskog jezera",
+       "Iz boca iz trgovine"
+      ]
+     },
+     "CEk5oPy-HyxT": {
+      "prompt": "Što ide u zeleni otpad?",
+      "answer": "Kore od povrća",
+      "wrong": [
+       "Baterije",
+       "Plastične vrećice",
+       "Staklene boce"
+      ]
+     },
+     "LQFgeJA9giAv": {
+      "prompt": "Kamo nosiš stare baterije?",
+      "answer": "Natrag u trgovinu",
+      "wrong": [
+       "U smeće",
+       "U kompost",
+       "U jezero"
+      ]
+     },
+     "IcM4SSMuT9kD": {
+      "prompt": "Kako se zove vreća za smeće koju moraš kupiti u gradu Zürichu?",
+      "answer": "Züri-Sack",
+      "wrong": [
+       "Limmat-Sack",
+       "See-Sack",
+       "Berg-Sack"
+      ]
+     },
+     "QO08c6F54gTX": {
+      "prompt": "Koje su boje grba kantona Zürich?",
+      "answer": "Plava i bijela",
+      "wrong": [
+       "Crvena i bijela",
+       "Crna i žuta",
+       "Zelena i crvena"
+      ]
+     },
+     "xnEVlrtwRe4m": {
+      "prompt": "Otprilike koliko ljudi živi u gradu Zürichu?",
+      "answer": "Oko 450.000",
+      "wrong": [
+       "Oko 45.000",
+       "Oko 1,5 miliona",
+       "Oko 9 miliona"
+      ]
+     },
+     "02AGnI_qW0xx": {
+      "prompt": "Otprilike koliko ljudi živi u Švicarskoj?",
+      "answer": "Oko 9 miliona",
+      "wrong": [
+       "Oko 1 milion",
+       "Oko 50 miliona",
+       "Oko 90 miliona"
+      ]
+     },
+     "T_x0HiCM1hNS": {
+      "prompt": "Koja je najviša planina u Švicarskoj?",
+      "answer": "Dufourspitze",
+      "wrong": [
+       "Matterhorn",
+       "Eiger",
+       "Jungfrau"
+      ]
+     },
+     "LOghCN-ilYUK": {
+      "prompt": "Koja je najduža rijeka koja teče samo kroz Švicarsku?",
+      "answer": "Aare",
+      "wrong": [
+       "Limmat",
+       "Rajna",
+       "Reuss"
+      ]
+     },
+     "qK_VJglZ_dKb": {
+      "prompt": "Koji kanton ne graniči s kantonom Zürich?",
+      "answer": "Bern",
+      "wrong": [
+       "Aargau",
+       "Thurgau",
+       "Schwyz"
+      ]
+     },
+     "834pkC_CACYW": {
+      "prompt": "S kojom državom graniči kanton Zürich?",
+      "answer": "S Njemačkom",
+      "wrong": [
+       "S Italijom",
+       "S Francuskom",
+       "S Austrijom"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 4-t · Kuiz 2",
+    "description": "60 pyetje për klasën e 4-t në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-4-2-quiz": "Kuiz 2"
+    },
+    "cards": {
+     "AAASMB9eUK6c": {
+      "prompt": "Cila kafshë ha vetëm bimë?",
+      "answer": "Kaprolli",
+      "wrong": [
+       "Dhelpra",
+       "Rrëqebulli",
+       "Ujku"
+      ]
+     },
+     "EiEumx_Fjr1D": {
+      "prompt": "Cila mace e egër jeton sërish në pyjet e Zvicrës?",
+      "answer": "Rrëqebulli",
+      "wrong": [
+       "Luani",
+       "Tigri",
+       "Gepardi"
+      ]
+     },
+     "Tf6kkaj8wSiJ": {
+      "prompt": "Si e kupton moshën e një peme të prerë?",
+      "answer": "Nga unazat vjetore",
+      "wrong": [
+       "Nga ngjyra e lëvores",
+       "Nga numri i gjetheve",
+       "Nga gjatësia e rrënjëve"
+      ]
+     },
+     "LxqC88wI5bFO": {
+      "prompt": "Me çfarë marrin frymë peshqit?",
+      "answer": "Me velëza",
+      "wrong": [
+       "Me mushkëri",
+       "Me pendët",
+       "Me luspat"
+      ]
+     },
+     "xRF1mc9E4oQK": {
+      "prompt": "Cila kafshë është amfib?",
+      "answer": "Salamandra laramane",
+      "wrong": [
+       "Hardhuca",
+       "Bolla e verbër",
+       "Bolla e ujit"
+      ]
+     },
+     "ofTZ3g_kKqgZ": {
+      "prompt": "Cila kafshë është zvarranik, megjithëse nuk ka këmbë dhe nuk është gjarpër?",
+      "answer": "Bolla e verbër",
+      "wrong": [
+       "Krimbi i tokës",
+       "Zhaba",
+       "Tritoni"
+      ]
+     },
+     "6QEZqn1XVrh6": {
+      "prompt": "Si quhen frytet e lisit?",
+      "answer": "Lendet",
+      "wrong": [
+       "Gështenjat",
+       "Farat e ahut",
+       "Boçet e bredhit"
+      ]
+     },
+     "j19xu86Lhg5n": {
+      "prompt": "Sa këmbë ka një merimangë?",
+      "answer": "8",
+      "wrong": [
+       "6",
+       "4",
+       "10"
+      ]
+     },
+     "T9orgxCl1KNF": {
+      "prompt": "Në çfarë radhe zhvillohet një flutur?",
+      "answer": "Vezë → vemje → krizalidë → flutur",
+      "wrong": [
+       "Vezë → krizalidë → vemje → flutur",
+       "Vemje → vezë → krizalidë → flutur",
+       "Krizalidë → vezë → vemje → flutur"
+      ]
+     },
+     "HcArAKX1X030": {
+      "prompt": "Cila pemë gjetherënëse është më e shpeshta në pyjet e Zvicrës?",
+      "answer": "Ahu",
+      "wrong": [
+       "Lisi",
+       "Panja",
+       "Bliri"
+      ]
+     },
+     "JQh2THE6pPGG": {
+      "prompt": "Çfarë i pëlqen më shumë të hajë ketrit?",
+      "answer": "Arra dhe fara",
+      "wrong": [
+       "Peshq",
+       "Bar",
+       "Kërmij"
+      ]
+     },
+     "T58sm6GqbQ5D": {
+      "prompt": "Çfarë bën me kërpudhat e egra që ke mbledhur, para se t'i hash?",
+      "answer": "I çon te një ekspert për t'i kontrolluar",
+      "wrong": [
+       "I provon të papjekura",
+       "Mban vetëm të kuqet",
+       "I lan me sapun"
+      ]
+     },
+     "eYwpBHDyiYXh": {
+      "prompt": "Përafërsisht sa kocka ka një i rritur?",
+      "answer": "206",
+      "wrong": [
+       "26",
+       "50",
+       "1000"
+      ]
+     },
+     "wq1Xcu_X2ODW": {
+      "prompt": "Ku copëtohet ushqimi së pari?",
+      "answer": "Në gojë",
+      "wrong": [
+       "Në stomak",
+       "Në zorrë",
+       "Në mëlçi"
+      ]
+     },
+     "0_gFI2KhkaxL": {
+      "prompt": "Cilat organe e pastrojnë gjakun dhe prodhojnë urinën?",
+      "answer": "Veshkat",
+      "wrong": [
+       "Mushkëritë",
+       "Zemra",
+       "Stomaku"
+      ]
+     },
+     "P7BqRJxVwJhQ": {
+      "prompt": "Cila është një meze e shëndetshme për pushimin e mëngjesit në shkollë?",
+      "answer": "Një mollë",
+      "wrong": [
+       "Arushë xhelatine",
+       "Patatina",
+       "Një çokollatë"
+      ]
+     },
+     "0i9GBZtuS-xN": {
+      "prompt": "Përafërsisht sa gjumë i duhet çdo natë një fëmije 10 vjeç?",
+      "answer": "Rreth 10 orë",
+      "wrong": [
+       "Rreth 4 orë",
+       "Rreth 6 orë",
+       "Rreth 16 orë"
+      ]
+     },
+     "5cTowhl7KIyd": {
+      "prompt": "Çfarë ndihmon më shumë që ftohjet të mos përhapen?",
+      "answer": "Larja e duarve me sapun",
+      "wrong": [
+       "Pirja e ujit të ftohtë",
+       "Kënga me zë të lartë",
+       "Mos hapja kurrë e dritareve"
+      ]
+     },
+     "FMqGwLEi_3W5": {
+      "prompt": "Cili organ shqisor na ndihmon të mbajmë ekuilibrin?",
+      "answer": "Veshi",
+      "wrong": [
+       "Hunda",
+       "Gjuha",
+       "Flokët"
+      ]
+     },
+     "Dh_eoLDSxQSu": {
+      "prompt": "Si quhen dhëmbët krejt përpara, me të cilët kafshojmë?",
+      "answer": "Prerësit",
+      "wrong": [
+       "Dhëmballët",
+       "Dhëmbët e qenit",
+       "Dhëmbët e pjekurisë"
+      ]
+     },
+     "8X_0xcW_ccg7": {
+      "prompt": "Çfarë bën bebëza në errësirë?",
+      "answer": "Zmadhohet",
+      "wrong": [
+       "Zvogëlohet",
+       "Bëhet e gjelbër",
+       "Zhduket"
+      ]
+     },
+     "4mpXGTXJRYX7": {
+      "prompt": "Përafërsisht sa herë në minutë rreh zemra e një fëmije kur pushon?",
+      "answer": "Rreth 80 herë",
+      "wrong": [
+       "Rreth 8 herë",
+       "Rreth 300 herë",
+       "Rreth 1000 herë"
+      ]
+     },
+     "Qt3M2ypWeB62": {
+      "prompt": "Çfarë pluskon mbi ujë?",
+      "answer": "Një copë dru",
+      "wrong": [
+       "Një gur",
+       "Një gozhdë hekuri",
+       "Një bilë qelqi"
+      ]
+     },
+     "h9Vezqm65OVi": {
+      "prompt": "Pse akulli pluskon mbi ujë?",
+      "answer": "Akulli është më i lehtë se e njëjta sasi uji",
+      "wrong": [
+       "Akulli është më i ngrohtë se uji",
+       "Në akull ka peshq të vegjël",
+       "Akulli është magnetik"
+      ]
+     },
+     "1604NpXhbUee": {
+      "prompt": "Cili burim energjie nuk mbaron kurrë (është i rinovueshëm)?",
+      "answer": "Dielli",
+      "wrong": [
+       "Nafta",
+       "Qymyri",
+       "Gazi natyror"
+      ]
+     },
+     "61MSWxo_iDig": {
+      "prompt": "Me çfarë prodhohet pjesa më e madhe e rrymës në Zvicër?",
+      "answer": "Me forcën e ujit",
+      "wrong": [
+       "Me qymyr",
+       "Me erë",
+       "Me naftë"
+      ]
+     },
+     "tNDWfZ732mbk": {
+      "prompt": "Cila lodër në këndin e lojërave është levë?",
+      "answer": "Dërrasa lëkundëse",
+      "wrong": [
+       "Rrëshqitësja",
+       "Kutia me rërë",
+       "Kulla e kacavjerrjes"
+      ]
+     },
+     "TOij8kNPFk9m": {
+      "prompt": "Sa e rrezikshme është rryma nga priza?",
+      "answer": "Mund të vrasë",
+      "wrong": [
+       "E padëmshme",
+       "Vetëm të gudulis",
+       "E rrezikshme vetëm për kafshët"
+      ]
+     },
+     "f2VOWLfY7htq": {
+      "prompt": "Pse në hapësirë nuk dëgjohet asnjë shpërthim?",
+      "answer": "Atje nuk ka ajër",
+      "wrong": [
+       "Atje është shumë ftohtë",
+       "Atje është shumë errët",
+       "Yjet bëjnë shumë zhurmë"
+      ]
+     },
+     "nNav8NF1vBFI": {
+      "prompt": "Pse e sheh vetëtimën para se të dëgjosh bubullimën?",
+      "answer": "Drita është më e shpejtë se tingulli",
+      "wrong": [
+       "Bubullima pret",
+       "Sytë janë më afër qiellit",
+       "Bubullima është më e rëndë"
+      ]
+     },
+     "f4TeqwopdAcT": {
+      "prompt": "Çfarë duhet për një ylber?",
+      "answer": "Diell dhe pika shiu",
+      "wrong": [
+       "Hënë dhe borë",
+       "Vetëm re",
+       "Erë dhe errësirë"
+      ]
+     },
+     "FoLMIvTJI3v7": {
+      "prompt": "Cila llambë harxhon më pak rrymë?",
+      "answer": "Llamba LED",
+      "wrong": [
+       "Llamba e zakonshme me fije",
+       "Llamba halogjene",
+       "Tubi fluoreshent"
+      ]
+     },
+     "Y49H-CWV-D7a": {
+      "prompt": "Çfarë bën lupa?",
+      "answer": "I tregon gjërat më të mëdha",
+      "wrong": [
+       "I tregon gjërat më të vogla",
+       "I bën gjërat me ngjyra",
+       "I bën gjërat më të qeta"
+      ]
+     },
+     "JofZWn0KQ0GI": {
+      "prompt": "Prej çfarë bëhet qelqi?",
+      "answer": "Prej rëre",
+      "wrong": [
+       "Prej druri",
+       "Prej leshi",
+       "Prej nafte"
+      ]
+     },
+     "Jl56rGPM8KvL": {
+      "prompt": "Sa ditë ka një vit i brishtë?",
+      "answer": "366",
+      "wrong": [
+       "365",
+       "360",
+       "400"
+      ]
+     },
+     "RxhipE8SE9oF": {
+      "prompt": "Sa kohë i duhet Tokës për t'u rrotulluar një herë rreth vetes?",
+      "answer": "1 ditë",
+      "wrong": [
+       "1 orë",
+       "1 javë",
+       "1 vit"
+      ]
+     },
+     "fKBxcde-qrcM": {
+      "prompt": "Përafërsisht sa kohë kalon nga një hënë e plotë te tjetra?",
+      "answer": "Rreth 1 muaj",
+      "wrong": [
+       "Rreth 1 ditë",
+       "Rreth 1 javë",
+       "Rreth 1 vit"
+      ]
+     },
+     "umNJt5u2u4ap": {
+      "prompt": "Duke numëruar nga dielli, e sata planet është Toka?",
+      "answer": "E treta",
+      "wrong": [
+       "E para",
+       "E pesta",
+       "E teta"
+      ]
+     },
+     "kbUwbNkk29bO": {
+      "prompt": "Cili planet quhet „planeti i kuq“?",
+      "answer": "Marsi",
+      "wrong": [
+       "Venusi",
+       "Saturni",
+       "Neptuni"
+      ]
+     },
+     "pL1ZtI-EEYAd": {
+      "prompt": "Cili planet ka unazat më të njohura?",
+      "answer": "Saturni",
+      "wrong": [
+       "Marsi",
+       "Merkuri",
+       "Venusi"
+      ]
+     },
+     "NIX8kXA9T8kE": {
+      "prompt": "Cila kohë erdhi e para?",
+      "answer": "Epoka e gurit",
+      "wrong": [
+       "Koha romake",
+       "Mesjeta",
+       "Koha moderne"
+      ]
+     },
+     "8XPVGNpDPWdJ": {
+      "prompt": "Sipas Kartës Federale, në cilin vit u themelua Konfederata Zvicerane?",
+      "answer": "1291",
+      "wrong": [
+       "1515",
+       "1848",
+       "1991"
+      ]
+     },
+     "4HH5Uzg16BvA": {
+      "prompt": "Cilat tri vende e lidhën atë aleancë?",
+      "answer": "Uri, Schwyz dhe Unterwalden",
+      "wrong": [
+       "Cyrihu, Berna dhe Bazeli",
+       "Gjeneva, Vaud dhe Valais",
+       "Ticino, Graubünden dhe Glarus"
+      ]
+     },
+     "NOMBrV6MoyD-": {
+      "prompt": "Kush jetonte në kështjella në Mesjetë?",
+      "answer": "Kalorësit dhe fisnikët",
+      "wrong": [
+       "Banorët e palafiteve",
+       "Gjuetarët e epokës së gurit",
+       "Astronautët"
+      ]
+     },
+     "2-_c3rQ_xzw3": {
+      "prompt": "Cila kishë në Cyrih ka dy kulla të njëjta?",
+      "answer": "Grossmünster",
+      "wrong": [
+       "Fraumünster",
+       "St. Peter",
+       "Predigerkirche"
+      ]
+     },
+     "_UxGEnMATFgG": {
+      "prompt": "Sa anëtarë ka Këshilli Federal?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "9",
+       "26"
+      ]
+     },
+     "4mTe7H3eWSHs": {
+      "prompt": "Nga cila moshë mund të votosh në votimet federale në Zvicër?",
+      "answer": "18",
+      "wrong": [
+       "12",
+       "14",
+       "25"
+      ]
+     },
+     "iNZOdPmwuAlO": {
+      "prompt": "Çfarë ngjyre ka buza e një shenje ndalimi?",
+      "answer": "E kuqe",
+      "wrong": [
+       "Blu",
+       "E gjelbër",
+       "E verdhë"
+      ]
+     },
+     "2kjkQ1OUjG6H": {
+      "prompt": "Çfarë i duhet një biçiklete për të qenë e sigurt në rrugë?",
+      "answer": "Frena, drita dhe zile",
+      "wrong": [
+       "Një shportë",
+       "Një flamur",
+       "Rrota ndihmëse"
+      ]
+     },
+     "VLcnBEU22mho": {
+      "prompt": "Nga vjen pjesa më e madhe e ujit të pijshëm të qytetit të Cyrihut?",
+      "answer": "Nga Liqeni i Cyrihut",
+      "wrong": [
+       "Nga deti",
+       "Nga Liqeni i Konstancës",
+       "Nga shishet e dyqanit"
+      ]
+     },
+     "CEk5oPy-HyxT": {
+      "prompt": "Çfarë hidhet te mbeturinat e gjelbra?",
+      "answer": "Lëvoret e perimeve",
+      "wrong": [
+       "Bateritë",
+       "Qeset plastike",
+       "Shishet e qelqit"
+      ]
+     },
+     "LQFgeJA9giAv": {
+      "prompt": "Ku i çon bateritë e vjetra?",
+      "answer": "Përsëri në dyqan",
+      "wrong": [
+       "Te plehrat",
+       "Në kompost",
+       "Në liqen"
+      ]
+     },
+     "IcM4SSMuT9kD": {
+      "prompt": "Si quhet qesja e plehrave që duhet ta blesh në qytetin e Cyrihut?",
+      "answer": "Züri-Sack",
+      "wrong": [
+       "Limmat-Sack",
+       "See-Sack",
+       "Berg-Sack"
+      ]
+     },
+     "QO08c6F54gTX": {
+      "prompt": "Cilat janë ngjyrat e stemës së kantonit të Cyrihut?",
+      "answer": "Blu dhe e bardhë",
+      "wrong": [
+       "E kuqe dhe e bardhë",
+       "E zezë dhe e verdhë",
+       "E gjelbër dhe e kuqe"
+      ]
+     },
+     "xnEVlrtwRe4m": {
+      "prompt": "Përafërsisht sa njerëz jetojnë në qytetin e Cyrihut?",
+      "answer": "Rreth 450 000",
+      "wrong": [
+       "Rreth 45 000",
+       "Rreth 1,5 milionë",
+       "Rreth 9 milionë"
+      ]
+     },
+     "02AGnI_qW0xx": {
+      "prompt": "Përafërsisht sa njerëz jetojnë në Zvicër?",
+      "answer": "Rreth 9 milionë",
+      "wrong": [
+       "Rreth 1 milion",
+       "Rreth 50 milionë",
+       "Rreth 90 milionë"
+      ]
+     },
+     "T_x0HiCM1hNS": {
+      "prompt": "Cili është mali më i lartë i Zvicrës?",
+      "answer": "Dufourspitze",
+      "wrong": [
+       "Matterhorn",
+       "Eiger",
+       "Jungfrau"
+      ]
+     },
+     "LOghCN-ilYUK": {
+      "prompt": "Cili është lumi më i gjatë që rrjedh vetëm nëpër Zvicër?",
+      "answer": "Aare",
+      "wrong": [
+       "Limmat",
+       "Rini",
+       "Reuss"
+      ]
+     },
+     "qK_VJglZ_dKb": {
+      "prompt": "Cili kanton nuk kufizohet me kantonin e Cyrihut?",
+      "answer": "Berna",
+      "wrong": [
+       "Aargau",
+       "Thurgau",
+       "Schwyz"
+      ]
+     },
+     "834pkC_CACYW": {
+      "prompt": "Me cilin shtet kufizohet kantoni i Cyrihut?",
+      "answer": "Me Gjermaninë",
+      "wrong": [
+       "Me Italinë",
+       "Me Francën",
+       "Me Austrinë"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 4. sınıf · Test 2",
+    "description": "Zürih kantonunda 4. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-4-2-quiz": "Test 2"
+    },
+    "cards": {
+     "AAASMB9eUK6c": {
+      "prompt": "Hangi hayvan sadece bitki yer?",
+      "answer": "Karaca",
+      "wrong": [
+       "Tilki",
+       "Vaşak",
+       "Kurt"
+      ]
+     },
+     "EiEumx_Fjr1D": {
+      "prompt": "Hangi yaban kedisi yeniden İsviçre ormanlarında yaşıyor?",
+      "answer": "Vaşak",
+      "wrong": [
+       "Aslan",
+       "Kaplan",
+       "Çita"
+      ]
+     },
+     "Tf6kkaj8wSiJ": {
+      "prompt": "Kesilmiş bir ağacın yaşını nasıl anlarsın?",
+      "answer": "Gövdedeki halkalardan",
+      "wrong": [
+       "Kabuğun renginden",
+       "Yaprak sayısından",
+       "Köklerin uzunluğundan"
+      ]
+     },
+     "LxqC88wI5bFO": {
+      "prompt": "Balıklar neyle nefes alır?",
+      "answer": "Solungaçlarla",
+      "wrong": [
+       "Akciğerlerle",
+       "Yüzgeçlerle",
+       "Pullarla"
+      ]
+     },
+     "xRF1mc9E4oQK": {
+      "prompt": "Hangi hayvan bir amfibidir?",
+      "answer": "Ateş semenderi",
+      "wrong": [
+       "Kertenkele",
+       "Kör yılan",
+       "Su yılanı"
+      ]
+     },
+     "ofTZ3g_kKqgZ": {
+      "prompt": "Hangi hayvan bacakları olmadığı ve gerçek bir yılan olmadığı hâlde bir sürüngendir?",
+      "answer": "Kör yılan",
+      "wrong": [
+       "Solucan",
+       "Karakurbağası",
+       "Su semenderi"
+      ]
+     },
+     "6QEZqn1XVrh6": {
+      "prompt": "Meşe ağacının meyvelerine ne denir?",
+      "answer": "Palamut",
+      "wrong": [
+       "Kestane",
+       "Kayın tohumu",
+       "Köknar kozalağı"
+      ]
+     },
+     "j19xu86Lhg5n": {
+      "prompt": "Bir örümceğin kaç bacağı vardır?",
+      "answer": "8",
+      "wrong": [
+       "6",
+       "4",
+       "10"
+      ]
+     },
+     "T9orgxCl1KNF": {
+      "prompt": "Bir kelebek hangi sırayla gelişir?",
+      "answer": "Yumurta → tırtıl → pupa → kelebek",
+      "wrong": [
+       "Yumurta → pupa → tırtıl → kelebek",
+       "Tırtıl → yumurta → pupa → kelebek",
+       "Pupa → yumurta → tırtıl → kelebek"
+      ]
+     },
+     "HcArAKX1X030": {
+      "prompt": "İsviçre ormanlarında en yaygın geniş yapraklı ağaç hangisidir?",
+      "answer": "Kayın",
+      "wrong": [
+       "Meşe",
+       "Akçaağaç",
+       "Ihlamur"
+      ]
+     },
+     "JQh2THE6pPGG": {
+      "prompt": "Sincap en çok ne yemeyi sever?",
+      "answer": "Kuruyemiş ve tohum",
+      "wrong": [
+       "Balık",
+       "Ot",
+       "Salyangoz"
+      ]
+     },
+     "T58sm6GqbQ5D": {
+      "prompt": "Topladığın yabani mantarları yemeden önce ne yaparsın?",
+      "answer": "Bir uzmana kontrol ettirirsin",
+      "wrong": [
+       "Çiğken tadına bakarsın",
+       "Sadece kırmızıları alırsın",
+       "Sabunla yıkarsın"
+      ]
+     },
+     "eYwpBHDyiYXh": {
+      "prompt": "Bir yetişkinin yaklaşık kaç kemiği vardır?",
+      "answer": "206",
+      "wrong": [
+       "26",
+       "50",
+       "1000"
+      ]
+     },
+     "wq1Xcu_X2ODW": {
+      "prompt": "Yiyecekler ilk önce nerede parçalanır?",
+      "answer": "Ağızda",
+      "wrong": [
+       "Midede",
+       "Bağırsakta",
+       "Karaciğerde"
+      ]
+     },
+     "0_gFI2KhkaxL": {
+      "prompt": "Hangi organlar kanı temizler ve idrar yapar?",
+      "answer": "Böbrekler",
+      "wrong": [
+       "Akciğerler",
+       "Kalp",
+       "Mide"
+      ]
+     },
+     "P7BqRJxVwJhQ": {
+      "prompt": "Okulda sabah teneffüsü için sağlıklı bir atıştırmalık hangisidir?",
+      "answer": "Bir elma",
+      "wrong": [
+       "Jelibon ayıcıklar",
+       "Cips",
+       "Bir çikolata"
+      ]
+     },
+     "0i9GBZtuS-xN": {
+      "prompt": "10 yaşındaki bir çocuğun her gece yaklaşık ne kadar uykuya ihtiyacı vardır?",
+      "answer": "Yaklaşık 10 saat",
+      "wrong": [
+       "Yaklaşık 4 saat",
+       "Yaklaşık 6 saat",
+       "Yaklaşık 16 saat"
+      ]
+     },
+     "5cTowhl7KIyd": {
+      "prompt": "Soğuk algınlığının yayılmasını en çok ne önler?",
+      "answer": "Elleri sabunla yıkamak",
+      "wrong": [
+       "Soğuk su içmek",
+       "Yüksek sesle şarkı söylemek",
+       "Pencereleri hiç açmamak"
+      ]
+     },
+     "FMqGwLEi_3W5": {
+      "prompt": "Hangi duyu organı dengemizi korumamıza yardım eder?",
+      "answer": "Kulak",
+      "wrong": [
+       "Burun",
+       "Dil",
+       "Saç"
+      ]
+     },
+     "Dh_eoLDSxQSu": {
+      "prompt": "En öndeki, ısırıp kopardığımız dişlere ne denir?",
+      "answer": "Kesici dişler",
+      "wrong": [
+       "Azı dişleri",
+       "Köpek dişleri",
+       "Akıl dişleri"
+      ]
+     },
+     "8X_0xcW_ccg7": {
+      "prompt": "Göz bebeği karanlıkta ne yapar?",
+      "answer": "Büyür",
+      "wrong": [
+       "Küçülür",
+       "Yeşile döner",
+       "Kaybolur"
+      ]
+     },
+     "4mpXGTXJRYX7": {
+      "prompt": "Bir çocuğun kalbi dinlenirken dakikada yaklaşık kaç kez atar?",
+      "answer": "Yaklaşık 80 kez",
+      "wrong": [
+       "Yaklaşık 8 kez",
+       "Yaklaşık 300 kez",
+       "Yaklaşık 1000 kez"
+      ]
+     },
+     "Qt3M2ypWeB62": {
+      "prompt": "Hangisi suyun üstünde yüzer?",
+      "answer": "Bir tahta parçası",
+      "wrong": [
+       "Bir taş",
+       "Demir bir çivi",
+       "Cam bir bilye"
+      ]
+     },
+     "h9Vezqm65OVi": {
+      "prompt": "Buz neden suyun üstünde yüzer?",
+      "answer": "Buz, aynı miktardaki sudan daha hafiftir",
+      "wrong": [
+       "Buz sudan daha sıcaktır",
+       "Buzun içinde küçük balıklar vardır",
+       "Buz mıknatıslıdır"
+      ]
+     },
+     "1604NpXhbUee": {
+      "prompt": "Hangi enerji kaynağı hiç tükenmez (yenilenebilirdir)?",
+      "answer": "Güneş",
+      "wrong": [
+       "Petrol",
+       "Kömür",
+       "Doğal gaz"
+      ]
+     },
+     "61MSWxo_iDig": {
+      "prompt": "İsviçre'de elektriğin çoğu neyle üretilir?",
+      "answer": "Su gücüyle",
+      "wrong": [
+       "Kömürle",
+       "Rüzgârla",
+       "Petrolle"
+      ]
+     },
+     "tNDWfZ732mbk": {
+      "prompt": "Oyun parkındaki hangi alet bir kaldıraçtır?",
+      "answer": "Tahterevalli",
+      "wrong": [
+       "Kaydırak",
+       "Kum havuzu",
+       "Tırmanma kulesi"
+      ]
+     },
+     "TOij8kNPFk9m": {
+      "prompt": "Prizdeki elektrik ne kadar tehlikelidir?",
+      "answer": "Öldürebilir",
+      "wrong": [
+       "Zararsızdır",
+       "Sadece gıdıklar",
+       "Sadece hayvanlar için tehlikelidir"
+      ]
+     },
+     "f2VOWLfY7htq": {
+      "prompt": "Uzayda neden bir patlama sesi duyamazsın?",
+      "answer": "Orada hava yoktur",
+      "wrong": [
+       "Orada çok soğuktur",
+       "Orada çok karanlıktır",
+       "Yıldızlar çok gürültülüdür"
+      ]
+     },
+     "nNav8NF1vBFI": {
+      "prompt": "Şimşeği neden gök gürültüsünü duymadan önce görürsün?",
+      "answer": "Işık sesten hızlıdır",
+      "wrong": [
+       "Gök gürültüsü bekler",
+       "Gözler gökyüzüne daha yakındır",
+       "Gök gürültüsü daha ağırdır"
+      ]
+     },
+     "f4TeqwopdAcT": {
+      "prompt": "Gökkuşağı için ne gerekir?",
+      "answer": "Güneş ışığı ve yağmur damlaları",
+      "wrong": [
+       "Ay ve kar",
+       "Sadece bulutlar",
+       "Rüzgâr ve karanlık"
+      ]
+     },
+     "FoLMIvTJI3v7": {
+      "prompt": "Hangi lamba en az elektrik harcar?",
+      "answer": "LED lamba",
+      "wrong": [
+       "Akkor ampul",
+       "Halojen lamba",
+       "Floresan tüp"
+      ]
+     },
+     "Y49H-CWV-D7a": {
+      "prompt": "Büyüteç ne yapar?",
+      "answer": "Nesneleri daha iri gösterir",
+      "wrong": [
+       "Nesneleri daha küçük gösterir",
+       "Nesneleri renkli yapar",
+       "Nesneleri daha sessiz yapar"
+      ]
+     },
+     "JofZWn0KQ0GI": {
+      "prompt": "Cam neyden yapılır?",
+      "answer": "Kumdan",
+      "wrong": [
+       "Tahtadan",
+       "Yünden",
+       "Petrolden"
+      ]
+     },
+     "Jl56rGPM8KvL": {
+      "prompt": "Artık yılda kaç gün vardır?",
+      "answer": "366",
+      "wrong": [
+       "365",
+       "360",
+       "400"
+      ]
+     },
+     "RxhipE8SE9oF": {
+      "prompt": "Dünya kendi etrafında bir kez dönmek için ne kadar zamana ihtiyaç duyar?",
+      "answer": "1 gün",
+      "wrong": [
+       "1 saat",
+       "1 hafta",
+       "1 yıl"
+      ]
+     },
+     "fKBxcde-qrcM": {
+      "prompt": "Bir dolunaydan diğerine yaklaşık ne kadar zaman geçer?",
+      "answer": "Yaklaşık 1 ay",
+      "wrong": [
+       "Yaklaşık 1 gün",
+       "Yaklaşık 1 hafta",
+       "Yaklaşık 1 yıl"
+      ]
+     },
+     "umNJt5u2u4ap": {
+      "prompt": "Güneş'ten başlayarak sayarsak Dünya kaçıncı gezegendir?",
+      "answer": "Üçüncü",
+      "wrong": [
+       "Birinci",
+       "Beşinci",
+       "Sekizinci"
+      ]
+     },
+     "kbUwbNkk29bO": {
+      "prompt": "Hangi gezegene \"kızıl gezegen\" denir?",
+      "answer": "Mars",
+      "wrong": [
+       "Venüs",
+       "Satürn",
+       "Neptün"
+      ]
+     },
+     "pL1ZtI-EEYAd": {
+      "prompt": "En ünlü halkaları olan gezegen hangisidir?",
+      "answer": "Satürn",
+      "wrong": [
+       "Mars",
+       "Merkür",
+       "Venüs"
+      ]
+     },
+     "NIX8kXA9T8kE": {
+      "prompt": "Hangi çağ önce geldi?",
+      "answer": "Taş Devri",
+      "wrong": [
+       "Roma dönemi",
+       "Orta Çağ",
+       "Yeni Çağ"
+      ]
+     },
+     "8XPVGNpDPWdJ": {
+      "prompt": "Federal Antlaşma'ya göre İsviçre Konfederasyonu hangi yıl kuruldu?",
+      "answer": "1291",
+      "wrong": [
+       "1515",
+       "1848",
+       "1991"
+      ]
+     },
+     "4HH5Uzg16BvA": {
+      "prompt": "Bu ittifakı hangi üç yer yaptı?",
+      "answer": "Uri, Schwyz ve Unterwalden",
+      "wrong": [
+       "Zürih, Bern ve Basel",
+       "Cenevre, Vaud ve Valais",
+       "Ticino, Graubünden ve Glarus"
+      ]
+     },
+     "NOMBrV6MoyD-": {
+      "prompt": "Orta Çağ'da kalelerde kim yaşardı?",
+      "answer": "Şövalyeler ve soylular",
+      "wrong": [
+       "Kazıklı köy halkı",
+       "Taş Devri avcıları",
+       "Astronotlar"
+      ]
+     },
+     "2-_c3rQ_xzw3": {
+      "prompt": "Zürih'te hangi kilisenin birbirinin aynı iki kulesi vardır?",
+      "answer": "Grossmünster",
+      "wrong": [
+       "Fraumünster",
+       "St. Peter",
+       "Predigerkirche"
+      ]
+     },
+     "_UxGEnMATFgG": {
+      "prompt": "Federal Konsey'in kaç üyesi vardır?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "9",
+       "26"
+      ]
+     },
+     "4mTe7H3eWSHs": {
+      "prompt": "İsviçre'de federal oylamalarda kaç yaşından itibaren oy kullanabilirsin?",
+      "answer": "18",
+      "wrong": [
+       "12",
+       "14",
+       "25"
+      ]
+     },
+     "iNZOdPmwuAlO": {
+      "prompt": "Yasak levhasının kenarı ne renktir?",
+      "answer": "Kırmızı",
+      "wrong": [
+       "Mavi",
+       "Yeşil",
+       "Sarı"
+      ]
+     },
+     "2kjkQ1OUjG6H": {
+      "prompt": "Trafiğe uygun bir bisiklette ne olmalıdır?",
+      "answer": "Fren, lamba ve zil",
+      "wrong": [
+       "Sepet",
+       "Bayrak",
+       "Destek tekerlekleri"
+      ]
+     },
+     "VLcnBEU22mho": {
+      "prompt": "Zürih şehrinin içme suyunun çoğu nereden gelir?",
+      "answer": "Zürih Gölü'nden",
+      "wrong": [
+       "Denizden",
+       "Konstanz Gölü'nden",
+       "Marketteki şişelerden"
+      ]
+     },
+     "CEk5oPy-HyxT": {
+      "prompt": "Yeşil atığa ne atılır?",
+      "answer": "Sebze kabukları",
+      "wrong": [
+       "Piller",
+       "Plastik poşetler",
+       "Cam şişeler"
+      ]
+     },
+     "LQFgeJA9giAv": {
+      "prompt": "Eski pilleri nereye götürürsün?",
+      "answer": "Mağazaya geri",
+      "wrong": [
+       "Çöpe",
+       "Komposta",
+       "Göle"
+      ]
+     },
+     "IcM4SSMuT9kD": {
+      "prompt": "Zürih şehrinde satın alman gereken çöp torbasının adı nedir?",
+      "answer": "Züri-Sack",
+      "wrong": [
+       "Limmat-Sack",
+       "See-Sack",
+       "Berg-Sack"
+      ]
+     },
+     "QO08c6F54gTX": {
+      "prompt": "Zürih kantonunun arması hangi renklerdedir?",
+      "answer": "Mavi ve beyaz",
+      "wrong": [
+       "Kırmızı ve beyaz",
+       "Siyah ve sarı",
+       "Yeşil ve kırmızı"
+      ]
+     },
+     "xnEVlrtwRe4m": {
+      "prompt": "Zürih şehrinde yaklaşık kaç kişi yaşar?",
+      "answer": "Yaklaşık 450.000",
+      "wrong": [
+       "Yaklaşık 45.000",
+       "Yaklaşık 1,5 milyon",
+       "Yaklaşık 9 milyon"
+      ]
+     },
+     "02AGnI_qW0xx": {
+      "prompt": "İsviçre'de yaklaşık kaç kişi yaşar?",
+      "answer": "Yaklaşık 9 milyon",
+      "wrong": [
+       "Yaklaşık 1 milyon",
+       "Yaklaşık 50 milyon",
+       "Yaklaşık 90 milyon"
+      ]
+     },
+     "T_x0HiCM1hNS": {
+      "prompt": "İsviçre'nin en yüksek dağı hangisidir?",
+      "answer": "Dufourspitze",
+      "wrong": [
+       "Matterhorn",
+       "Eiger",
+       "Jungfrau"
+      ]
+     },
+     "LOghCN-ilYUK": {
+      "prompt": "Yalnızca İsviçre'den geçen en uzun nehir hangisidir?",
+      "answer": "Aare",
+      "wrong": [
+       "Limmat",
+       "Ren",
+       "Reuss"
+      ]
+     },
+     "qK_VJglZ_dKb": {
+      "prompt": "Hangi kantonun Zürih kantonuyla sınırı yoktur?",
+      "answer": "Bern",
+      "wrong": [
+       "Aargau",
+       "Thurgau",
+       "Schwyz"
+      ]
+     },
+     "834pkC_CACYW": {
+      "prompt": "Zürih kantonu hangi ülkeyle sınır komşusudur?",
+      "answer": "Almanya",
+      "wrong": [
+       "İtalya",
+       "Fransa",
+       "Avusturya"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 4ª classe · Quiz 2",
+    "description": "60 domande per la 4ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-4-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "AAASMB9eUK6c": {
+      "prompt": "Quale animale mangia solo piante?",
+      "answer": "Il capriolo",
+      "wrong": [
+       "La volpe",
+       "La lince",
+       "Il lupo"
+      ]
+     },
+     "EiEumx_Fjr1D": {
+      "prompt": "Quale felino selvatico vive di nuovo nei boschi svizzeri?",
+      "answer": "La lince",
+      "wrong": [
+       "Il leone",
+       "La tigre",
+       "Il ghepardo"
+      ]
+     },
+     "Tf6kkaj8wSiJ": {
+      "prompt": "Come capisci l'età di un albero abbattuto?",
+      "answer": "Dagli anelli di crescita",
+      "wrong": [
+       "Dal colore della corteccia",
+       "Dal numero di foglie",
+       "Dalla lunghezza delle radici"
+      ]
+     },
+     "LxqC88wI5bFO": {
+      "prompt": "Con che cosa respirano i pesci?",
+      "answer": "Con le branchie",
+      "wrong": [
+       "Con i polmoni",
+       "Con le pinne",
+       "Con le squame"
+      ]
+     },
+     "xRF1mc9E4oQK": {
+      "prompt": "Quale animale è un anfibio?",
+      "answer": "La salamandra pezzata",
+      "wrong": [
+       "La lucertola",
+       "L'orbettino",
+       "La biscia dal collare"
+      ]
+     },
+     "ofTZ3g_kKqgZ": {
+      "prompt": "Quale animale è un rettile, anche se non ha zampe e non è un serpente?",
+      "answer": "L'orbettino",
+      "wrong": [
+       "Il lombrico",
+       "Il rospo",
+       "Il tritone"
+      ]
+     },
+     "6QEZqn1XVrh6": {
+      "prompt": "Come si chiamano i frutti della quercia?",
+      "answer": "Le ghiande",
+      "wrong": [
+       "Le castagne",
+       "Le faggiole",
+       "Le pigne di abete"
+      ]
+     },
+     "j19xu86Lhg5n": {
+      "prompt": "Quante zampe ha un ragno?",
+      "answer": "8",
+      "wrong": [
+       "6",
+       "4",
+       "10"
+      ]
+     },
+     "T9orgxCl1KNF": {
+      "prompt": "In che ordine si sviluppa una farfalla?",
+      "answer": "Uovo → bruco → crisalide → farfalla",
+      "wrong": [
+       "Uovo → crisalide → bruco → farfalla",
+       "Bruco → uovo → crisalide → farfalla",
+       "Crisalide → uovo → bruco → farfalla"
+      ]
+     },
+     "HcArAKX1X030": {
+      "prompt": "Quale latifoglia è la più diffusa nei boschi svizzeri?",
+      "answer": "Il faggio",
+      "wrong": [
+       "La quercia",
+       "L'acero",
+       "Il tiglio"
+      ]
+     },
+     "JQh2THE6pPGG": {
+      "prompt": "Che cosa mangia più volentieri lo scoiattolo?",
+      "answer": "Noci e semi",
+      "wrong": [
+       "Pesci",
+       "Erba",
+       "Lumache"
+      ]
+     },
+     "T58sm6GqbQ5D": {
+      "prompt": "Che cosa fai con i funghi che hai raccolto, prima di mangiarli?",
+      "answer": "Li fai controllare da un esperto",
+      "wrong": [
+       "Li assaggi crudi",
+       "Tieni solo quelli rossi",
+       "Li lavi con il sapone"
+      ]
+     },
+     "eYwpBHDyiYXh": {
+      "prompt": "Circa quante ossa ha un adulto?",
+      "answer": "206",
+      "wrong": [
+       "26",
+       "50",
+       "1000"
+      ]
+     },
+     "wq1Xcu_X2ODW": {
+      "prompt": "Dove viene sminuzzato per primo il cibo?",
+      "answer": "In bocca",
+      "wrong": [
+       "Nello stomaco",
+       "Nell'intestino",
+       "Nel fegato"
+      ]
+     },
+     "0_gFI2KhkaxL": {
+      "prompt": "Quali organi puliscono il sangue e producono l'urina?",
+      "answer": "I reni",
+      "wrong": [
+       "I polmoni",
+       "Il cuore",
+       "Lo stomaco"
+      ]
+     },
+     "P7BqRJxVwJhQ": {
+      "prompt": "Qual è una merenda sana per la ricreazione del mattino?",
+      "answer": "Una mela",
+      "wrong": [
+       "Orsetti gommosi",
+       "Patatine",
+       "Una barretta di cioccolato"
+      ]
+     },
+     "0i9GBZtuS-xN": {
+      "prompt": "Circa quante ore deve dormire ogni notte un bambino di 10 anni?",
+      "answer": "Circa 10 ore",
+      "wrong": [
+       "Circa 4 ore",
+       "Circa 6 ore",
+       "Circa 16 ore"
+      ]
+     },
+     "5cTowhl7KIyd": {
+      "prompt": "Che cosa aiuta di più a non diffondere i raffreddori?",
+      "answer": "Lavarsi le mani con il sapone",
+      "wrong": [
+       "Bere acqua fredda",
+       "Cantare forte",
+       "Non aprire mai le finestre"
+      ]
+     },
+     "FMqGwLEi_3W5": {
+      "prompt": "Quale organo di senso ci aiuta a mantenere l'equilibrio?",
+      "answer": "L'orecchio",
+      "wrong": [
+       "Il naso",
+       "La lingua",
+       "I capelli"
+      ]
+     },
+     "Dh_eoLDSxQSu": {
+      "prompt": "Come si chiamano i denti proprio davanti, con cui diamo i morsi?",
+      "answer": "Gli incisivi",
+      "wrong": [
+       "I molari",
+       "I canini",
+       "I denti del giudizio"
+      ]
+     },
+     "8X_0xcW_ccg7": {
+      "prompt": "Che cosa fa la pupilla al buio?",
+      "answer": "Diventa più grande",
+      "wrong": [
+       "Diventa più piccola",
+       "Diventa verde",
+       "Sparisce"
+      ]
+     },
+     "4mpXGTXJRYX7": {
+      "prompt": "Circa quante volte al minuto batte il cuore di un bambino a riposo?",
+      "answer": "Circa 80 volte",
+      "wrong": [
+       "Circa 8 volte",
+       "Circa 300 volte",
+       "Circa 1000 volte"
+      ]
+     },
+     "Qt3M2ypWeB62": {
+      "prompt": "Che cosa galleggia sull'acqua?",
+      "answer": "Un pezzo di legno",
+      "wrong": [
+       "Un sasso",
+       "Un chiodo di ferro",
+       "Una biglia di vetro"
+      ]
+     },
+     "h9Vezqm65OVi": {
+      "prompt": "Perché il ghiaccio galleggia sull'acqua?",
+      "answer": "Il ghiaccio è più leggero della stessa quantità d'acqua",
+      "wrong": [
+       "Il ghiaccio è più caldo dell'acqua",
+       "Nel ghiaccio ci sono dei pesciolini",
+       "Il ghiaccio è magnetico"
+      ]
+     },
+     "1604NpXhbUee": {
+      "prompt": "Quale fonte di energia non si esaurisce mai (è rinnovabile)?",
+      "answer": "Il sole",
+      "wrong": [
+       "Il petrolio",
+       "Il carbone",
+       "Il gas naturale"
+      ]
+     },
+     "61MSWxo_iDig": {
+      "prompt": "Con che cosa si produce la maggior parte della corrente in Svizzera?",
+      "answer": "Con la forza dell'acqua",
+      "wrong": [
+       "Con il carbone",
+       "Con il vento",
+       "Con il petrolio"
+      ]
+     },
+     "tNDWfZ732mbk": {
+      "prompt": "Quale gioco del parco giochi è una leva?",
+      "answer": "L'altalena a bilico",
+      "wrong": [
+       "Lo scivolo",
+       "La sabbiera",
+       "La struttura per arrampicarsi"
+      ]
+     },
+     "TOij8kNPFk9m": {
+      "prompt": "Quanto è pericolosa la corrente della presa?",
+      "answer": "Può uccidere",
+      "wrong": [
+       "È innocua",
+       "Fa solo il solletico",
+       "È pericolosa solo per gli animali"
+      ]
+     },
+     "f2VOWLfY7htq": {
+      "prompt": "Perché nello spazio non si sente nessun botto?",
+      "answer": "Lì non c'è aria",
+      "wrong": [
+       "Lì fa troppo freddo",
+       "Lì è troppo buio",
+       "Le stelle fanno troppo rumore"
+      ]
+     },
+     "nNav8NF1vBFI": {
+      "prompt": "Perché vedi il lampo prima di sentire il tuono?",
+      "answer": "La luce è più veloce del suono",
+      "wrong": [
+       "Il tuono aspetta",
+       "Gli occhi sono più vicini al cielo",
+       "Il tuono è più pesante"
+      ]
+     },
+     "f4TeqwopdAcT": {
+      "prompt": "Che cosa serve per un arcobaleno?",
+      "answer": "Sole e gocce di pioggia",
+      "wrong": [
+       "La luna e la neve",
+       "Solo nuvole",
+       "Vento e buio"
+      ]
+     },
+     "FoLMIvTJI3v7": {
+      "prompt": "Quale lampada consuma meno corrente?",
+      "answer": "La lampada LED",
+      "wrong": [
+       "La lampadina a incandescenza",
+       "La lampada alogena",
+       "Il tubo fluorescente"
+      ]
+     },
+     "Y49H-CWV-D7a": {
+      "prompt": "Che cosa fa una lente d'ingrandimento?",
+      "answer": "Fa sembrare le cose più grosse",
+      "wrong": [
+       "Fa sembrare le cose più piccole",
+       "Colora le cose",
+       "Rende le cose più silenziose"
+      ]
+     },
+     "JofZWn0KQ0GI": {
+      "prompt": "Da che cosa si fa il vetro?",
+      "answer": "Dalla sabbia",
+      "wrong": [
+       "Dal legno",
+       "Dalla lana",
+       "Dal petrolio"
+      ]
+     },
+     "Jl56rGPM8KvL": {
+      "prompt": "Quanti giorni ha un anno bisestile?",
+      "answer": "366",
+      "wrong": [
+       "365",
+       "360",
+       "400"
+      ]
+     },
+     "RxhipE8SE9oF": {
+      "prompt": "Quanto tempo impiega la Terra a girare una volta su sé stessa?",
+      "answer": "1 giorno",
+      "wrong": [
+       "1 ora",
+       "1 settimana",
+       "1 anno"
+      ]
+     },
+     "fKBxcde-qrcM": {
+      "prompt": "Circa quanto tempo passa da una luna piena alla successiva?",
+      "answer": "Circa 1 mese",
+      "wrong": [
+       "Circa 1 giorno",
+       "Circa 1 settimana",
+       "Circa 1 anno"
+      ]
+     },
+     "umNJt5u2u4ap": {
+      "prompt": "Contando i pianeti dal sole, che posto occupa la Terra?",
+      "answer": "Il terzo",
+      "wrong": [
+       "Il primo",
+       "Il quinto",
+       "L'ottavo"
+      ]
+     },
+     "kbUwbNkk29bO": {
+      "prompt": "Quale pianeta è chiamato «il pianeta rosso»?",
+      "answer": "Marte",
+      "wrong": [
+       "Venere",
+       "Saturno",
+       "Nettuno"
+      ]
+     },
+     "pL1ZtI-EEYAd": {
+      "prompt": "Quale pianeta ha gli anelli più famosi?",
+      "answer": "Saturno",
+      "wrong": [
+       "Marte",
+       "Mercurio",
+       "Venere"
+      ]
+     },
+     "NIX8kXA9T8kE": {
+      "prompt": "Quale epoca è venuta per prima?",
+      "answer": "L'età della pietra",
+      "wrong": [
+       "L'epoca romana",
+       "Il Medioevo",
+       "L'età moderna"
+      ]
+     },
+     "8XPVGNpDPWdJ": {
+      "prompt": "Secondo il Patto federale, in che anno fu fondata la Confederazione svizzera?",
+      "answer": "1291",
+      "wrong": [
+       "1515",
+       "1848",
+       "1991"
+      ]
+     },
+     "4HH5Uzg16BvA": {
+      "prompt": "Quali tre luoghi conclusero quell'alleanza?",
+      "answer": "Uri, Svitto e Untervaldo",
+      "wrong": [
+       "Zurigo, Berna e Basilea",
+       "Ginevra, Vaud e Vallese",
+       "Ticino, Grigioni e Glarona"
+      ]
+     },
+     "NOMBrV6MoyD-": {
+      "prompt": "Chi abitava nei castelli nel Medioevo?",
+      "answer": "I cavalieri e i nobili",
+      "wrong": [
+       "Gli abitanti delle palafitte",
+       "I cacciatori dell'età della pietra",
+       "Gli astronauti"
+      ]
+     },
+     "2-_c3rQ_xzw3": {
+      "prompt": "Quale chiesa di Zurigo ha due torri uguali?",
+      "answer": "Il Grossmünster",
+      "wrong": [
+       "Il Fraumünster",
+       "San Pietro",
+       "La Predigerkirche"
+      ]
+     },
+     "_UxGEnMATFgG": {
+      "prompt": "Quanti membri ha il Consiglio federale?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "9",
+       "26"
+      ]
+     },
+     "4mTe7H3eWSHs": {
+      "prompt": "Da che età puoi votare nelle votazioni federali in Svizzera?",
+      "answer": "18",
+      "wrong": [
+       "12",
+       "14",
+       "25"
+      ]
+     },
+     "iNZOdPmwuAlO": {
+      "prompt": "Di che colore è il bordo di un cartello di divieto?",
+      "answer": "Rosso",
+      "wrong": [
+       "Blu",
+       "Verde",
+       "Giallo"
+      ]
+     },
+     "2kjkQ1OUjG6H": {
+      "prompt": "Che cosa serve a una bici per circolare in sicurezza?",
+      "answer": "Freni, luci e campanello",
+      "wrong": [
+       "Un cestino",
+       "Una bandierina",
+       "Le rotelle"
+      ]
+     },
+     "VLcnBEU22mho": {
+      "prompt": "Da dove viene la maggior parte dell'acqua potabile della città di Zurigo?",
+      "answer": "Dal lago di Zurigo",
+      "wrong": [
+       "Dal mare",
+       "Dal lago di Costanza",
+       "Dalle bottiglie del negozio"
+      ]
+     },
+     "CEk5oPy-HyxT": {
+      "prompt": "Che cosa va negli scarti vegetali?",
+      "answer": "Le bucce di verdura",
+      "wrong": [
+       "Le pile",
+       "I sacchetti di plastica",
+       "Le bottiglie di vetro"
+      ]
+     },
+     "LQFgeJA9giAv": {
+      "prompt": "Dove porti le pile vecchie?",
+      "answer": "Di nuovo in negozio",
+      "wrong": [
+       "Nella spazzatura",
+       "Nel compost",
+       "Nel lago"
+      ]
+     },
+     "IcM4SSMuT9kD": {
+      "prompt": "Come si chiama il sacco della spazzatura che devi comprare nella città di Zurigo?",
+      "answer": "Züri-Sack",
+      "wrong": [
+       "Limmat-Sack",
+       "See-Sack",
+       "Berg-Sack"
+      ]
+     },
+     "QO08c6F54gTX": {
+      "prompt": "Quali sono i colori dello stemma del Canton Zurigo?",
+      "answer": "Blu e bianco",
+      "wrong": [
+       "Rosso e bianco",
+       "Nero e giallo",
+       "Verde e rosso"
+      ]
+     },
+     "xnEVlrtwRe4m": {
+      "prompt": "Circa quante persone vivono nella città di Zurigo?",
+      "answer": "Circa 450 000",
+      "wrong": [
+       "Circa 45 000",
+       "Circa 1,5 milioni",
+       "Circa 9 milioni"
+      ]
+     },
+     "02AGnI_qW0xx": {
+      "prompt": "Circa quante persone vivono in Svizzera?",
+      "answer": "Circa 9 milioni",
+      "wrong": [
+       "Circa 1 milione",
+       "Circa 50 milioni",
+       "Circa 90 milioni"
+      ]
+     },
+     "T_x0HiCM1hNS": {
+      "prompt": "Qual è la montagna più alta della Svizzera?",
+      "answer": "La Punta Dufour",
+      "wrong": [
+       "Il Cervino",
+       "L'Eiger",
+       "La Jungfrau"
+      ]
+     },
+     "LOghCN-ilYUK": {
+      "prompt": "Qual è il fiume più lungo che scorre solo in Svizzera?",
+      "answer": "L'Aar",
+      "wrong": [
+       "La Limmat",
+       "Il Reno",
+       "La Reuss"
+      ]
+     },
+     "qK_VJglZ_dKb": {
+      "prompt": "Quale cantone non confina con il Canton Zurigo?",
+      "answer": "Berna",
+      "wrong": [
+       "Argovia",
+       "Turgovia",
+       "Svitto"
+      ]
+     },
+     "834pkC_CACYW": {
+      "prompt": "Con quale Paese confina il Canton Zurigo?",
+      "answer": "La Germania",
+      "wrong": [
+       "L'Italia",
+       "La Francia",
+       "L'Austria"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 4.º curso · Quiz 2",
+    "description": "60 preguntas para el 4.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-4-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "AAASMB9eUK6c": {
+      "prompt": "¿Qué animal come solo plantas?",
+      "answer": "El corzo",
+      "wrong": [
+       "El zorro",
+       "El lince",
+       "El lobo"
+      ]
+     },
+     "EiEumx_Fjr1D": {
+      "prompt": "¿Qué felino salvaje vuelve a vivir en los bosques suizos?",
+      "answer": "El lince",
+      "wrong": [
+       "El león",
+       "El tigre",
+       "El guepardo"
+      ]
+     },
+     "Tf6kkaj8wSiJ": {
+      "prompt": "¿Cómo puedes saber la edad de un árbol talado?",
+      "answer": "Por sus anillos de crecimiento",
+      "wrong": [
+       "Por el color de la corteza",
+       "Por el número de hojas",
+       "Por la longitud de las raíces"
+      ]
+     },
+     "LxqC88wI5bFO": {
+      "prompt": "¿Con qué respiran los peces?",
+      "answer": "Con branquias",
+      "wrong": [
+       "Con pulmones",
+       "Con las aletas",
+       "Con las escamas"
+      ]
+     },
+     "xRF1mc9E4oQK": {
+      "prompt": "¿Qué animal es un anfibio?",
+      "answer": "La salamandra común",
+      "wrong": [
+       "El lagarto",
+       "El lución",
+       "La culebra de collar"
+      ]
+     },
+     "ofTZ3g_kKqgZ": {
+      "prompt": "¿Qué animal es un reptil, aunque no tiene patas y no es una serpiente?",
+      "answer": "El lución",
+      "wrong": [
+       "La lombriz",
+       "El sapo",
+       "El tritón"
+      ]
+     },
+     "6QEZqn1XVrh6": {
+      "prompt": "¿Cómo se llaman los frutos del roble?",
+      "answer": "Bellotas",
+      "wrong": [
+       "Castañas",
+       "Hayucos",
+       "Piñas de abeto"
+      ]
+     },
+     "j19xu86Lhg5n": {
+      "prompt": "¿Cuántas patas tiene una araña?",
+      "answer": "8",
+      "wrong": [
+       "6",
+       "4",
+       "10"
+      ]
+     },
+     "T9orgxCl1KNF": {
+      "prompt": "¿En qué orden se desarrolla una mariposa?",
+      "answer": "Huevo → oruga → crisálida → mariposa",
+      "wrong": [
+       "Huevo → crisálida → oruga → mariposa",
+       "Oruga → huevo → crisálida → mariposa",
+       "Crisálida → huevo → oruga → mariposa"
+      ]
+     },
+     "HcArAKX1X030": {
+      "prompt": "¿Qué árbol de hoja ancha es el más común en los bosques suizos?",
+      "answer": "El haya",
+      "wrong": [
+       "El roble",
+       "El arce",
+       "El tilo"
+      ]
+     },
+     "JQh2THE6pPGG": {
+      "prompt": "¿Qué es lo que más le gusta comer a una ardilla?",
+      "answer": "Nueces y semillas",
+      "wrong": [
+       "Pescado",
+       "Hierba",
+       "Caracoles"
+      ]
+     },
+     "T58sm6GqbQ5D": {
+      "prompt": "¿Qué haces con las setas silvestres que recogiste antes de comerlas?",
+      "answer": "Las llevas a un experto para que las revise",
+      "wrong": [
+       "Las pruebas crudas",
+       "Te quedas solo con las rojas",
+       "Las lavas con jabón"
+      ]
+     },
+     "eYwpBHDyiYXh": {
+      "prompt": "¿Cuántos huesos tiene un adulto, más o menos?",
+      "answer": "206",
+      "wrong": [
+       "26",
+       "50",
+       "1000"
+      ]
+     },
+     "wq1Xcu_X2ODW": {
+      "prompt": "¿Dónde se tritura primero la comida?",
+      "answer": "En la boca",
+      "wrong": [
+       "En el estómago",
+       "En el intestino",
+       "En el hígado"
+      ]
+     },
+     "0_gFI2KhkaxL": {
+      "prompt": "¿Qué órganos limpian la sangre y producen la orina?",
+      "answer": "Los riñones",
+      "wrong": [
+       "Los pulmones",
+       "El corazón",
+       "El estómago"
+      ]
+     },
+     "P7BqRJxVwJhQ": {
+      "prompt": "¿Cuál es un tentempié sano para el recreo de la mañana?",
+      "answer": "Una manzana",
+      "wrong": [
+       "Ositos de goma",
+       "Papas fritas de bolsa",
+       "Una barrita de chocolate"
+      ]
+     },
+     "0i9GBZtuS-xN": {
+      "prompt": "¿Cuánto tiene que dormir cada noche, más o menos, un niño de 10 años?",
+      "answer": "Unas 10 horas",
+      "wrong": [
+       "Unas 4 horas",
+       "Unas 6 horas",
+       "Unas 16 horas"
+      ]
+     },
+     "5cTowhl7KIyd": {
+      "prompt": "¿Qué ayuda más a que los resfriados no se contagien?",
+      "answer": "Lavarse las manos con jabón",
+      "wrong": [
+       "Beber agua fría",
+       "Cantar fuerte",
+       "No abrir nunca las ventanas"
+      ]
+     },
+     "FMqGwLEi_3W5": {
+      "prompt": "¿Qué órgano de los sentidos nos ayuda a mantener el equilibrio?",
+      "answer": "El oído",
+      "wrong": [
+       "La nariz",
+       "La lengua",
+       "El pelo"
+      ]
+     },
+     "Dh_eoLDSxQSu": {
+      "prompt": "¿Cómo se llaman los dientes de delante del todo, con los que mordemos?",
+      "answer": "Los incisivos",
+      "wrong": [
+       "Los molares",
+       "Los colmillos",
+       "Las muelas del juicio"
+      ]
+     },
+     "8X_0xcW_ccg7": {
+      "prompt": "¿Qué hace la pupila en la oscuridad?",
+      "answer": "Se hace más grande",
+      "wrong": [
+       "Se hace más pequeña",
+       "Se vuelve verde",
+       "Desaparece"
+      ]
+     },
+     "4mpXGTXJRYX7": {
+      "prompt": "¿Cuántas veces por minuto late, más o menos, el corazón de un niño en reposo?",
+      "answer": "Unas 80 veces",
+      "wrong": [
+       "Unas 8 veces",
+       "Unas 300 veces",
+       "Unas 1000 veces"
+      ]
+     },
+     "Qt3M2ypWeB62": {
+      "prompt": "¿Qué flota en el agua?",
+      "answer": "Un trozo de madera",
+      "wrong": [
+       "Una piedra",
+       "Un clavo de hierro",
+       "Una canica de vidrio"
+      ]
+     },
+     "h9Vezqm65OVi": {
+      "prompt": "¿Por qué el hielo flota en el agua?",
+      "answer": "El hielo pesa menos que la misma cantidad de agua",
+      "wrong": [
+       "El hielo está más caliente que el agua",
+       "Hay pececitos en el hielo",
+       "El hielo es magnético"
+      ]
+     },
+     "1604NpXhbUee": {
+      "prompt": "¿Qué fuente de energía no se acaba nunca (es renovable)?",
+      "answer": "El sol",
+      "wrong": [
+       "El petróleo",
+       "El carbón",
+       "El gas natural"
+      ]
+     },
+     "61MSWxo_iDig": {
+      "prompt": "¿Con qué se produce la mayor parte de la electricidad de Suiza?",
+      "answer": "Con la fuerza del agua",
+      "wrong": [
+       "Con carbón",
+       "Con viento",
+       "Con petróleo"
+      ]
+     },
+     "tNDWfZ732mbk": {
+      "prompt": "¿Qué juego del parque infantil es una palanca?",
+      "answer": "El balancín",
+      "wrong": [
+       "El tobogán",
+       "El arenero",
+       "La estructura para trepar"
+      ]
+     },
+     "TOij8kNPFk9m": {
+      "prompt": "¿Qué peligro tiene la electricidad de un enchufe?",
+      "answer": "Puede matar",
+      "wrong": [
+       "Es inofensiva",
+       "Solo hace cosquillas",
+       "Solo es peligrosa para los animales"
+      ]
+     },
+     "f2VOWLfY7htq": {
+      "prompt": "¿Por qué no se oye ninguna explosión en el espacio?",
+      "answer": "Allí no hay aire",
+      "wrong": [
+       "Allí hace demasiado frío",
+       "Allí está demasiado oscuro",
+       "Las estrellas hacen demasiado ruido"
+      ]
+     },
+     "nNav8NF1vBFI": {
+      "prompt": "¿Por qué ves el relámpago antes de oír el trueno?",
+      "answer": "La luz es más rápida que el sonido",
+      "wrong": [
+       "El trueno espera",
+       "Los ojos están más cerca del cielo",
+       "El trueno pesa más"
+      ]
+     },
+     "f4TeqwopdAcT": {
+      "prompt": "¿Qué hace falta para un arcoíris?",
+      "answer": "Sol y gotas de lluvia",
+      "wrong": [
+       "La luna y nieve",
+       "Solo nubes",
+       "Viento y oscuridad"
+      ]
+     },
+     "FoLMIvTJI3v7": {
+      "prompt": "¿Qué lámpara gasta menos electricidad?",
+      "answer": "La lámpara LED",
+      "wrong": [
+       "La bombilla incandescente",
+       "La lámpara halógena",
+       "El tubo fluorescente"
+      ]
+     },
+     "Y49H-CWV-D7a": {
+      "prompt": "¿Qué hace una lupa?",
+      "answer": "Muestra las cosas más grandes",
+      "wrong": [
+       "Muestra las cosas más pequeñas",
+       "Pone las cosas de colores",
+       "Hace las cosas más silenciosas"
+      ]
+     },
+     "JofZWn0KQ0GI": {
+      "prompt": "¿De qué se hace el vidrio?",
+      "answer": "De arena",
+      "wrong": [
+       "De madera",
+       "De lana",
+       "De petróleo"
+      ]
+     },
+     "Jl56rGPM8KvL": {
+      "prompt": "¿Cuántos días tiene un año bisiesto?",
+      "answer": "366",
+      "wrong": [
+       "365",
+       "360",
+       "400"
+      ]
+     },
+     "RxhipE8SE9oF": {
+      "prompt": "¿Cuánto tarda la Tierra en girar una vez sobre sí misma?",
+      "answer": "1 día",
+      "wrong": [
+       "1 hora",
+       "1 semana",
+       "1 año"
+      ]
+     },
+     "fKBxcde-qrcM": {
+      "prompt": "¿Cuánto tiempo pasa de una luna llena a la siguiente?",
+      "answer": "Cerca de 1 mes",
+      "wrong": [
+       "Cerca de 1 día",
+       "Cerca de 1 semana",
+       "Cerca de 1 año"
+      ]
+     },
+     "umNJt5u2u4ap": {
+      "prompt": "Contando desde el sol, ¿qué número de planeta es la Tierra?",
+      "answer": "El tercero",
+      "wrong": [
+       "El primero",
+       "El quinto",
+       "El octavo"
+      ]
+     },
+     "kbUwbNkk29bO": {
+      "prompt": "¿A qué planeta se le llama «el planeta rojo»?",
+      "answer": "Marte",
+      "wrong": [
+       "Venus",
+       "Saturno",
+       "Neptuno"
+      ]
+     },
+     "pL1ZtI-EEYAd": {
+      "prompt": "¿Qué planeta tiene los anillos más famosos?",
+      "answer": "Saturno",
+      "wrong": [
+       "Marte",
+       "Mercurio",
+       "Venus"
+      ]
+     },
+     "NIX8kXA9T8kE": {
+      "prompt": "¿Qué época fue la primera?",
+      "answer": "La Edad de Piedra",
+      "wrong": [
+       "La época romana",
+       "La Edad Media",
+       "La Edad Moderna"
+      ]
+     },
+     "8XPVGNpDPWdJ": {
+      "prompt": "Según la Carta Federal, ¿en qué año se fundó la Confederación Suiza?",
+      "answer": "1291",
+      "wrong": [
+       "1515",
+       "1848",
+       "1991"
+      ]
+     },
+     "4HH5Uzg16BvA": {
+      "prompt": "¿Qué tres lugares firmaron esa alianza?",
+      "answer": "Uri, Schwyz y Unterwalden",
+      "wrong": [
+       "Zúrich, Berna y Basilea",
+       "Ginebra, Vaud y Valais",
+       "Tesino, Grisones y Glaris"
+      ]
+     },
+     "NOMBrV6MoyD-": {
+      "prompt": "¿Quién vivía en los castillos en la Edad Media?",
+      "answer": "Los caballeros y los nobles",
+      "wrong": [
+       "Los habitantes de los palafitos",
+       "Los cazadores de la Edad de Piedra",
+       "Los astronautas"
+      ]
+     },
+     "2-_c3rQ_xzw3": {
+      "prompt": "¿Qué iglesia de Zúrich tiene dos torres iguales?",
+      "answer": "El Grossmünster",
+      "wrong": [
+       "El Fraumünster",
+       "San Pedro",
+       "La Predigerkirche"
+      ]
+     },
+     "_UxGEnMATFgG": {
+      "prompt": "¿Cuántos miembros tiene el Consejo Federal?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "9",
+       "26"
+      ]
+     },
+     "4mTe7H3eWSHs": {
+      "prompt": "¿A partir de qué edad puedes votar en las votaciones federales de Suiza?",
+      "answer": "18",
+      "wrong": [
+       "12",
+       "14",
+       "25"
+      ]
+     },
+     "iNZOdPmwuAlO": {
+      "prompt": "¿De qué color es el borde de una señal de prohibición?",
+      "answer": "Rojo",
+      "wrong": [
+       "Azul",
+       "Verde",
+       "Amarillo"
+      ]
+     },
+     "2kjkQ1OUjG6H": {
+      "prompt": "¿Qué necesita una bici para circular con seguridad?",
+      "answer": "Frenos, luces y timbre",
+      "wrong": [
+       "Una cesta",
+       "Una bandera",
+       "Rueditas de apoyo"
+      ]
+     },
+     "VLcnBEU22mho": {
+      "prompt": "¿De dónde viene la mayor parte del agua potable de la ciudad de Zúrich?",
+      "answer": "Del lago de Zúrich",
+      "wrong": [
+       "Del mar",
+       "Del lago de Constanza",
+       "De botellas de la tienda"
+      ]
+     },
+     "CEk5oPy-HyxT": {
+      "prompt": "¿Qué va en el contenedor de residuos orgánicos?",
+      "answer": "Las cáscaras de verduras",
+      "wrong": [
+       "Las pilas",
+       "Las bolsas de plástico",
+       "Las botellas de vidrio"
+      ]
+     },
+     "LQFgeJA9giAv": {
+      "prompt": "¿Adónde llevas las pilas viejas?",
+      "answer": "De vuelta a la tienda",
+      "wrong": [
+       "A la basura",
+       "Al compost",
+       "Al lago"
+      ]
+     },
+     "IcM4SSMuT9kD": {
+      "prompt": "¿Cómo se llama la bolsa de basura que tienes que comprar en la ciudad de Zúrich?",
+      "answer": "Züri-Sack",
+      "wrong": [
+       "Limmat-Sack",
+       "See-Sack",
+       "Berg-Sack"
+      ]
+     },
+     "QO08c6F54gTX": {
+      "prompt": "¿De qué colores es el escudo del cantón de Zúrich?",
+      "answer": "Azul y blanco",
+      "wrong": [
+       "Rojo y blanco",
+       "Negro y amarillo",
+       "Verde y rojo"
+      ]
+     },
+     "xnEVlrtwRe4m": {
+      "prompt": "¿Cuántas personas viven, más o menos, en la ciudad de Zúrich?",
+      "answer": "Cerca de 450 000",
+      "wrong": [
+       "Cerca de 45 000",
+       "Cerca de 1,5 millones",
+       "Cerca de 9 millones"
+      ]
+     },
+     "02AGnI_qW0xx": {
+      "prompt": "¿Cuántas personas viven, más o menos, en Suiza?",
+      "answer": "Cerca de 9 millones",
+      "wrong": [
+       "Cerca de 1 millón",
+       "Cerca de 50 millones",
+       "Cerca de 90 millones"
+      ]
+     },
+     "T_x0HiCM1hNS": {
+      "prompt": "¿Cuál es la montaña más alta de Suiza?",
+      "answer": "El pico Dufour",
+      "wrong": [
+       "El Cervino",
+       "El Eiger",
+       "El Jungfrau"
+      ]
+     },
+     "LOghCN-ilYUK": {
+      "prompt": "¿Cuál es el río más largo que corre solo por Suiza?",
+      "answer": "El Aar",
+      "wrong": [
+       "El Limmat",
+       "El Rin",
+       "El Reuss"
+      ]
+     },
+     "qK_VJglZ_dKb": {
+      "prompt": "¿Qué cantón no limita con el cantón de Zúrich?",
+      "answer": "Berna",
+      "wrong": [
+       "Argovia",
+       "Turgovia",
+       "Schwyz"
+      ]
+     },
+     "834pkC_CACYW": {
+      "prompt": "¿Con qué país limita el cantón de Zúrich?",
+      "answer": "Alemania",
+      "wrong": [
+       "Italia",
+       "Francia",
+       "Austria"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 4 класс · Викторина 2",
+    "description": "60 вопросов для 4 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-4-2-quiz": "Викторина 2"
+    },
+    "cards": {
+     "AAASMB9eUK6c": {
+      "prompt": "Какое животное ест только растения?",
+      "answer": "Косуля",
+      "wrong": [
+       "Лиса",
+       "Рысь",
+       "Волк"
+      ]
+     },
+     "EiEumx_Fjr1D": {
+      "prompt": "Какая дикая кошка снова живёт в лесах Швейцарии?",
+      "answer": "Рысь",
+      "wrong": [
+       "Лев",
+       "Тигр",
+       "Гепард"
+      ]
+     },
+     "Tf6kkaj8wSiJ": {
+      "prompt": "Как узнать возраст срубленного дерева?",
+      "answer": "По годичным кольцам",
+      "wrong": [
+       "По цвету коры",
+       "По числу листьев",
+       "По длине корней"
+      ]
+     },
+     "LxqC88wI5bFO": {
+      "prompt": "Чем дышат рыбы?",
+      "answer": "Жабрами",
+      "wrong": [
+       "Лёгкими",
+       "Плавниками",
+       "Чешуёй"
+      ]
+     },
+     "xRF1mc9E4oQK": {
+      "prompt": "Какое животное относится к земноводным?",
+      "answer": "Огненная саламандра",
+      "wrong": [
+       "Ящерица",
+       "Веретеница",
+       "Уж"
+      ]
+     },
+     "ofTZ3g_kKqgZ": {
+      "prompt": "Какое животное относится к пресмыкающимся, хотя у него нет ног и оно не змея?",
+      "answer": "Веретеница",
+      "wrong": [
+       "Дождевой червь",
+       "Жаба",
+       "Тритон"
+      ]
+     },
+     "6QEZqn1XVrh6": {
+      "prompt": "Как называются плоды дуба?",
+      "answer": "Жёлуди",
+      "wrong": [
+       "Каштаны",
+       "Буковые орешки",
+       "Еловые шишки"
+      ]
+     },
+     "j19xu86Lhg5n": {
+      "prompt": "Сколько ног у паука?",
+      "answer": "8",
+      "wrong": [
+       "6",
+       "4",
+       "10"
+      ]
+     },
+     "T9orgxCl1KNF": {
+      "prompt": "В каком порядке развивается бабочка?",
+      "answer": "Яйцо → гусеница → куколка → бабочка",
+      "wrong": [
+       "Яйцо → куколка → гусеница → бабочка",
+       "Гусеница → яйцо → куколка → бабочка",
+       "Куколка → яйцо → гусеница → бабочка"
+      ]
+     },
+     "HcArAKX1X030": {
+      "prompt": "Какое лиственное дерево чаще всего встречается в швейцарских лесах?",
+      "answer": "Бук",
+      "wrong": [
+       "Дуб",
+       "Клён",
+       "Липа"
+      ]
+     },
+     "JQh2THE6pPGG": {
+      "prompt": "Что белка любит есть больше всего?",
+      "answer": "Орехи и семена",
+      "wrong": [
+       "Рыбу",
+       "Траву",
+       "Улиток"
+      ]
+     },
+     "T58sm6GqbQ5D": {
+      "prompt": "Что нужно сделать с собранными грибами, прежде чем их есть?",
+      "answer": "Показать их специалисту",
+      "wrong": [
+       "Попробовать их сырыми",
+       "Оставить только красные",
+       "Помыть их с мылом"
+      ]
+     },
+     "eYwpBHDyiYXh": {
+      "prompt": "Сколько примерно костей у взрослого человека?",
+      "answer": "206",
+      "wrong": [
+       "26",
+       "50",
+       "1000"
+      ]
+     },
+     "wq1Xcu_X2ODW": {
+      "prompt": "Где пища сначала измельчается?",
+      "answer": "Во рту",
+      "wrong": [
+       "В желудке",
+       "В кишечнике",
+       "В печени"
+      ]
+     },
+     "0_gFI2KhkaxL": {
+      "prompt": "Какие органы очищают кровь и вырабатывают мочу?",
+      "answer": "Почки",
+      "wrong": [
+       "Лёгкие",
+       "Сердце",
+       "Желудок"
+      ]
+     },
+     "P7BqRJxVwJhQ": {
+      "prompt": "Какой перекус полезен на утренней перемене в школе?",
+      "answer": "Яблоко",
+      "wrong": [
+       "Мармеладные мишки",
+       "Чипсы",
+       "Шоколадный батончик"
+      ]
+     },
+     "0i9GBZtuS-xN": {
+      "prompt": "Сколько примерно сна нужно каждую ночь ребёнку 10 лет?",
+      "answer": "Около 10 часов",
+      "wrong": [
+       "Около 4 часов",
+       "Около 6 часов",
+       "Около 16 часов"
+      ]
+     },
+     "5cTowhl7KIyd": {
+      "prompt": "Что лучше всего помогает, чтобы простуда не распространялась?",
+      "answer": "Мыть руки с мылом",
+      "wrong": [
+       "Пить холодную воду",
+       "Громко петь",
+       "Никогда не открывать окна"
+      ]
+     },
+     "FMqGwLEi_3W5": {
+      "prompt": "Какой орган чувств помогает нам держать равновесие?",
+      "answer": "Ухо",
+      "wrong": [
+       "Нос",
+       "Язык",
+       "Волосы"
+      ]
+     },
+     "Dh_eoLDSxQSu": {
+      "prompt": "Как называются самые передние зубы, которыми мы откусываем?",
+      "answer": "Резцы",
+      "wrong": [
+       "Коренные зубы",
+       "Клыки",
+       "Зубы мудрости"
+      ]
+     },
+     "8X_0xcW_ccg7": {
+      "prompt": "Что делает зрачок в темноте?",
+      "answer": "Становится больше",
+      "wrong": [
+       "Становится меньше",
+       "Становится зелёным",
+       "Исчезает"
+      ]
+     },
+     "4mpXGTXJRYX7": {
+      "prompt": "Сколько примерно раз в минуту бьётся сердце ребёнка в покое?",
+      "answer": "Около 80 раз",
+      "wrong": [
+       "Около 8 раз",
+       "Около 300 раз",
+       "Около 1000 раз"
+      ]
+     },
+     "Qt3M2ypWeB62": {
+      "prompt": "Что держится на поверхности воды?",
+      "answer": "Кусок дерева",
+      "wrong": [
+       "Камень",
+       "Железный гвоздь",
+       "Стеклянный шарик"
+      ]
+     },
+     "h9Vezqm65OVi": {
+      "prompt": "Почему лёд плавает на воде?",
+      "answer": "Лёд легче, чем столько же воды",
+      "wrong": [
+       "Лёд теплее воды",
+       "Во льду есть маленькие рыбки",
+       "Лёд магнитный"
+      ]
+     },
+     "1604NpXhbUee": {
+      "prompt": "Какой источник энергии никогда не кончается (возобновляемый)?",
+      "answer": "Солнце",
+      "wrong": [
+       "Нефть",
+       "Уголь",
+       "Природный газ"
+      ]
+     },
+     "61MSWxo_iDig": {
+      "prompt": "Чем производят больше всего электричества в Швейцарии?",
+      "answer": "Силой воды",
+      "wrong": [
+       "Углём",
+       "Ветром",
+       "Нефтью"
+      ]
+     },
+     "tNDWfZ732mbk": {
+      "prompt": "Что на детской площадке является рычагом?",
+      "answer": "Качели-балансир",
+      "wrong": [
+       "Горка",
+       "Песочница",
+       "Лазалка"
+      ]
+     },
+     "TOij8kNPFk9m": {
+      "prompt": "Насколько опасен ток из розетки?",
+      "answer": "Он может убить",
+      "wrong": [
+       "Он безвреден",
+       "Он только щекочет",
+       "Он опасен только для животных"
+      ]
+     },
+     "f2VOWLfY7htq": {
+      "prompt": "Почему в космосе не слышно взрыва?",
+      "answer": "Там нет воздуха",
+      "wrong": [
+       "Там слишком холодно",
+       "Там слишком темно",
+       "Звёзды слишком шумные"
+      ]
+     },
+     "nNav8NF1vBFI": {
+      "prompt": "Почему молнию видно раньше, чем слышен гром?",
+      "answer": "Свет быстрее звука",
+      "wrong": [
+       "Гром ждёт",
+       "Глаза ближе к небу",
+       "Гром тяжелее"
+      ]
+     },
+     "f4TeqwopdAcT": {
+      "prompt": "Что нужно для радуги?",
+      "answer": "Солнце и капли дождя",
+      "wrong": [
+       "Луна и снег",
+       "Только облака",
+       "Ветер и темнота"
+      ]
+     },
+     "FoLMIvTJI3v7": {
+      "prompt": "Какая лампа потребляет меньше всего электричества?",
+      "answer": "Светодиодная лампа",
+      "wrong": [
+       "Лампа накаливания",
+       "Галогенная лампа",
+       "Люминесцентная трубка"
+      ]
+     },
+     "Y49H-CWV-D7a": {
+      "prompt": "Что делает лупа?",
+      "answer": "Показывает предметы крупнее",
+      "wrong": [
+       "Показывает предметы мельче",
+       "Делает предметы цветными",
+       "Делает предметы тише"
+      ]
+     },
+     "JofZWn0KQ0GI": {
+      "prompt": "Из чего делают стекло?",
+      "answer": "Из песка",
+      "wrong": [
+       "Из дерева",
+       "Из шерсти",
+       "Из нефти"
+      ]
+     },
+     "Jl56rGPM8KvL": {
+      "prompt": "Сколько дней в високосном году?",
+      "answer": "366",
+      "wrong": [
+       "365",
+       "360",
+       "400"
+      ]
+     },
+     "RxhipE8SE9oF": {
+      "prompt": "Сколько времени нужно Земле, чтобы один раз повернуться вокруг своей оси?",
+      "answer": "1 день",
+      "wrong": [
+       "1 час",
+       "1 неделя",
+       "1 год"
+      ]
+     },
+     "fKBxcde-qrcM": {
+      "prompt": "Сколько примерно проходит от одного полнолуния до следующего?",
+      "answer": "Около 1 месяца",
+      "wrong": [
+       "Около 1 дня",
+       "Около 1 недели",
+       "Около 1 года"
+      ]
+     },
+     "umNJt5u2u4ap": {
+      "prompt": "Какая по счёту от Солнца планета Земля?",
+      "answer": "Третья",
+      "wrong": [
+       "Первая",
+       "Пятая",
+       "Восьмая"
+      ]
+     },
+     "kbUwbNkk29bO": {
+      "prompt": "Какую планету называют «красной планетой»?",
+      "answer": "Марс",
+      "wrong": [
+       "Венера",
+       "Сатурн",
+       "Нептун"
+      ]
+     },
+     "pL1ZtI-EEYAd": {
+      "prompt": "Какая планета славится своими кольцами больше всех?",
+      "answer": "Сатурн",
+      "wrong": [
+       "Марс",
+       "Меркурий",
+       "Венера"
+      ]
+     },
+     "NIX8kXA9T8kE": {
+      "prompt": "Какая эпоха была раньше всех?",
+      "answer": "Каменный век",
+      "wrong": [
+       "Римское время",
+       "Средневековье",
+       "Новое время"
+      ]
+     },
+     "8XPVGNpDPWdJ": {
+      "prompt": "Согласно Союзной грамоте, в каком году была основана Швейцарская Конфедерация?",
+      "answer": "1291",
+      "wrong": [
+       "1515",
+       "1848",
+       "1991"
+      ]
+     },
+     "4HH5Uzg16BvA": {
+      "prompt": "Какие три земли заключили тогда этот союз?",
+      "answer": "Ури, Швиц и Унтервальден",
+      "wrong": [
+       "Цюрих, Берн и Базель",
+       "Женева, Во и Вале",
+       "Тичино, Граубюнден и Гларус"
+      ]
+     },
+     "NOMBrV6MoyD-": {
+      "prompt": "Кто жил в замках в Средние века?",
+      "answer": "Рыцари и знать",
+      "wrong": [
+       "Жители свайных поселений",
+       "Охотники каменного века",
+       "Космонавты"
+      ]
+     },
+     "2-_c3rQ_xzw3": {
+      "prompt": "Какая церковь в Цюрихе имеет две одинаковые башни?",
+      "answer": "Гроссмюнстер",
+      "wrong": [
+       "Фраумюнстер",
+       "Церковь Святого Петра",
+       "Предигеркирхе"
+      ]
+     },
+     "_UxGEnMATFgG": {
+      "prompt": "Сколько членов в Федеральном совете?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "9",
+       "26"
+      ]
+     },
+     "4mTe7H3eWSHs": {
+      "prompt": "С какого возраста в Швейцарии можно голосовать на федеральных голосованиях?",
+      "answer": "18",
+      "wrong": [
+       "12",
+       "14",
+       "25"
+      ]
+     },
+     "iNZOdPmwuAlO": {
+      "prompt": "Какого цвета край запрещающего знака?",
+      "answer": "Красного",
+      "wrong": [
+       "Синего",
+       "Зелёного",
+       "Жёлтого"
+      ]
+     },
+     "2kjkQ1OUjG6H": {
+      "prompt": "Что нужно велосипеду, чтобы безопасно ездить по дороге?",
+      "answer": "Тормоза, фары и звонок",
+      "wrong": [
+       "Корзина",
+       "Флажок",
+       "Боковые колёсики"
+      ]
+     },
+     "VLcnBEU22mho": {
+      "prompt": "Откуда поступает большая часть питьевой воды города Цюриха?",
+      "answer": "Из Цюрихского озера",
+      "wrong": [
+       "Из моря",
+       "Из Боденского озера",
+       "Из бутылок из магазина"
+      ]
+     },
+     "CEk5oPy-HyxT": {
+      "prompt": "Что выбрасывают в зелёные отходы?",
+      "answer": "Очистки овощей",
+      "wrong": [
+       "Батарейки",
+       "Пластиковые пакеты",
+       "Стеклянные бутылки"
+      ]
+     },
+     "LQFgeJA9giAv": {
+      "prompt": "Куда относят старые батарейки?",
+      "answer": "Обратно в магазин",
+      "wrong": [
+       "В мусор",
+       "В компост",
+       "В озеро"
+      ]
+     },
+     "IcM4SSMuT9kD": {
+      "prompt": "Как называется мешок для мусора, который нужно покупать в городе Цюрихе?",
+      "answer": "Züri-Sack",
+      "wrong": [
+       "Limmat-Sack",
+       "See-Sack",
+       "Berg-Sack"
+      ]
+     },
+     "QO08c6F54gTX": {
+      "prompt": "Какие цвета у герба кантона Цюрих?",
+      "answer": "Синий и белый",
+      "wrong": [
+       "Красный и белый",
+       "Чёрный и жёлтый",
+       "Зелёный и красный"
+      ]
+     },
+     "xnEVlrtwRe4m": {
+      "prompt": "Сколько примерно людей живёт в городе Цюрихе?",
+      "answer": "Около 450 000",
+      "wrong": [
+       "Около 45 000",
+       "Около 1,5 миллиона",
+       "Около 9 миллионов"
+      ]
+     },
+     "02AGnI_qW0xx": {
+      "prompt": "Сколько примерно людей живёт в Швейцарии?",
+      "answer": "Около 9 миллионов",
+      "wrong": [
+       "Около 1 миллиона",
+       "Около 50 миллионов",
+       "Около 90 миллионов"
+      ]
+     },
+     "T_x0HiCM1hNS": {
+      "prompt": "Как называется самая высокая гора Швейцарии?",
+      "answer": "Пик Дюфур",
+      "wrong": [
+       "Маттерхорн",
+       "Эйгер",
+       "Юнгфрау"
+      ]
+     },
+     "LOghCN-ilYUK": {
+      "prompt": "Какая река самая длинная из тех, что текут только по Швейцарии?",
+      "answer": "Аре",
+      "wrong": [
+       "Лиммат",
+       "Рейн",
+       "Ройс"
+      ]
+     },
+     "qK_VJglZ_dKb": {
+      "prompt": "Какой кантон не граничит с кантоном Цюрих?",
+      "answer": "Берн",
+      "wrong": [
+       "Аргау",
+       "Тургау",
+       "Швиц"
+      ]
+     },
+     "834pkC_CACYW": {
+      "prompt": "С какой страной граничит кантон Цюрих?",
+      "answer": "С Германией",
+      "wrong": [
+       "С Италией",
+       "С Францией",
+       "С Австрией"
+      ]
+     }
+    }
    }
   }
  }

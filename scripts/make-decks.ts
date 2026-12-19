@@ -2,7 +2,7 @@
 // the kana, their look-alikes and a list of words), the times tables,
 // the capitals of Europe, the flags of the world, and the quizzes of "Mensch und
 // Umwelt" for the primary school in Zurich (from scripts/mu-source/, in
-// English, German and French). The ids are stable, so that the progress of the
+// English, with translations into German, French and other languages). The ids are stable, so that the progress of the
 // players survives a new run of this script.
 //
 // Run: npm run decks
@@ -13,7 +13,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { levelsOf, lookalikeReadings, soundalikeReadings, type Script } from "./kana-source/data.ts";
 import { pickMisreadings } from "./kana-source/words.ts";
-import { readMuDecks, type Language, type MuDeck } from "./mu-source/read.ts";
+import { LANGUAGES, readMuDecks, type Language, type MuDeck } from "./mu-source/read.ts";
 
 interface Card {
   id: string;
@@ -359,21 +359,55 @@ function flagsDeck(): Deck {
 
 const escapeHtml = (text: string) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-/** The title and the description of a quiz, in each of its languages. */
-function muTexts(grade: number, index: number): Record<Language, { title: string; description: string }> {
+/** The title and the description of a quiz, and the title of its level, in each of its languages. */
+function muTexts(grade: number, index: number): Record<Language, { title: string; description: string; level: string }> {
   const french = grade === 1 ? "1re classe" : `${grade}e classe`;
+  const albanian = `${grade}-${({ 1: "rë", 4: "t" } as Record<number, string>)[grade] ?? "të"}`;
   return {
     en: {
       title: `People and the environment · Grade ${grade} · Quiz ${index}`,
       description: `60 questions for grade ${grade} in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.`,
+      level: `Quiz ${index}`,
     },
     de: {
       title: `Mensch und Umwelt · ${grade}. Klasse · Quiz ${index}`,
       description: `60 Fragen für die ${grade}. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.`,
+      level: `Quiz ${index}`,
     },
     fr: {
       title: `L'homme et l'environnement · ${french} (${grade + 2}H) · Quiz ${index}`,
       description: `60 questions pour la ${french} (${grade + 2}H) du canton de Zurich (Lehrplan 21, NMG)\u00a0: un seul niveau, ouvert dès le début, fait pour le sparring.`,
+      level: `Quiz ${index}`,
+    },
+    hbs: {
+      title: `Čovjek i okolina · ${grade}. razred · Kviz ${index}`,
+      description: `60 pitanja za ${grade}. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.`,
+      level: `Kviz ${index}`,
+    },
+    sq: {
+      title: `Njeriu dhe mjedisi · Klasa e ${albanian} · Kuiz ${index}`,
+      description: `60 pyetje për klasën e ${albanian} në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.`,
+      level: `Kuiz ${index}`,
+    },
+    tr: {
+      title: `İnsan ve çevre · ${grade}. sınıf · Test ${index}`,
+      description: `Zürih kantonunda ${grade}. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.`,
+      level: `Test ${index}`,
+    },
+    it: {
+      title: `L'uomo e l'ambiente · ${grade}ª classe · Quiz ${index}`,
+      description: `60 domande per la ${grade}ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.`,
+      level: `Quiz ${index}`,
+    },
+    es: {
+      title: `Las personas y el entorno · ${grade}.º curso · Quiz ${index}`,
+      description: `60 preguntas para el ${grade}.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.`,
+      level: `Quiz ${index}`,
+    },
+    ru: {
+      title: `Человек и окружающая среда · ${grade} класс · Викторина ${index}`,
+      description: `60 вопросов для ${grade} класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.`,
+      level: `Викторина ${index}`,
     },
   };
 }
@@ -388,18 +422,20 @@ function muDeck(source: MuDeck): Deck {
     return { prompt: escapeHtml(t.prompt), answer: escapeHtml(t.answer), wrong: t.wrong.map(escapeHtml) };
   };
   const translation = (language: Language) => ({
-    ...texts[language],
-    levels: { [levelId]: `Quiz ${source.index}` },
+    title: texts[language].title,
+    description: texts[language].description,
+    levels: { [levelId]: texts[language].level },
     cards: Object.fromEntries(source.questions.map((q, i) => [ids[i], cardTexts(language, q)])),
   });
   const level: Level = {
     id: levelId,
-    title: `Quiz ${source.index}`,
+    title: texts.en.level,
     choices: 4,
     review: false,
     cards: source.questions.map((q, i) => ({ id: ids[i], ...cardTexts("en", q) })),
   };
-  return { ...deck(id, texts.en.title, texts.en.description, "en", [level]), translations: { de: translation("de"), fr: translation("fr") } };
+  const translations = Object.fromEntries(LANGUAGES.filter((language) => language !== "en").map((language) => [language, translation(language)]));
+  return { ...deck(id, texts.en.title, texts.en.description, "en", [level]), translations };
 }
 
 // ---------------------------------------------------------------- writing

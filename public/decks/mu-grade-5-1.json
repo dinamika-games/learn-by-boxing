@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 5. razred · Kviz 1",
+    "description": "60 pitanja za 5. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-5-1-quiz": "Kviz 1"
+    },
+    "cards": {
+     "FH_G-lpho-rU": {
+      "prompt": "Na koja tri velika krajolika se dijeli Švicarska?",
+      "answer": "Jura, Središnja visoravan, Alpe",
+      "wrong": [
+       "Jura, Alpe, Morska obala",
+       "Središnja visoravan, Pustinja, Alpe",
+       "Nizina, Otoci, Alpe"
+      ]
+     },
+     "srbOk52J4bfF": {
+      "prompt": "U kojem krajoliku živi najviše ljudi u Švicarskoj?",
+      "answer": "Na Središnjoj visoravni",
+      "wrong": [
+       "U Alpama",
+       "U Juri",
+       "U Engadinu"
+      ]
+     },
+     "7Y-1kJRD-XES": {
+      "prompt": "Koliko otprilike površine Švicarske zauzimaju Alpe?",
+      "answer": "Oko 60 %",
+      "wrong": [
+       "Oko 10 %",
+       "Oko 30 %",
+       "Oko 90 %"
+      ]
+     },
+     "Tbf4hfuvWyUC": {
+      "prompt": "Od koje su stijene uglavnom brda Jure?",
+      "answer": "Vapnenac",
+      "wrong": [
+       "Granit",
+       "Lava",
+       "Mramor"
+      ]
+     },
+     "bcF95zsWsxyd": {
+      "prompt": "Koliko susjednih zemalja ima Švicarska?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "4",
+       "7"
+      ]
+     },
+     "r3PNjj9EMdMM": {
+      "prompt": "Koji kanton ima najmanju površinu?",
+      "answer": "Basel-Stadt",
+      "wrong": [
+       "Zug",
+       "Ženeva",
+       "Appenzell Innerrhoden"
+      ]
+     },
+     "Vb7-frb-Sp6Y": {
+      "prompt": "Koji grad leži na Ženevskom jezeru?",
+      "answer": "Lausanne",
+      "wrong": [
+       "Luzern",
+       "Lugano",
+       "Biel"
+      ]
+     },
+     "sM1SHhDQQGuV": {
+      "prompt": "Koji kanton ima najviše stanovnika?",
+      "answer": "Zürich",
+      "wrong": [
+       "Bern",
+       "Ženeva",
+       "Vaud"
+      ]
+     },
+     "ZbjnI9vwx6Vf": {
+      "prompt": "U kojem kantonu ljudi uglavnom govore talijanski?",
+      "answer": "Ticino",
+      "wrong": [
+       "Valais",
+       "Uri",
+       "Fribourg"
+      ]
+     },
+     "vNSWj96bNMR7": {
+      "prompt": "U kojem kantonu ljudi govore njemački, talijanski i retoromanski?",
+      "answer": "Graubünden",
+      "wrong": [
+       "Bern",
+       "Valais",
+       "Fribourg"
+      ]
+     },
+     "pKc6Mz4WeM-Y": {
+      "prompt": "Što ljudi misle kad kažu „Röstigraben“?",
+      "answer": "Jezičnu granicu njemački/francuski",
+      "wrong": [
+       "Rijeku u Juri",
+       "Planinski prijevoj",
+       "Kanal u Zürichu"
+      ]
+     },
+     "sr-9d1PQYa9s": {
+      "prompt": "Koji je najmlađi kanton Švicarske?",
+      "answer": "Jura",
+      "wrong": [
+       "Zürich",
+       "Uri",
+       "Ženeva"
+      ]
+     },
+     "48cRYuTXT1vD": {
+      "prompt": "Što zatvara dušnik kad gutaš, da ništa ne uđe unutra?",
+      "answer": "Epiglotis",
+      "wrong": [
+       "Jezik",
+       "Želudac",
+       "Resica"
+      ]
+     },
+     "LIqFbYRiN6Jg": {
+      "prompt": "Kojim putem ide hrana kroz tijelo?",
+      "answer": "Usta → jednjak → želudac → crijeva",
+      "wrong": [
+       "Usta → želudac → jednjak → crijeva",
+       "Želudac → usta → crijeva → jednjak",
+       "Usta → crijeva → želudac → jednjak"
+      ]
+     },
+     "nN4Dxn8Miy7b": {
+      "prompt": "Gdje hranjive tvari iz hrane prelaze u krv?",
+      "answer": "U tankom crijevu",
+      "wrong": [
+       "U ustima",
+       "U jednjaku",
+       "U nosu"
+      ]
+     },
+     "fTiTyhOpvUjd": {
+      "prompt": "Što želudac dodaje da bi razgradio hranu?",
+      "answer": "Kiselinu",
+      "wrong": [
+       "Mokraću",
+       "Suze",
+       "Znoj"
+      ]
+     },
+     "Ywc3Z0x15_AT": {
+      "prompt": "Što već u ustima počinje probavljati hranu?",
+      "answer": "Slina",
+      "wrong": [
+       "Žuč",
+       "Krv",
+       "Mokraća"
+      ]
+     },
+     "OIyLG_67Nty_": {
+      "prompt": "Koji veliki organ čisti otrove iz krvi i stvara žuč?",
+      "answer": "Jetra",
+      "wrong": [
+       "Slezena",
+       "Slijepo crijevo",
+       "Želudac"
+      ]
+     },
+     "ufV8EROLIR34": {
+      "prompt": "Koliko su otprilike duga sva crijeva odrasle osobe?",
+      "answer": "Oko 7 metara",
+      "wrong": [
+       "Oko 50 centimetara",
+       "Oko 1 metar",
+       "Oko 50 metara"
+      ]
+     },
+     "th_HX1G73ULV": {
+      "prompt": "Što uglavnom radi debelo crijevo?",
+      "answer": "Izvlači vodu iz kaše od hrane",
+      "wrong": [
+       "Usitnjava hranu",
+       "Pumpa krv",
+       "Stvara slinu"
+      ]
+     },
+     "uqWBIACk421z": {
+      "prompt": "Koje hranjive tvari tijelu uglavnom daju energiju?",
+      "answer": "Ugljikohidrati",
+      "wrong": [
+       "Vitamini",
+       "Minerali",
+       "Voda"
+      ]
+     },
+     "jgML18qPBCH5": {
+      "prompt": "Koja namirnica sadrži puno ugljikohidrata?",
+      "answer": "Tjestenina",
+      "wrong": [
+       "Riba",
+       "Krastavac",
+       "Sir"
+      ]
+     },
+     "vM47LH0z_npR": {
+      "prompt": "Za što tijelu treba kalcij iz mlijeka?",
+      "answer": "Za kosti i zube",
+      "wrong": [
+       "Za boju očiju",
+       "Za njuh",
+       "Za boju kose"
+      ]
+     },
+     "Hw8l4os5UV3K": {
+      "prompt": "Koja namirnica sadrži puno vlakana?",
+      "answer": "Integralni kruh",
+      "wrong": [
+       "Maslac",
+       "Šećer",
+       "Mineralna voda"
+      ]
+     },
+     "EcQcgXHckOYr": {
+      "prompt": "Kako se zovu živa bića koja sama stvaraju svoju hranu pomoću sunčeve svjetlosti?",
+      "answer": "Proizvođači",
+      "wrong": [
+       "Potrošači",
+       "Razlagači",
+       "Grabežljivci"
+      ]
+     },
+     "EkuPA4dm1tC7": {
+      "prompt": "Što je obično na početku hranidbenog lanca?",
+      "answer": "Biljka",
+      "wrong": [
+       "Grabežljivac",
+       "Gljiva",
+       "Čovjek"
+      ]
+     },
+     "1zD5v0CxMYzu": {
+      "prompt": "Koja je životinja svejed?",
+      "answer": "Divlja svinja",
+      "wrong": [
+       "Srna",
+       "Krava",
+       "Ris"
+      ]
+     },
+     "j-k3k-5zI_w9": {
+      "prompt": "Što se dogodi ako iz šume odjednom nestanu sve lisice?",
+      "answer": "Bude više miševa",
+      "wrong": [
+       "Bude manje miševa",
+       "Bude više lisica",
+       "Drveće izgubi lišće"
+      ]
+     },
+     "YPmn5WpSyqLd": {
+      "prompt": "Koja živa bića prva rastu na goloj stijeni?",
+      "answer": "Lišajevi i mahovine",
+      "wrong": [
+       "Jele",
+       "Suncokreti",
+       "Krompir"
+      ]
+     },
+     "ZWcRqSmOsiDl": {
+      "prompt": "Kako zoveš živo biće poput krpelja koje živi od drugog bića i šteti mu?",
+      "answer": "Nametnik",
+      "wrong": [
+       "Proizvođač",
+       "Razlagač",
+       "Biljojed"
+      ]
+     },
+     "zUKC06QC26t2": {
+      "prompt": "Zašto je mrtvo drvo važno u šumi?",
+      "answer": "Dom je za kornjaše i gljive",
+      "wrong": [
+       "Čini šumu svjetlijom",
+       "Zadržava kišu",
+       "Potpuno je beskorisno"
+      ]
+     },
+     "wYH506cGZqlr": {
+      "prompt": "U kojem se kantonu nalazi Švicarski nacionalni park?",
+      "answer": "Graubünden",
+      "wrong": [
+       "Bern",
+       "Valais",
+       "Ticino"
+      ]
+     },
+     "0t3XFhXIdnSK": {
+      "prompt": "Gdje živi ličinka vretenca?",
+      "answer": "U vodi",
+      "wrong": [
+       "U zemlji",
+       "U drvu",
+       "U cvjetovima"
+      ]
+     },
+     "O3fTuVL30Hat": {
+      "prompt": "Koja je životinja razlagač koji jede uvelo lišće?",
+      "answer": "Babura",
+      "wrong": [
+       "Lisica",
+       "Kos",
+       "Srna"
+      ]
+     },
+     "MpASVvh-zA5d": {
+      "prompt": "Zašto su živice važne za životinje?",
+      "answer": "Daju hranu i skrovišta",
+      "wrong": [
+       "Tjeraju sve ptice",
+       "Isušuju tlo",
+       "Tjeraju kukce"
+      ]
+     },
+     "tAmRTzOEZpyB": {
+      "prompt": "Što jede gusjenica kupusovog bijelca?",
+      "answer": "Listove kupusa",
+      "wrong": [
+       "Lisne uši",
+       "Miševe",
+       "Nektar"
+      ]
+     },
+     "6BVb6ar9KtUb": {
+      "prompt": "Kojim su jezikom govorili stari Rimljani?",
+      "answer": "Latinskim",
+      "wrong": [
+       "Francuskim",
+       "Njemačkim",
+       "Engleskim"
+      ]
+     },
+     "GjAm0YRdfo0X": {
+      "prompt": "Kako se zvao veliki rimski grad blizu Bazela?",
+      "answer": "Augusta Raurica",
+      "wrong": [
+       "Aventicum",
+       "Turicum",
+       "Vindonissa"
+      ]
+     },
+     "hEUu4uBM-8k9": {
+      "prompt": "Kako se danas zove rimski grad Aventicum?",
+      "answer": "Avenches",
+      "wrong": [
+       "Lausanne",
+       "Ženeva",
+       "Sion"
+      ]
+     },
+     "w66GLROpt01D": {
+      "prompt": "Kako se zvao keltski narod koji je u rimsko doba živio na Središnjoj visoravni?",
+      "answer": "Helveti",
+      "wrong": [
+       "Vikinzi",
+       "Asteci",
+       "Egipćani"
+      ]
+     },
+     "0WUjnbmAxcc2": {
+      "prompt": "Što su Rimljani gradili da dovedu vodu u svoje gradove?",
+      "answer": "Akvadukte",
+      "wrong": [
+       "Betonske brane",
+       "Električne crpne stanice",
+       "Plastične cijevi"
+      ]
+     },
+     "2sv9tX-QrQGF": {
+      "prompt": "Čime su Rimljani plaćali?",
+      "answer": "Kovanicama",
+      "wrong": [
+       "Novčanicama",
+       "Karticama",
+       "Mobitelom"
+      ]
+     },
+     "iJ_rgKuAFP3j": {
+      "prompt": "Kako se zove visoka glavna kula dvorca?",
+      "answer": "Donžon",
+      "wrong": [
+       "Crkveni toranj",
+       "Svjetionik",
+       "Neboder"
+      ]
+     },
+     "U3F7H7N1Kbh5": {
+      "prompt": "Tko je u srednjem vijeku radio na poljima?",
+      "answer": "Seljaci",
+      "wrong": [
+       "Vitezovi",
+       "Grofovi",
+       "Kraljevi"
+      ]
+     },
+     "bBvuhAswUGb8": {
+      "prompt": "Tko je u srednjem vijeku u samostanima ručno prepisivao knjige?",
+      "answer": "Redovnici",
+      "wrong": [
+       "Vitezovi",
+       "Seljaci",
+       "Trgovci"
+      ]
+     },
+     "F8btqB8lvvA_": {
+      "prompt": "U kojem je gradu poznata Samostanska knjižnica s vrlo starim knjigama?",
+      "answer": "St. Gallen",
+      "wrong": [
+       "Lugano",
+       "Biel",
+       "Zug"
+      ]
+     },
+     "NvF7iwhYSjcl": {
+      "prompt": "Što je u srednjem vijeku štitilo grad?",
+      "answer": "Gradske zidine",
+      "wrong": [
+       "Vrtna ograda",
+       "Alarm",
+       "Živica"
+      ]
+     },
+     "Txx-WDyJmDqS": {
+      "prompt": "Kako se u srednjem vijeku roba prenosila preko alpskih prijevoja?",
+      "answer": "Tovarnim životinjama",
+      "wrong": [
+       "Kamionima",
+       "Željeznicom",
+       "Avionom"
+      ]
+     },
+     "mOVb6duxWZ0F": {
+      "prompt": "U kojoj se jedinici mjeri električni napon?",
+      "answer": "Volt",
+      "wrong": [
+       "Metar",
+       "Kilogram",
+       "Litar"
+      ]
+     },
+     "GNoOoWG6LTlk": {
+      "prompt": "Koliki napon ima utičnica u Švicarskoj?",
+      "answer": "230 volti",
+      "wrong": [
+       "1,5 volti",
+       "12 volti",
+       "1000 volti"
+      ]
+     },
+     "cDv2BHCjIQ3C": {
+      "prompt": "Dvije male žarulje spojene su jedna iza druge. Odvrneš jednu. Što se dogodi?",
+      "answer": "Obje se ugase",
+      "wrong": [
+       "Druga svijetli jače",
+       "Obje svijetle dalje",
+       "Baterija postane punija"
+      ]
+     },
+     "oaRyhQ3vncKe": {
+      "prompt": "Što hidroelektrana pretvara u struju?",
+      "answer": "Kretanje vode",
+      "wrong": [
+       "Toplinu sunca",
+       "Vjetar",
+       "Ugljen"
+      ]
+     },
+     "9daOnxY5PwwJ": {
+      "prompt": "Što mjeri brojilo struje u kući?",
+      "answer": "Koliko je struje potrošeno",
+      "wrong": [
+       "Koliko je toplo",
+       "Koliko vode teče",
+       "Koliko je sati"
+      ]
+     },
+     "iDqsrhqnz6MX": {
+      "prompt": "Što sprema električnu energiju?",
+      "answer": "Punjiva baterija",
+      "wrong": [
+       "Žarulja",
+       "Kabel",
+       "Prekidač"
+      ]
+     },
+     "PQmxln8I70rG": {
+      "prompt": "Što radi prekidač u strujnom krugu?",
+      "answer": "Otvara i zatvara krug",
+      "wrong": [
+       "Stvara struju",
+       "Sprema struju",
+       "Hladi lampu"
+      ]
+     },
+     "EizHM5GCI2BM": {
+      "prompt": "Odakle izvorno dolazi gotovo sva energija na Zemlji?",
+      "answer": "Od Sunca",
+      "wrong": [
+       "Od Mjeseca",
+       "Iz mora",
+       "Iz Zemljine jezgre"
+      ]
+     },
+     "D-fuSdlisqiw": {
+      "prompt": "Koliko otprilike treba svjetlosti da stigne od Sunca do Zemlje?",
+      "answer": "Oko 8 minuta",
+      "wrong": [
+       "Oko 1 sekunde",
+       "Oko 1 dana",
+       "Oko 1 godine"
+      ]
+     },
+     "1fcgnWHmQbTy": {
+      "prompt": "Kako se zove naša galaksija?",
+      "answer": "Mliječni put",
+      "wrong": [
+       "Andromeda",
+       "Sunčev sistem",
+       "Veliki medvjed"
+      ]
+     },
+     "ExzHv_wgHdEN": {
+      "prompt": "Koja je planeta najtoplija?",
+      "answer": "Venera",
+      "wrong": [
+       "Merkur",
+       "Mars",
+       "Jupiter"
+      ]
+     },
+     "EBsbIUTThqV4": {
+      "prompt": "Koliko planeta ima naš Sunčev sistem?",
+      "answer": "8",
+      "wrong": [
+       "7",
+       "9",
+       "12"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 5-të · Kuiz 1",
+    "description": "60 pyetje për klasën e 5-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-5-1-quiz": "Kuiz 1"
+    },
+    "cards": {
+     "FH_G-lpho-rU": {
+      "prompt": "Në cilat tri vise të mëdha ndahet Zvicra?",
+      "answer": "Jura, Rrafshnalta Qendrore, Alpet",
+      "wrong": [
+       "Jura, Alpet, Bregdeti",
+       "Rrafshnalta Qendrore, Shkretëtira, Alpet",
+       "Ultësira, Ishujt, Alpet"
+      ]
+     },
+     "srbOk52J4bfF": {
+      "prompt": "Në cilën vis jeton shumica e njerëzve në Zvicër?",
+      "answer": "Në Rrafshnaltën Qendrore",
+      "wrong": [
+       "Në Alpe",
+       "Në Jura",
+       "Në Engadinë"
+      ]
+     },
+     "7Y-1kJRD-XES": {
+      "prompt": "Sa nga sipërfaqja e Zvicrës zënë afërsisht Alpet?",
+      "answer": "Rreth 60 %",
+      "wrong": [
+       "Rreth 10 %",
+       "Rreth 30 %",
+       "Rreth 90 %"
+      ]
+     },
+     "Tbf4hfuvWyUC": {
+      "prompt": "Nga cili shkëmb janë kryesisht kodrat e Jurës?",
+      "answer": "Gur gëlqeror",
+      "wrong": [
+       "Granit",
+       "Llavë",
+       "Mermer"
+      ]
+     },
+     "bcF95zsWsxyd": {
+      "prompt": "Sa vende fqinje ka Zvicra?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "4",
+       "7"
+      ]
+     },
+     "r3PNjj9EMdMM": {
+      "prompt": "Cili kanton ka sipërfaqen më të vogël?",
+      "answer": "Basel-Stadt",
+      "wrong": [
+       "Zug",
+       "Gjenevë",
+       "Appenzell Innerrhoden"
+      ]
+     },
+     "Vb7-frb-Sp6Y": {
+      "prompt": "Cili qytet ndodhet buzë Liqenit të Gjenevës?",
+      "answer": "Lozana",
+      "wrong": [
+       "Lucerna",
+       "Lugano",
+       "Biel"
+      ]
+     },
+     "sM1SHhDQQGuV": {
+      "prompt": "Cili kanton ka më shumë banorë?",
+      "answer": "Cyrih",
+      "wrong": [
+       "Berna",
+       "Gjeneva",
+       "Vaud"
+      ]
+     },
+     "ZbjnI9vwx6Vf": {
+      "prompt": "Në cilin kanton njerëzit flasin kryesisht italisht?",
+      "answer": "Ticino",
+      "wrong": [
+       "Valais",
+       "Uri",
+       "Fribourg"
+      ]
+     },
+     "vNSWj96bNMR7": {
+      "prompt": "Në cilin kanton njerëzit flasin gjermanisht, italisht dhe retoromanisht?",
+      "answer": "Graubünden",
+      "wrong": [
+       "Berna",
+       "Valais",
+       "Fribourg"
+      ]
+     },
+     "pKc6Mz4WeM-Y": {
+      "prompt": "Çfarë kuptojnë njerëzit me \"Röstigraben\"?",
+      "answer": "Kufirin gjuhësor gjermanisht/frëngjisht",
+      "wrong": [
+       "Një lumë në Jura",
+       "Një qafë mali",
+       "Një kanal në Cyrih"
+      ]
+     },
+     "sr-9d1PQYa9s": {
+      "prompt": "Cili është kantoni më i ri i Zvicrës?",
+      "answer": "Jura",
+      "wrong": [
+       "Cyrih",
+       "Uri",
+       "Gjeneva"
+      ]
+     },
+     "48cRYuTXT1vD": {
+      "prompt": "Çfarë e mbyll trakenë kur gëlltit, që të mos hyjë asgjë?",
+      "answer": "Epiglotisi",
+      "wrong": [
+       "Gjuha",
+       "Stomaku",
+       "Gjuhëza"
+      ]
+     },
+     "LIqFbYRiN6Jg": {
+      "prompt": "Cilën rrugë bën ushqimi nëpër trup?",
+      "answer": "Goja → ezofagu → stomaku → zorrët",
+      "wrong": [
+       "Goja → stomaku → ezofagu → zorrët",
+       "Stomaku → goja → zorrët → ezofagu",
+       "Goja → zorrët → stomaku → ezofagu"
+      ]
+     },
+     "nN4Dxn8Miy7b": {
+      "prompt": "Ku kalojnë lëndët ushqyese nga ushqimi në gjak?",
+      "answer": "Në zorrën e hollë",
+      "wrong": [
+       "Në gojë",
+       "Në ezofag",
+       "Në hundë"
+      ]
+     },
+     "fTiTyhOpvUjd": {
+      "prompt": "Çfarë shton stomaku për ta zbërthyer ushqimin?",
+      "answer": "Acid",
+      "wrong": [
+       "Urinë",
+       "Lot",
+       "Djersë"
+      ]
+     },
+     "Ywc3Z0x15_AT": {
+      "prompt": "Çfarë e nis tretjen e ushqimit që në gojë?",
+      "answer": "Pështyma",
+      "wrong": [
+       "Vreri",
+       "Gjaku",
+       "Urina"
+      ]
+     },
+     "OIyLG_67Nty_": {
+      "prompt": "Cili organ i madh e pastron gjakun nga helmet dhe bën vrer?",
+      "answer": "Mëlçia",
+      "wrong": [
+       "Shpretka",
+       "Apendiksi",
+       "Stomaku"
+      ]
+     },
+     "ufV8EROLIR34": {
+      "prompt": "Sa e gjatë është afërsisht gjithë zorra e një të rrituri?",
+      "answer": "Rreth 7 metra",
+      "wrong": [
+       "Rreth 50 centimetra",
+       "Rreth 1 metër",
+       "Rreth 50 metra"
+      ]
+     },
+     "th_HX1G73ULV": {
+      "prompt": "Çfarë bën kryesisht zorra e trashë?",
+      "answer": "Merr ujin nga pulpa e ushqimit",
+      "wrong": [
+       "E copëton ushqimin",
+       "Pompon gjak",
+       "Bën pështymë"
+      ]
+     },
+     "uqWBIACk421z": {
+      "prompt": "Cilat lëndë ushqyese i japin trupit kryesisht energji?",
+      "answer": "Karbohidratet",
+      "wrong": [
+       "Vitaminat",
+       "Mineralet",
+       "Uji"
+      ]
+     },
+     "jgML18qPBCH5": {
+      "prompt": "Cili ushqim ka shumë karbohidrate?",
+      "answer": "Makaronat",
+      "wrong": [
+       "Peshku",
+       "Kastraveci",
+       "Djathi"
+      ]
+     },
+     "vM47LH0z_npR": {
+      "prompt": "Për çfarë i duhet trupit kalciumi i qumështit?",
+      "answer": "Për kockat dhe dhëmbët",
+      "wrong": [
+       "Për ngjyrën e syve",
+       "Për nuhatjen",
+       "Për ngjyrën e flokëve"
+      ]
+     },
+     "Hw8l4os5UV3K": {
+      "prompt": "Cili ushqim ka shumë fibra?",
+      "answer": "Buka integrale",
+      "wrong": [
+       "Gjalpi",
+       "Sheqeri",
+       "Uji mineral"
+      ]
+     },
+     "EcQcgXHckOYr": {
+      "prompt": "Si quhen gjallesat që e krijojnë vetë ushqimin me dritën e diellit?",
+      "answer": "Prodhuesit",
+      "wrong": [
+       "Konsumatorët",
+       "Dekompozuesit",
+       "Grabitqarët"
+      ]
+     },
+     "EkuPA4dm1tC7": {
+      "prompt": "Çfarë ka zakonisht në fillim të një zinxhiri ushqimor?",
+      "answer": "Një bimë",
+      "wrong": [
+       "Një grabitqar",
+       "Një kërpudhë",
+       "Një njeri"
+      ]
+     },
+     "1zD5v0CxMYzu": {
+      "prompt": "Cila kafshë është e gjithëngrënëse?",
+      "answer": "Derri i egër",
+      "wrong": [
+       "Kaprolli",
+       "Lopa",
+       "Rrëqebulli"
+      ]
+     },
+     "j-k3k-5zI_w9": {
+      "prompt": "Çfarë ndodh nëse në një pyll zhduken papritur të gjitha dhelprat?",
+      "answer": "Ka më shumë minj",
+      "wrong": [
+       "Ka më pak minj",
+       "Ka më shumë dhelpra",
+       "Pemët i humbasin gjethet"
+      ]
+     },
+     "YPmn5WpSyqLd": {
+      "prompt": "Cilat gjallesa rriten të parat mbi shkëmbin e zhveshur?",
+      "answer": "Likenet dhe myshqet",
+      "wrong": [
+       "Bredhat",
+       "Lulediejt",
+       "Patatet"
+      ]
+     },
+     "ZWcRqSmOsiDl": {
+      "prompt": "Si e quan një gjallesë si rriqra, që jeton në kurriz të një tjetre dhe i bën dëm?",
+      "answer": "Parazit",
+      "wrong": [
+       "Prodhues",
+       "Dekompozues",
+       "Barngrënës"
+      ]
+     },
+     "zUKC06QC26t2": {
+      "prompt": "Pse është i rëndësishëm druri i vdekur në pyll?",
+      "answer": "Është shtëpi për brumbujt dhe kërpudhat",
+      "wrong": [
+       "E bën pyllin më të ndritshëm",
+       "E ndal shiun",
+       "Nuk vlen fare"
+      ]
+     },
+     "wYH506cGZqlr": {
+      "prompt": "Në cilin kanton ndodhet Parku Kombëtar Zviceran?",
+      "answer": "Graubünden",
+      "wrong": [
+       "Berna",
+       "Valais",
+       "Ticino"
+      ]
+     },
+     "0t3XFhXIdnSK": {
+      "prompt": "Ku jeton larva e pilivesës?",
+      "answer": "Në ujë",
+      "wrong": [
+       "Në dhé",
+       "Në dru",
+       "Në lule"
+      ]
+     },
+     "O3fTuVL30Hat": {
+      "prompt": "Cila kafshë është dekompozues që ha gjethe të thata?",
+      "answer": "Morri i drurit",
+      "wrong": [
+       "Dhelpra",
+       "Mëllenja",
+       "Kaprolli"
+      ]
+     },
+     "MpASVvh-zA5d": {
+      "prompt": "Pse janë të rëndësishme gardhet e gjelbra për kafshët?",
+      "answer": "Japin ushqim dhe strehë",
+      "wrong": [
+       "I mbajnë larg të gjithë zogjtë",
+       "E thajnë tokën",
+       "I dëbojnë insektet"
+      ]
+     },
+     "tAmRTzOEZpyB": {
+      "prompt": "Çfarë ha vemja e fluturës së bardhë të lakrës?",
+      "answer": "Gjethe lakre",
+      "wrong": [
+       "Morra bimësh",
+       "Minj",
+       "Nektar"
+      ]
+     },
+     "6BVb6ar9KtUb": {
+      "prompt": "Çfarë gjuhe flisnin romakët e lashtë?",
+      "answer": "Latinisht",
+      "wrong": [
+       "Frëngjisht",
+       "Gjermanisht",
+       "Anglisht"
+      ]
+     },
+     "GjAm0YRdfo0X": {
+      "prompt": "Si quhej qyteti i madh romak pranë Bazelit?",
+      "answer": "Augusta Raurica",
+      "wrong": [
+       "Aventicum",
+       "Turicum",
+       "Vindonissa"
+      ]
+     },
+     "hEUu4uBM-8k9": {
+      "prompt": "Si quhet sot qyteti romak Aventicum?",
+      "answer": "Avenches",
+      "wrong": [
+       "Lozana",
+       "Gjeneva",
+       "Sion"
+      ]
+     },
+     "w66GLROpt01D": {
+      "prompt": "Si quhej populli kelt që jetonte në Rrafshnaltën Qendrore në kohën e romakëve?",
+      "answer": "Helvetët",
+      "wrong": [
+       "Vikingët",
+       "Aztekët",
+       "Egjiptianët"
+      ]
+     },
+     "0WUjnbmAxcc2": {
+      "prompt": "Çfarë ndërtuan romakët për të sjellë ujë në qytetet e tyre?",
+      "answer": "Ujësjellësa me harqe",
+      "wrong": [
+       "Diga betoni",
+       "Stacione elektrike pompimi",
+       "Tuba plastike"
+      ]
+     },
+     "2sv9tX-QrQGF": {
+      "prompt": "Me çfarë paguanin romakët?",
+      "answer": "Me monedha",
+      "wrong": [
+       "Me kartëmonedha",
+       "Me karta",
+       "Me celular"
+      ]
+     },
+     "iJ_rgKuAFP3j": {
+      "prompt": "Si quhet kulla e lartë kryesore e një kështjelle?",
+      "answer": "Donjoni",
+      "wrong": [
+       "Kambanorja",
+       "Fari",
+       "Qiellgërvishtësi"
+      ]
+     },
+     "U3F7H7N1Kbh5": {
+      "prompt": "Kush i punonte arat në Mesjetë?",
+      "answer": "Fshatarët",
+      "wrong": [
+       "Kalorësit",
+       "Kontët",
+       "Mbretërit"
+      ]
+     },
+     "bBvuhAswUGb8": {
+      "prompt": "Kush i kopjonte librat me dorë në manastire në Mesjetë?",
+      "answer": "Murgjit",
+      "wrong": [
+       "Kalorësit",
+       "Fshatarët",
+       "Tregtarët"
+      ]
+     },
+     "F8btqB8lvvA_": {
+      "prompt": "Në cilin qytet ndodhet Biblioteka e famshme e Abacisë me libra shumë të vjetër?",
+      "answer": "St. Gallen",
+      "wrong": [
+       "Lugano",
+       "Biel",
+       "Zug"
+      ]
+     },
+     "NvF7iwhYSjcl": {
+      "prompt": "Çfarë e mbronte një qytet në Mesjetë?",
+      "answer": "Muri i qytetit",
+      "wrong": [
+       "Një gardh kopshti",
+       "Një alarm",
+       "Një gardh me shkurre"
+      ]
+     },
+     "Txx-WDyJmDqS": {
+      "prompt": "Si barteshin mallrat nëpër qafat e Alpeve në Mesjetë?",
+      "answer": "Me kafshë barre",
+      "wrong": [
+       "Me kamionë",
+       "Me tren",
+       "Me aeroplan"
+      ]
+     },
+     "mOVb6duxWZ0F": {
+      "prompt": "Me cilën njësi matet tensioni elektrik?",
+      "answer": "Volt",
+      "wrong": [
+       "Metër",
+       "Kilogram",
+       "Litër"
+      ]
+     },
+     "GNoOoWG6LTlk": {
+      "prompt": "Sa tension ka një prizë në Zvicër?",
+      "answer": "230 volt",
+      "wrong": [
+       "1,5 volt",
+       "12 volt",
+       "1000 volt"
+      ]
+     },
+     "cDv2BHCjIQ3C": {
+      "prompt": "Dy llamba të vogla janë lidhur njëra pas tjetrës. E zhvidhos njërën. Çfarë ndodh?",
+      "answer": "Fiken të dyja",
+      "wrong": [
+       "Tjetra ndriçon më fort",
+       "Të dyja vazhdojnë të ndriçojnë",
+       "Bateria mbushet më shumë"
+      ]
+     },
+     "oaRyhQ3vncKe": {
+      "prompt": "Çfarë kthen në rrymë një hidrocentral?",
+      "answer": "Lëvizjen e ujit",
+      "wrong": [
+       "Nxehtësinë e diellit",
+       "Erën",
+       "Qymyrin"
+      ]
+     },
+     "9daOnxY5PwwJ": {
+      "prompt": "Çfarë mat matësi i rrymës në shtëpi?",
+      "answer": "Sa rrymë është përdorur",
+      "wrong": [
+       "Sa ngrohtë është",
+       "Sa ujë rrjedh",
+       "Sa është ora"
+      ]
+     },
+     "iDqsrhqnz6MX": {
+      "prompt": "Çfarë ruan energjinë elektrike?",
+      "answer": "Një bateri e rimbushshme",
+      "wrong": [
+       "Një llambë",
+       "Një kabllo",
+       "Një çelës"
+      ]
+     },
+     "PQmxln8I70rG": {
+      "prompt": "Çfarë bën çelësi në një qark elektrik?",
+      "answer": "E hap dhe e mbyll qarkun",
+      "wrong": [
+       "Prodhon rrymë",
+       "Ruan rrymë",
+       "Ftoh llambën"
+      ]
+     },
+     "EizHM5GCI2BM": {
+      "prompt": "Nga vjen fillimisht pothuajse gjithë energjia në Tokë?",
+      "answer": "Nga Dielli",
+      "wrong": [
+       "Nga Hëna",
+       "Nga deti",
+       "Nga bërthama e Tokës"
+      ]
+     },
+     "D-fuSdlisqiw": {
+      "prompt": "Sa kohë i duhet afërsisht dritës nga Dielli deri te Toka?",
+      "answer": "Rreth 8 minuta",
+      "wrong": [
+       "Rreth 1 sekondë",
+       "Rreth 1 ditë",
+       "Rreth 1 vit"
+      ]
+     },
+     "1fcgnWHmQbTy": {
+      "prompt": "Si quhet galaktika jonë?",
+      "answer": "Rruga e Qumështit",
+      "wrong": [
+       "Andromeda",
+       "Sistemi Diellor",
+       "Arusha e Madhe"
+      ]
+     },
+     "ExzHv_wgHdEN": {
+      "prompt": "Cili planet është më i nxehti?",
+      "answer": "Venusi",
+      "wrong": [
+       "Merkuri",
+       "Marsi",
+       "Jupiteri"
+      ]
+     },
+     "EBsbIUTThqV4": {
+      "prompt": "Sa planetë ka sistemi ynë diellor?",
+      "answer": "8",
+      "wrong": [
+       "7",
+       "9",
+       "12"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 5. sınıf · Test 1",
+    "description": "Zürih kantonunda 5. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-5-1-quiz": "Test 1"
+    },
+    "cards": {
+     "FH_G-lpho-rU": {
+      "prompt": "İsviçre hangi üç büyük bölgeye ayrılır?",
+      "answer": "Jura, Orta Plato, Alpler",
+      "wrong": [
+       "Jura, Alpler, Deniz kıyısı",
+       "Orta Plato, Çöl, Alpler",
+       "Ova, Adalar, Alpler"
+      ]
+     },
+     "srbOk52J4bfF": {
+      "prompt": "İsviçre'de insanların çoğu hangi bölgede yaşar?",
+      "answer": "Orta Plato'da",
+      "wrong": [
+       "Alpler'de",
+       "Jura'da",
+       "Engadin'de"
+      ]
+     },
+     "7Y-1kJRD-XES": {
+      "prompt": "Alpler İsviçre'nin yüzölçümünün yaklaşık ne kadarını kaplar?",
+      "answer": "Yaklaşık %60",
+      "wrong": [
+       "Yaklaşık %10",
+       "Yaklaşık %30",
+       "Yaklaşık %90"
+      ]
+     },
+     "Tbf4hfuvWyUC": {
+      "prompt": "Jura tepeleri çoğunlukla hangi kayadan oluşur?",
+      "answer": "Kireçtaşı",
+      "wrong": [
+       "Granit",
+       "Lav",
+       "Mermer"
+      ]
+     },
+     "bcF95zsWsxyd": {
+      "prompt": "İsviçre'nin kaç komşu ülkesi var?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "4",
+       "7"
+      ]
+     },
+     "r3PNjj9EMdMM": {
+      "prompt": "Yüzölçümü en küçük kanton hangisidir?",
+      "answer": "Basel-Stadt",
+      "wrong": [
+       "Zug",
+       "Cenevre",
+       "Appenzell Innerrhoden"
+      ]
+     },
+     "Vb7-frb-Sp6Y": {
+      "prompt": "Hangi şehir Cenevre Gölü kıyısındadır?",
+      "answer": "Lozan",
+      "wrong": [
+       "Luzern",
+       "Lugano",
+       "Biel"
+      ]
+     },
+     "sM1SHhDQQGuV": {
+      "prompt": "En çok nüfusa sahip kanton hangisidir?",
+      "answer": "Zürih",
+      "wrong": [
+       "Bern",
+       "Cenevre",
+       "Vaud"
+      ]
+     },
+     "ZbjnI9vwx6Vf": {
+      "prompt": "Hangi kantonda insanlar çoğunlukla İtalyanca konuşur?",
+      "answer": "Ticino",
+      "wrong": [
+       "Valais",
+       "Uri",
+       "Fribourg"
+      ]
+     },
+     "vNSWj96bNMR7": {
+      "prompt": "Hangi kantonda insanlar Almanca, İtalyanca ve Romanşça konuşur?",
+      "answer": "Graubünden",
+      "wrong": [
+       "Bern",
+       "Valais",
+       "Fribourg"
+      ]
+     },
+     "pKc6Mz4WeM-Y": {
+      "prompt": "İnsanlar \"Röstigraben\" derken neyi kastediyor?",
+      "answer": "Almanca/Fransızca dil sınırını",
+      "wrong": [
+       "Jura'da bir nehri",
+       "Bir dağ geçidini",
+       "Zürih'te bir kanalı"
+      ]
+     },
+     "sr-9d1PQYa9s": {
+      "prompt": "İsviçre'nin en genç kantonu hangisidir?",
+      "answer": "Jura",
+      "wrong": [
+       "Zürih",
+       "Uri",
+       "Cenevre"
+      ]
+     },
+     "48cRYuTXT1vD": {
+      "prompt": "Yutkunduğunda içine bir şey kaçmasın diye soluk borusunu ne kapatır?",
+      "answer": "Gırtlak kapağı",
+      "wrong": [
+       "Dil",
+       "Mide",
+       "Küçük dil"
+      ]
+     },
+     "LIqFbYRiN6Jg": {
+      "prompt": "Yiyecekler vücutta hangi yolu izler?",
+      "answer": "Ağız → yemek borusu → mide → bağırsak",
+      "wrong": [
+       "Ağız → mide → yemek borusu → bağırsak",
+       "Mide → ağız → bağırsak → yemek borusu",
+       "Ağız → bağırsak → mide → yemek borusu"
+      ]
+     },
+     "nN4Dxn8Miy7b": {
+      "prompt": "Besinlerdeki besin maddeleri nerede kana geçer?",
+      "answer": "İnce bağırsakta",
+      "wrong": [
+       "Ağızda",
+       "Yemek borusunda",
+       "Burunda"
+      ]
+     },
+     "fTiTyhOpvUjd": {
+      "prompt": "Mide yiyecekleri parçalamak için ne ekler?",
+      "answer": "Asit",
+      "wrong": [
+       "İdrar",
+       "Gözyaşı",
+       "Ter"
+      ]
+     },
+     "Ywc3Z0x15_AT": {
+      "prompt": "Yiyecekleri daha ağızda sindirmeye başlayan nedir?",
+      "answer": "Tükürük",
+      "wrong": [
+       "Safra",
+       "Kan",
+       "İdrar"
+      ]
+     },
+     "OIyLG_67Nty_": {
+      "prompt": "Hangi büyük organ kandaki zehirleri temizler ve safra yapar?",
+      "answer": "Karaciğer",
+      "wrong": [
+       "Dalak",
+       "Apandis",
+       "Mide"
+      ]
+     },
+     "ufV8EROLIR34": {
+      "prompt": "Bir yetişkinin bütün bağırsağı yaklaşık ne kadar uzundur?",
+      "answer": "Yaklaşık 7 metre",
+      "wrong": [
+       "Yaklaşık 50 santimetre",
+       "Yaklaşık 1 metre",
+       "Yaklaşık 50 metre"
+      ]
+     },
+     "th_HX1G73ULV": {
+      "prompt": "Kalın bağırsak en çok ne yapar?",
+      "answer": "Yiyecek lapasından suyu alır",
+      "wrong": [
+       "Yiyecekleri parçalar",
+       "Kan pompalar",
+       "Tükürük yapar"
+      ]
+     },
+     "uqWBIACk421z": {
+      "prompt": "Hangi besin maddeleri vücuda en çok enerji verir?",
+      "answer": "Karbonhidratlar",
+      "wrong": [
+       "Vitaminler",
+       "Mineraller",
+       "Su"
+      ]
+     },
+     "jgML18qPBCH5": {
+      "prompt": "Hangi yiyecekte çok karbonhidrat vardır?",
+      "answer": "Makarna",
+      "wrong": [
+       "Balık",
+       "Salatalık",
+       "Peynir"
+      ]
+     },
+     "vM47LH0z_npR": {
+      "prompt": "Vücut sütteki kalsiyuma ne için ihtiyaç duyar?",
+      "answer": "Kemikler ve dişler için",
+      "wrong": [
+       "Göz rengi için",
+       "Koku alma için",
+       "Saç rengi için"
+      ]
+     },
+     "Hw8l4os5UV3K": {
+      "prompt": "Hangi yiyecekte çok lif vardır?",
+      "answer": "Tam buğday ekmeği",
+      "wrong": [
+       "Tereyağı",
+       "Şeker",
+       "Maden suyu"
+      ]
+     },
+     "EcQcgXHckOYr": {
+      "prompt": "Kendi besinini güneş ışığıyla kendisi yapan canlılara ne denir?",
+      "answer": "Üreticiler",
+      "wrong": [
+       "Tüketiciler",
+       "Ayrıştırıcılar",
+       "Yırtıcılar"
+      ]
+     },
+     "EkuPA4dm1tC7": {
+      "prompt": "Bir besin zincirinin başında genellikle ne vardır?",
+      "answer": "Bir bitki",
+      "wrong": [
+       "Bir yırtıcı",
+       "Bir mantar",
+       "Bir insan"
+      ]
+     },
+     "1zD5v0CxMYzu": {
+      "prompt": "Hangi hayvan hepçildir?",
+      "answer": "Yaban domuzu",
+      "wrong": [
+       "Karaca",
+       "İnek",
+       "Vaşak"
+      ]
+     },
+     "j-k3k-5zI_w9": {
+      "prompt": "Bir ormandaki bütün tilkiler birden ortadan kalkarsa ne olur?",
+      "answer": "Daha çok fare olur",
+      "wrong": [
+       "Daha az fare olur",
+       "Daha çok tilki olur",
+       "Ağaçlar yapraklarını döker"
+      ]
+     },
+     "YPmn5WpSyqLd": {
+      "prompt": "Çıplak bir kayanın üstünde ilk hangi canlılar büyür?",
+      "answer": "Likenler ve yosunlar",
+      "wrong": [
+       "Köknarlar",
+       "Ayçiçekleri",
+       "Patatesler"
+      ]
+     },
+     "ZWcRqSmOsiDl": {
+      "prompt": "Kene gibi başka bir canlının üzerinden yaşayıp ona zarar veren canlıya ne denir?",
+      "answer": "Parazit",
+      "wrong": [
+       "Üretici",
+       "Ayrıştırıcı",
+       "Otçul"
+      ]
+     },
+     "zUKC06QC26t2": {
+      "prompt": "Ormandaki ölü odun neden önemlidir?",
+      "answer": "Böcekler ve mantarlar için yuvadır",
+      "wrong": [
+       "Ormanı daha aydınlık yapar",
+       "Yağmuru tutar",
+       "Hiçbir işe yaramaz"
+      ]
+     },
+     "wYH506cGZqlr": {
+      "prompt": "İsviçre Ulusal Parkı hangi kantondadır?",
+      "answer": "Graubünden",
+      "wrong": [
+       "Bern",
+       "Valais",
+       "Ticino"
+      ]
+     },
+     "0t3XFhXIdnSK": {
+      "prompt": "Yusufçuk larvası nerede yaşar?",
+      "answer": "Suda",
+      "wrong": [
+       "Toprakta",
+       "Odunda",
+       "Çiçeklerde"
+      ]
+     },
+     "O3fTuVL30Hat": {
+      "prompt": "Hangi hayvan kuru yaprakları yiyen bir ayrıştırıcıdır?",
+      "answer": "Tespihböceği",
+      "wrong": [
+       "Tilki",
+       "Karatavuk",
+       "Karaca"
+      ]
+     },
+     "MpASVvh-zA5d": {
+      "prompt": "Çalı çitler hayvanlar için neden önemlidir?",
+      "answer": "Yiyecek ve saklanacak yer verirler",
+      "wrong": [
+       "Bütün kuşları uzak tutarlar",
+       "Toprağı kuruturlar",
+       "Böcekleri kovarlar"
+      ]
+     },
+     "tAmRTzOEZpyB": {
+      "prompt": "Lahana kelebeğinin tırtılı ne yer?",
+      "answer": "Lahana yaprakları",
+      "wrong": [
+       "Yaprak bitleri",
+       "Fareler",
+       "Nektar"
+      ]
+     },
+     "6BVb6ar9KtUb": {
+      "prompt": "Eski Romalılar hangi dili konuşurdu?",
+      "answer": "Latince",
+      "wrong": [
+       "Fransızca",
+       "Almanca",
+       "İngilizce"
+      ]
+     },
+     "GjAm0YRdfo0X": {
+      "prompt": "Basel yakınındaki büyük Roma şehrinin adı neydi?",
+      "answer": "Augusta Raurica",
+      "wrong": [
+       "Aventicum",
+       "Turicum",
+       "Vindonissa"
+      ]
+     },
+     "hEUu4uBM-8k9": {
+      "prompt": "Roma şehri Aventicum'un bugünkü adı nedir?",
+      "answer": "Avenches",
+      "wrong": [
+       "Lozan",
+       "Cenevre",
+       "Sion"
+      ]
+     },
+     "w66GLROpt01D": {
+      "prompt": "Roma döneminde Orta Plato'da yaşayan Kelt halkının adı neydi?",
+      "answer": "Helvetler",
+      "wrong": [
+       "Vikingler",
+       "Aztekler",
+       "Mısırlılar"
+      ]
+     },
+     "0WUjnbmAxcc2": {
+      "prompt": "Romalılar şehirlerine su getirmek için ne inşa ettiler?",
+      "answer": "Su kemerleri",
+      "wrong": [
+       "Beton barajlar",
+       "Elektrikli pompa istasyonları",
+       "Plastik borular"
+      ]
+     },
+     "2sv9tX-QrQGF": {
+      "prompt": "Romalılar neyle ödeme yapardı?",
+      "answer": "Madeni paralarla",
+      "wrong": [
+       "Kâğıt paralarla",
+       "Kartlarla",
+       "Cep telefonuyla"
+      ]
+     },
+     "iJ_rgKuAFP3j": {
+      "prompt": "Bir kalenin yüksek ana kulesine ne denir?",
+      "answer": "Donjon",
+      "wrong": [
+       "Çan kulesi",
+       "Deniz feneri",
+       "Gökdelen"
+      ]
+     },
+     "U3F7H7N1Kbh5": {
+      "prompt": "Orta Çağ'da tarlalarda kim çalışırdı?",
+      "answer": "Köylüler",
+      "wrong": [
+       "Şövalyeler",
+       "Kontlar",
+       "Krallar"
+      ]
+     },
+     "bBvuhAswUGb8": {
+      "prompt": "Orta Çağ'da manastırlarda kitapları elle kim kopyalardı?",
+      "answer": "Keşişler",
+      "wrong": [
+       "Şövalyeler",
+       "Köylüler",
+       "Tüccarlar"
+      ]
+     },
+     "F8btqB8lvvA_": {
+      "prompt": "Çok eski kitapların bulunduğu ünlü Manastır Kütüphanesi hangi şehirdedir?",
+      "answer": "St. Gallen",
+      "wrong": [
+       "Lugano",
+       "Biel",
+       "Zug"
+      ]
+     },
+     "NvF7iwhYSjcl": {
+      "prompt": "Orta Çağ'da bir şehri ne korurdu?",
+      "answer": "Şehir surları",
+      "wrong": [
+       "Bahçe çiti",
+       "Alarm sistemi",
+       "Çalı çit"
+      ]
+     },
+     "Txx-WDyJmDqS": {
+      "prompt": "Orta Çağ'da mallar Alp geçitlerinden nasıl taşınırdı?",
+      "answer": "Yük hayvanlarıyla",
+      "wrong": [
+       "Kamyonlarla",
+       "Trenle",
+       "Uçakla"
+      ]
+     },
+     "mOVb6duxWZ0F": {
+      "prompt": "Elektrik gerilimi hangi birimle ölçülür?",
+      "answer": "Volt",
+      "wrong": [
+       "Metre",
+       "Kilogram",
+       "Litre"
+      ]
+     },
+     "GNoOoWG6LTlk": {
+      "prompt": "İsviçre'de bir prizin gerilimi ne kadardır?",
+      "answer": "230 volt",
+      "wrong": [
+       "1,5 volt",
+       "12 volt",
+       "1000 volt"
+      ]
+     },
+     "cDv2BHCjIQ3C": {
+      "prompt": "İki küçük ampul art arda bağlanmış. Birini söküyorsun. Ne olur?",
+      "answer": "İkisi de söner",
+      "wrong": [
+       "Diğeri daha parlak yanar",
+       "İkisi de yanmaya devam eder",
+       "Pil daha çok dolar"
+      ]
+     },
+     "oaRyhQ3vncKe": {
+      "prompt": "Bir hidroelektrik santrali neyi elektriğe çevirir?",
+      "answer": "Suyun hareketini",
+      "wrong": [
+       "Güneşin sıcaklığını",
+       "Rüzgârı",
+       "Kömürü"
+      ]
+     },
+     "9daOnxY5PwwJ": {
+      "prompt": "Evdeki elektrik sayacı neyi ölçer?",
+      "answer": "Ne kadar elektrik harcandığını",
+      "wrong": [
+       "Havanın ne kadar sıcak olduğunu",
+       "Ne kadar su aktığını",
+       "Saatin kaç olduğunu"
+      ]
+     },
+     "iDqsrhqnz6MX": {
+      "prompt": "Elektrik enerjisini ne depolar?",
+      "answer": "Şarj edilebilir pil",
+      "wrong": [
+       "Ampul",
+       "Kablo",
+       "Anahtar"
+      ]
+     },
+     "PQmxln8I70rG": {
+      "prompt": "Bir devrede anahtar ne yapar?",
+      "answer": "Devreyi açar ve kapatır",
+      "wrong": [
+       "Elektrik üretir",
+       "Elektrik depolar",
+       "Lambayı soğutur"
+      ]
+     },
+     "EizHM5GCI2BM": {
+      "prompt": "Dünya'daki enerjinin neredeyse tamamı aslında nereden gelir?",
+      "answer": "Güneş'ten",
+      "wrong": [
+       "Ay'dan",
+       "Denizden",
+       "Dünya'nın çekirdeğinden"
+      ]
+     },
+     "D-fuSdlisqiw": {
+      "prompt": "Işığın Güneş'ten Dünya'ya gelmesi yaklaşık ne kadar sürer?",
+      "answer": "Yaklaşık 8 dakika",
+      "wrong": [
+       "Yaklaşık 1 saniye",
+       "Yaklaşık 1 gün",
+       "Yaklaşık 1 yıl"
+      ]
+     },
+     "1fcgnWHmQbTy": {
+      "prompt": "Galaksimizin adı nedir?",
+      "answer": "Samanyolu",
+      "wrong": [
+       "Andromeda",
+       "Güneş Sistemi",
+       "Büyük Ayı"
+      ]
+     },
+     "ExzHv_wgHdEN": {
+      "prompt": "En sıcak gezegen hangisidir?",
+      "answer": "Venüs",
+      "wrong": [
+       "Merkür",
+       "Mars",
+       "Jüpiter"
+      ]
+     },
+     "EBsbIUTThqV4": {
+      "prompt": "Güneş sistemimizde kaç gezegen var?",
+      "answer": "8",
+      "wrong": [
+       "7",
+       "9",
+       "12"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 5ª classe · Quiz 1",
+    "description": "60 domande per la 5ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-5-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "FH_G-lpho-rU": {
+      "prompt": "In quali tre grandi regioni si divide la Svizzera?",
+      "answer": "Giura, Altipiano, Alpi",
+      "wrong": [
+       "Giura, Alpi, Costa marina",
+       "Altipiano, Deserto, Alpi",
+       "Pianura, Isole, Alpi"
+      ]
+     },
+     "srbOk52J4bfF": {
+      "prompt": "In quale regione vive la maggior parte delle persone in Svizzera?",
+      "answer": "Sull'Altipiano",
+      "wrong": [
+       "Nelle Alpi",
+       "Nel Giura",
+       "In Engadina"
+      ]
+     },
+     "7Y-1kJRD-XES": {
+      "prompt": "Quanta parte della superficie della Svizzera occupano circa le Alpi?",
+      "answer": "Circa il 60 %",
+      "wrong": [
+       "Circa il 10 %",
+       "Circa il 30 %",
+       "Circa il 90 %"
+      ]
+     },
+     "Tbf4hfuvWyUC": {
+      "prompt": "Di quale roccia sono fatte soprattutto le alture del Giura?",
+      "answer": "Calcare",
+      "wrong": [
+       "Granito",
+       "Lava",
+       "Marmo"
+      ]
+     },
+     "bcF95zsWsxyd": {
+      "prompt": "Quanti Paesi confinanti ha la Svizzera?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "4",
+       "7"
+      ]
+     },
+     "r3PNjj9EMdMM": {
+      "prompt": "Quale cantone ha la superficie più piccola?",
+      "answer": "Basilea Città",
+      "wrong": [
+       "Zugo",
+       "Ginevra",
+       "Appenzello Interno"
+      ]
+     },
+     "Vb7-frb-Sp6Y": {
+      "prompt": "Quale città si trova sul Lago Lemano?",
+      "answer": "Losanna",
+      "wrong": [
+       "Lucerna",
+       "Lugano",
+       "Bienne"
+      ]
+     },
+     "sM1SHhDQQGuV": {
+      "prompt": "Quale cantone ha più abitanti?",
+      "answer": "Zurigo",
+      "wrong": [
+       "Berna",
+       "Ginevra",
+       "Vaud"
+      ]
+     },
+     "ZbjnI9vwx6Vf": {
+      "prompt": "In quale cantone si parla soprattutto italiano?",
+      "answer": "Ticino",
+      "wrong": [
+       "Vallese",
+       "Uri",
+       "Friburgo"
+      ]
+     },
+     "vNSWj96bNMR7": {
+      "prompt": "In quale cantone si parla tedesco, italiano e romancio?",
+      "answer": "Grigioni",
+      "wrong": [
+       "Berna",
+       "Vallese",
+       "Friburgo"
+      ]
+     },
+     "pKc6Mz4WeM-Y": {
+      "prompt": "Che cosa si intende con il «Röstigraben»?",
+      "answer": "Il confine linguistico tra tedesco e francese",
+      "wrong": [
+       "Un fiume del Giura",
+       "Un passo di montagna",
+       "Un canale a Zurigo"
+      ]
+     },
+     "sr-9d1PQYa9s": {
+      "prompt": "Qual è il cantone più giovane della Svizzera?",
+      "answer": "Giura",
+      "wrong": [
+       "Zurigo",
+       "Uri",
+       "Ginevra"
+      ]
+     },
+     "48cRYuTXT1vD": {
+      "prompt": "Che cosa chiude la trachea quando deglutisci, così che non ci entri niente?",
+      "answer": "L'epiglottide",
+      "wrong": [
+       "La lingua",
+       "Lo stomaco",
+       "L'ugola"
+      ]
+     },
+     "LIqFbYRiN6Jg": {
+      "prompt": "Che percorso fa il cibo nel corpo?",
+      "answer": "Bocca → esofago → stomaco → intestino",
+      "wrong": [
+       "Bocca → stomaco → esofago → intestino",
+       "Stomaco → bocca → intestino → esofago",
+       "Bocca → intestino → stomaco → esofago"
+      ]
+     },
+     "nN4Dxn8Miy7b": {
+      "prompt": "Dove passano nel sangue le sostanze nutritive del cibo?",
+      "answer": "Nell'intestino tenue",
+      "wrong": [
+       "Nella bocca",
+       "Nell'esofago",
+       "Nel naso"
+      ]
+     },
+     "fTiTyhOpvUjd": {
+      "prompt": "Che cosa aggiunge lo stomaco per scomporre il cibo?",
+      "answer": "Acido gastrico",
+      "wrong": [
+       "Urina",
+       "Lacrime",
+       "Sudore"
+      ]
+     },
+     "Ywc3Z0x15_AT": {
+      "prompt": "Che cosa comincia già in bocca a digerire il cibo?",
+      "answer": "La saliva",
+      "wrong": [
+       "La bile",
+       "Il sangue",
+       "L'urina"
+      ]
+     },
+     "OIyLG_67Nty_": {
+      "prompt": "Quale grande organo pulisce il sangue dai veleni e produce la bile?",
+      "answer": "Il fegato",
+      "wrong": [
+       "La milza",
+       "L'appendice",
+       "Lo stomaco"
+      ]
+     },
+     "ufV8EROLIR34": {
+      "prompt": "Quanto è lungo circa tutto l'intestino di un adulto?",
+      "answer": "Circa 7 metri",
+      "wrong": [
+       "Circa 50 centimetri",
+       "Circa 1 metro",
+       "Circa 50 metri"
+      ]
+     },
+     "th_HX1G73ULV": {
+      "prompt": "Che cosa fa soprattutto l'intestino crasso?",
+      "answer": "Toglie l'acqua dalla poltiglia di cibo",
+      "wrong": [
+       "Sminuzza il cibo",
+       "Pompa il sangue",
+       "Produce la saliva"
+      ]
+     },
+     "uqWBIACk421z": {
+      "prompt": "Quali sostanze nutritive danno soprattutto energia al corpo?",
+      "answer": "I carboidrati",
+      "wrong": [
+       "Le vitamine",
+       "I sali minerali",
+       "L'acqua"
+      ]
+     },
+     "jgML18qPBCH5": {
+      "prompt": "Quale alimento contiene molti carboidrati?",
+      "answer": "La pasta",
+      "wrong": [
+       "Il pesce",
+       "Il cetriolo",
+       "Il formaggio"
+      ]
+     },
+     "vM47LH0z_npR": {
+      "prompt": "A che cosa serve al corpo il calcio del latte?",
+      "answer": "Alle ossa e ai denti",
+      "wrong": [
+       "Al colore degli occhi",
+       "All'olfatto",
+       "Al colore dei capelli"
+      ]
+     },
+     "Hw8l4os5UV3K": {
+      "prompt": "Quale alimento contiene molte fibre?",
+      "answer": "Il pane integrale",
+      "wrong": [
+       "Il burro",
+       "Lo zucchero",
+       "L'acqua minerale"
+      ]
+     },
+     "EcQcgXHckOYr": {
+      "prompt": "Come si chiamano gli esseri viventi che fabbricano da soli il loro cibo con la luce del sole?",
+      "answer": "Produttori",
+      "wrong": [
+       "Consumatori",
+       "Decompositori",
+       "Predatori"
+      ]
+     },
+     "EkuPA4dm1tC7": {
+      "prompt": "Che cosa c'è di solito all'inizio di una catena alimentare?",
+      "answer": "Una pianta",
+      "wrong": [
+       "Un predatore",
+       "Un fungo",
+       "Un essere umano"
+      ]
+     },
+     "1zD5v0CxMYzu": {
+      "prompt": "Quale animale è onnivoro?",
+      "answer": "Il cinghiale",
+      "wrong": [
+       "Il capriolo",
+       "La mucca",
+       "La lince"
+      ]
+     },
+     "j-k3k-5zI_w9": {
+      "prompt": "Che cosa succede se in un bosco spariscono all'improvviso tutte le volpi?",
+      "answer": "Ci sono più topi",
+      "wrong": [
+       "Ci sono meno topi",
+       "Ci sono più volpi",
+       "Gli alberi perdono le foglie"
+      ]
+     },
+     "YPmn5WpSyqLd": {
+      "prompt": "Quali esseri viventi crescono per primi sulla roccia nuda?",
+      "answer": "Licheni e muschi",
+      "wrong": [
+       "Abeti",
+       "Girasoli",
+       "Patate"
+      ]
+     },
+     "ZWcRqSmOsiDl": {
+      "prompt": "Come chiami un essere vivente come la zecca, che vive alle spese di un altro e gli fa del male?",
+      "answer": "Un parassita",
+      "wrong": [
+       "Un produttore",
+       "Un decompositore",
+       "Un erbivoro"
+      ]
+     },
+     "zUKC06QC26t2": {
+      "prompt": "Perché il legno morto è importante nel bosco?",
+      "answer": "È la casa di coleotteri e funghi",
+      "wrong": [
+       "Rende il bosco più luminoso",
+       "Ripara dalla pioggia",
+       "Non serve a niente"
+      ]
+     },
+     "wYH506cGZqlr": {
+      "prompt": "In quale cantone si trova il Parco Nazionale Svizzero?",
+      "answer": "Grigioni",
+      "wrong": [
+       "Berna",
+       "Vallese",
+       "Ticino"
+      ]
+     },
+     "0t3XFhXIdnSK": {
+      "prompt": "Dove vive la larva della libellula?",
+      "answer": "Nell'acqua",
+      "wrong": [
+       "Nella terra",
+       "Nel legno",
+       "Nei fiori"
+      ]
+     },
+     "O3fTuVL30Hat": {
+      "prompt": "Quale animale è un decompositore che mangia le foglie morte?",
+      "answer": "Il porcellino di terra",
+      "wrong": [
+       "La volpe",
+       "Il merlo",
+       "Il capriolo"
+      ]
+     },
+     "MpASVvh-zA5d": {
+      "prompt": "Perché le siepi sono importanti per gli animali?",
+      "answer": "Offrono cibo e nascondigli",
+      "wrong": [
+       "Tengono lontani tutti gli uccelli",
+       "Seccano il terreno",
+       "Scacciano gli insetti"
+      ]
+     },
+     "tAmRTzOEZpyB": {
+      "prompt": "Che cosa mangia il bruco della cavolaia?",
+      "answer": "Foglie di cavolo",
+      "wrong": [
+       "Afidi",
+       "Topi",
+       "Nettare"
+      ]
+     },
+     "6BVb6ar9KtUb": {
+      "prompt": "Quale lingua parlavano gli antichi Romani?",
+      "answer": "Il latino",
+      "wrong": [
+       "Il francese",
+       "Il tedesco",
+       "L'inglese"
+      ]
+     },
+     "GjAm0YRdfo0X": {
+      "prompt": "Come si chiamava la grande città romana vicino a Basilea?",
+      "answer": "Augusta Raurica",
+      "wrong": [
+       "Aventicum",
+       "Turicum",
+       "Vindonissa"
+      ]
+     },
+     "hEUu4uBM-8k9": {
+      "prompt": "Come si chiama oggi la città romana di Aventicum?",
+      "answer": "Avenches",
+      "wrong": [
+       "Losanna",
+       "Ginevra",
+       "Sion"
+      ]
+     },
+     "w66GLROpt01D": {
+      "prompt": "Come si chiamava il popolo celtico che viveva sull'Altipiano al tempo dei Romani?",
+      "answer": "Gli Elvezi",
+      "wrong": [
+       "I Vichinghi",
+       "Gli Aztechi",
+       "Gli Egizi"
+      ]
+     },
+     "0WUjnbmAxcc2": {
+      "prompt": "Che cosa costruirono i Romani per portare l'acqua nelle loro città?",
+      "answer": "Acquedotti",
+      "wrong": [
+       "Dighe di cemento",
+       "Pompe elettriche",
+       "Tubi di plastica"
+      ]
+     },
+     "2sv9tX-QrQGF": {
+      "prompt": "Con che cosa pagavano i Romani?",
+      "answer": "Con le monete",
+      "wrong": [
+       "Con le banconote",
+       "Con le carte",
+       "Con il natel"
+      ]
+     },
+     "iJ_rgKuAFP3j": {
+      "prompt": "Come si chiama la torre principale alta di un castello?",
+      "answer": "Il mastio",
+      "wrong": [
+       "Il campanile",
+       "Il faro",
+       "Il grattacielo"
+      ]
+     },
+     "U3F7H7N1Kbh5": {
+      "prompt": "Chi lavorava i campi nel Medioevo?",
+      "answer": "I contadini",
+      "wrong": [
+       "I cavalieri",
+       "I conti",
+       "I re"
+      ]
+     },
+     "bBvuhAswUGb8": {
+      "prompt": "Chi copiava a mano i libri nei monasteri nel Medioevo?",
+      "answer": "I monaci",
+      "wrong": [
+       "I cavalieri",
+       "I contadini",
+       "I mercanti"
+      ]
+     },
+     "F8btqB8lvvA_": {
+      "prompt": "In quale città si trova la famosa Biblioteca dell'Abbazia con libri antichissimi?",
+      "answer": "San Gallo",
+      "wrong": [
+       "Lugano",
+       "Bienne",
+       "Zugo"
+      ]
+     },
+     "NvF7iwhYSjcl": {
+      "prompt": "Che cosa proteggeva una città nel Medioevo?",
+      "answer": "Le mura della città",
+      "wrong": [
+       "Una recinzione da giardino",
+       "Un allarme",
+       "Una siepe"
+      ]
+     },
+     "Txx-WDyJmDqS": {
+      "prompt": "Come si portavano le merci attraverso i passi alpini nel Medioevo?",
+      "answer": "Con animali da soma",
+      "wrong": [
+       "Con i camion",
+       "In treno",
+       "In aereo"
+      ]
+     },
+     "mOVb6duxWZ0F": {
+      "prompt": "In quale unità si misura la tensione elettrica?",
+      "answer": "Volt",
+      "wrong": [
+       "Metro",
+       "Chilogrammo",
+       "Litro"
+      ]
+     },
+     "GNoOoWG6LTlk": {
+      "prompt": "Che tensione ha una presa elettrica in Svizzera?",
+      "answer": "230 volt",
+      "wrong": [
+       "1,5 volt",
+       "12 volt",
+       "1000 volt"
+      ]
+     },
+     "cDv2BHCjIQ3C": {
+      "prompt": "Due lampadine sono collegate una dopo l'altra. Ne sviti una. Che cosa succede?",
+      "answer": "Si spengono tutte e due",
+      "wrong": [
+       "L'altra brilla di più",
+       "Tutte e due restano accese",
+       "La pila si ricarica"
+      ]
+     },
+     "oaRyhQ3vncKe": {
+      "prompt": "Che cosa trasforma in elettricità una centrale idroelettrica?",
+      "answer": "Il movimento dell'acqua",
+      "wrong": [
+       "Il calore del sole",
+       "Il vento",
+       "Il carbone"
+      ]
+     },
+     "9daOnxY5PwwJ": {
+      "prompt": "Che cosa misura il contatore della corrente in casa?",
+      "answer": "Quanta corrente è stata consumata",
+      "wrong": [
+       "Quanto fa caldo",
+       "Quanta acqua scorre",
+       "Che ore sono"
+      ]
+     },
+     "iDqsrhqnz6MX": {
+      "prompt": "Che cosa immagazzina l'energia elettrica?",
+      "answer": "Una batteria ricaricabile",
+      "wrong": [
+       "Una lampadina",
+       "Un cavo",
+       "Un interruttore"
+      ]
+     },
+     "PQmxln8I70rG": {
+      "prompt": "Che cosa fa un interruttore in un circuito?",
+      "answer": "Apre e chiude il circuito",
+      "wrong": [
+       "Produce corrente",
+       "Immagazzina corrente",
+       "Raffredda la lampada"
+      ]
+     },
+     "EizHM5GCI2BM": {
+      "prompt": "Da dove viene in origine quasi tutta l'energia sulla Terra?",
+      "answer": "Dal Sole",
+      "wrong": [
+       "Dalla Luna",
+       "Dal mare",
+       "Dal nucleo della Terra"
+      ]
+     },
+     "D-fuSdlisqiw": {
+      "prompt": "Quanto tempo ci mette circa la luce per andare dal Sole alla Terra?",
+      "answer": "Circa 8 minuti",
+      "wrong": [
+       "Circa 1 secondo",
+       "Circa 1 giorno",
+       "Circa 1 anno"
+      ]
+     },
+     "1fcgnWHmQbTy": {
+      "prompt": "Come si chiama la nostra galassia?",
+      "answer": "La Via Lattea",
+      "wrong": [
+       "Andromeda",
+       "Il Sistema solare",
+       "Il Grande Carro"
+      ]
+     },
+     "ExzHv_wgHdEN": {
+      "prompt": "Qual è il pianeta più caldo?",
+      "answer": "Venere",
+      "wrong": [
+       "Mercurio",
+       "Marte",
+       "Giove"
+      ]
+     },
+     "EBsbIUTThqV4": {
+      "prompt": "Quanti pianeti ha il nostro sistema solare?",
+      "answer": "8",
+      "wrong": [
+       "7",
+       "9",
+       "12"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 5.º curso · Quiz 1",
+    "description": "60 preguntas para el 5.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-5-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "FH_G-lpho-rU": {
+      "prompt": "¿En qué tres grandes regiones se divide Suiza?",
+      "answer": "Jura, Meseta Central, Alpes",
+      "wrong": [
+       "Jura, Alpes, Costa marina",
+       "Meseta Central, Desierto, Alpes",
+       "Llanura, Islas, Alpes"
+      ]
+     },
+     "srbOk52J4bfF": {
+      "prompt": "¿En qué región vive la mayoría de la gente de Suiza?",
+      "answer": "En la Meseta Central",
+      "wrong": [
+       "En los Alpes",
+       "En el Jura",
+       "En la Engadina"
+      ]
+     },
+     "7Y-1kJRD-XES": {
+      "prompt": "¿Qué parte de la superficie de Suiza ocupan más o menos los Alpes?",
+      "answer": "Cerca del 60 %",
+      "wrong": [
+       "Cerca del 10 %",
+       "Cerca del 30 %",
+       "Cerca del 90 %"
+      ]
+     },
+     "Tbf4hfuvWyUC": {
+      "prompt": "¿De qué roca están hechas sobre todo las colinas del Jura?",
+      "answer": "Piedra caliza",
+      "wrong": [
+       "Granito",
+       "Lava",
+       "Mármol"
+      ]
+     },
+     "bcF95zsWsxyd": {
+      "prompt": "¿Cuántos países vecinos tiene Suiza?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "4",
+       "7"
+      ]
+     },
+     "r3PNjj9EMdMM": {
+      "prompt": "¿Qué cantón tiene la superficie más pequeña?",
+      "answer": "Basilea-Ciudad",
+      "wrong": [
+       "Zug",
+       "Ginebra",
+       "Appenzell Interior"
+      ]
+     },
+     "Vb7-frb-Sp6Y": {
+      "prompt": "¿Qué ciudad está a orillas del lago de Ginebra?",
+      "answer": "Lausana",
+      "wrong": [
+       "Lucerna",
+       "Lugano",
+       "Biel"
+      ]
+     },
+     "sM1SHhDQQGuV": {
+      "prompt": "¿Qué cantón tiene más habitantes?",
+      "answer": "Zúrich",
+      "wrong": [
+       "Berna",
+       "Ginebra",
+       "Vaud"
+      ]
+     },
+     "ZbjnI9vwx6Vf": {
+      "prompt": "¿En qué cantón se habla sobre todo italiano?",
+      "answer": "Tesino",
+      "wrong": [
+       "Valais",
+       "Uri",
+       "Friburgo"
+      ]
+     },
+     "vNSWj96bNMR7": {
+      "prompt": "¿En qué cantón se habla alemán, italiano y romanche?",
+      "answer": "Grisones",
+      "wrong": [
+       "Berna",
+       "Valais",
+       "Friburgo"
+      ]
+     },
+     "pKc6Mz4WeM-Y": {
+      "prompt": "¿Qué quiere decir la gente con el «Röstigraben»?",
+      "answer": "La frontera de idiomas entre alemán y francés",
+      "wrong": [
+       "Un río del Jura",
+       "Un paso de montaña",
+       "Un canal en Zúrich"
+      ]
+     },
+     "sr-9d1PQYa9s": {
+      "prompt": "¿Cuál es el cantón más joven de Suiza?",
+      "answer": "Jura",
+      "wrong": [
+       "Zúrich",
+       "Uri",
+       "Ginebra"
+      ]
+     },
+     "48cRYuTXT1vD": {
+      "prompt": "¿Qué cierra la tráquea cuando tragas, para que no entre nada?",
+      "answer": "La epiglotis",
+      "wrong": [
+       "La lengua",
+       "El estómago",
+       "La campanilla"
+      ]
+     },
+     "LIqFbYRiN6Jg": {
+      "prompt": "¿Qué camino sigue la comida por el cuerpo?",
+      "answer": "Boca → esófago → estómago → intestino",
+      "wrong": [
+       "Boca → estómago → esófago → intestino",
+       "Estómago → boca → intestino → esófago",
+       "Boca → intestino → estómago → esófago"
+      ]
+     },
+     "nN4Dxn8Miy7b": {
+      "prompt": "¿Dónde pasan a la sangre los nutrientes de la comida?",
+      "answer": "En el intestino delgado",
+      "wrong": [
+       "En la boca",
+       "En el esófago",
+       "En la nariz"
+      ]
+     },
+     "fTiTyhOpvUjd": {
+      "prompt": "¿Qué añade el estómago para deshacer la comida?",
+      "answer": "Ácido gástrico",
+      "wrong": [
+       "Orina",
+       "Lágrimas",
+       "Sudor"
+      ]
+     },
+     "Ywc3Z0x15_AT": {
+      "prompt": "¿Qué empieza a digerir la comida ya en la boca?",
+      "answer": "La saliva",
+      "wrong": [
+       "La bilis",
+       "La sangre",
+       "La orina"
+      ]
+     },
+     "OIyLG_67Nty_": {
+      "prompt": "¿Qué órgano grande limpia la sangre de venenos y fabrica la bilis?",
+      "answer": "El hígado",
+      "wrong": [
+       "El bazo",
+       "El apéndice",
+       "El estómago"
+      ]
+     },
+     "ufV8EROLIR34": {
+      "prompt": "¿Cuánto mide más o menos todo el intestino de un adulto?",
+      "answer": "Unos 7 metros",
+      "wrong": [
+       "Unos 50 centímetros",
+       "Un metro",
+       "Unos 50 metros"
+      ]
+     },
+     "th_HX1G73ULV": {
+      "prompt": "¿Qué hace sobre todo el intestino grueso?",
+      "answer": "Saca el agua de la papilla de comida",
+      "wrong": [
+       "Tritura la comida",
+       "Bombea sangre",
+       "Fabrica saliva"
+      ]
+     },
+     "uqWBIACk421z": {
+      "prompt": "¿Qué nutrientes dan sobre todo energía al cuerpo?",
+      "answer": "Los carbohidratos",
+      "wrong": [
+       "Las vitaminas",
+       "Los minerales",
+       "El agua"
+      ]
+     },
+     "jgML18qPBCH5": {
+      "prompt": "¿Qué alimento tiene muchos carbohidratos?",
+      "answer": "La pasta",
+      "wrong": [
+       "El pescado",
+       "El pepino",
+       "El queso"
+      ]
+     },
+     "vM47LH0z_npR": {
+      "prompt": "¿Para qué necesita el cuerpo el calcio de la leche?",
+      "answer": "Para los huesos y los dientes",
+      "wrong": [
+       "Para el color de los ojos",
+       "Para el olfato",
+       "Para el color del pelo"
+      ]
+     },
+     "Hw8l4os5UV3K": {
+      "prompt": "¿Qué alimento tiene mucha fibra?",
+      "answer": "El pan integral",
+      "wrong": [
+       "La mantequilla",
+       "El azúcar",
+       "El agua mineral"
+      ]
+     },
+     "EcQcgXHckOYr": {
+      "prompt": "¿Cómo se llaman los seres vivos que fabrican su propio alimento con la luz del sol?",
+      "answer": "Productores",
+      "wrong": [
+       "Consumidores",
+       "Descomponedores",
+       "Depredadores"
+      ]
+     },
+     "EkuPA4dm1tC7": {
+      "prompt": "¿Qué hay normalmente al principio de una cadena alimentaria?",
+      "answer": "Una planta",
+      "wrong": [
+       "Un depredador",
+       "Un hongo",
+       "Un ser humano"
+      ]
+     },
+     "1zD5v0CxMYzu": {
+      "prompt": "¿Qué animal es omnívoro?",
+      "answer": "El jabalí",
+      "wrong": [
+       "El corzo",
+       "La vaca",
+       "El lince"
+      ]
+     },
+     "j-k3k-5zI_w9": {
+      "prompt": "¿Qué pasa si de repente desaparecen todos los zorros de un bosque?",
+      "answer": "Hay más ratones",
+      "wrong": [
+       "Hay menos ratones",
+       "Hay más zorros",
+       "Los árboles pierden las hojas"
+      ]
+     },
+     "YPmn5WpSyqLd": {
+      "prompt": "¿Qué seres vivos crecen primero sobre una roca desnuda?",
+      "answer": "Los líquenes y los musgos",
+      "wrong": [
+       "Los abetos",
+       "Los girasoles",
+       "Las papas"
+      ]
+     },
+     "ZWcRqSmOsiDl": {
+      "prompt": "¿Cómo llamas a un ser vivo como la garrapata, que vive a costa de otro y le hace daño?",
+      "answer": "Un parásito",
+      "wrong": [
+       "Un productor",
+       "Un descomponedor",
+       "Un herbívoro"
+      ]
+     },
+     "zUKC06QC26t2": {
+      "prompt": "¿Por qué es importante la madera muerta en el bosque?",
+      "answer": "Es el hogar de escarabajos y hongos",
+      "wrong": [
+       "Hace el bosque más claro",
+       "Protege de la lluvia",
+       "No sirve para nada"
+      ]
+     },
+     "wYH506cGZqlr": {
+      "prompt": "¿En qué cantón está el Parque Nacional Suizo?",
+      "answer": "Grisones",
+      "wrong": [
+       "Berna",
+       "Valais",
+       "Tesino"
+      ]
+     },
+     "0t3XFhXIdnSK": {
+      "prompt": "¿Dónde vive la larva de la libélula?",
+      "answer": "En el agua",
+      "wrong": [
+       "En la tierra",
+       "En la madera",
+       "En las flores"
+      ]
+     },
+     "O3fTuVL30Hat": {
+      "prompt": "¿Qué animal es un descomponedor que come hojas secas?",
+      "answer": "La cochinilla de la humedad",
+      "wrong": [
+       "El zorro",
+       "El mirlo",
+       "El corzo"
+      ]
+     },
+     "MpASVvh-zA5d": {
+      "prompt": "¿Por qué son importantes los setos para los animales?",
+      "answer": "Dan comida y escondites",
+      "wrong": [
+       "Alejan a todos los pájaros",
+       "Secan el suelo",
+       "Espantan a los insectos"
+      ]
+     },
+     "tAmRTzOEZpyB": {
+      "prompt": "¿Qué come la oruga de la mariposa blanca de la col?",
+      "answer": "Hojas de col",
+      "wrong": [
+       "Pulgones",
+       "Ratones",
+       "Néctar"
+      ]
+     },
+     "6BVb6ar9KtUb": {
+      "prompt": "¿Qué idioma hablaban los antiguos romanos?",
+      "answer": "El latín",
+      "wrong": [
+       "El francés",
+       "El alemán",
+       "El inglés"
+      ]
+     },
+     "GjAm0YRdfo0X": {
+      "prompt": "¿Cómo se llamaba la gran ciudad romana cerca de Basilea?",
+      "answer": "Augusta Raurica",
+      "wrong": [
+       "Aventicum",
+       "Turicum",
+       "Vindonissa"
+      ]
+     },
+     "hEUu4uBM-8k9": {
+      "prompt": "¿Cómo se llama hoy la ciudad romana de Aventicum?",
+      "answer": "Avenches",
+      "wrong": [
+       "Lausana",
+       "Ginebra",
+       "Sion"
+      ]
+     },
+     "w66GLROpt01D": {
+      "prompt": "¿Cómo se llamaba el pueblo celta que vivía en la Meseta Central en tiempos de los romanos?",
+      "answer": "Los helvecios",
+      "wrong": [
+       "Los vikingos",
+       "Los aztecas",
+       "Los egipcios"
+      ]
+     },
+     "0WUjnbmAxcc2": {
+      "prompt": "¿Qué construyeron los romanos para llevar agua a sus ciudades?",
+      "answer": "Acueductos",
+      "wrong": [
+       "Presas de hormigón",
+       "Bombas eléctricas",
+       "Tubos de plástico"
+      ]
+     },
+     "2sv9tX-QrQGF": {
+      "prompt": "¿Con qué pagaban los romanos?",
+      "answer": "Con monedas",
+      "wrong": [
+       "Con billetes",
+       "Con tarjetas",
+       "Con el teléfono móvil"
+      ]
+     },
+     "iJ_rgKuAFP3j": {
+      "prompt": "¿Cómo se llama la torre principal y alta de un castillo?",
+      "answer": "Torre del homenaje",
+      "wrong": [
+       "Campanario",
+       "Faro",
+       "Rascacielos"
+      ]
+     },
+     "U3F7H7N1Kbh5": {
+      "prompt": "¿Quién trabajaba los campos en la Edad Media?",
+      "answer": "Los campesinos",
+      "wrong": [
+       "Los caballeros",
+       "Los condes",
+       "Los reyes"
+      ]
+     },
+     "bBvuhAswUGb8": {
+      "prompt": "¿Quién copiaba libros a mano en los monasterios en la Edad Media?",
+      "answer": "Los monjes",
+      "wrong": [
+       "Los caballeros",
+       "Los campesinos",
+       "Los comerciantes"
+      ]
+     },
+     "F8btqB8lvvA_": {
+      "prompt": "¿En qué ciudad está la famosa Biblioteca de la Abadía con libros muy antiguos?",
+      "answer": "San Galo",
+      "wrong": [
+       "Lugano",
+       "Biel",
+       "Zug"
+      ]
+     },
+     "NvF7iwhYSjcl": {
+      "prompt": "¿Qué protegía a una ciudad en la Edad Media?",
+      "answer": "Una muralla",
+      "wrong": [
+       "Una valla de jardín",
+       "Una alarma",
+       "Un seto"
+      ]
+     },
+     "Txx-WDyJmDqS": {
+      "prompt": "¿Cómo se llevaban las mercancías por los pasos de los Alpes en la Edad Media?",
+      "answer": "Con animales de carga",
+      "wrong": [
+       "En camiones",
+       "En tren",
+       "En avión"
+      ]
+     },
+     "mOVb6duxWZ0F": {
+      "prompt": "¿En qué unidad se mide la tensión eléctrica?",
+      "answer": "Voltio",
+      "wrong": [
+       "Metro",
+       "Kilogramo",
+       "Litro"
+      ]
+     },
+     "GNoOoWG6LTlk": {
+      "prompt": "¿Qué tensión tiene un enchufe en Suiza?",
+      "answer": "230 voltios",
+      "wrong": [
+       "1,5 voltios",
+       "12 voltios",
+       "1000 voltios"
+      ]
+     },
+     "cDv2BHCjIQ3C": {
+      "prompt": "Dos bombillas pequeñas están conectadas una detrás de otra. Desenroscas una. ¿Qué pasa?",
+      "answer": "Las dos se apagan",
+      "wrong": [
+       "La otra brilla más",
+       "Las dos siguen encendidas",
+       "La pila se llena más"
+      ]
+     },
+     "oaRyhQ3vncKe": {
+      "prompt": "¿Qué convierte en electricidad una central hidroeléctrica?",
+      "answer": "El movimiento del agua",
+      "wrong": [
+       "El calor del sol",
+       "El viento",
+       "El carbón"
+      ]
+     },
+     "9daOnxY5PwwJ": {
+      "prompt": "¿Qué mide el contador de luz de una casa?",
+      "answer": "Cuánta electricidad se ha gastado",
+      "wrong": [
+       "Cuánto calor hace",
+       "Cuánta agua corre",
+       "Qué hora es"
+      ]
+     },
+     "iDqsrhqnz6MX": {
+      "prompt": "¿Qué guarda la energía eléctrica?",
+      "answer": "Una batería recargable",
+      "wrong": [
+       "Una bombilla",
+       "Un cable",
+       "Un interruptor"
+      ]
+     },
+     "PQmxln8I70rG": {
+      "prompt": "¿Qué hace un interruptor en un circuito?",
+      "answer": "Abre y cierra el circuito",
+      "wrong": [
+       "Produce electricidad",
+       "Guarda electricidad",
+       "Enfría la lámpara"
+      ]
+     },
+     "EizHM5GCI2BM": {
+      "prompt": "¿De dónde viene al principio casi toda la energía de la Tierra?",
+      "answer": "Del Sol",
+      "wrong": [
+       "De la Luna",
+       "Del mar",
+       "Del núcleo de la Tierra"
+      ]
+     },
+     "D-fuSdlisqiw": {
+      "prompt": "¿Cuánto tarda más o menos la luz en llegar del Sol a la Tierra?",
+      "answer": "Unos 8 minutos",
+      "wrong": [
+       "Un segundo",
+       "Un día",
+       "Un año"
+      ]
+     },
+     "1fcgnWHmQbTy": {
+      "prompt": "¿Cómo se llama nuestra galaxia?",
+      "answer": "La Vía Láctea",
+      "wrong": [
+       "Andrómeda",
+       "El sistema solar",
+       "La Osa Mayor"
+      ]
+     },
+     "ExzHv_wgHdEN": {
+      "prompt": "¿Qué planeta es el más caliente?",
+      "answer": "Venus",
+      "wrong": [
+       "Mercurio",
+       "Marte",
+       "Júpiter"
+      ]
+     },
+     "EBsbIUTThqV4": {
+      "prompt": "¿Cuántos planetas tiene nuestro sistema solar?",
+      "answer": "8",
+      "wrong": [
+       "7",
+       "9",
+       "12"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 5 класс · Викторина 1",
+    "description": "60 вопросов для 5 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-5-1-quiz": "Викторина 1"
+    },
+    "cards": {
+     "FH_G-lpho-rU": {
+      "prompt": "На какие три больших природных района делят Швейцарию?",
+      "answer": "Юра, Швейцарское плато, Альпы",
+      "wrong": [
+       "Юра, Альпы, Морское побережье",
+       "Швейцарское плато, Пустыня, Альпы",
+       "Низменность, Острова, Альпы"
+      ]
+     },
+     "srbOk52J4bfF": {
+      "prompt": "В каком районе живёт больше всего людей в Швейцарии?",
+      "answer": "На Швейцарском плато",
+      "wrong": [
+       "В Альпах",
+       "В Юре",
+       "В Энгадине"
+      ]
+     },
+     "7Y-1kJRD-XES": {
+      "prompt": "Какую часть площади Швейцарии примерно занимают Альпы?",
+      "answer": "Около 60 %",
+      "wrong": [
+       "Около 10 %",
+       "Около 30 %",
+       "Около 90 %"
+      ]
+     },
+     "Tbf4hfuvWyUC": {
+      "prompt": "Из какой горной породы в основном состоят горы Юра?",
+      "answer": "Известняк",
+      "wrong": [
+       "Гранит",
+       "Лава",
+       "Мрамор"
+      ]
+     },
+     "bcF95zsWsxyd": {
+      "prompt": "Сколько соседних стран у Швейцарии?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "4",
+       "7"
+      ]
+     },
+     "r3PNjj9EMdMM": {
+      "prompt": "У какого кантона самая маленькая площадь?",
+      "answer": "Базель-Штадт",
+      "wrong": [
+       "Цуг",
+       "Женева",
+       "Аппенцелль-Иннерроден"
+      ]
+     },
+     "Vb7-frb-Sp6Y": {
+      "prompt": "Какой город стоит на Женевском озере?",
+      "answer": "Лозанна",
+      "wrong": [
+       "Люцерн",
+       "Лугано",
+       "Биль"
+      ]
+     },
+     "sM1SHhDQQGuV": {
+      "prompt": "В каком кантоне больше всего жителей?",
+      "answer": "Цюрих",
+      "wrong": [
+       "Берн",
+       "Женева",
+       "Во"
+      ]
+     },
+     "ZbjnI9vwx6Vf": {
+      "prompt": "В каком кантоне говорят в основном по-итальянски?",
+      "answer": "Тичино",
+      "wrong": [
+       "Вале",
+       "Ури",
+       "Фрибур"
+      ]
+     },
+     "vNSWj96bNMR7": {
+      "prompt": "В каком кантоне говорят по-немецки, по-итальянски и по-реторомански?",
+      "answer": "Граубюнден",
+      "wrong": [
+       "Берн",
+       "Вале",
+       "Фрибур"
+      ]
+     },
+     "pKc6Mz4WeM-Y": {
+      "prompt": "Что имеют в виду, когда говорят «Röstigraben»?",
+      "answer": "Языковую границу между немецким и французским",
+      "wrong": [
+       "Реку в Юре",
+       "Горный перевал",
+       "Канал в Цюрихе"
+      ]
+     },
+     "sr-9d1PQYa9s": {
+      "prompt": "Какой кантон Швейцарии самый молодой?",
+      "answer": "Юра",
+      "wrong": [
+       "Цюрих",
+       "Ури",
+       "Женева"
+      ]
+     },
+     "48cRYuTXT1vD": {
+      "prompt": "Что закрывает дыхательное горло, когда ты глотаешь, чтобы туда ничего не попало?",
+      "answer": "Надгортанник",
+      "wrong": [
+       "Язык",
+       "Желудок",
+       "Язычок"
+      ]
+     },
+     "LIqFbYRiN6Jg": {
+      "prompt": "Какой путь проходит пища в теле?",
+      "answer": "Рот → пищевод → желудок → кишечник",
+      "wrong": [
+       "Рот → желудок → пищевод → кишечник",
+       "Желудок → рот → кишечник → пищевод",
+       "Рот → кишечник → желудок → пищевод"
+      ]
+     },
+     "nN4Dxn8Miy7b": {
+      "prompt": "Где питательные вещества из еды попадают в кровь?",
+      "answer": "В тонкой кишке",
+      "wrong": [
+       "Во рту",
+       "В пищеводе",
+       "В носу"
+      ]
+     },
+     "fTiTyhOpvUjd": {
+      "prompt": "Что добавляет желудок, чтобы расщепить еду?",
+      "answer": "Кислоту",
+      "wrong": [
+       "Мочу",
+       "Слёзы",
+       "Пот"
+      ]
+     },
+     "Ywc3Z0x15_AT": {
+      "prompt": "Что уже во рту начинает переваривать еду?",
+      "answer": "Слюна",
+      "wrong": [
+       "Жёлчь",
+       "Кровь",
+       "Моча"
+      ]
+     },
+     "OIyLG_67Nty_": {
+      "prompt": "Какой большой орган очищает кровь от ядов и вырабатывает жёлчь?",
+      "answer": "Печень",
+      "wrong": [
+       "Селезёнка",
+       "Аппендикс",
+       "Желудок"
+      ]
+     },
+     "ufV8EROLIR34": {
+      "prompt": "Какой примерно длины весь кишечник взрослого человека?",
+      "answer": "Около 7 метров",
+      "wrong": [
+       "Около 50 сантиметров",
+       "Около 1 метра",
+       "Около 50 метров"
+      ]
+     },
+     "th_HX1G73ULV": {
+      "prompt": "Что в основном делает толстая кишка?",
+      "answer": "Забирает воду из пищевой кашицы",
+      "wrong": [
+       "Измельчает еду",
+       "Качает кровь",
+       "Вырабатывает слюну"
+      ]
+     },
+     "uqWBIACk421z": {
+      "prompt": "Какие питательные вещества дают телу больше всего энергии?",
+      "answer": "Углеводы",
+      "wrong": [
+       "Витамины",
+       "Минеральные вещества",
+       "Вода"
+      ]
+     },
+     "jgML18qPBCH5": {
+      "prompt": "В какой еде много углеводов?",
+      "answer": "В макаронах",
+      "wrong": [
+       "В рыбе",
+       "В огурце",
+       "В сыре"
+      ]
+     },
+     "vM47LH0z_npR": {
+      "prompt": "Для чего телу нужен кальций из молока?",
+      "answer": "Для костей и зубов",
+      "wrong": [
+       "Для цвета глаз",
+       "Для обоняния",
+       "Для цвета волос"
+      ]
+     },
+     "Hw8l4os5UV3K": {
+      "prompt": "В какой еде много клетчатки?",
+      "answer": "В цельнозерновом хлебе",
+      "wrong": [
+       "В сливочном масле",
+       "В сахаре",
+       "В минеральной воде"
+      ]
+     },
+     "EcQcgXHckOYr": {
+      "prompt": "Как называют живые существа, которые сами создают себе пищу с помощью солнечного света?",
+      "answer": "Продуценты",
+      "wrong": [
+       "Консументы",
+       "Редуценты",
+       "Хищники"
+      ]
+     },
+     "EkuPA4dm1tC7": {
+      "prompt": "Что обычно стоит в начале пищевой цепи?",
+      "answer": "Растение",
+      "wrong": [
+       "Хищник",
+       "Гриб",
+       "Человек"
+      ]
+     },
+     "1zD5v0CxMYzu": {
+      "prompt": "Какое животное всеядное?",
+      "answer": "Кабан",
+      "wrong": [
+       "Косуля",
+       "Корова",
+       "Рысь"
+      ]
+     },
+     "j-k3k-5zI_w9": {
+      "prompt": "Что будет, если в лесу вдруг исчезнут все лисы?",
+      "answer": "Станет больше мышей",
+      "wrong": [
+       "Станет меньше мышей",
+       "Станет больше лис",
+       "Деревья сбросят листья"
+      ]
+     },
+     "YPmn5WpSyqLd": {
+      "prompt": "Какие живые существа первыми растут на голой скале?",
+      "answer": "Лишайники и мхи",
+      "wrong": [
+       "Пихты",
+       "Подсолнухи",
+       "Картофель"
+      ]
+     },
+     "ZWcRqSmOsiDl": {
+      "prompt": "Как называется живое существо, например клещ, которое живёт за счёт другого и вредит ему?",
+      "answer": "Паразит",
+      "wrong": [
+       "Продуцент",
+       "Редуцент",
+       "Травоядное"
+      ]
+     },
+     "zUKC06QC26t2": {
+      "prompt": "Почему мёртвая древесина важна в лесу?",
+      "answer": "В ней живут жуки и грибы",
+      "wrong": [
+       "Она делает лес светлее",
+       "Она задерживает дождь",
+       "Она совсем бесполезна"
+      ]
+     },
+     "wYH506cGZqlr": {
+      "prompt": "В каком кантоне находится Швейцарский национальный парк?",
+      "answer": "Граубюнден",
+      "wrong": [
+       "Берн",
+       "Вале",
+       "Тичино"
+      ]
+     },
+     "0t3XFhXIdnSK": {
+      "prompt": "Где живёт личинка стрекозы?",
+      "answer": "В воде",
+      "wrong": [
+       "В земле",
+       "В древесине",
+       "В цветах"
+      ]
+     },
+     "O3fTuVL30Hat": {
+      "prompt": "Какое животное является редуцентом и ест опавшие листья?",
+      "answer": "Мокрица",
+      "wrong": [
+       "Лиса",
+       "Чёрный дрозд",
+       "Косуля"
+      ]
+     },
+     "MpASVvh-zA5d": {
+      "prompt": "Почему живые изгороди важны для животных?",
+      "answer": "Они дают корм и укрытие",
+      "wrong": [
+       "Они отпугивают всех птиц",
+       "Они высушивают почву",
+       "Они прогоняют насекомых"
+      ]
+     },
+     "tAmRTzOEZpyB": {
+      "prompt": "Что ест гусеница капустной белянки?",
+      "answer": "Листья капусты",
+      "wrong": [
+       "Тлю",
+       "Мышей",
+       "Нектар"
+      ]
+     },
+     "6BVb6ar9KtUb": {
+      "prompt": "На каком языке говорили древние римляне?",
+      "answer": "На латыни",
+      "wrong": [
+       "На французском",
+       "На немецком",
+       "На английском"
+      ]
+     },
+     "GjAm0YRdfo0X": {
+      "prompt": "Как назывался большой римский город возле Базеля?",
+      "answer": "Augusta Raurica",
+      "wrong": [
+       "Aventicum",
+       "Turicum",
+       "Vindonissa"
+      ]
+     },
+     "hEUu4uBM-8k9": {
+      "prompt": "Как сейчас называется римский город Aventicum?",
+      "answer": "Аванш",
+      "wrong": [
+       "Лозанна",
+       "Женева",
+       "Сьон"
+      ]
+     },
+     "w66GLROpt01D": {
+      "prompt": "Как назывался кельтский народ, который жил на Швейцарском плато во времена римлян?",
+      "answer": "Гельветы",
+      "wrong": [
+       "Викинги",
+       "Ацтеки",
+       "Египтяне"
+      ]
+     },
+     "0WUjnbmAxcc2": {
+      "prompt": "Что строили римляне, чтобы подводить воду к своим городам?",
+      "answer": "Акведуки",
+      "wrong": [
+       "Бетонные плотины",
+       "Электрические насосные станции",
+       "Пластиковые трубы"
+      ]
+     },
+     "2sv9tX-QrQGF": {
+      "prompt": "Чем платили римляне?",
+      "answer": "Монетами",
+      "wrong": [
+       "Бумажными деньгами",
+       "Картами",
+       "Мобильным телефоном"
+      ]
+     },
+     "iJ_rgKuAFP3j": {
+      "prompt": "Как называется высокая главная башня замка?",
+      "answer": "Донжон",
+      "wrong": [
+       "Колокольня",
+       "Маяк",
+       "Небоскрёб"
+      ]
+     },
+     "U3F7H7N1Kbh5": {
+      "prompt": "Кто в Средние века работал в поле?",
+      "answer": "Крестьяне",
+      "wrong": [
+       "Рыцари",
+       "Графы",
+       "Короли"
+      ]
+     },
+     "bBvuhAswUGb8": {
+      "prompt": "Кто в Средние века переписывал книги от руки в монастырях?",
+      "answer": "Монахи",
+      "wrong": [
+       "Рыцари",
+       "Крестьяне",
+       "Купцы"
+      ]
+     },
+     "F8btqB8lvvA_": {
+      "prompt": "В каком городе находится знаменитая Монастырская библиотека с очень старыми книгами?",
+      "answer": "Санкт-Галлен",
+      "wrong": [
+       "Лугано",
+       "Биль",
+       "Цуг"
+      ]
+     },
+     "NvF7iwhYSjcl": {
+      "prompt": "Что защищало город в Средние века?",
+      "answer": "Городская стена",
+      "wrong": [
+       "Садовый забор",
+       "Сигнализация",
+       "Живая изгородь"
+      ]
+     },
+     "Txx-WDyJmDqS": {
+      "prompt": "Как в Средние века перевозили товары через альпийские перевалы?",
+      "answer": "На вьючных животных",
+      "wrong": [
+       "На грузовиках",
+       "По железной дороге",
+       "На самолёте"
+      ]
+     },
+     "mOVb6duxWZ0F": {
+      "prompt": "В каких единицах измеряют электрическое напряжение?",
+      "answer": "В вольтах",
+      "wrong": [
+       "В метрах",
+       "В килограммах",
+       "В литрах"
+      ]
+     },
+     "GNoOoWG6LTlk": {
+      "prompt": "Какое напряжение в розетке в Швейцарии?",
+      "answer": "230 вольт",
+      "wrong": [
+       "1,5 вольта",
+       "12 вольт",
+       "1000 вольт"
+      ]
+     },
+     "cDv2BHCjIQ3C": {
+      "prompt": "Две маленькие лампочки подключены одна за другой. Ты выкручиваешь одну. Что произойдёт?",
+      "answer": "Обе погаснут",
+      "wrong": [
+       "Другая будет гореть ярче",
+       "Обе будут гореть дальше",
+       "Батарейка станет полнее"
+      ]
+     },
+     "oaRyhQ3vncKe": {
+      "prompt": "Что гидроэлектростанция превращает в электричество?",
+      "answer": "Движение воды",
+      "wrong": [
+       "Тепло солнца",
+       "Ветер",
+       "Уголь"
+      ]
+     },
+     "9daOnxY5PwwJ": {
+      "prompt": "Что измеряет электросчётчик в доме?",
+      "answer": "Сколько электричества израсходовано",
+      "wrong": [
+       "Насколько тепло",
+       "Сколько воды течёт",
+       "Который час"
+      ]
+     },
+     "iDqsrhqnz6MX": {
+      "prompt": "Что накапливает электрическую энергию?",
+      "answer": "Аккумулятор",
+      "wrong": [
+       "Лампочка",
+       "Кабель",
+       "Выключатель"
+      ]
+     },
+     "PQmxln8I70rG": {
+      "prompt": "Что делает выключатель в электрической цепи?",
+      "answer": "Размыкает и замыкает цепь",
+      "wrong": [
+       "Вырабатывает ток",
+       "Накапливает ток",
+       "Охлаждает лампу"
+      ]
+     },
+     "EizHM5GCI2BM": {
+      "prompt": "Откуда изначально берётся почти вся энергия на Земле?",
+      "answer": "От Солнца",
+      "wrong": [
+       "От Луны",
+       "Из моря",
+       "Из ядра Земли"
+      ]
+     },
+     "D-fuSdlisqiw": {
+      "prompt": "Сколько примерно времени идёт свет от Солнца до Земли?",
+      "answer": "Около 8 минут",
+      "wrong": [
+       "Около 1 секунды",
+       "Около 1 дня",
+       "Около 1 года"
+      ]
+     },
+     "1fcgnWHmQbTy": {
+      "prompt": "Как называется наша галактика?",
+      "answer": "Млечный Путь",
+      "wrong": [
+       "Андромеда",
+       "Солнечная система",
+       "Большая Медведица"
+      ]
+     },
+     "ExzHv_wgHdEN": {
+      "prompt": "Какая планета самая горячая?",
+      "answer": "Венера",
+      "wrong": [
+       "Меркурий",
+       "Марс",
+       "Юпитер"
+      ]
+     },
+     "EBsbIUTThqV4": {
+      "prompt": "Сколько планет в нашей Солнечной системе?",
+      "answer": "8",
+      "wrong": [
+       "7",
+       "9",
+       "12"
+      ]
+     }
+    }
    }
   }
  }

@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 1. razred · Kviz 3",
+    "description": "60 pitanja za 1. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-1-3-quiz": "Kviz 3"
+    },
+    "cards": {
+     "O4dV93Bxd3sV": {
+      "prompt": "Kako se zove mladunče krave?",
+      "answer": "Tele",
+      "wrong": [
+       "Ždrijebe",
+       "Janje",
+       "Prase"
+      ]
+     },
+     "5UH0FYfqDKZV": {
+      "prompt": "Kako se zove mladunče konja?",
+      "answer": "Ždrijebe",
+      "wrong": [
+       "Tele",
+       "Pile",
+       "Štene"
+      ]
+     },
+     "FUPdA4hWzcBD": {
+      "prompt": "Kako se zove mladunče kokoši?",
+      "answer": "Pile",
+      "wrong": [
+       "Janje",
+       "Ždrijebe",
+       "Prase"
+      ]
+     },
+     "x_ATPuwoF4ZJ": {
+      "prompt": "Kako se zove mladunče psa?",
+      "answer": "Štene",
+      "wrong": [
+       "Janje",
+       "Prase",
+       "Pile"
+      ]
+     },
+     "pQjhYelJEpZ2": {
+      "prompt": "Gdje kos nese jaja?",
+      "answer": "U gnijezdo",
+      "wrong": [
+       "U rupu u zemlji",
+       "U vodu",
+       "U košnicu"
+      ]
+     },
+     "XYfGP5B0Bytd": {
+      "prompt": "Gdje živi lisica?",
+      "answer": "U jazbini pod zemljom",
+      "wrong": [
+       "U gnijezdu na drvetu",
+       "U ribnjaku",
+       "U košnici"
+      ]
+     },
+     "o1xGyPxOLuEv": {
+      "prompt": "Gdje spava konj na farmi?",
+      "answer": "U štali",
+      "wrong": [
+       "U gnijezdu",
+       "U ribnjaku",
+       "U kokošinjcu"
+      ]
+     },
+     "jxWg_kvA_YPu": {
+      "prompt": "Što gradi pauk?",
+      "answer": "Mrežu",
+      "wrong": [
+       "Gnijezdo od grančica",
+       "Branu",
+       "Snježnu špilju"
+      ]
+     },
+     "8zm2RWY1kFHR": {
+      "prompt": "Koja životinja kopa hodnike ispod livade i pravi krtičnjake?",
+      "answer": "Krtica",
+      "wrong": [
+       "Zec",
+       "Vjeverica",
+       "Jež"
+      ]
+     },
+     "o_a2XKR2fdCT": {
+      "prompt": "Koja se životinja odlično penje i gradi gnijezdo visoko na drvetu?",
+      "answer": "Vjeverica",
+      "wrong": [
+       "Krtica",
+       "Puž",
+       "Zec"
+      ]
+     },
+     "EBamVIii67rI": {
+      "prompt": "Koji kućni ljubimac ima duge uši i voli jesti mrkvu?",
+      "answer": "Kunić",
+      "wrong": [
+       "Pas",
+       "Mačka",
+       "Zlatna ribica"
+      ]
+     },
+     "079SzBA0DIHw": {
+      "prompt": "Koje male životinje žive na tisuće u jednom humku u šumi?",
+      "answer": "Mravi",
+      "wrong": [
+       "Ježevi",
+       "Žabe",
+       "Puževi"
+      ]
+     },
+     "Eu3hiIxSrlfx": {
+      "prompt": "U što se voda pretvori u zamrzivaču?",
+      "answer": "U led",
+      "wrong": [
+       "U paru",
+       "U mlijeko",
+       "U pijesak"
+      ]
+     },
+     "qewYHwBvfGk3": {
+      "prompt": "Sunce sja na lokvu. Kamo nestane voda?",
+      "answer": "U zrak",
+      "wrong": [
+       "U sunce",
+       "Na mjesec",
+       "U kamenje"
+      ]
+     },
+     "O8ETJ7rbLdXH": {
+      "prompt": "Gdje se mokro rublje najbrže osuši?",
+      "answer": "Vani na suncu i vjetru",
+      "wrong": [
+       "U mračnom podrumu",
+       "U plastičnoj vrećici",
+       "U hladnjaku"
+      ]
+     },
+     "yKRjtTiQzUco": {
+      "prompt": "Što treba papirnatoj vjetrenjači da se vrti?",
+      "answer": "Vjetar",
+      "wrong": [
+       "Snijeg",
+       "Tama",
+       "Pijesak"
+      ]
+     },
+     "2MhJ8ZCT2VU4": {
+      "prompt": "Kako vidiš da puše vjetar?",
+      "answer": "Lišće se miče",
+      "wrong": [
+       "Lampe su upaljene",
+       "Mrak je",
+       "Sat otkucava"
+      ]
+     },
+     "gyEeC9v2ml9Z": {
+      "prompt": "Što je u napuhanom balonu?",
+      "answer": "Zrak",
+      "wrong": [
+       "Voda",
+       "Pijesak",
+       "Mlijeko"
+      ]
+     },
+     "scdk_6-n9XlB": {
+      "prompt": "Kada ti je sjena najkraća?",
+      "answer": "U podne",
+      "wrong": [
+       "Rano ujutro",
+       "Kasno poslijepodne",
+       "Navečer"
+      ]
+     },
+     "1kdF7Rj8j96J": {
+      "prompt": "Što se topi u tvojoj toploj ruci?",
+      "answer": "Čokolada",
+      "wrong": [
+       "Kamen",
+       "Žlica",
+       "Olovka"
+      ]
+     },
+     "zddQYlxwcZi7": {
+      "prompt": "Što se diže iz lonca s kipućom vodom?",
+      "answer": "Para",
+      "wrong": [
+       "Dim",
+       "Pijesak",
+       "Snijeg"
+      ]
+     },
+     "QsW5b2Lwpvgr": {
+      "prompt": "Što su od ovoga napravili ljudi?",
+      "answer": "Stol",
+      "wrong": [
+       "Drvo",
+       "Kamen",
+       "Planina"
+      ]
+     },
+     "6jEQgkQrtzMU": {
+      "prompt": "Što je najteže?",
+      "answer": "Cigla",
+      "wrong": [
+       "Pero",
+       "List papira",
+       "Balon"
+      ]
+     },
+     "G2ceOtZ_7c6P": {
+      "prompt": "Što ti pokazuje vaga?",
+      "answer": "Koliko je nešto teško",
+      "wrong": [
+       "Koliko je toplo",
+       "Koliko je sati",
+       "Koje je boje"
+      ]
+     },
+     "DEgrubQZQrXX": {
+      "prompt": "Na kojem jezeru leži grad Zürich?",
+      "answer": "Zürichko jezero",
+      "wrong": [
+       "Ženevsko jezero",
+       "Bodensko jezero",
+       "Lucernsko jezero"
+      ]
+     },
+     "tG_l7wNlttAe": {
+      "prompt": "Koje su boje tramvaji u Zürichu?",
+      "answer": "Plavo-bijeli",
+      "wrong": [
+       "Crveno-žuti",
+       "Zeleno-crni",
+       "Ružičasto-ljubičasti"
+      ]
+     },
+     "T4cyvfD-tqLK": {
+      "prompt": "Što vozi po tračnicama ulicama Züricha?",
+      "answer": "Tramvaj",
+      "wrong": [
+       "Poštanski autobus",
+       "Brod",
+       "Taksi"
+      ]
+     },
+     "TqSnJPqqIxsD": {
+      "prompt": "Koje ptice često plivaju po Zürichkom jezeru?",
+      "answer": "Labudovi",
+      "wrong": [
+       "Pingvini",
+       "Papige",
+       "Nojevi"
+      ]
+     },
+     "HV90MTZeVd8e": {
+      "prompt": "Gdje možeš posuditi knjige?",
+      "answer": "U biblioteci",
+      "wrong": [
+       "U apoteci",
+       "U pekari",
+       "U mesnici"
+      ]
+     },
+     "QzPcocgEmIPy": {
+      "prompt": "Gdje kupuješ lijekove?",
+      "answer": "U apoteci",
+      "wrong": [
+       "U pekari",
+       "U mesnici",
+       "U biblioteci"
+      ]
+     },
+     "wfO12cfVyOWg": {
+      "prompt": "Gdje možeš poslati paket?",
+      "answer": "Na pošti",
+      "wrong": [
+       "U apoteci",
+       "U pekari",
+       "U kinu"
+      ]
+     },
+     "pL22_ytiRKP0": {
+      "prompt": "Koja zgrada često ima toranj sa zvonima?",
+      "answer": "Crkva",
+      "wrong": [
+       "Bazen",
+       "Kiosk",
+       "Garaža"
+      ]
+     },
+     "i0BFVSDnLB5H": {
+      "prompt": "Gdje čekaš tramvaj?",
+      "answer": "Na tramvajskoj stanici",
+      "wrong": [
+       "Na pješačkom prijelazu",
+       "Na tračnicama",
+       "Na igralištu"
+      ]
+     },
+     "PpVGMb-ortD7": {
+      "prompt": "Kako se zove najveći kolodvor u Zürichu?",
+      "answer": "Glavni kolodvor (Hauptbahnhof)",
+      "wrong": [
+       "Stadelhofen",
+       "Oerlikon",
+       "Hardbrücke"
+      ]
+     },
+     "zKKKWoYtJT6G": {
+      "prompt": "Kamo ljeti ideš plivati?",
+      "answer": "Na otvoreni bazen",
+      "wrong": [
+       "U biblioteku",
+       "U apoteku",
+       "Na poštu"
+      ]
+     },
+     "V5ptMaNDlQIF": {
+      "prompt": "Čega NEMA u Zürichu?",
+      "answer": "Mora",
+      "wrong": [
+       "Jezera",
+       "Rijeke",
+       "Šume"
+      ]
+     },
+     "sJ2aVv-n1GjW": {
+      "prompt": "Što se slavi na Silvestrovo?",
+      "answer": "Kraj godine",
+      "wrong": [
+       "Početak proljeća",
+       "Prvi školski dan",
+       "Žetva"
+      ]
+     },
+     "LauFvE235jAl": {
+      "prompt": "Kojeg dana počinje nova godina?",
+      "answer": "1. januara",
+      "wrong": [
+       "1. augusta",
+       "24. decembra",
+       "1. marta"
+      ]
+     },
+     "SoljxKU1gvD_": {
+      "prompt": "Koje se slavlje svake godine slavi samo za tebe?",
+      "answer": "Tvoj rođendan",
+      "wrong": [
+       "Božić",
+       "Uskrs",
+       "Silvestrovo"
+      ]
+     },
+     "H2Iy_6RK--dx": {
+      "prompt": "Što često dobiješ za rođendan?",
+      "answer": "Tortu sa svjećicama",
+      "wrong": [
+       "Adventski vijenac",
+       "Uskršnja jaja",
+       "Snjegovića"
+      ]
+     },
+     "Bt3JpGB07wWt": {
+      "prompt": "Puniš 7 godina. Koliko je svjećica na torti?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "8",
+       "10"
+      ]
+     },
+     "n33_2gg640v6": {
+      "prompt": "Što djeca u novembru izrezuju za povorku lampiona?",
+      "answer": "Repu (Räbe)",
+      "wrong": [
+       "Bananu",
+       "Jabuku",
+       "Rajčicu"
+      ]
+     },
+     "apGpVNM9kDf_": {
+      "prompt": "Kako se zove kruh u obliku malog čovjeka koji se jede u decembru?",
+      "answer": "Grittibänz",
+      "wrong": [
+       "Kroasan",
+       "Pecivo",
+       "Pletenica"
+      ]
+     },
+     "0nDThnQcla3G": {
+      "prompt": "Jedne nedjelje u maju ljudi zahvaljuju svojoj majci. Kako se zove taj dan?",
+      "answer": "Majčin dan",
+      "wrong": [
+       "Očev dan",
+       "Uskrs",
+       "Nova godina"
+      ]
+     },
+     "DpJZrWnirbTu": {
+      "prompt": "U kojem je godišnjem dobu Uskrs?",
+      "answer": "Proljeće",
+      "wrong": [
+       "Jesen",
+       "Zima",
+       "Ljeto"
+      ]
+     },
+     "uFyhYQ3PRyeJ": {
+      "prompt": "U kojem je godišnjem dobu Božić?",
+      "answer": "Zima",
+      "wrong": [
+       "Ljeto",
+       "Proljeće",
+       "Jesen"
+      ]
+     },
+     "o3_oid5qIjdZ": {
+      "prompt": "Što se vješa na božićno drvce?",
+      "answer": "Kuglice",
+      "wrong": [
+       "Uskršnja jaja",
+       "Konfete",
+       "Kestene"
+      ]
+     },
+     "p2b_0OgIvC6Q": {
+      "prompt": "Koje je boje križ na švicarskoj zastavi?",
+      "answer": "Bijele",
+      "wrong": [
+       "Crvene",
+       "Žute",
+       "Plave"
+      ]
+     },
+     "P7is-TZLogkQ": {
+      "prompt": "Tko gasi požar?",
+      "answer": "Vatrogasci",
+      "wrong": [
+       "Pošta",
+       "Pekar",
+       "Frizer"
+      ]
+     },
+     "dYoqrXFcWwIy": {
+      "prompt": "Tko te šiša?",
+      "answer": "Frizer",
+      "wrong": [
+       "Pekar",
+       "Poštar",
+       "Veterinar"
+      ]
+     },
+     "E3HKeklWubv-": {
+      "prompt": "Tko donosi pisma?",
+      "answer": "Poštarica",
+      "wrong": [
+       "Dimnjačarka",
+       "Poljoprivrednica",
+       "Kuharica"
+      ]
+     },
+     "x9OsVl7cBTJq": {
+      "prompt": "Tko pomaže bolesnim životinjama?",
+      "answer": "Veterinarka",
+      "wrong": [
+       "Pekarica",
+       "Pilot",
+       "Frizer"
+      ]
+     },
+     "Q46XqEn-7q92": {
+      "prompt": "Tko drži krave i sadi krumpir?",
+      "answer": "Poljoprivrednica",
+      "wrong": [
+       "Pilot",
+       "Frizerka",
+       "Dimnjačar"
+      ]
+     },
+     "tceHR6WD4xC9": {
+      "prompt": "Tko vozi autobus?",
+      "answer": "Vozač autobusa",
+      "wrong": [
+       "Pilot",
+       "Kapetanica broda",
+       "Strojovođa"
+      ]
+     },
+     "7NhW5qiLpN7C": {
+      "prompt": "Nepoznata osoba te želi povesti sa sobom. Što radiš?",
+      "answer": "Kažem ne i odem",
+      "wrong": [
+       "Idem s njom",
+       "Uđem u auto",
+       "Uzmem bombone"
+      ]
+     },
+     "mVUpOYFupj0V": {
+      "prompt": "Osjetiš dim i gori. Što radiš?",
+      "answer": "Brzo izađem i pozovem pomoć",
+      "wrong": [
+       "Sakrijem se pod krevet",
+       "Nastavim se igrati",
+       "Perem prozor"
+      ]
+     },
+     "cL2zHC1KDCHY": {
+      "prompt": "S čime se djeca ne smiju igrati?",
+      "answer": "Sa šibicama",
+      "wrong": [
+       "S kockama",
+       "S loptama",
+       "Sa slagalicama"
+      ]
+     },
+     "2o2jS499000-": {
+      "prompt": "Što je pošteno u igri?",
+      "answer": "Izmjenjivati se",
+      "wrong": [
+       "Uvijek htjeti biti prvi",
+       "Varati",
+       "Smijati se drugima"
+      ]
+     },
+     "FvZTDoqnHMv-": {
+      "prompt": "Svađaš se s drugim djetetom. Što pomaže?",
+      "answer": "Razgovarati",
+      "wrong": [
+       "Glasno vikati",
+       "Razbijati stvari",
+       "Nikad više ne razgovarati"
+      ]
+     },
+     "KmKwd64Qph5j": {
+      "prompt": "Slučajno si nešto razbio. Što radiš?",
+      "answer": "Kažem to i ispričam se",
+      "wrong": [
+       "Sakrijem to",
+       "Pobjegnem",
+       "Okrivim nekog drugog"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 1-rë · Kuiz 3",
+    "description": "60 pyetje për klasën e 1-rë në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-1-3-quiz": "Kuiz 3"
+    },
+    "cards": {
+     "O4dV93Bxd3sV": {
+      "prompt": "Si quhet i vogli i lopës?",
+      "answer": "Viçi",
+      "wrong": [
+       "Mëzi",
+       "Qengji",
+       "Gica"
+      ]
+     },
+     "5UH0FYfqDKZV": {
+      "prompt": "Si quhet i vogli i kalit?",
+      "answer": "Mëzi",
+      "wrong": [
+       "Viçi",
+       "Zogu i pulës",
+       "Këlyshi"
+      ]
+     },
+     "FUPdA4hWzcBD": {
+      "prompt": "Si quhet i vogli i pulës?",
+      "answer": "Zogu",
+      "wrong": [
+       "Qengji",
+       "Mëzi",
+       "Gica"
+      ]
+     },
+     "x_ATPuwoF4ZJ": {
+      "prompt": "Si quhet i vogli i qenit?",
+      "answer": "Këlyshi",
+      "wrong": [
+       "Qengji",
+       "Gica",
+       "Zogu i pulës"
+      ]
+     },
+     "pQjhYelJEpZ2": {
+      "prompt": "Ku i bën vezët mëllenja?",
+      "answer": "Në fole",
+      "wrong": [
+       "Në një gropë në tokë",
+       "Në ujë",
+       "Në koshere"
+      ]
+     },
+     "XYfGP5B0Bytd": {
+      "prompt": "Ku jeton dhelpra?",
+      "answer": "Në një strofull nën tokë",
+      "wrong": [
+       "Në një fole në pemë",
+       "Në një pellg",
+       "Në koshere"
+      ]
+     },
+     "o1xGyPxOLuEv": {
+      "prompt": "Ku fle kali në fermë?",
+      "answer": "Në stallë",
+      "wrong": [
+       "Në fole",
+       "Në pellg",
+       "Në kotec"
+      ]
+     },
+     "jxWg_kvA_YPu": {
+      "prompt": "Çfarë ndërton merimanga?",
+      "answer": "Një rrjetë",
+      "wrong": [
+       "Një fole me degë",
+       "Një digë",
+       "Një shpellë bore"
+      ]
+     },
+     "8zm2RWY1kFHR": {
+      "prompt": "Cila kafshë hap tunele nën livadh dhe bën grumbuj dheu?",
+      "answer": "Urithi",
+      "wrong": [
+       "Lepuri",
+       "Ketri",
+       "Iriqi"
+      ]
+     },
+     "o_a2XKR2fdCT": {
+      "prompt": "Cila kafshë ngjitet shumë mirë dhe e bën folenë lart në pemë?",
+      "answer": "Ketri",
+      "wrong": [
+       "Urithi",
+       "Kërmilli",
+       "Lepuri"
+      ]
+     },
+     "EBamVIii67rI": {
+      "prompt": "Cila kafshë shtëpiake ka veshë të gjatë dhe i pëlqen të hajë karota?",
+      "answer": "Lepuri",
+      "wrong": [
+       "Qeni",
+       "Macja",
+       "Peshku i kuq"
+      ]
+     },
+     "079SzBA0DIHw": {
+      "prompt": "Cilat kafshë të vogla jetojnë me mijëra në një grumbull në pyll?",
+      "answer": "Milingonat",
+      "wrong": [
+       "Iriqët",
+       "Bretkosat",
+       "Kërmijtë"
+      ]
+     },
+     "Eu3hiIxSrlfx": {
+      "prompt": "Në çfarë kthehet uji në ngrirës?",
+      "answer": "Në akull",
+      "wrong": [
+       "Në avull",
+       "Në qumësht",
+       "Në rërë"
+      ]
+     },
+     "qewYHwBvfGk3": {
+      "prompt": "Dielli shkëlqen mbi një pellg. Ku shkon uji?",
+      "answer": "Në ajër",
+      "wrong": [
+       "Në diell",
+       "Në hënë",
+       "Në gurë"
+      ]
+     },
+     "O8ETJ7rbLdXH": {
+      "prompt": "Ku thahen më shpejt rrobat e lagura?",
+      "answer": "Jashtë në diell dhe erë",
+      "wrong": [
+       "Në një bodrum të errët",
+       "Në një qese plastike",
+       "Në frigorifer"
+      ]
+     },
+     "yKRjtTiQzUco": {
+      "prompt": "Çfarë i duhet një mulliri prej letre që të rrotullohet?",
+      "answer": "Era",
+      "wrong": [
+       "Bora",
+       "Errësira",
+       "Rëra"
+      ]
+     },
+     "2MhJ8ZCT2VU4": {
+      "prompt": "Si e kupton që fryn erë?",
+      "answer": "Gjethet lëvizin",
+      "wrong": [
+       "Llambat janë ndezur",
+       "Është errësirë",
+       "Ora bën tik-tak"
+      ]
+     },
+     "gyEeC9v2ml9Z": {
+      "prompt": "Çfarë ka brenda një tullumbaceje të fryrë?",
+      "answer": "Ajër",
+      "wrong": [
+       "Ujë",
+       "Rërë",
+       "Qumësht"
+      ]
+     },
+     "scdk_6-n9XlB": {
+      "prompt": "Kur është hija jote më e shkurtër?",
+      "answer": "Në mesditë",
+      "wrong": [
+       "Herët në mëngjes",
+       "Vonë pasdite",
+       "Në mbrëmje"
+      ]
+     },
+     "1kdF7Rj8j96J": {
+      "prompt": "Çfarë shkrihet në dorën tënde të ngrohtë?",
+      "answer": "Çokollata",
+      "wrong": [
+       "Një gur",
+       "Një lugë",
+       "Një laps"
+      ]
+     },
+     "zddQYlxwcZi7": {
+      "prompt": "Çfarë ngrihet nga një tenxhere me ujë që vlon?",
+      "answer": "Avulli",
+      "wrong": [
+       "Tymi",
+       "Rëra",
+       "Bora"
+      ]
+     },
+     "QsW5b2Lwpvgr": {
+      "prompt": "Cila nga këto është bërë nga njerëzit?",
+      "answer": "Një tavolinë",
+      "wrong": [
+       "Një pemë",
+       "Një gur",
+       "Një mal"
+      ]
+     },
+     "6jEQgkQrtzMU": {
+      "prompt": "Cila është më e rënda?",
+      "answer": "Një tullë",
+      "wrong": [
+       "Një pendë",
+       "Një fletë letre",
+       "Një tullumbace"
+      ]
+     },
+     "G2ceOtZ_7c6P": {
+      "prompt": "Çfarë të tregon peshorja?",
+      "answer": "Sa e rëndë është diçka",
+      "wrong": [
+       "Sa ngrohtë është",
+       "Sa është ora",
+       "Çfarë ngjyre ka"
+      ]
+     },
+     "DEgrubQZQrXX": {
+      "prompt": "Në cilin liqen ndodhet qyteti i Cyrihut?",
+      "answer": "Liqeni i Cyrihut",
+      "wrong": [
+       "Liqeni i Gjenevës",
+       "Liqeni i Konstancës",
+       "Liqeni i Lucernit"
+      ]
+     },
+     "tG_l7wNlttAe": {
+      "prompt": "Çfarë ngjyre kanë tramvajet në Cyrih?",
+      "answer": "Blu dhe të bardha",
+      "wrong": [
+       "Të kuqe dhe të verdha",
+       "Jeshile dhe të zeza",
+       "Rozë dhe vjollcë"
+      ]
+     },
+     "T4cyvfD-tqLK": {
+      "prompt": "Çfarë ecën mbi shina nëpër rrugët e Cyrihut?",
+      "answer": "Tramvaji",
+      "wrong": [
+       "Autobusi postar",
+       "Varka",
+       "Taksia"
+      ]
+     },
+     "TqSnJPqqIxsD": {
+      "prompt": "Cilët zogj notojnë shpesh në Liqenin e Cyrihut?",
+      "answer": "Mjellmat",
+      "wrong": [
+       "Pinguinët",
+       "Papagajtë",
+       "Strucat"
+      ]
+     },
+     "HV90MTZeVd8e": {
+      "prompt": "Ku mund të marrësh libra hua?",
+      "answer": "Në bibliotekë",
+      "wrong": [
+       "Në farmaci",
+       "Në furrë buke",
+       "Në kasapi"
+      ]
+     },
+     "QzPcocgEmIPy": {
+      "prompt": "Ku blen ilaçe?",
+      "answer": "Në farmaci",
+      "wrong": [
+       "Në furrë buke",
+       "Në kasapi",
+       "Në bibliotekë"
+      ]
+     },
+     "wfO12cfVyOWg": {
+      "prompt": "Ku mund të dërgosh një pako?",
+      "answer": "Në postë",
+      "wrong": [
+       "Në farmaci",
+       "Në furrë buke",
+       "Në kinema"
+      ]
+     },
+     "pL22_ytiRKP0": {
+      "prompt": "Cila ndërtesë ka shpesh një kullë me kambana?",
+      "answer": "Kisha",
+      "wrong": [
+       "Pishina",
+       "Kioska",
+       "Garazhi"
+      ]
+     },
+     "i0BFVSDnLB5H": {
+      "prompt": "Ku e pret tramvajin?",
+      "answer": "Në stacionin e tramvajit",
+      "wrong": [
+       "Te vendkalimi për këmbësorë",
+       "Mbi shina",
+       "Në këndin e lojërave"
+      ]
+     },
+     "PpVGMb-ortD7": {
+      "prompt": "Si quhet stacioni më i madh i trenit në Cyrih?",
+      "answer": "Stacioni qendror (Hauptbahnhof)",
+      "wrong": [
+       "Stadelhofen",
+       "Oerlikon",
+       "Hardbrücke"
+      ]
+     },
+     "zKKKWoYtJT6G": {
+      "prompt": "Ku shkon të notosh në verë?",
+      "answer": "Në pishinën e hapur",
+      "wrong": [
+       "Në bibliotekë",
+       "Në farmaci",
+       "Në postë"
+      ]
+     },
+     "V5ptMaNDlQIF": {
+      "prompt": "Çfarë NUK ka në Cyrih?",
+      "answer": "Det",
+      "wrong": [
+       "Liqen",
+       "Lumë",
+       "Pyll"
+      ]
+     },
+     "sJ2aVv-n1GjW": {
+      "prompt": "Çfarë festojmë natën e Vitit të Ri?",
+      "answer": "Fundin e vitit",
+      "wrong": [
+       "Fillimin e pranverës",
+       "Ditën e parë të shkollës",
+       "Korrjet"
+      ]
+     },
+     "LauFvE235jAl": {
+      "prompt": "Në cilën ditë fillon viti i ri?",
+      "answer": "1 janar",
+      "wrong": [
+       "1 gusht",
+       "24 dhjetor",
+       "1 mars"
+      ]
+     },
+     "SoljxKU1gvD_": {
+      "prompt": "Cila festë festohet çdo vit vetëm për ty?",
+      "answer": "Ditëlindja jote",
+      "wrong": [
+       "Krishtlindjet",
+       "Pashkët",
+       "Nata e Vitit të Ri"
+      ]
+     },
+     "H2Iy_6RK--dx": {
+      "prompt": "Çfarë merr shpesh për ditëlindje?",
+      "answer": "Një tortë me qirinj",
+      "wrong": [
+       "Një kurorë Adventi",
+       "Vezë Pashke",
+       "Një burrë bore"
+      ]
+     },
+     "Bt3JpGB07wWt": {
+      "prompt": "Sot mbush 7 vjeç. Sa qirinj ka torta?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "8",
+       "10"
+      ]
+     },
+     "n33_2gg640v6": {
+      "prompt": "Çfarë gdhendin fëmijët në nëntor për parakalimin e fenerëve?",
+      "answer": "Një rrepë (Räbe)",
+      "wrong": [
+       "Një banane",
+       "Një mollë",
+       "Një domate"
+      ]
+     },
+     "apGpVNM9kDf_": {
+      "prompt": "Si quhet buka në formë njeriu të vogël që hamë në dhjetor?",
+      "answer": "Grittibänz",
+      "wrong": [
+       "Kroasant",
+       "Panine",
+       "Bukë e gërshetuar"
+      ]
+     },
+     "0nDThnQcla3G": {
+      "prompt": "Një të diel të majit falënderojmë nënën. Si quhet kjo ditë?",
+      "answer": "Dita e Nënës",
+      "wrong": [
+       "Dita e Babait",
+       "Pashkët",
+       "Viti i Ri"
+      ]
+     },
+     "DpJZrWnirbTu": {
+      "prompt": "Në cilën stinë janë Pashkët?",
+      "answer": "Pranvera",
+      "wrong": [
+       "Vjeshta",
+       "Dimri",
+       "Vera"
+      ]
+     },
+     "uFyhYQ3PRyeJ": {
+      "prompt": "Në cilën stinë janë Krishtlindjet?",
+      "answer": "Dimri",
+      "wrong": [
+       "Vera",
+       "Pranvera",
+       "Vjeshta"
+      ]
+     },
+     "o3_oid5qIjdZ": {
+      "prompt": "Çfarë varim në pemën e Krishtlindjes?",
+      "answer": "Topa zbukurimi",
+      "wrong": [
+       "Vezë Pashke",
+       "Konfeta",
+       "Gështenja"
+      ]
+     },
+     "p2b_0OgIvC6Q": {
+      "prompt": "Çfarë ngjyre ka kryqi në flamurin zviceran?",
+      "answer": "I bardhë",
+      "wrong": [
+       "I kuq",
+       "I verdhë",
+       "Blu"
+      ]
+     },
+     "P7is-TZLogkQ": {
+      "prompt": "Kush e shuan zjarrin?",
+      "answer": "Zjarrfikësit",
+      "wrong": [
+       "Posta",
+       "Furrtari",
+       "Berberi"
+      ]
+     },
+     "dYoqrXFcWwIy": {
+      "prompt": "Kush t'i pret flokët?",
+      "answer": "Berberi",
+      "wrong": [
+       "Furrtarja",
+       "Postieri",
+       "Veterinerja"
+      ]
+     },
+     "E3HKeklWubv-": {
+      "prompt": "Kush i sjell letrat?",
+      "answer": "Postierja",
+      "wrong": [
+       "Oxhakfshirësja",
+       "Fermerja",
+       "Kuzhinierja"
+      ]
+     },
+     "x9OsVl7cBTJq": {
+      "prompt": "Kush ndihmon kafshët e sëmura?",
+      "answer": "Veterinerja",
+      "wrong": [
+       "Furrtarja",
+       "Piloti",
+       "Berberi"
+      ]
+     },
+     "Q46XqEn-7q92": {
+      "prompt": "Kush mban lopë dhe mbjell patate?",
+      "answer": "Fermerja",
+      "wrong": [
+       "Piloti",
+       "Parukierja",
+       "Oxhakfshirësi"
+      ]
+     },
+     "tceHR6WD4xC9": {
+      "prompt": "Kush e drejton autobusin?",
+      "answer": "Shoferi i autobusit",
+      "wrong": [
+       "Piloti",
+       "Kapitenja e anijes",
+       "Makinisti i trenit"
+      ]
+     },
+     "7NhW5qiLpN7C": {
+      "prompt": "Një i panjohur do të të marrë me vete. Çfarë bën?",
+      "answer": "Them jo dhe largohem",
+      "wrong": [
+       "Shkoj me të",
+       "Hyj në makinë",
+       "Marr karamelet"
+      ]
+     },
+     "mVUpOYFupj0V": {
+      "prompt": "Ndjen erë tymi dhe ka zjarr. Çfarë bën?",
+      "answer": "Dal shpejt dhe thërras ndihmë",
+      "wrong": [
+       "Fshihem nën shtrat",
+       "Vazhdoj të luaj",
+       "Pastroj dritaren"
+      ]
+     },
+     "cL2zHC1KDCHY": {
+      "prompt": "Me çfarë nuk duhet të luajnë fëmijët?",
+      "answer": "Me shkrepëse",
+      "wrong": [
+       "Me kuba",
+       "Me topa",
+       "Me puzzle"
+      ]
+     },
+     "2o2jS499000-": {
+      "prompt": "Çfarë është e drejtë kur luajmë?",
+      "answer": "Të presim radhën",
+      "wrong": [
+       "Të duam gjithmonë të jemi të parët",
+       "Të mashtrojmë",
+       "Të tallemi me të tjerët"
+      ]
+     },
+     "FvZTDoqnHMv-": {
+      "prompt": "Po grindesh me një fëmijë tjetër. Çfarë ndihmon?",
+      "answer": "Të flisni me njëri-tjetrin",
+      "wrong": [
+       "Të bërtisni fort",
+       "Të thyeni sende",
+       "Të mos flisni më kurrë"
+      ]
+     },
+     "KmKwd64Qph5j": {
+      "prompt": "Theve diçka pa dashje. Çfarë bën?",
+      "answer": "E them dhe kërkoj falje",
+      "wrong": [
+       "E fsheh",
+       "Ia mbath",
+       "Fajësoj dikë tjetër"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 1. sınıf · Test 3",
+    "description": "Zürih kantonunda 1. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-1-3-quiz": "Test 3"
+    },
+    "cards": {
+     "O4dV93Bxd3sV": {
+      "prompt": "İneğin yavrusuna ne denir?",
+      "answer": "Buzağı",
+      "wrong": [
+       "Tay",
+       "Kuzu",
+       "Domuz yavrusu"
+      ]
+     },
+     "5UH0FYfqDKZV": {
+      "prompt": "Atın yavrusuna ne denir?",
+      "answer": "Tay",
+      "wrong": [
+       "Buzağı",
+       "Civciv",
+       "Enik"
+      ]
+     },
+     "FUPdA4hWzcBD": {
+      "prompt": "Tavuğun yavrusuna ne denir?",
+      "answer": "Civciv",
+      "wrong": [
+       "Kuzu",
+       "Tay",
+       "Domuz yavrusu"
+      ]
+     },
+     "x_ATPuwoF4ZJ": {
+      "prompt": "Köpeğin yavrusuna ne denir?",
+      "answer": "Enik",
+      "wrong": [
+       "Kuzu",
+       "Domuz yavrusu",
+       "Civciv"
+      ]
+     },
+     "pQjhYelJEpZ2": {
+      "prompt": "Karatavuk yumurtalarını nereye bırakır?",
+      "answer": "Yuvaya",
+      "wrong": [
+       "Yerdeki bir deliğe",
+       "Suya",
+       "Arı kovanına"
+      ]
+     },
+     "XYfGP5B0Bytd": {
+      "prompt": "Tilki nerede yaşar?",
+      "answer": "Toprak altındaki bir inde",
+      "wrong": [
+       "Ağaçtaki bir yuvada",
+       "Bir gölette",
+       "Arı kovanında"
+      ]
+     },
+     "o1xGyPxOLuEv": {
+      "prompt": "Çiftlikte at nerede uyur?",
+      "answer": "Ahırda",
+      "wrong": [
+       "Yuvada",
+       "Gölette",
+       "Kümeste"
+      ]
+     },
+     "jxWg_kvA_YPu": {
+      "prompt": "Örümcek ne yapar?",
+      "answer": "Ağ",
+      "wrong": [
+       "Daldan bir yuva",
+       "Baraj",
+       "Kar mağarası"
+      ]
+     },
+     "8zm2RWY1kFHR": {
+      "prompt": "Hangi hayvan çayırın altında tüneller kazar ve toprak tümsekleri yapar?",
+      "answer": "Köstebek",
+      "wrong": [
+       "Tavşan",
+       "Sincap",
+       "Kirpi"
+      ]
+     },
+     "o_a2XKR2fdCT": {
+      "prompt": "Hangi hayvan çok iyi tırmanır ve yuvasını ağacın tepesine yapar?",
+      "answer": "Sincap",
+      "wrong": [
+       "Köstebek",
+       "Salyangoz",
+       "Tavşan"
+      ]
+     },
+     "EBamVIii67rI": {
+      "prompt": "Hangi evcil hayvanın uzun kulakları vardır ve havuç yemeyi sever?",
+      "answer": "Tavşan",
+      "wrong": [
+       "Köpek",
+       "Kedi",
+       "Japon balığı"
+      ]
+     },
+     "079SzBA0DIHw": {
+      "prompt": "Ormandaki bir tümsekte binlercesi bir arada yaşayan küçük hayvanlar hangileridir?",
+      "answer": "Karıncalar",
+      "wrong": [
+       "Kirpiler",
+       "Kurbağalar",
+       "Salyangozlar"
+      ]
+     },
+     "Eu3hiIxSrlfx": {
+      "prompt": "Su dondurucuda neye dönüşür?",
+      "answer": "Buza",
+      "wrong": [
+       "Buhara",
+       "Süte",
+       "Kuma"
+      ]
+     },
+     "qewYHwBvfGk3": {
+      "prompt": "Güneş bir su birikintisine vuruyor. Su nereye gider?",
+      "answer": "Havaya",
+      "wrong": [
+       "Güneşe",
+       "Aya",
+       "Taşların içine"
+      ]
+     },
+     "O8ETJ7rbLdXH": {
+      "prompt": "Islak çamaşır en hızlı nerede kurur?",
+      "answer": "Dışarıda güneşte ve rüzgârda",
+      "wrong": [
+       "Karanlık bir bodrumda",
+       "Plastik bir poşette",
+       "Buzdolabında"
+      ]
+     },
+     "yKRjtTiQzUco": {
+      "prompt": "Kâğıttan bir fırıldağın dönmesi için ne gerekir?",
+      "answer": "Rüzgâr",
+      "wrong": [
+       "Kar",
+       "Karanlık",
+       "Kum"
+      ]
+     },
+     "2MhJ8ZCT2VU4": {
+      "prompt": "Rüzgâr olduğunu nasıl görürsün?",
+      "answer": "Yapraklar kıpırdar",
+      "wrong": [
+       "Lambalar yanar",
+       "Hava karanlıktır",
+       "Saat tik tak eder"
+      ]
+     },
+     "gyEeC9v2ml9Z": {
+      "prompt": "Şişirilmiş bir balonun içinde ne var?",
+      "answer": "Hava",
+      "wrong": [
+       "Su",
+       "Kum",
+       "Süt"
+      ]
+     },
+     "scdk_6-n9XlB": {
+      "prompt": "Gölgen ne zaman en kısadır?",
+      "answer": "Öğlen",
+      "wrong": [
+       "Sabah erkenden",
+       "Öğleden sonra geç saatte",
+       "Akşam"
+      ]
+     },
+     "1kdF7Rj8j96J": {
+      "prompt": "Sıcak elinde ne erir?",
+      "answer": "Çikolata",
+      "wrong": [
+       "Taş",
+       "Kaşık",
+       "Kurşun kalem"
+      ]
+     },
+     "zddQYlxwcZi7": {
+      "prompt": "Kaynayan su dolu bir tencereden ne yükselir?",
+      "answer": "Buhar",
+      "wrong": [
+       "Duman",
+       "Kum",
+       "Kar"
+      ]
+     },
+     "QsW5b2Lwpvgr": {
+      "prompt": "Bunlardan hangisini insanlar yapmıştır?",
+      "answer": "Masa",
+      "wrong": [
+       "Ağaç",
+       "Taş",
+       "Dağ"
+      ]
+     },
+     "6jEQgkQrtzMU": {
+      "prompt": "Hangisi en ağırdır?",
+      "answer": "Tuğla",
+      "wrong": [
+       "Tüy",
+       "Kâğıt yaprağı",
+       "Balon"
+      ]
+     },
+     "G2ceOtZ_7c6P": {
+      "prompt": "Terazi sana neyi gösterir?",
+      "answer": "Bir şeyin ne kadar ağır olduğunu",
+      "wrong": [
+       "Ne kadar sıcak olduğunu",
+       "Saatin kaç olduğunu",
+       "Ne renk olduğunu"
+      ]
+     },
+     "DEgrubQZQrXX": {
+      "prompt": "Zürih şehri hangi gölün kıyısındadır?",
+      "answer": "Zürih Gölü",
+      "wrong": [
+       "Cenevre Gölü",
+       "Konstanz Gölü",
+       "Luzern Gölü"
+      ]
+     },
+     "tG_l7wNlttAe": {
+      "prompt": "Zürih'teki tramvaylar ne renktir?",
+      "answer": "Mavi ve beyaz",
+      "wrong": [
+       "Kırmızı ve sarı",
+       "Yeşil ve siyah",
+       "Pembe ve mor"
+      ]
+     },
+     "T4cyvfD-tqLK": {
+      "prompt": "Zürih sokaklarında raylar üzerinde ne gider?",
+      "answer": "Tramvay",
+      "wrong": [
+       "Posta otobüsü",
+       "Tekne",
+       "Taksi"
+      ]
+     },
+     "TqSnJPqqIxsD": {
+      "prompt": "Zürih Gölü'nde hangi kuşlar sık sık yüzer?",
+      "answer": "Kuğular",
+      "wrong": [
+       "Penguenler",
+       "Papağanlar",
+       "Devekuşları"
+      ]
+     },
+     "HV90MTZeVd8e": {
+      "prompt": "Kitapları nereden ödünç alabilirsin?",
+      "answer": "Kütüphaneden",
+      "wrong": [
+       "Eczaneden",
+       "Fırından",
+       "Kasaptan"
+      ]
+     },
+     "QzPcocgEmIPy": {
+      "prompt": "İlacı nereden alırsın?",
+      "answer": "Eczaneden",
+      "wrong": [
+       "Fırından",
+       "Kasaptan",
+       "Kütüphaneden"
+      ]
+     },
+     "wfO12cfVyOWg": {
+      "prompt": "Bir paketi nereden gönderebilirsin?",
+      "answer": "Postaneden",
+      "wrong": [
+       "Eczaneden",
+       "Fırından",
+       "Sinemadan"
+      ]
+     },
+     "pL22_ytiRKP0": {
+      "prompt": "Hangi binanın çoğu zaman çanlı bir kulesi vardır?",
+      "answer": "Kilise",
+      "wrong": [
+       "Yüzme havuzu",
+       "Büfe",
+       "Garaj"
+      ]
+     },
+     "i0BFVSDnLB5H": {
+      "prompt": "Tramvayı nerede beklersin?",
+      "answer": "Tramvay durağında",
+      "wrong": [
+       "Yaya geçidinde",
+       "Rayların üstünde",
+       "Oyun parkında"
+      ]
+     },
+     "PpVGMb-ortD7": {
+      "prompt": "Zürih'teki en büyük tren istasyonunun adı nedir?",
+      "answer": "Ana istasyon (Hauptbahnhof)",
+      "wrong": [
+       "Stadelhofen",
+       "Oerlikon",
+       "Hardbrücke"
+      ]
+     },
+     "zKKKWoYtJT6G": {
+      "prompt": "Yazın suya girmek için nereye gidersin?",
+      "answer": "Açık havuza",
+      "wrong": [
+       "Kütüphaneye",
+       "Eczaneye",
+       "Postaneye"
+      ]
+     },
+     "V5ptMaNDlQIF": {
+      "prompt": "Zürih'te ne YOKTUR?",
+      "answer": "Deniz",
+      "wrong": [
+       "Göl",
+       "Nehir",
+       "Orman"
+      ]
+     },
+     "sJ2aVv-n1GjW": {
+      "prompt": "Yılbaşı gecesi ne kutlanır?",
+      "answer": "Yılın sonu",
+      "wrong": [
+       "İlkbaharın başlangıcı",
+       "Okulun ilk günü",
+       "Hasat"
+      ]
+     },
+     "LauFvE235jAl": {
+      "prompt": "Yeni yıl hangi gün başlar?",
+      "answer": "1 Ocak",
+      "wrong": [
+       "1 Ağustos",
+       "24 Aralık",
+       "1 Mart"
+      ]
+     },
+     "SoljxKU1gvD_": {
+      "prompt": "Her yıl sadece senin için hangi kutlama yapılır?",
+      "answer": "Doğum günün",
+      "wrong": [
+       "Noel",
+       "Paskalya",
+       "Yılbaşı gecesi"
+      ]
+     },
+     "H2Iy_6RK--dx": {
+      "prompt": "Doğum gününde çoğu zaman ne olur?",
+      "answer": "Mumlu bir pasta",
+      "wrong": [
+       "Advent çelengi",
+       "Paskalya yumurtaları",
+       "Kardan adam"
+      ]
+     },
+     "Bt3JpGB07wWt": {
+      "prompt": "7 yaşına giriyorsun. Pastada kaç mum var?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "8",
+       "10"
+      ]
+     },
+     "n33_2gg640v6": {
+      "prompt": "Çocuklar kasımda fener alayı için ne oyarlar?",
+      "answer": "Şalgam (Räbe)",
+      "wrong": [
+       "Muz",
+       "Elma",
+       "Domates"
+      ]
+     },
+     "apGpVNM9kDf_": {
+      "prompt": "Aralık'ta yenen, küçük bir adam şeklindeki ekmeğin adı nedir?",
+      "answer": "Grittibänz",
+      "wrong": [
+       "Kruvasan",
+       "Küçük ekmek",
+       "Örgü ekmek"
+      ]
+     },
+     "0nDThnQcla3G": {
+      "prompt": "Mayıs'ta bir pazar günü insanlar annelerine teşekkür eder. Bu günün adı nedir?",
+      "answer": "Anneler Günü",
+      "wrong": [
+       "Babalar Günü",
+       "Paskalya",
+       "Yılbaşı"
+      ]
+     },
+     "DpJZrWnirbTu": {
+      "prompt": "Paskalya hangi mevsimdedir?",
+      "answer": "İlkbahar",
+      "wrong": [
+       "Sonbahar",
+       "Kış",
+       "Yaz"
+      ]
+     },
+     "uFyhYQ3PRyeJ": {
+      "prompt": "Noel hangi mevsimdedir?",
+      "answer": "Kış",
+      "wrong": [
+       "Yaz",
+       "İlkbahar",
+       "Sonbahar"
+      ]
+     },
+     "o3_oid5qIjdZ": {
+      "prompt": "Noel ağacına ne asılır?",
+      "answer": "Süs topları",
+      "wrong": [
+       "Paskalya yumurtaları",
+       "Konfeti",
+       "Kestane"
+      ]
+     },
+     "p2b_0OgIvC6Q": {
+      "prompt": "İsviçre bayrağındaki haç ne renktir?",
+      "answer": "Beyaz",
+      "wrong": [
+       "Kırmızı",
+       "Sarı",
+       "Mavi"
+      ]
+     },
+     "P7is-TZLogkQ": {
+      "prompt": "Yangını kim söndürür?",
+      "answer": "İtfaiye",
+      "wrong": [
+       "Postane",
+       "Fırıncı",
+       "Kuaför"
+      ]
+     },
+     "dYoqrXFcWwIy": {
+      "prompt": "Saçını kim keser?",
+      "answer": "Kuaför",
+      "wrong": [
+       "Fırıncı",
+       "Postacı",
+       "Veteriner"
+      ]
+     },
+     "E3HKeklWubv-": {
+      "prompt": "Mektupları kim getirir?",
+      "answer": "Postacı kadın",
+      "wrong": [
+       "Baca temizleyicisi kadın",
+       "Çiftçi kadın",
+       "Aşçı kadın"
+      ]
+     },
+     "x9OsVl7cBTJq": {
+      "prompt": "Hasta hayvanlara kim yardım eder?",
+      "answer": "Veteriner",
+      "wrong": [
+       "Fırıncı",
+       "Pilot",
+       "Kuaför"
+      ]
+     },
+     "Q46XqEn-7q92": {
+      "prompt": "Kim inek besler ve patates eker?",
+      "answer": "Çiftçi",
+      "wrong": [
+       "Pilot",
+       "Kuaför",
+       "Baca temizleyicisi"
+      ]
+     },
+     "tceHR6WD4xC9": {
+      "prompt": "Otobüsü kim kullanır?",
+      "answer": "Otobüs şoförü",
+      "wrong": [
+       "Pilot",
+       "Gemi kaptanı",
+       "Makinist"
+      ]
+     },
+     "7NhW5qiLpN7C": {
+      "prompt": "Bir yabancı seni yanında götürmek istiyor. Ne yaparsın?",
+      "answer": "Hayır der ve uzaklaşırım",
+      "wrong": [
+       "Onunla giderim",
+       "Arabaya binerim",
+       "Şekerleri alırım"
+      ]
+     },
+     "mVUpOYFupj0V": {
+      "prompt": "Duman kokusu alıyorsun ve yangın var. Ne yaparsın?",
+      "answer": "Hemen dışarı çıkar ve yardım çağırırım",
+      "wrong": [
+       "Yatağın altına saklanırım",
+       "Oynamaya devam ederim",
+       "Camı silerim"
+      ]
+     },
+     "cL2zHC1KDCHY": {
+      "prompt": "Çocuklar neyle oynamamalı?",
+      "answer": "Kibritle",
+      "wrong": [
+       "Yapı taşlarıyla",
+       "Toplarla",
+       "Yapbozlarla"
+      ]
+     },
+     "2o2jS499000-": {
+      "prompt": "Oyun oynarken ne adildir?",
+      "answer": "Sıra beklemek",
+      "wrong": [
+       "Hep ilk olmak istemek",
+       "Hile yapmak",
+       "Başkalarına gülmek"
+      ]
+     },
+     "FvZTDoqnHMv-": {
+      "prompt": "Başka bir çocukla tartışıyorsun. Ne yardımcı olur?",
+      "answer": "Konuşmak",
+      "wrong": [
+       "Yüksek sesle bağırmak",
+       "Eşyaları kırmak",
+       "Bir daha hiç konuşmamak"
+      ]
+     },
+     "KmKwd64Qph5j": {
+      "prompt": "Yanlışlıkla bir şey kırdın. Ne yaparsın?",
+      "answer": "Söyler ve özür dilerim",
+      "wrong": [
+       "Saklarım",
+       "Kaçarım",
+       "Başkasını suçlarım"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 1ª classe · Quiz 3",
+    "description": "60 domande per la 1ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-1-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "O4dV93Bxd3sV": {
+      "prompt": "Come si chiama il piccolo della mucca?",
+      "answer": "Il vitello",
+      "wrong": [
+       "Il puledro",
+       "L'agnello",
+       "Il maialino"
+      ]
+     },
+     "5UH0FYfqDKZV": {
+      "prompt": "Come si chiama il piccolo del cavallo?",
+      "answer": "Il puledro",
+      "wrong": [
+       "Il vitello",
+       "Il pulcino",
+       "Il cucciolo"
+      ]
+     },
+     "FUPdA4hWzcBD": {
+      "prompt": "Come si chiama il piccolo della gallina?",
+      "answer": "Il pulcino",
+      "wrong": [
+       "L'agnello",
+       "Il puledro",
+       "Il maialino"
+      ]
+     },
+     "x_ATPuwoF4ZJ": {
+      "prompt": "Come si chiama il piccolo del cane?",
+      "answer": "Il cucciolo",
+      "wrong": [
+       "L'agnello",
+       "Il maialino",
+       "Il pulcino"
+      ]
+     },
+     "pQjhYelJEpZ2": {
+      "prompt": "Dove depone le uova il merlo?",
+      "answer": "In un nido",
+      "wrong": [
+       "In un buco nel terreno",
+       "Nell'acqua",
+       "In un alveare"
+      ]
+     },
+     "XYfGP5B0Bytd": {
+      "prompt": "Dove vive la volpe?",
+      "answer": "In una tana sotto terra",
+      "wrong": [
+       "In un nido su un albero",
+       "In uno stagno",
+       "In un alveare"
+      ]
+     },
+     "o1xGyPxOLuEv": {
+      "prompt": "Dove dorme il cavallo in fattoria?",
+      "answer": "Nella stalla",
+      "wrong": [
+       "In un nido",
+       "Nello stagno",
+       "Nel pollaio"
+      ]
+     },
+     "jxWg_kvA_YPu": {
+      "prompt": "Che cosa costruisce un ragno?",
+      "answer": "Una tela",
+      "wrong": [
+       "Un nido di rametti",
+       "Una diga",
+       "Una grotta di neve"
+      ]
+     },
+     "8zm2RWY1kFHR": {
+      "prompt": "Quale animale scava gallerie sotto il prato e fa dei mucchietti di terra?",
+      "answer": "La talpa",
+      "wrong": [
+       "La lepre",
+       "Lo scoiattolo",
+       "Il riccio"
+      ]
+     },
+     "o_a2XKR2fdCT": {
+      "prompt": "Quale animale si arrampica benissimo e fa il nido in alto su un albero?",
+      "answer": "Lo scoiattolo",
+      "wrong": [
+       "La talpa",
+       "La lumaca",
+       "La lepre"
+      ]
+     },
+     "EBamVIii67rI": {
+      "prompt": "Quale animale domestico ha le orecchie lunghe e ama le carote?",
+      "answer": "Il coniglio",
+      "wrong": [
+       "Il cane",
+       "Il gatto",
+       "Il pesce rosso"
+      ]
+     },
+     "079SzBA0DIHw": {
+      "prompt": "Quali piccoli animali vivono a migliaia in un mucchio nel bosco?",
+      "answer": "Le formiche",
+      "wrong": [
+       "I ricci",
+       "Le rane",
+       "Le lumache"
+      ]
+     },
+     "Eu3hiIxSrlfx": {
+      "prompt": "In che cosa si trasforma l'acqua nel congelatore?",
+      "answer": "In ghiaccio",
+      "wrong": [
+       "In vapore",
+       "In latte",
+       "In sabbia"
+      ]
+     },
+     "qewYHwBvfGk3": {
+      "prompt": "Il sole splende su una pozzanghera. Dove va l'acqua?",
+      "answer": "Nell'aria",
+      "wrong": [
+       "Nel sole",
+       "Sulla luna",
+       "Nei sassi"
+      ]
+     },
+     "O8ETJ7rbLdXH": {
+      "prompt": "Dove asciuga più in fretta il bucato bagnato?",
+      "answer": "Fuori al sole e al vento",
+      "wrong": [
+       "In una cantina buia",
+       "In un sacchetto di plastica",
+       "In frigorifero"
+      ]
+     },
+     "yKRjtTiQzUco": {
+      "prompt": "Di che cosa ha bisogno una girandola di carta per girare?",
+      "answer": "Del vento",
+      "wrong": [
+       "Della neve",
+       "Del buio",
+       "Della sabbia"
+      ]
+     },
+     "2MhJ8ZCT2VU4": {
+      "prompt": "Come vedi che c'è vento?",
+      "answer": "Le foglie si muovono",
+      "wrong": [
+       "Le lampade sono accese",
+       "È buio",
+       "L'orologio fa tic-tac"
+      ]
+     },
+     "gyEeC9v2ml9Z": {
+      "prompt": "Che cosa c'è dentro un palloncino gonfio?",
+      "answer": "Aria",
+      "wrong": [
+       "Acqua",
+       "Sabbia",
+       "Latte"
+      ]
+     },
+     "scdk_6-n9XlB": {
+      "prompt": "Quando è più corta la tua ombra?",
+      "answer": "A mezzogiorno",
+      "wrong": [
+       "Al mattino presto",
+       "Nel tardo pomeriggio",
+       "La sera"
+      ]
+     },
+     "1kdF7Rj8j96J": {
+      "prompt": "Che cosa si scioglie nella tua mano calda?",
+      "answer": "Il cioccolato",
+      "wrong": [
+       "Un sasso",
+       "Un cucchiaio",
+       "Una matita"
+      ]
+     },
+     "zddQYlxwcZi7": {
+      "prompt": "Che cosa sale da una pentola di acqua bollente?",
+      "answer": "Il vapore",
+      "wrong": [
+       "Il fumo",
+       "La sabbia",
+       "La neve"
+      ]
+     },
+     "QsW5b2Lwpvgr": {
+      "prompt": "Quale di queste cose è stata fatta dalle persone?",
+      "answer": "Un tavolo",
+      "wrong": [
+       "Un albero",
+       "Un sasso",
+       "Una montagna"
+      ]
+     },
+     "6jEQgkQrtzMU": {
+      "prompt": "Che cosa è più pesante?",
+      "answer": "Un mattone",
+      "wrong": [
+       "Una piuma",
+       "Un foglio di carta",
+       "Un palloncino"
+      ]
+     },
+     "G2ceOtZ_7c6P": {
+      "prompt": "Che cosa ti mostra una bilancia?",
+      "answer": "Quanto pesa una cosa",
+      "wrong": [
+       "Quanto è calda",
+       "Che ore sono",
+       "Di che colore è"
+      ]
+     },
+     "DEgrubQZQrXX": {
+      "prompt": "Su quale lago si trova la città di Zurigo?",
+      "answer": "Il lago di Zurigo",
+      "wrong": [
+       "Il lago Lemano",
+       "Il lago di Costanza",
+       "Il lago dei Quattro Cantoni"
+      ]
+     },
+     "tG_l7wNlttAe": {
+      "prompt": "Di che colore sono i tram a Zurigo?",
+      "answer": "Blu e bianchi",
+      "wrong": [
+       "Rossi e gialli",
+       "Verdi e neri",
+       "Rosa e viola"
+      ]
+     },
+     "T4cyvfD-tqLK": {
+      "prompt": "Che cosa corre sui binari nelle strade di Zurigo?",
+      "answer": "Il tram",
+      "wrong": [
+       "L'autopostale",
+       "La barca",
+       "Il taxi"
+      ]
+     },
+     "TqSnJPqqIxsD": {
+      "prompt": "Quali uccelli nuotano spesso sul lago di Zurigo?",
+      "answer": "I cigni",
+      "wrong": [
+       "I pinguini",
+       "I pappagalli",
+       "Gli struzzi"
+      ]
+     },
+     "HV90MTZeVd8e": {
+      "prompt": "Dove puoi prendere in prestito dei libri?",
+      "answer": "In biblioteca",
+      "wrong": [
+       "In farmacia",
+       "In panetteria",
+       "In macelleria"
+      ]
+     },
+     "QzPcocgEmIPy": {
+      "prompt": "Dove compri le medicine?",
+      "answer": "In farmacia",
+      "wrong": [
+       "In panetteria",
+       "In macelleria",
+       "In biblioteca"
+      ]
+     },
+     "wfO12cfVyOWg": {
+      "prompt": "Dove puoi spedire un pacco?",
+      "answer": "Alla posta",
+      "wrong": [
+       "In farmacia",
+       "In panetteria",
+       "Al cinema"
+      ]
+     },
+     "pL22_ytiRKP0": {
+      "prompt": "Quale edificio ha spesso una torre con le campane?",
+      "answer": "La chiesa",
+      "wrong": [
+       "La piscina",
+       "Il chiosco",
+       "Il garage"
+      ]
+     },
+     "i0BFVSDnLB5H": {
+      "prompt": "Dove aspetti il tram?",
+      "answer": "Alla fermata del tram",
+      "wrong": [
+       "Sulle strisce pedonali",
+       "Sui binari",
+       "Al parco giochi"
+      ]
+     },
+     "PpVGMb-ortD7": {
+      "prompt": "Come si chiama la stazione più grande di Zurigo?",
+      "answer": "La stazione centrale (Hauptbahnhof)",
+      "wrong": [
+       "Stadelhofen",
+       "Oerlikon",
+       "Hardbrücke"
+      ]
+     },
+     "zKKKWoYtJT6G": {
+      "prompt": "Dove vai a nuotare d'estate?",
+      "answer": "Alla piscina all'aperto",
+      "wrong": [
+       "In biblioteca",
+       "In farmacia",
+       "Alla posta"
+      ]
+     },
+     "V5ptMaNDlQIF": {
+      "prompt": "Che cosa NON c'è a Zurigo?",
+      "answer": "Il mare",
+      "wrong": [
+       "Un lago",
+       "Un fiume",
+       "Un bosco"
+      ]
+     },
+     "sJ2aVv-n1GjW": {
+      "prompt": "Che cosa si festeggia a San Silvestro?",
+      "answer": "La fine dell'anno",
+      "wrong": [
+       "L'inizio della primavera",
+       "Il primo giorno di scuola",
+       "Il raccolto"
+      ]
+     },
+     "LauFvE235jAl": {
+      "prompt": "In quale giorno comincia il nuovo anno?",
+      "answer": "Il 1° gennaio",
+      "wrong": [
+       "Il 1° agosto",
+       "Il 24 dicembre",
+       "Il 1° marzo"
+      ]
+     },
+     "SoljxKU1gvD_": {
+      "prompt": "Quale festa si fa ogni anno solo per te?",
+      "answer": "Il tuo compleanno",
+      "wrong": [
+       "Il Natale",
+       "La Pasqua",
+       "San Silvestro"
+      ]
+     },
+     "H2Iy_6RK--dx": {
+      "prompt": "Che cosa ricevi spesso al tuo compleanno?",
+      "answer": "Una torta con le candeline",
+      "wrong": [
+       "Una corona dell'Avvento",
+       "Le uova di Pasqua",
+       "Un pupazzo di neve"
+      ]
+     },
+     "Bt3JpGB07wWt": {
+      "prompt": "Compi 7 anni. Quante candeline ci sono sulla torta?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "8",
+       "10"
+      ]
+     },
+     "n33_2gg640v6": {
+      "prompt": "Che cosa intagliano i bambini a novembre per il corteo delle lanterne?",
+      "answer": "Una rapa (Räbe)",
+      "wrong": [
+       "Una banana",
+       "Una mela",
+       "Un pomodoro"
+      ]
+     },
+     "apGpVNM9kDf_": {
+      "prompt": "Come si chiama il pane a forma di omino che si mangia a dicembre?",
+      "answer": "Grittibänz",
+      "wrong": [
+       "Il cornetto",
+       "Il panino",
+       "La treccia"
+      ]
+     },
+     "0nDThnQcla3G": {
+      "prompt": "Una domenica di maggio si ringrazia la mamma. Come si chiama questo giorno?",
+      "answer": "La festa della mamma",
+      "wrong": [
+       "La festa del papà",
+       "Pasqua",
+       "Capodanno"
+      ]
+     },
+     "DpJZrWnirbTu": {
+      "prompt": "In quale stagione è Pasqua?",
+      "answer": "In primavera",
+      "wrong": [
+       "In autunno",
+       "In inverno",
+       "In estate"
+      ]
+     },
+     "uFyhYQ3PRyeJ": {
+      "prompt": "In quale stagione è Natale?",
+      "answer": "In inverno",
+      "wrong": [
+       "In estate",
+       "In primavera",
+       "In autunno"
+      ]
+     },
+     "o3_oid5qIjdZ": {
+      "prompt": "Che cosa si appende all'albero di Natale?",
+      "answer": "Le palline",
+      "wrong": [
+       "Le uova di Pasqua",
+       "I coriandoli",
+       "Le castagne"
+      ]
+     },
+     "p2b_0OgIvC6Q": {
+      "prompt": "Di che colore è la croce sulla bandiera svizzera?",
+      "answer": "Bianca",
+      "wrong": [
+       "Rossa",
+       "Gialla",
+       "Blu"
+      ]
+     },
+     "P7is-TZLogkQ": {
+      "prompt": "Chi spegne un incendio?",
+      "answer": "I pompieri",
+      "wrong": [
+       "La posta",
+       "Il panettiere",
+       "Il parrucchiere"
+      ]
+     },
+     "dYoqrXFcWwIy": {
+      "prompt": "Chi ti taglia i capelli?",
+      "answer": "Il parrucchiere",
+      "wrong": [
+       "La panettiera",
+       "Il postino",
+       "La veterinaria"
+      ]
+     },
+     "E3HKeklWubv-": {
+      "prompt": "Chi porta le lettere?",
+      "answer": "La postina",
+      "wrong": [
+       "La spazzacamino",
+       "La contadina",
+       "La cuoca"
+      ]
+     },
+     "x9OsVl7cBTJq": {
+      "prompt": "Chi cura gli animali malati?",
+      "answer": "La veterinaria",
+      "wrong": [
+       "La panettiera",
+       "Il pilota",
+       "Il parrucchiere"
+      ]
+     },
+     "Q46XqEn-7q92": {
+      "prompt": "Chi alleva le mucche e pianta le patate?",
+      "answer": "La contadina",
+      "wrong": [
+       "Il pilota",
+       "La parrucchiera",
+       "Lo spazzacamino"
+      ]
+     },
+     "tceHR6WD4xC9": {
+      "prompt": "Chi guida un bus?",
+      "answer": "L'autista del bus",
+      "wrong": [
+       "Il pilota",
+       "La capitana della nave",
+       "Il macchinista del treno"
+      ]
+     },
+     "7NhW5qiLpN7C": {
+      "prompt": "Uno sconosciuto vuole portarti con sé. Che cosa fai?",
+      "answer": "Dico di no e me ne vado",
+      "wrong": [
+       "Vado con lui",
+       "Salgo in macchina",
+       "Prendo le caramelle"
+      ]
+     },
+     "mVUpOYFupj0V": {
+      "prompt": "Senti odore di fumo e c'è un incendio. Che cosa fai?",
+      "answer": "Esco in fretta e chiamo aiuto",
+      "wrong": [
+       "Mi nascondo sotto il letto",
+       "Continuo a giocare",
+       "Pulisco la finestra"
+      ]
+     },
+     "cL2zHC1KDCHY": {
+      "prompt": "Con che cosa i bambini non devono giocare?",
+      "answer": "Con i fiammiferi",
+      "wrong": [
+       "Con i mattoncini",
+       "Con le palle",
+       "Con i puzzle"
+      ]
+     },
+     "2o2jS499000-": {
+      "prompt": "Che cosa è giusto quando si gioca?",
+      "answer": "Fare a turno",
+      "wrong": [
+       "Voler essere sempre il primo",
+       "Imbrogliare",
+       "Prendere in giro gli altri"
+      ]
+     },
+     "FvZTDoqnHMv-": {
+      "prompt": "Litighi con un altro bambino. Che cosa aiuta?",
+      "answer": "Parlarsi",
+      "wrong": [
+       "Gridare forte",
+       "Rompere le cose",
+       "Non parlarsi mai più"
+      ]
+     },
+     "KmKwd64Qph5j": {
+      "prompt": "Hai rotto qualcosa senza volerlo. Che cosa fai?",
+      "answer": "Lo dico e chiedo scusa",
+      "wrong": [
+       "Lo nascondo",
+       "Scappo",
+       "Do la colpa a qualcun altro"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 1.º curso · Quiz 3",
+    "description": "60 preguntas para el 1.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-1-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "O4dV93Bxd3sV": {
+      "prompt": "¿Cómo se llama la cría de la vaca?",
+      "answer": "El ternero",
+      "wrong": [
+       "El potro",
+       "El cordero",
+       "El cerdito"
+      ]
+     },
+     "5UH0FYfqDKZV": {
+      "prompt": "¿Cómo se llama la cría del caballo?",
+      "answer": "El potro",
+      "wrong": [
+       "El ternero",
+       "El pollito",
+       "El cachorro"
+      ]
+     },
+     "FUPdA4hWzcBD": {
+      "prompt": "¿Cómo se llama la cría de la gallina?",
+      "answer": "El pollito",
+      "wrong": [
+       "El cordero",
+       "El potro",
+       "El cerdito"
+      ]
+     },
+     "x_ATPuwoF4ZJ": {
+      "prompt": "¿Cómo se llama la cría del perro?",
+      "answer": "El cachorro",
+      "wrong": [
+       "El cordero",
+       "El cerdito",
+       "El pollito"
+      ]
+     },
+     "pQjhYelJEpZ2": {
+      "prompt": "¿Dónde pone sus huevos el mirlo?",
+      "answer": "En un nido",
+      "wrong": [
+       "En un agujero en el suelo",
+       "En el agua",
+       "En una colmena"
+      ]
+     },
+     "XYfGP5B0Bytd": {
+      "prompt": "¿Dónde vive el zorro?",
+      "answer": "En una madriguera bajo tierra",
+      "wrong": [
+       "En un nido en un árbol",
+       "En un estanque",
+       "En una colmena"
+      ]
+     },
+     "o1xGyPxOLuEv": {
+      "prompt": "¿Dónde duerme el caballo en la granja?",
+      "answer": "En la cuadra",
+      "wrong": [
+       "En un nido",
+       "En el estanque",
+       "En el gallinero"
+      ]
+     },
+     "jxWg_kvA_YPu": {
+      "prompt": "¿Qué construye una araña?",
+      "answer": "Una tela",
+      "wrong": [
+       "Un nido de ramitas",
+       "Una presa",
+       "Una cueva de nieve"
+      ]
+     },
+     "8zm2RWY1kFHR": {
+      "prompt": "¿Qué animal cava túneles bajo el prado y hace montoncitos de tierra?",
+      "answer": "El topo",
+      "wrong": [
+       "La liebre",
+       "La ardilla",
+       "El erizo"
+      ]
+     },
+     "o_a2XKR2fdCT": {
+      "prompt": "¿Qué animal trepa muy bien y hace su nido en lo alto de un árbol?",
+      "answer": "La ardilla",
+      "wrong": [
+       "El topo",
+       "El caracol",
+       "La liebre"
+      ]
+     },
+     "EBamVIii67rI": {
+      "prompt": "¿Qué mascota tiene las orejas largas y le gusta comer zanahorias?",
+      "answer": "El conejo",
+      "wrong": [
+       "El perro",
+       "El gato",
+       "El pez de colores"
+      ]
+     },
+     "079SzBA0DIHw": {
+      "prompt": "¿Qué animalitos viven a miles en un montículo del bosque?",
+      "answer": "Las hormigas",
+      "wrong": [
+       "Los erizos",
+       "Las ranas",
+       "Los caracoles"
+      ]
+     },
+     "Eu3hiIxSrlfx": {
+      "prompt": "¿En qué se convierte el agua en el congelador?",
+      "answer": "En hielo",
+      "wrong": [
+       "En vapor",
+       "En leche",
+       "En arena"
+      ]
+     },
+     "qewYHwBvfGk3": {
+      "prompt": "El sol brilla sobre un charco. ¿Adónde va el agua?",
+      "answer": "Al aire",
+      "wrong": [
+       "Al sol",
+       "A la luna",
+       "A las piedras"
+      ]
+     },
+     "O8ETJ7rbLdXH": {
+      "prompt": "¿Dónde se seca más rápido la ropa mojada?",
+      "answer": "Fuera, al sol y al viento",
+      "wrong": [
+       "En un sótano oscuro",
+       "En una bolsa de plástico",
+       "En la nevera"
+      ]
+     },
+     "yKRjtTiQzUco": {
+      "prompt": "¿Qué necesita un molinillo de papel para girar?",
+      "answer": "Viento",
+      "wrong": [
+       "Nieve",
+       "Oscuridad",
+       "Arena"
+      ]
+     },
+     "2MhJ8ZCT2VU4": {
+      "prompt": "¿Cómo ves que hace viento?",
+      "answer": "Las hojas se mueven",
+      "wrong": [
+       "Las lámparas están encendidas",
+       "Está oscuro",
+       "El reloj hace tictac"
+      ]
+     },
+     "gyEeC9v2ml9Z": {
+      "prompt": "¿Qué hay dentro de un globo inflado?",
+      "answer": "Aire",
+      "wrong": [
+       "Agua",
+       "Arena",
+       "Leche"
+      ]
+     },
+     "scdk_6-n9XlB": {
+      "prompt": "¿Cuándo es más corta tu sombra?",
+      "answer": "A mediodía",
+      "wrong": [
+       "Temprano por la mañana",
+       "Al final de la tarde",
+       "Por la noche"
+      ]
+     },
+     "1kdF7Rj8j96J": {
+      "prompt": "¿Qué se derrite en tu mano caliente?",
+      "answer": "El chocolate",
+      "wrong": [
+       "Una piedra",
+       "Una cuchara",
+       "Un lápiz"
+      ]
+     },
+     "zddQYlxwcZi7": {
+      "prompt": "¿Qué sube de una olla con agua hirviendo?",
+      "answer": "Vapor",
+      "wrong": [
+       "Humo",
+       "Arena",
+       "Nieve"
+      ]
+     },
+     "QsW5b2Lwpvgr": {
+      "prompt": "¿Cuál de estas cosas la hicieron las personas?",
+      "answer": "Una mesa",
+      "wrong": [
+       "Un árbol",
+       "Una piedra",
+       "Una montaña"
+      ]
+     },
+     "6jEQgkQrtzMU": {
+      "prompt": "¿Qué es lo más pesado?",
+      "answer": "Un ladrillo",
+      "wrong": [
+       "Una pluma",
+       "Una hoja de papel",
+       "Un globo"
+      ]
+     },
+     "G2ceOtZ_7c6P": {
+      "prompt": "¿Qué te muestra una báscula?",
+      "answer": "Cuánto pesa algo",
+      "wrong": [
+       "Qué temperatura tiene",
+       "Qué hora es",
+       "De qué color es"
+      ]
+     },
+     "DEgrubQZQrXX": {
+      "prompt": "¿A orillas de qué lago está la ciudad de Zúrich?",
+      "answer": "El lago de Zúrich",
+      "wrong": [
+       "El lago Lemán",
+       "El lago de Constanza",
+       "El lago de los Cuatro Cantones"
+      ]
+     },
+     "tG_l7wNlttAe": {
+      "prompt": "¿De qué colores son los tranvías de Zúrich?",
+      "answer": "Azul y blanco",
+      "wrong": [
+       "Rojo y amarillo",
+       "Verde y negro",
+       "Rosa y morado"
+      ]
+     },
+     "T4cyvfD-tqLK": {
+      "prompt": "¿Qué va sobre raíles por las calles de Zúrich?",
+      "answer": "El tranvía",
+      "wrong": [
+       "El autobús postal",
+       "El barco",
+       "El taxi"
+      ]
+     },
+     "TqSnJPqqIxsD": {
+      "prompt": "¿Qué aves nadan a menudo en el lago de Zúrich?",
+      "answer": "Los cisnes",
+      "wrong": [
+       "Los pingüinos",
+       "Los loros",
+       "Los avestruces"
+      ]
+     },
+     "HV90MTZeVd8e": {
+      "prompt": "¿Dónde puedes tomar prestados libros?",
+      "answer": "En la biblioteca",
+      "wrong": [
+       "En la farmacia",
+       "En la panadería",
+       "En la carnicería"
+      ]
+     },
+     "QzPcocgEmIPy": {
+      "prompt": "¿Dónde compras medicinas?",
+      "answer": "En la farmacia",
+      "wrong": [
+       "En la panadería",
+       "En la carnicería",
+       "En la biblioteca"
+      ]
+     },
+     "wfO12cfVyOWg": {
+      "prompt": "¿Dónde puedes enviar un paquete?",
+      "answer": "En correos",
+      "wrong": [
+       "En la farmacia",
+       "En la panadería",
+       "En el cine"
+      ]
+     },
+     "pL22_ytiRKP0": {
+      "prompt": "¿Qué edificio tiene a menudo una torre con campanas?",
+      "answer": "La iglesia",
+      "wrong": [
+       "La piscina",
+       "El quiosco",
+       "El garaje"
+      ]
+     },
+     "i0BFVSDnLB5H": {
+      "prompt": "¿Dónde esperas el tranvía?",
+      "answer": "En la parada del tranvía",
+      "wrong": [
+       "En el paso de cebra",
+       "Sobre los raíles",
+       "En el parque infantil"
+      ]
+     },
+     "PpVGMb-ortD7": {
+      "prompt": "¿Cómo se llama la estación de tren más grande de Zúrich?",
+      "answer": "La estación central (Hauptbahnhof)",
+      "wrong": [
+       "Stadelhofen",
+       "Oerlikon",
+       "Hardbrücke"
+      ]
+     },
+     "zKKKWoYtJT6G": {
+      "prompt": "¿Adónde vas a nadar en verano?",
+      "answer": "A la piscina al aire libre",
+      "wrong": [
+       "A la biblioteca",
+       "A la farmacia",
+       "A correos"
+      ]
+     },
+     "V5ptMaNDlQIF": {
+      "prompt": "¿Qué NO hay en Zúrich?",
+      "answer": "El mar",
+      "wrong": [
+       "Un lago",
+       "Un río",
+       "Un bosque"
+      ]
+     },
+     "sJ2aVv-n1GjW": {
+      "prompt": "¿Qué se celebra en Nochevieja?",
+      "answer": "El final del año",
+      "wrong": [
+       "El comienzo de la primavera",
+       "El primer día de colegio",
+       "La cosecha"
+      ]
+     },
+     "LauFvE235jAl": {
+      "prompt": "¿Qué día empieza el año nuevo?",
+      "answer": "El 1 de enero",
+      "wrong": [
+       "El 1 de agosto",
+       "El 24 de diciembre",
+       "El 1 de marzo"
+      ]
+     },
+     "SoljxKU1gvD_": {
+      "prompt": "¿Qué fiesta se celebra cada año solo para ti?",
+      "answer": "Tu cumpleaños",
+      "wrong": [
+       "La Navidad",
+       "La Pascua",
+       "La Nochevieja"
+      ]
+     },
+     "H2Iy_6RK--dx": {
+      "prompt": "¿Qué hay a menudo en tu cumpleaños?",
+      "answer": "Una tarta con velas",
+      "wrong": [
+       "Una corona de Adviento",
+       "Huevos de Pascua",
+       "Un muñeco de nieve"
+      ]
+     },
+     "Bt3JpGB07wWt": {
+      "prompt": "Cumples 7 años. ¿Cuántas velas hay en la tarta?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "8",
+       "10"
+      ]
+     },
+     "n33_2gg640v6": {
+      "prompt": "¿Qué tallan los niños en noviembre para el desfile de farolillos?",
+      "answer": "Un nabo (Räbe)",
+      "wrong": [
+       "Un plátano",
+       "Una manzana",
+       "Un tomate"
+      ]
+     },
+     "apGpVNM9kDf_": {
+      "prompt": "¿Cómo se llama el pan con forma de hombrecito que se come en diciembre?",
+      "answer": "Grittibänz",
+      "wrong": [
+       "Cruasán",
+       "Panecillo",
+       "Trenza de pan"
+      ]
+     },
+     "0nDThnQcla3G": {
+      "prompt": "Un domingo de mayo se le dan las gracias a mamá. ¿Cómo se llama ese día?",
+      "answer": "El Día de la Madre",
+      "wrong": [
+       "El Día del Padre",
+       "Pascua",
+       "Año Nuevo"
+      ]
+     },
+     "DpJZrWnirbTu": {
+      "prompt": "¿En qué estación es la Pascua?",
+      "answer": "En primavera",
+      "wrong": [
+       "En otoño",
+       "En invierno",
+       "En verano"
+      ]
+     },
+     "uFyhYQ3PRyeJ": {
+      "prompt": "¿En qué estación es la Navidad?",
+      "answer": "En invierno",
+      "wrong": [
+       "En verano",
+       "En primavera",
+       "En otoño"
+      ]
+     },
+     "o3_oid5qIjdZ": {
+      "prompt": "¿Qué se cuelga en el árbol de Navidad?",
+      "answer": "Bolas",
+      "wrong": [
+       "Huevos de Pascua",
+       "Confeti",
+       "Castañas"
+      ]
+     },
+     "p2b_0OgIvC6Q": {
+      "prompt": "¿De qué color es la cruz de la bandera suiza?",
+      "answer": "Blanca",
+      "wrong": [
+       "Roja",
+       "Amarilla",
+       "Azul"
+      ]
+     },
+     "P7is-TZLogkQ": {
+      "prompt": "¿Quién apaga un incendio?",
+      "answer": "Los bomberos",
+      "wrong": [
+       "Correos",
+       "El panadero",
+       "El peluquero"
+      ]
+     },
+     "dYoqrXFcWwIy": {
+      "prompt": "¿Quién te corta el pelo?",
+      "answer": "El peluquero",
+      "wrong": [
+       "La panadera",
+       "El cartero",
+       "La veterinaria"
+      ]
+     },
+     "E3HKeklWubv-": {
+      "prompt": "¿Quién trae las cartas?",
+      "answer": "La cartera",
+      "wrong": [
+       "La deshollinadora",
+       "La granjera",
+       "La cocinera"
+      ]
+     },
+     "x9OsVl7cBTJq": {
+      "prompt": "¿Quién cura a los animales enfermos?",
+      "answer": "La veterinaria",
+      "wrong": [
+       "La panadera",
+       "El piloto",
+       "El peluquero"
+      ]
+     },
+     "Q46XqEn-7q92": {
+      "prompt": "¿Quién cría vacas y planta patatas?",
+      "answer": "La granjera",
+      "wrong": [
+       "El piloto",
+       "La peluquera",
+       "El deshollinador"
+      ]
+     },
+     "tceHR6WD4xC9": {
+      "prompt": "¿Quién conduce un autobús?",
+      "answer": "El conductor de autobús",
+      "wrong": [
+       "El piloto",
+       "La capitana del barco",
+       "El maquinista del tren"
+      ]
+     },
+     "7NhW5qiLpN7C": {
+      "prompt": "Un desconocido quiere llevarte con él. ¿Qué haces?",
+      "answer": "Digo que no y me voy",
+      "wrong": [
+       "Voy con él",
+       "Me subo al coche",
+       "Cojo los caramelos"
+      ]
+     },
+     "mVUpOYFupj0V": {
+      "prompt": "Hueles humo y hay fuego. ¿Qué haces?",
+      "answer": "Salgo rápido y busco ayuda",
+      "wrong": [
+       "Me escondo debajo de la cama",
+       "Sigo jugando",
+       "Limpio la ventana"
+      ]
+     },
+     "cL2zHC1KDCHY": {
+      "prompt": "¿Con qué no deben jugar los niños?",
+      "answer": "Con cerillas",
+      "wrong": [
+       "Con bloques de construcción",
+       "Con pelotas",
+       "Con puzles"
+      ]
+     },
+     "2o2jS499000-": {
+      "prompt": "¿Qué es justo cuando jugamos?",
+      "answer": "Respetar los turnos",
+      "wrong": [
+       "Querer ir siempre el primero",
+       "Hacer trampa",
+       "Reírse de los demás"
+      ]
+     },
+     "FvZTDoqnHMv-": {
+      "prompt": "Te peleas con otro niño. ¿Qué ayuda?",
+      "answer": "Hablar el uno con el otro",
+      "wrong": [
+       "Gritar fuerte",
+       "Romper cosas",
+       "No hablarse nunca más"
+      ]
+     },
+     "KmKwd64Qph5j": {
+      "prompt": "Has roto algo sin querer. ¿Qué haces?",
+      "answer": "Lo digo y pido perdón",
+      "wrong": [
+       "Lo escondo",
+       "Salgo corriendo",
+       "Culpo a otra persona"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 1 класс · Викторина 3",
+    "description": "60 вопросов для 1 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-1-3-quiz": "Викторина 3"
+    },
+    "cards": {
+     "O4dV93Bxd3sV": {
+      "prompt": "Как называется детёныш коровы?",
+      "answer": "Телёнок",
+      "wrong": [
+       "Жеребёнок",
+       "Ягнёнок",
+       "Поросёнок"
+      ]
+     },
+     "5UH0FYfqDKZV": {
+      "prompt": "Как называется детёныш лошади?",
+      "answer": "Жеребёнок",
+      "wrong": [
+       "Телёнок",
+       "Цыплёнок",
+       "Щенок"
+      ]
+     },
+     "FUPdA4hWzcBD": {
+      "prompt": "Как называется детёныш курицы?",
+      "answer": "Цыплёнок",
+      "wrong": [
+       "Ягнёнок",
+       "Жеребёнок",
+       "Поросёнок"
+      ]
+     },
+     "x_ATPuwoF4ZJ": {
+      "prompt": "Как называется детёныш собаки?",
+      "answer": "Щенок",
+      "wrong": [
+       "Ягнёнок",
+       "Поросёнок",
+       "Цыплёнок"
+      ]
+     },
+     "pQjhYelJEpZ2": {
+      "prompt": "Куда дрозд откладывает яйца?",
+      "answer": "В гнездо",
+      "wrong": [
+       "В ямку в земле",
+       "В воду",
+       "В улей"
+      ]
+     },
+     "XYfGP5B0Bytd": {
+      "prompt": "Где живёт лиса?",
+      "answer": "В норе под землёй",
+      "wrong": [
+       "В гнезде на дереве",
+       "В пруду",
+       "В улье"
+      ]
+     },
+     "o1xGyPxOLuEv": {
+      "prompt": "Где спит лошадь на ферме?",
+      "answer": "В конюшне",
+      "wrong": [
+       "В гнезде",
+       "В пруду",
+       "В курятнике"
+      ]
+     },
+     "jxWg_kvA_YPu": {
+      "prompt": "Что строит паук?",
+      "answer": "Сеть из нитей",
+      "wrong": [
+       "Гнездо из веточек",
+       "Плотину",
+       "Снежную пещеру"
+      ]
+     },
+     "8zm2RWY1kFHR": {
+      "prompt": "Какое животное роет ходы под лугом и оставляет кучки земли?",
+      "answer": "Крот",
+      "wrong": [
+       "Заяц",
+       "Белка",
+       "Ёж"
+      ]
+     },
+     "o_a2XKR2fdCT": {
+      "prompt": "Какое животное отлично лазает и строит гнездо высоко на дереве?",
+      "answer": "Белка",
+      "wrong": [
+       "Крот",
+       "Улитка",
+       "Заяц"
+      ]
+     },
+     "EBamVIii67rI": {
+      "prompt": "Какой домашний питомец с длинными ушами любит есть морковку?",
+      "answer": "Кролик",
+      "wrong": [
+       "Собака",
+       "Кошка",
+       "Золотая рыбка"
+      ]
+     },
+     "079SzBA0DIHw": {
+      "prompt": "Какие маленькие животные живут тысячами в большой куче в лесу?",
+      "answer": "Муравьи",
+      "wrong": [
+       "Ежи",
+       "Лягушки",
+       "Улитки"
+      ]
+     },
+     "Eu3hiIxSrlfx": {
+      "prompt": "Во что превращается вода в морозилке?",
+      "answer": "В лёд",
+      "wrong": [
+       "В пар",
+       "В молоко",
+       "В песок"
+      ]
+     },
+     "qewYHwBvfGk3": {
+      "prompt": "Солнце светит на лужу. Куда девается вода?",
+      "answer": "В воздух",
+      "wrong": [
+       "В солнце",
+       "На луну",
+       "В камни"
+      ]
+     },
+     "O8ETJ7rbLdXH": {
+      "prompt": "Где мокрое бельё сохнет быстрее всего?",
+      "answer": "На улице, на солнце и ветру",
+      "wrong": [
+       "В тёмном подвале",
+       "В пластиковом пакете",
+       "В холодильнике"
+      ]
+     },
+     "yKRjtTiQzUco": {
+      "prompt": "Что нужно бумажной вертушке, чтобы крутиться?",
+      "answer": "Ветер",
+      "wrong": [
+       "Снег",
+       "Темнота",
+       "Песок"
+      ]
+     },
+     "2MhJ8ZCT2VU4": {
+      "prompt": "Как ты видишь, что дует ветер?",
+      "answer": "Листья шевелятся",
+      "wrong": [
+       "Горят лампы",
+       "Темно",
+       "Часы тикают"
+      ]
+     },
+     "gyEeC9v2ml9Z": {
+      "prompt": "Что внутри надутого шарика?",
+      "answer": "Воздух",
+      "wrong": [
+       "Вода",
+       "Песок",
+       "Молоко"
+      ]
+     },
+     "scdk_6-n9XlB": {
+      "prompt": "Когда твоя тень самая короткая?",
+      "answer": "В полдень",
+      "wrong": [
+       "Рано утром",
+       "Ближе к вечеру",
+       "Вечером"
+      ]
+     },
+     "1kdF7Rj8j96J": {
+      "prompt": "Что тает в твоей тёплой руке?",
+      "answer": "Шоколад",
+      "wrong": [
+       "Камень",
+       "Ложка",
+       "Карандаш"
+      ]
+     },
+     "zddQYlxwcZi7": {
+      "prompt": "Что поднимается над кастрюлей с кипящей водой?",
+      "answer": "Пар",
+      "wrong": [
+       "Дым",
+       "Песок",
+       "Снег"
+      ]
+     },
+     "QsW5b2Lwpvgr": {
+      "prompt": "Что из этого сделали люди?",
+      "answer": "Стол",
+      "wrong": [
+       "Дерево",
+       "Камень",
+       "Гора"
+      ]
+     },
+     "6jEQgkQrtzMU": {
+      "prompt": "Что самое тяжёлое?",
+      "answer": "Кирпич",
+      "wrong": [
+       "Перо",
+       "Лист бумаги",
+       "Воздушный шарик"
+      ]
+     },
+     "G2ceOtZ_7c6P": {
+      "prompt": "Что показывают весы?",
+      "answer": "Насколько тяжёлая вещь",
+      "wrong": [
+       "Насколько тепло",
+       "Который час",
+       "Какого цвета вещь"
+      ]
+     },
+     "DEgrubQZQrXX": {
+      "prompt": "На каком озере стоит город Цюрих?",
+      "answer": "Цюрихское озеро",
+      "wrong": [
+       "Женевское озеро",
+       "Боденское озеро",
+       "Фирвальдштетское озеро"
+      ]
+     },
+     "tG_l7wNlttAe": {
+      "prompt": "Какого цвета трамваи в Цюрихе?",
+      "answer": "Сине-белые",
+      "wrong": [
+       "Красно-жёлтые",
+       "Зелёно-чёрные",
+       "Розово-фиолетовые"
+      ]
+     },
+     "T4cyvfD-tqLK": {
+      "prompt": "Что ездит по рельсам по улицам Цюриха?",
+      "answer": "Трамвай",
+      "wrong": [
+       "Почтовый автобус",
+       "Лодка",
+       "Такси"
+      ]
+     },
+     "TqSnJPqqIxsD": {
+      "prompt": "Какие птицы часто плавают по Цюрихскому озеру?",
+      "answer": "Лебеди",
+      "wrong": [
+       "Пингвины",
+       "Попугаи",
+       "Страусы"
+      ]
+     },
+     "HV90MTZeVd8e": {
+      "prompt": "Где можно взять книги на время?",
+      "answer": "В библиотеке",
+      "wrong": [
+       "В аптеке",
+       "В пекарне",
+       "В мясной лавке"
+      ]
+     },
+     "QzPcocgEmIPy": {
+      "prompt": "Где покупают лекарства?",
+      "answer": "В аптеке",
+      "wrong": [
+       "В пекарне",
+       "В мясной лавке",
+       "В библиотеке"
+      ]
+     },
+     "wfO12cfVyOWg": {
+      "prompt": "Где можно отправить посылку?",
+      "answer": "На почте",
+      "wrong": [
+       "В аптеке",
+       "В пекарне",
+       "В кино"
+      ]
+     },
+     "pL22_ytiRKP0": {
+      "prompt": "У какого здания часто есть башня с колоколами?",
+      "answer": "У церкви",
+      "wrong": [
+       "У бассейна",
+       "У киоска",
+       "У гаража"
+      ]
+     },
+     "i0BFVSDnLB5H": {
+      "prompt": "Где ты ждёшь трамвай?",
+      "answer": "На трамвайной остановке",
+      "wrong": [
+       "На пешеходном переходе",
+       "На рельсах",
+       "На детской площадке"
+      ]
+     },
+     "PpVGMb-ortD7": {
+      "prompt": "Как называется самый большой вокзал Цюриха?",
+      "answer": "Главный вокзал (Hauptbahnhof)",
+      "wrong": [
+       "Stadelhofen",
+       "Oerlikon",
+       "Hardbrücke"
+      ]
+     },
+     "zKKKWoYtJT6G": {
+      "prompt": "Куда ты идёшь плавать летом?",
+      "answer": "В открытый бассейн",
+      "wrong": [
+       "В библиотеку",
+       "В аптеку",
+       "На почту"
+      ]
+     },
+     "V5ptMaNDlQIF": {
+      "prompt": "Чего НЕТ в Цюрихе?",
+      "answer": "Моря",
+      "wrong": [
+       "Озера",
+       "Реки",
+       "Леса"
+      ]
+     },
+     "sJ2aVv-n1GjW": {
+      "prompt": "Что празднуют в канун Нового года?",
+      "answer": "Конец года",
+      "wrong": [
+       "Начало весны",
+       "Первый день в школе",
+       "Урожай"
+      ]
+     },
+     "LauFvE235jAl": {
+      "prompt": "В какой день начинается новый год?",
+      "answer": "1 января",
+      "wrong": [
+       "1 августа",
+       "24 декабря",
+       "1 марта"
+      ]
+     },
+     "SoljxKU1gvD_": {
+      "prompt": "Какой праздник каждый год бывает только для тебя?",
+      "answer": "Твой день рождения",
+      "wrong": [
+       "Рождество",
+       "Пасха",
+       "Канун Нового года"
+      ]
+     },
+     "H2Iy_6RK--dx": {
+      "prompt": "Что часто бывает у тебя на день рождения?",
+      "answer": "Торт со свечками",
+      "wrong": [
+       "Адвентский венок",
+       "Пасхальные яйца",
+       "Снеговик"
+      ]
+     },
+     "Bt3JpGB07wWt": {
+      "prompt": "Тебе исполняется 7 лет. Сколько свечек на торте?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "8",
+       "10"
+      ]
+     },
+     "n33_2gg640v6": {
+      "prompt": "Что вырезают дети в ноябре для шествия с фонариками?",
+      "answer": "Репу (Räbe)",
+      "wrong": [
+       "Банан",
+       "Яблоко",
+       "Помидор"
+      ]
+     },
+     "apGpVNM9kDf_": {
+      "prompt": "Как называется хлеб в форме человечка, который едят в декабре?",
+      "answer": "Grittibänz",
+      "wrong": [
+       "Круассан",
+       "Булочка",
+       "Плетёнка"
+      ]
+     },
+     "0nDThnQcla3G": {
+      "prompt": "В одно из воскресений мая люди благодарят свою маму. Как называется этот день?",
+      "answer": "День матери",
+      "wrong": [
+       "День отца",
+       "Пасха",
+       "Новый год"
+      ]
+     },
+     "DpJZrWnirbTu": {
+      "prompt": "В какое время года Пасха?",
+      "answer": "Весной",
+      "wrong": [
+       "Осенью",
+       "Зимой",
+       "Летом"
+      ]
+     },
+     "uFyhYQ3PRyeJ": {
+      "prompt": "В какое время года Рождество?",
+      "answer": "Зимой",
+      "wrong": [
+       "Летом",
+       "Весной",
+       "Осенью"
+      ]
+     },
+     "o3_oid5qIjdZ": {
+      "prompt": "Что вешают на рождественскую ёлку?",
+      "answer": "Шары",
+      "wrong": [
+       "Пасхальные яйца",
+       "Конфетти",
+       "Каштаны"
+      ]
+     },
+     "p2b_0OgIvC6Q": {
+      "prompt": "Какого цвета крест на флаге Швейцарии?",
+      "answer": "Белого",
+      "wrong": [
+       "Красного",
+       "Жёлтого",
+       "Синего"
+      ]
+     },
+     "P7is-TZLogkQ": {
+      "prompt": "Кто тушит пожар?",
+      "answer": "Пожарные",
+      "wrong": [
+       "Почта",
+       "Пекарь",
+       "Парикмахер"
+      ]
+     },
+     "dYoqrXFcWwIy": {
+      "prompt": "Кто стрижёт тебе волосы?",
+      "answer": "Парикмахер",
+      "wrong": [
+       "Пекарь",
+       "Почтальон",
+       "Ветеринар"
+      ]
+     },
+     "E3HKeklWubv-": {
+      "prompt": "Кто приносит письма?",
+      "answer": "Почтальонша",
+      "wrong": [
+       "Трубочист",
+       "Фермерша",
+       "Повариха"
+      ]
+     },
+     "x9OsVl7cBTJq": {
+      "prompt": "Кто лечит больных животных?",
+      "answer": "Ветеринар",
+      "wrong": [
+       "Пекарь",
+       "Пилот",
+       "Парикмахер"
+      ]
+     },
+     "Q46XqEn-7q92": {
+      "prompt": "Кто держит коров и сажает картошку?",
+      "answer": "Фермер",
+      "wrong": [
+       "Пилот",
+       "Парикмахер",
+       "Трубочист"
+      ]
+     },
+     "tceHR6WD4xC9": {
+      "prompt": "Кто водит автобус?",
+      "answer": "Водитель автобуса",
+      "wrong": [
+       "Пилот",
+       "Капитан корабля",
+       "Машинист поезда"
+      ]
+     },
+     "7NhW5qiLpN7C": {
+      "prompt": "Незнакомый человек хочет взять тебя с собой. Что ты делаешь?",
+      "answer": "Говорю «нет» и ухожу",
+      "wrong": [
+       "Иду с ним",
+       "Сажусь в машину",
+       "Беру конфеты"
+      ]
+     },
+     "mVUpOYFupj0V": {
+      "prompt": "Ты чувствуешь запах дыма, и начался пожар. Что ты делаешь?",
+      "answer": "Быстро выхожу и зову на помощь",
+      "wrong": [
+       "Прячусь под кровать",
+       "Продолжаю играть",
+       "Мою окно"
+      ]
+     },
+     "cL2zHC1KDCHY": {
+      "prompt": "С чем детям нельзя играть?",
+      "answer": "Со спичками",
+      "wrong": [
+       "С кубиками",
+       "С мячами",
+       "С пазлами"
+      ]
+     },
+     "2o2jS499000-": {
+      "prompt": "Что честно в игре?",
+      "answer": "Соблюдать очередь",
+      "wrong": [
+       "Всегда хотеть быть первым",
+       "Жульничать",
+       "Смеяться над другими"
+      ]
+     },
+     "FvZTDoqnHMv-": {
+      "prompt": "Ты ссоришься с другим ребёнком. Что помогает?",
+      "answer": "Поговорить друг с другом",
+      "wrong": [
+       "Громко кричать",
+       "Ломать вещи",
+       "Больше никогда не разговаривать"
+      ]
+     },
+     "KmKwd64Qph5j": {
+      "prompt": "Ты случайно что-то сломал. Что ты делаешь?",
+      "answer": "Говорю об этом и извиняюсь",
+      "wrong": [
+       "Прячу это",
+       "Убегаю",
+       "Сваливаю вину на другого"
+      ]
+     }
+    }
    }
   }
  }

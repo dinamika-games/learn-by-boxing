@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 1. razred · Kviz 1",
+    "description": "60 pitanja za 1. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-1-1-quiz": "Kviz 1"
+    },
+    "cards": {
+     "HaxD4ZyxNUZE": {
+      "prompt": "Čime osjećamo mirise?",
+      "answer": "Nosom",
+      "wrong": [
+       "Ušima",
+       "Jezikom",
+       "Rukama"
+      ]
+     },
+     "WQXg0IGJ6Yy5": {
+      "prompt": "Čime čujemo?",
+      "answer": "Ušima",
+      "wrong": [
+       "Očima",
+       "Nosom",
+       "Koljenima"
+      ]
+     },
+     "1HCEIbLGZuq1": {
+      "prompt": "Čime kušamo je li nešto slatko?",
+      "answer": "Jezikom",
+      "wrong": [
+       "Ušima",
+       "Očima",
+       "Kosom"
+      ]
+     },
+     "c64kJn2O5voB": {
+      "prompt": "Koliko prstiju imaš na obje ruke zajedno?",
+      "answer": "10",
+      "wrong": [
+       "5",
+       "8",
+       "12"
+      ]
+     },
+     "i77p3qsV4Mb6": {
+      "prompt": "Koliko nožnih prstiju imaš na jednom stopalu?",
+      "answer": "5",
+      "wrong": [
+       "4",
+       "6",
+       "10"
+      ]
+     },
+     "plscJfSR4GYM": {
+      "prompt": "Što je između glave i ramena?",
+      "answer": "Vrat",
+      "wrong": [
+       "Koljeno",
+       "Trbuh",
+       "Stopalo"
+      ]
+     },
+     "2_1T8eLyAweY": {
+      "prompt": "Gdje ti je lakat?",
+      "answer": "Na ruci",
+      "wrong": [
+       "Na nozi",
+       "Na glavi",
+       "Na stopalu"
+      ]
+     },
+     "uvq6YxXEQ722": {
+      "prompt": "Gdje ti je peta?",
+      "answer": "Na stopalu",
+      "wrong": [
+       "Na ruci",
+       "Na glavi",
+       "Na leđima"
+      ]
+     },
+     "XK-WTGzOAT7L": {
+      "prompt": "Čime osjetiš je li voda topla ili hladna?",
+      "answer": "Kožom",
+      "wrong": [
+       "Ušima",
+       "Nosom",
+       "Kosom"
+      ]
+     },
+     "MF-iX1z4A8R-": {
+      "prompt": "Što je slatko?",
+      "answer": "Med",
+      "wrong": [
+       "Limun",
+       "Sol",
+       "Kiseli krastavac"
+      ]
+     },
+     "WEQVf4J8xcto": {
+      "prompt": "Što je kiselo?",
+      "answer": "Limun",
+      "wrong": [
+       "Med",
+       "Šećer",
+       "Banana"
+      ]
+     },
+     "0W9aCQ5AyE-9": {
+      "prompt": "Što pomaže kad ne vidiš dobro?",
+      "answer": "Naočale",
+      "wrong": [
+       "Flaster",
+       "Šešir",
+       "Čepići za uši"
+      ]
+     },
+     "azfHHI17mxG7": {
+      "prompt": "Koja nam životinja daje mlijeko?",
+      "answer": "Krava",
+      "wrong": [
+       "Kokoš",
+       "Svinja",
+       "Pas"
+      ]
+     },
+     "VjAlPQT3Hi_s": {
+      "prompt": "Koja životinja nese jaja?",
+      "answer": "Kokoš",
+      "wrong": [
+       "Krava",
+       "Ovca",
+       "Koza"
+      ]
+     },
+     "ns--l24e1jJ2": {
+      "prompt": "Koliko nogu ima pas?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     "MWq3a2qoZ98r": {
+      "prompt": "Koliko nogu ima ptica?",
+      "answer": "2",
+      "wrong": [
+       "4",
+       "6",
+       "0"
+      ]
+     },
+     "r65ayqTHBTGJ": {
+      "prompt": "Koja životinja nosi svoju kućicu na leđima?",
+      "answer": "Puž",
+      "wrong": [
+       "Crv",
+       "Mrav",
+       "Miš"
+      ]
+     },
+     "OjrY4ZQrCbdo": {
+      "prompt": "Što jede krava?",
+      "answer": "Travu",
+      "wrong": [
+       "Meso",
+       "Ribe",
+       "Miševe"
+      ]
+     },
+     "FZhRP5CD4IuQ": {
+      "prompt": "Koja životinja može letjeti?",
+      "answer": "Kos",
+      "wrong": [
+       "Mačka",
+       "Zec",
+       "Jež"
+      ]
+     },
+     "a6mJLH8-m19m": {
+      "prompt": "Koja je životinja divlja?",
+      "answer": "Lisica",
+      "wrong": [
+       "Krava",
+       "Pas",
+       "Kokoš"
+      ]
+     },
+     "oMP9eGB2e8Gp": {
+      "prompt": "Čime pliva riba?",
+      "answer": "Perajama",
+      "wrong": [
+       "Krilima",
+       "Kopitima",
+       "Šapama"
+      ]
+     },
+     "K1RPvaKgt_lU": {
+      "prompt": "Koja životinja ima bodlje?",
+      "answer": "Jež",
+      "wrong": [
+       "Mačka",
+       "Krava",
+       "Patka"
+      ]
+     },
+     "L6jweBYS8PN-": {
+      "prompt": "Koja nam životinja daje vunu?",
+      "answer": "Ovca",
+      "wrong": [
+       "Svinja",
+       "Kokoš",
+       "Krava"
+      ]
+     },
+     "Mm0dipjJQzP9": {
+      "prompt": "Gdje žive pčele pčelarke?",
+      "answer": "U košnici",
+      "wrong": [
+       "U štali",
+       "U ribnjaku",
+       "U kokošinjcu"
+      ]
+     },
+     "0tzuQM3vuZve": {
+      "prompt": "Koliko godišnjih doba imamo?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "12"
+      ]
+     },
+     "j6fQZRZiCete": {
+      "prompt": "Kada lišće pada s drveća?",
+      "answer": "U jesen",
+      "wrong": [
+       "U proljeće",
+       "Ljeti",
+       "Za Uskrs"
+      ]
+     },
+     "uTf3fIdxMDGi": {
+      "prompt": "Koje je godišnje doba najtoplije?",
+      "answer": "Ljeto",
+      "wrong": [
+       "Zima",
+       "Jesen",
+       "Proljeće"
+      ]
+     },
+     "EAX2LcDM5-nn": {
+      "prompt": "Koji cvijet cvjeta među prvima, ponekad još u snijegu?",
+      "answer": "Visibaba",
+      "wrong": [
+       "Suncokret",
+       "Ruža",
+       "Božićna zvijezda"
+      ]
+     },
+     "8-aBjUWQGb1W": {
+      "prompt": "Što pada s neba kad je jako hladno?",
+      "answer": "Snijeg",
+      "wrong": [
+       "Lišće",
+       "Pijesak",
+       "Cvjetovi"
+      ]
+     },
+     "GF6Xw7EtXqhJ": {
+      "prompt": "Što ti treba kad pljušti?",
+      "answer": "Kišobran",
+      "wrong": [
+       "Sunčane naočale",
+       "Kupaće gaće",
+       "Sanjke"
+      ]
+     },
+     "F_YjbNquSo7I": {
+      "prompt": "Od čega se pravi snjegović?",
+      "answer": "Od snijega",
+      "wrong": [
+       "Od pijeska",
+       "Od zemlje",
+       "Od vate"
+      ]
+     },
+     "yDTonbOIiGMg": {
+      "prompt": "Kako se zove glasan prasak za vrijeme oluje?",
+      "answer": "Grmljavina",
+      "wrong": [
+       "Munja",
+       "Tuča",
+       "Magla"
+      ]
+     },
+     "vLrEsm53dPje": {
+      "prompt": "Što je tuča?",
+      "answer": "Kuglice leda iz oblaka",
+      "wrong": [
+       "Topla kiša",
+       "Jak vjetar",
+       "Gusta magla"
+      ]
+     },
+     "ZSwVc7nyuxPo": {
+      "prompt": "Što ti zimi grije šake?",
+      "answer": "Rukavice",
+      "wrong": [
+       "Sandale",
+       "Kupaće gaće",
+       "Šešir za sunce"
+      ]
+     },
+     "woo_C-uIe9Re": {
+      "prompt": "Kada se lokva zaledi?",
+      "answer": "Kad je jako hladno",
+      "wrong": [
+       "Kad je jako vruće",
+       "Kad pada kiša",
+       "Kad cvijeće cvjeta"
+      ]
+     },
+     "_udKDAsAQnoo": {
+      "prompt": "U kojem se godišnjem dobu vozimo na sanjkama?",
+      "answer": "Zima",
+      "wrong": [
+       "Ljeto",
+       "Jesen",
+       "Proljeće"
+      ]
+     },
+     "jNdbWghPuaIz": {
+      "prompt": "Na koju boju semafora za pješake smiješ prijeći?",
+      "answer": "Zelenu",
+      "wrong": [
+       "Crvenu",
+       "Žutu",
+       "Plavu"
+      ]
+     },
+     "o74gbwYkLPut": {
+      "prompt": "Što radiš prije nego što prijeđeš cestu?",
+      "answer": "Stanem i pogledam",
+      "wrong": [
+       "Brzo trčim",
+       "Hodam unatrag",
+       "Zatvorim oči"
+      ]
+     },
+     "2hSPiJ4ldmmq": {
+      "prompt": "Gdje je najsigurnije prijeći cestu?",
+      "answer": "Na pješačkom prijelazu",
+      "wrong": [
+       "Između parkiranih auta",
+       "U zavoju",
+       "Iza autobusa"
+      ]
+     },
+     "zAfMO1sjzU0w": {
+      "prompt": "Koje je boje pješački prijelaz u Švicarskoj?",
+      "answer": "Žute",
+      "wrong": [
+       "Bijele",
+       "Crvene",
+       "Plave"
+      ]
+     },
+     "QHDDCxawt7qs": {
+      "prompt": "Gdje hodaš pokraj ceste?",
+      "answer": "Po pločniku",
+      "wrong": [
+       "Po kolniku",
+       "Po tramvajskim tračnicama",
+       "Po biciklističkoj stazi"
+      ]
+     },
+     "-kLflCd3eAqw": {
+      "prompt": "Što ti štiti glavu kad voziš bicikl?",
+      "answer": "Kaciga za bicikl",
+      "wrong": [
+       "Vunena kapa",
+       "Sunčane naočale",
+       "Šal"
+      ]
+     },
+     "_7OKJeVZgCTf": {
+      "prompt": "Što pomaže da te vozači vide u mraku?",
+      "answer": "Reflektirajuće trake",
+      "wrong": [
+       "Tamna odjeća",
+       "Kišobran",
+       "Veliki šešir"
+      ]
+     },
+     "_FrhFToMwXDs": {
+      "prompt": "Tko na nekim mjestima pomaže djeci prijeći cestu?",
+      "answer": "Školska prometna patrola",
+      "wrong": [
+       "Poštari",
+       "Pekari",
+       "Dimnjačari"
+      ]
+     },
+     "LL1DU7KstVrQ": {
+      "prompt": "Koliko uglova ima znak stop?",
+      "answer": "8",
+      "wrong": [
+       "3",
+       "4",
+       "6"
+      ]
+     },
+     "9bbZyPSioi2F": {
+      "prompt": "Gdje možeš sigurno šutirati loptu?",
+      "answer": "Na igralištu",
+      "wrong": [
+       "Na cesti",
+       "Na parkiralištu",
+       "Na pločniku"
+      ]
+     },
+     "kq_Ka9M8yrGr": {
+      "prompt": "Kako se dijete vozi u autu?",
+      "answer": "U dječjoj sjedalici, vezano",
+      "wrong": [
+       "Nekome u krilu",
+       "U prtljažniku",
+       "Stojeći između sjedala"
+      ]
+     },
+     "JoNmoDGQRYnp": {
+      "prompt": "Što znači plavo svjetlo sa sirenom?",
+      "answer": "Dolazi vozilo hitne službe",
+      "wrong": [
+       "Počinje zabava",
+       "Škola je gotova",
+       "Dolazi kombi sa sladoledom"
+      ]
+     },
+     "45_acIAgaduo": {
+      "prompt": "Koje je voće žuto i savijeno?",
+      "answer": "Banana",
+      "wrong": [
+       "Jabuka",
+       "Trešnja",
+       "Grožđe"
+      ]
+     },
+     "PyQvFNY0tMcU": {
+      "prompt": "Od čega se pravi pomfrit?",
+      "answer": "Od krumpira",
+      "wrong": [
+       "Od jabuka",
+       "Od riže",
+       "Od mrkve"
+      ]
+     },
+     "ai5-waizPz12": {
+      "prompt": "Od čega se pravi sir?",
+      "answer": "Od mlijeka",
+      "wrong": [
+       "Od brašna",
+       "Od šećera",
+       "Od jabuka"
+      ]
+     },
+     "I9ENJsu0Rv32": {
+      "prompt": "Od čega se peče kruh?",
+      "answer": "Od brašna",
+      "wrong": [
+       "Od sira",
+       "Od mesa",
+       "Od salate"
+      ]
+     },
+     "aw3jQLhEbZOV": {
+      "prompt": "Što je od ovoga povrće?",
+      "answer": "Poriluk",
+      "wrong": [
+       "Jabuka",
+       "Kruška",
+       "Trešnja"
+      ]
+     },
+     "6PIIGfmMsXW3": {
+      "prompt": "Što se slavi 24. i 25. decembra?",
+      "answer": "Božić",
+      "wrong": [
+       "Uskrs",
+       "Karneval",
+       "1. august"
+      ]
+     },
+     "VyfdAAgSe5dg": {
+      "prompt": "Što djeca traže za Uskrs?",
+      "answer": "Uskršnja jaja",
+      "wrong": [
+       "Šišarke",
+       "Kestene",
+       "Grude snijega"
+      ]
+     },
+     "uhM2unw9jmP7": {
+      "prompt": "Kada se mnoga djeca prerušavaju i nose maske?",
+      "answer": "Za karneval",
+      "wrong": [
+       "Za Božić",
+       "Za Uskrs",
+       "Za Novu godinu"
+      ]
+     },
+     "gRk3OrNjhsNi": {
+      "prompt": "Tko posjećuje djecu 6. decembra?",
+      "answer": "Sveti Nikola (Samichlaus)",
+      "wrong": [
+       "Uskršnji zec",
+       "Zubić vila",
+       "Snjegović"
+      ]
+     },
+     "_-ZXXtN64k0b": {
+      "prompt": "Što Sveti Nikola često donese?",
+      "answer": "Orahe, mandarine i medenjake",
+      "wrong": [
+       "Uskršnja jaja",
+       "Bundeve",
+       "Sladoled"
+      ]
+     },
+     "C9wQDUNaGr8U": {
+      "prompt": "Koliko svijeća ima adventski vijenac?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "10",
+       "24"
+      ]
+     },
+     "b8NBVxjxx462": {
+      "prompt": "Što djeca rade navečer 1. augusta?",
+      "answer": "Pale papirnate lampione",
+      "wrong": [
+       "Traže uskršnja jaja",
+       "Voze se na sanjkama",
+       "Rezbare repu"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 1-rë · Kuiz 1",
+    "description": "60 pyetje për klasën e 1-rë në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-1-1-quiz": "Kuiz 1"
+    },
+    "cards": {
+     "HaxD4ZyxNUZE": {
+      "prompt": "Me çfarë nuhasim?",
+      "answer": "Me hundë",
+      "wrong": [
+       "Me veshë",
+       "Me gjuhë",
+       "Me duar"
+      ]
+     },
+     "WQXg0IGJ6Yy5": {
+      "prompt": "Me çfarë dëgjojmë?",
+      "answer": "Me veshë",
+      "wrong": [
+       "Me sy",
+       "Me hundë",
+       "Me gjunjë"
+      ]
+     },
+     "1HCEIbLGZuq1": {
+      "prompt": "Me çfarë provojmë nëse diçka është e ëmbël?",
+      "answer": "Me gjuhë",
+      "wrong": [
+       "Me veshë",
+       "Me sy",
+       "Me flokë"
+      ]
+     },
+     "c64kJn2O5voB": {
+      "prompt": "Sa gishta ke në të dyja duart bashkë?",
+      "answer": "10",
+      "wrong": [
+       "5",
+       "8",
+       "12"
+      ]
+     },
+     "i77p3qsV4Mb6": {
+      "prompt": "Sa gishta ke në një këmbë?",
+      "answer": "5",
+      "wrong": [
+       "4",
+       "6",
+       "10"
+      ]
+     },
+     "plscJfSR4GYM": {
+      "prompt": "Çfarë ka midis kokës dhe shpatullave?",
+      "answer": "Qafa",
+      "wrong": [
+       "Gjuri",
+       "Barku",
+       "Shputa"
+      ]
+     },
+     "2_1T8eLyAweY": {
+      "prompt": "Ku e ke bërrylin?",
+      "answer": "Te krahu",
+      "wrong": [
+       "Te këmba",
+       "Te koka",
+       "Te shputa"
+      ]
+     },
+     "uvq6YxXEQ722": {
+      "prompt": "Ku e ke thembrën?",
+      "answer": "Te shputa",
+      "wrong": [
+       "Te dora",
+       "Te koka",
+       "Te shpina"
+      ]
+     },
+     "XK-WTGzOAT7L": {
+      "prompt": "Me çfarë e ndien nëse uji është i ngrohtë apo i ftohtë?",
+      "answer": "Me lëkurë",
+      "wrong": [
+       "Me veshë",
+       "Me hundë",
+       "Me flokë"
+      ]
+     },
+     "MF-iX1z4A8R-": {
+      "prompt": "Çfarë ka shije të ëmbël?",
+      "answer": "Mjalti",
+      "wrong": [
+       "Limoni",
+       "Kripa",
+       "Trangulli turshi"
+      ]
+     },
+     "WEQVf4J8xcto": {
+      "prompt": "Çfarë ka shije të thartë?",
+      "answer": "Limoni",
+      "wrong": [
+       "Mjalti",
+       "Sheqeri",
+       "Banania"
+      ]
+     },
+     "0W9aCQ5AyE-9": {
+      "prompt": "Çfarë të ndihmon kur nuk sheh mirë?",
+      "answer": "Syzet",
+      "wrong": [
+       "Një leukoplast",
+       "Një kapelë",
+       "Tapat e veshëve"
+      ]
+     },
+     "azfHHI17mxG7": {
+      "prompt": "Cila kafshë na jep qumësht?",
+      "answer": "Lopa",
+      "wrong": [
+       "Pula",
+       "Derri",
+       "Qeni"
+      ]
+     },
+     "VjAlPQT3Hi_s": {
+      "prompt": "Cila kafshë bën vezë?",
+      "answer": "Pula",
+      "wrong": [
+       "Lopa",
+       "Delja",
+       "Dhia"
+      ]
+     },
+     "ns--l24e1jJ2": {
+      "prompt": "Sa këmbë ka një qen?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     "MWq3a2qoZ98r": {
+      "prompt": "Sa këmbë ka një zog?",
+      "answer": "2",
+      "wrong": [
+       "4",
+       "6",
+       "0"
+      ]
+     },
+     "r65ayqTHBTGJ": {
+      "prompt": "Cila kafshë e mban shtëpinë e saj në shpinë?",
+      "answer": "Kërmilli",
+      "wrong": [
+       "Krimbi",
+       "Milingona",
+       "Miu"
+      ]
+     },
+     "OjrY4ZQrCbdo": {
+      "prompt": "Çfarë ha lopa?",
+      "answer": "Bar",
+      "wrong": [
+       "Mish",
+       "Peshq",
+       "Minj"
+      ]
+     },
+     "FZhRP5CD4IuQ": {
+      "prompt": "Cila kafshë mund të fluturojë?",
+      "answer": "Mëllenja",
+      "wrong": [
+       "Macja",
+       "Lepuri",
+       "Iriqi"
+      ]
+     },
+     "a6mJLH8-m19m": {
+      "prompt": "Cila kafshë është kafshë e egër?",
+      "answer": "Dhelpra",
+      "wrong": [
+       "Lopa",
+       "Qeni",
+       "Pula"
+      ]
+     },
+     "oMP9eGB2e8Gp": {
+      "prompt": "Me çfarë noton peshku?",
+      "answer": "Me pendë",
+      "wrong": [
+       "Me krahë",
+       "Me thundra",
+       "Me putra"
+      ]
+     },
+     "K1RPvaKgt_lU": {
+      "prompt": "Cila kafshë ka gjemba?",
+      "answer": "Iriqi",
+      "wrong": [
+       "Macja",
+       "Lopa",
+       "Rosa"
+      ]
+     },
+     "L6jweBYS8PN-": {
+      "prompt": "Cila kafshë na jep lesh?",
+      "answer": "Delja",
+      "wrong": [
+       "Derri",
+       "Pula",
+       "Lopa"
+      ]
+     },
+     "Mm0dipjJQzP9": {
+      "prompt": "Ku jetojnë bletët e bletares?",
+      "answer": "Në koshere",
+      "wrong": [
+       "Në stallë",
+       "Në pellg",
+       "Në kotec"
+      ]
+     },
+     "0tzuQM3vuZve": {
+      "prompt": "Sa stinë kemi?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "12"
+      ]
+     },
+     "j6fQZRZiCete": {
+      "prompt": "Kur bien gjethet nga pemët?",
+      "answer": "Në vjeshtë",
+      "wrong": [
+       "Në pranverë",
+       "Në verë",
+       "Në Pashkë"
+      ]
+     },
+     "uTf3fIdxMDGi": {
+      "prompt": "Cila stinë është më e ngrohta?",
+      "answer": "Vera",
+      "wrong": [
+       "Dimri",
+       "Vjeshta",
+       "Pranvera"
+      ]
+     },
+     "EAX2LcDM5-nn": {
+      "prompt": "Cila lule çel ndër të parat, ndonjëherë kur është ende ftohtë?",
+      "answer": "Luleborëza",
+      "wrong": [
+       "Luledielli",
+       "Trëndafili",
+       "Ylli i Krishtlindjes"
+      ]
+     },
+     "8-aBjUWQGb1W": {
+      "prompt": "Çfarë bie nga qielli kur është shumë ftohtë?",
+      "answer": "Bora",
+      "wrong": [
+       "Gjethet",
+       "Rëra",
+       "Lulet"
+      ]
+     },
+     "GF6Xw7EtXqhJ": {
+      "prompt": "Çfarë të duhet kur bie shi?",
+      "answer": "Një çadër",
+      "wrong": [
+       "Syze dielli",
+       "Rroba banje",
+       "Një slitë"
+      ]
+     },
+     "F_YjbNquSo7I": {
+      "prompt": "Nga se e bëjmë një burrë bore?",
+      "answer": "Nga bora",
+      "wrong": [
+       "Nga rëra",
+       "Nga dheu",
+       "Nga pambuku"
+      ]
+     },
+     "yDTonbOIiGMg": {
+      "prompt": "Si quhet zhurma e fortë gjatë një stuhie?",
+      "answer": "Bubullima",
+      "wrong": [
+       "Vetëtima",
+       "Breshri",
+       "Mjegulla"
+      ]
+     },
+     "vLrEsm53dPje": {
+      "prompt": "Çfarë është breshri?",
+      "answer": "Kokrriza akulli nga retë",
+      "wrong": [
+       "Shi i ngrohtë",
+       "Erë e fortë",
+       "Mjegull e dendur"
+      ]
+     },
+     "ZSwVc7nyuxPo": {
+      "prompt": "Çfarë t'i mban gishtat ngrohtë në dimër?",
+      "answer": "Dorezat",
+      "wrong": [
+       "Sandalet",
+       "Rrobat e banjës",
+       "Një kapelë dielli"
+      ]
+     },
+     "woo_C-uIe9Re": {
+      "prompt": "Kur ngrin një pellg?",
+      "answer": "Kur është shumë ftohtë",
+      "wrong": [
+       "Kur është shumë nxehtë",
+       "Kur bie shi",
+       "Kur çelin lulet"
+      ]
+     },
+     "_udKDAsAQnoo": {
+      "prompt": "Në cilën stinë bëjmë slitë?",
+      "answer": "Dimri",
+      "wrong": [
+       "Vera",
+       "Vjeshta",
+       "Pranvera"
+      ]
+     },
+     "jNdbWghPuaIz": {
+      "prompt": "Me cilën ngjyrë të semaforit për këmbësorë mund të ecësh?",
+      "answer": "E gjelbër",
+      "wrong": [
+       "E kuqe",
+       "E verdhë",
+       "Blu"
+      ]
+     },
+     "o74gbwYkLPut": {
+      "prompt": "Çfarë bën para se të kalosh rrugën?",
+      "answer": "Ndalem dhe shikoj",
+      "wrong": [
+       "Vrapoj shpejt",
+       "Eci mbrapsht",
+       "Mbyll sytë"
+      ]
+     },
+     "2hSPiJ4ldmmq": {
+      "prompt": "Ku është më e sigurt ta kalosh rrugën?",
+      "answer": "Te vendkalimi për këmbësorë",
+      "wrong": [
+       "Midis makinave të parkuara",
+       "Në një kthesë",
+       "Pas një autobusi"
+      ]
+     },
+     "zAfMO1sjzU0w": {
+      "prompt": "Çfarë ngjyre ka vendkalimi për këmbësorë në Zvicër?",
+      "answer": "E verdhë",
+      "wrong": [
+       "E bardhë",
+       "E kuqe",
+       "Blu"
+      ]
+     },
+     "QHDDCxawt7qs": {
+      "prompt": "Ku ecën pranë rrugës?",
+      "answer": "Në trotuar",
+      "wrong": [
+       "Në rrugën e makinave",
+       "Në shinat e tramvajit",
+       "Në korsinë e biçikletave"
+      ]
+     },
+     "-kLflCd3eAqw": {
+      "prompt": "Çfarë ta mbron kokën kur ngas biçikletën?",
+      "answer": "Kaska e biçikletës",
+      "wrong": [
+       "Një kësulë leshi",
+       "Syzet e diellit",
+       "Një shall"
+      ]
+     },
+     "_7OKJeVZgCTf": {
+      "prompt": "Çfarë i ndihmon shoferët të të shohin në errësirë?",
+      "answer": "Shiritat reflektues",
+      "wrong": [
+       "Rrobat e errëta",
+       "Një çadër",
+       "Një kapelë e madhe"
+      ]
+     },
+     "_FrhFToMwXDs": {
+      "prompt": "Kush i ndihmon fëmijët të kalojnë rrugën në disa vende?",
+      "answer": "Patrulla shkollore e trafikut",
+      "wrong": [
+       "Postierët",
+       "Furrtarët",
+       "Oxhakfshirësit"
+      ]
+     },
+     "LL1DU7KstVrQ": {
+      "prompt": "Sa kënde ka shenja stop?",
+      "answer": "8",
+      "wrong": [
+       "3",
+       "4",
+       "6"
+      ]
+     },
+     "9bbZyPSioi2F": {
+      "prompt": "Ku mund ta gjuash topin pa rrezik?",
+      "answer": "Në këndin e lojërave",
+      "wrong": [
+       "Në rrugë",
+       "Në parking",
+       "Në trotuar"
+      ]
+     },
+     "kq_Ka9M8yrGr": {
+      "prompt": "Si udhëton një fëmijë në makinë?",
+      "answer": "Në karrigen për fëmijë, i lidhur",
+      "wrong": [
+       "Në prehrin e dikujt",
+       "Në bagazh",
+       "Në këmbë mes ndenjëseve"
+      ]
+     },
+     "JoNmoDGQRYnp": {
+      "prompt": "Çfarë do të thotë drita blu me sirenë?",
+      "answer": "Po vjen një automjet urgjence",
+      "wrong": [
+       "Po fillon një festë",
+       "Shkolla mbaroi",
+       "Po vjen kamioni i akullores"
+      ]
+     },
+     "45_acIAgaduo": {
+      "prompt": "Cili frut është i verdhë dhe i lakuar?",
+      "answer": "Banania",
+      "wrong": [
+       "Molla",
+       "Qershia",
+       "Rrushi"
+      ]
+     },
+     "PyQvFNY0tMcU": {
+      "prompt": "Nga se bëhen shkopinjtë e hollë të skuqur që i ha me ketchup?",
+      "answer": "Nga patatet",
+      "wrong": [
+       "Nga mollët",
+       "Nga orizi",
+       "Nga karotat"
+      ]
+     },
+     "ai5-waizPz12": {
+      "prompt": "Nga se bëhet djathi?",
+      "answer": "Nga qumështi",
+      "wrong": [
+       "Nga mielli",
+       "Nga sheqeri",
+       "Nga mollët"
+      ]
+     },
+     "I9ENJsu0Rv32": {
+      "prompt": "Nga se piqet buka?",
+      "answer": "Nga mielli",
+      "wrong": [
+       "Nga djathi",
+       "Nga mishi",
+       "Nga sallata"
+      ]
+     },
+     "aw3jQLhEbZOV": {
+      "prompt": "Cila nga këto është perime?",
+      "answer": "Preshi",
+      "wrong": [
+       "Molla",
+       "Dardha",
+       "Qershia"
+      ]
+     },
+     "6PIIGfmMsXW3": {
+      "prompt": "Çfarë festojmë më 24 dhe 25 dhjetor?",
+      "answer": "Krishtlindjet",
+      "wrong": [
+       "Pashkët",
+       "Karnavalin",
+       "1 Gushtin"
+      ]
+     },
+     "VyfdAAgSe5dg": {
+      "prompt": "Çfarë kërkojnë fëmijët në Pashkë?",
+      "answer": "Vezë Pashke",
+      "wrong": [
+       "Boçe pishe",
+       "Gështenja",
+       "Topa bore"
+      ]
+     },
+     "uhM2unw9jmP7": {
+      "prompt": "Kur vishen me kostume shumë fëmijë dhe mbajnë maska?",
+      "answer": "Në karnaval",
+      "wrong": [
+       "Në Krishtlindje",
+       "Në Pashkë",
+       "Në Vitin e Ri"
+      ]
+     },
+     "gRk3OrNjhsNi": {
+      "prompt": "Kush i viziton fëmijët më 6 dhjetor?",
+      "answer": "Shën Nikolla (Samichlaus)",
+      "wrong": [
+       "Lepuri i Pashkëve",
+       "Zana e dhëmbëve",
+       "Burri i borës"
+      ]
+     },
+     "_-ZXXtN64k0b": {
+      "prompt": "Çfarë sjell shpesh Shën Nikolla?",
+      "answer": "Arra, mandarina dhe biskota me xhenxhefil",
+      "wrong": [
+       "Vezë Pashke",
+       "Kunguj",
+       "Akullore"
+      ]
+     },
+     "C9wQDUNaGr8U": {
+      "prompt": "Sa qirinj ka kurora e Adventit?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "10",
+       "24"
+      ]
+     },
+     "b8NBVxjxx462": {
+      "prompt": "Çfarë bëjnë fëmijët në mbrëmjen e 1 Gushtit?",
+      "answer": "Ndezin fenerë letre",
+      "wrong": [
+       "Kërkojnë vezë Pashke",
+       "Bëjnë slitë",
+       "Gdhendin rrepa"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 1. sınıf · Test 1",
+    "description": "Zürih kantonunda 1. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-1-1-quiz": "Test 1"
+    },
+    "cards": {
+     "HaxD4ZyxNUZE": {
+      "prompt": "Neyle koku alırız?",
+      "answer": "Burnumuzla",
+      "wrong": [
+       "Kulaklarımızla",
+       "Dilimizle",
+       "Ellerimizle"
+      ]
+     },
+     "WQXg0IGJ6Yy5": {
+      "prompt": "Neyle duyarız?",
+      "answer": "Kulaklarımızla",
+      "wrong": [
+       "Gözlerimizle",
+       "Burnumuzla",
+       "Dizlerimizle"
+      ]
+     },
+     "1HCEIbLGZuq1": {
+      "prompt": "Bir şeyin tatlı olup olmadığını neyle tadarız?",
+      "answer": "Dilimizle",
+      "wrong": [
+       "Kulaklarımızla",
+       "Gözlerimizle",
+       "Saçlarımızla"
+      ]
+     },
+     "c64kJn2O5voB": {
+      "prompt": "İki elinde toplam kaç parmağın var?",
+      "answer": "10",
+      "wrong": [
+       "5",
+       "8",
+       "12"
+      ]
+     },
+     "i77p3qsV4Mb6": {
+      "prompt": "Bir ayağında kaç parmağın var?",
+      "answer": "5",
+      "wrong": [
+       "4",
+       "6",
+       "10"
+      ]
+     },
+     "plscJfSR4GYM": {
+      "prompt": "Başınla omuzların arasında ne var?",
+      "answer": "Boyun",
+      "wrong": [
+       "Diz",
+       "Karın",
+       "Ayak"
+      ]
+     },
+     "2_1T8eLyAweY": {
+      "prompt": "Dirseğin nerede?",
+      "answer": "Kolunda",
+      "wrong": [
+       "Bacağında",
+       "Başında",
+       "Ayağında"
+      ]
+     },
+     "uvq6YxXEQ722": {
+      "prompt": "Topuğun nerede?",
+      "answer": "Ayağında",
+      "wrong": [
+       "Elinde",
+       "Başında",
+       "Sırtında"
+      ]
+     },
+     "XK-WTGzOAT7L": {
+      "prompt": "Suyun sıcak mı soğuk mu olduğunu neyle hissedersin?",
+      "answer": "Derinle",
+      "wrong": [
+       "Kulaklarınla",
+       "Burnunla",
+       "Saçlarınla"
+      ]
+     },
+     "MF-iX1z4A8R-": {
+      "prompt": "Hangisinin tadı tatlıdır?",
+      "answer": "Bal",
+      "wrong": [
+       "Limon",
+       "Tuz",
+       "Salatalık turşusu"
+      ]
+     },
+     "WEQVf4J8xcto": {
+      "prompt": "Hangisinin tadı ekşidir?",
+      "answer": "Limon",
+      "wrong": [
+       "Bal",
+       "Şeker",
+       "Muz"
+      ]
+     },
+     "0W9aCQ5AyE-9": {
+      "prompt": "Tahtadaki yazıyı okuyamıyorsan ne yardımcı olur?",
+      "answer": "Gözlük",
+      "wrong": [
+       "Yara bandı",
+       "Şapka",
+       "Kulak tıkacı"
+      ]
+     },
+     "azfHHI17mxG7": {
+      "prompt": "Hangi hayvan bize süt verir?",
+      "answer": "İnek",
+      "wrong": [
+       "Tavuk",
+       "Domuz",
+       "Köpek"
+      ]
+     },
+     "VjAlPQT3Hi_s": {
+      "prompt": "Hangi hayvan yumurtlar?",
+      "answer": "Tavuk",
+      "wrong": [
+       "İnek",
+       "Koyun",
+       "Keçi"
+      ]
+     },
+     "ns--l24e1jJ2": {
+      "prompt": "Bir köpeğin kaç bacağı var?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     "MWq3a2qoZ98r": {
+      "prompt": "Bir kuşun kaç bacağı var?",
+      "answer": "2",
+      "wrong": [
+       "4",
+       "6",
+       "0"
+      ]
+     },
+     "r65ayqTHBTGJ": {
+      "prompt": "Hangi hayvan evini sırtında taşır?",
+      "answer": "Salyangoz",
+      "wrong": [
+       "Solucan",
+       "Karınca",
+       "Fare"
+      ]
+     },
+     "OjrY4ZQrCbdo": {
+      "prompt": "İnek ne yer?",
+      "answer": "Ot",
+      "wrong": [
+       "Et",
+       "Balık",
+       "Fare"
+      ]
+     },
+     "FZhRP5CD4IuQ": {
+      "prompt": "Hangi hayvan uçabilir?",
+      "answer": "Karatavuk",
+      "wrong": [
+       "Kedi",
+       "Tavşan",
+       "Kirpi"
+      ]
+     },
+     "a6mJLH8-m19m": {
+      "prompt": "Hangi hayvan yabani bir hayvandır?",
+      "answer": "Tilki",
+      "wrong": [
+       "İnek",
+       "Köpek",
+       "Tavuk"
+      ]
+     },
+     "oMP9eGB2e8Gp": {
+      "prompt": "Balık suda neyle ilerler?",
+      "answer": "Yüzgeçleriyle",
+      "wrong": [
+       "Kanatlarıyla",
+       "Toynaklarıyla",
+       "Patileriyle"
+      ]
+     },
+     "K1RPvaKgt_lU": {
+      "prompt": "Hangi hayvanın dikenleri var?",
+      "answer": "Kirpi",
+      "wrong": [
+       "Kedi",
+       "İnek",
+       "Ördek"
+      ]
+     },
+     "L6jweBYS8PN-": {
+      "prompt": "Hangi hayvan bize yün verir?",
+      "answer": "Koyun",
+      "wrong": [
+       "Domuz",
+       "Tavuk",
+       "İnek"
+      ]
+     },
+     "Mm0dipjJQzP9": {
+      "prompt": "Arıcı kadının arıları nerede yaşar?",
+      "answer": "Kovanda",
+      "wrong": [
+       "Ahırda",
+       "Gölette",
+       "Kümeste"
+      ]
+     },
+     "0tzuQM3vuZve": {
+      "prompt": "Bizde kaç mevsim var?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "12"
+      ]
+     },
+     "j6fQZRZiCete": {
+      "prompt": "Yapraklar ağaçlardan ne zaman düşer?",
+      "answer": "Sonbaharda",
+      "wrong": [
+       "İlkbaharda",
+       "Yazın",
+       "Paskalya'da"
+      ]
+     },
+     "uTf3fIdxMDGi": {
+      "prompt": "En sıcak mevsim hangisidir?",
+      "answer": "Yaz",
+      "wrong": [
+       "Kış",
+       "Sonbahar",
+       "İlkbahar"
+      ]
+     },
+     "EAX2LcDM5-nn": {
+      "prompt": "Hangi çiçek ilk açanlardandır, bazen kış bitmeden bile?",
+      "answer": "Kardelen",
+      "wrong": [
+       "Ayçiçeği",
+       "Gül",
+       "Noel yıldızı"
+      ]
+     },
+     "8-aBjUWQGb1W": {
+      "prompt": "Hava çok soğukken gökten ne düşer?",
+      "answer": "Kar",
+      "wrong": [
+       "Yapraklar",
+       "Kum",
+       "Çiçekler"
+      ]
+     },
+     "GF6Xw7EtXqhJ": {
+      "prompt": "Yağmur yağarken neye ihtiyacın var?",
+      "answer": "Şemsiye",
+      "wrong": [
+       "Güneş gözlüğü",
+       "Mayo",
+       "Kızak"
+      ]
+     },
+     "F_YjbNquSo7I": {
+      "prompt": "Kardan adamı neyle yaparsın?",
+      "answer": "Karla",
+      "wrong": [
+       "Kumla",
+       "Toprakla",
+       "Pamukla"
+      ]
+     },
+     "yDTonbOIiGMg": {
+      "prompt": "Fırtınada duyduğun o büyük patlama sesinin adı nedir?",
+      "answer": "Gök gürültüsü",
+      "wrong": [
+       "Şimşek",
+       "Dolu",
+       "Sis"
+      ]
+     },
+     "vLrEsm53dPje": {
+      "prompt": "Dolu nedir?",
+      "answer": "Bulutlardan düşen buz taneleri",
+      "wrong": [
+       "Ilık yağmur",
+       "Kuvvetli rüzgâr",
+       "Yoğun sis"
+      ]
+     },
+     "ZSwVc7nyuxPo": {
+      "prompt": "Kışın parmaklarını ne sıcak tutar?",
+      "answer": "Eldiven",
+      "wrong": [
+       "Sandalet",
+       "Mayo",
+       "Güneş şapkası"
+      ]
+     },
+     "woo_C-uIe9Re": {
+      "prompt": "Su birikintisi ne zaman buz tutar?",
+      "answer": "Hava çok soğukken",
+      "wrong": [
+       "Hava çok sıcakken",
+       "Yağmur yağarken",
+       "Çiçekler açarken"
+      ]
+     },
+     "_udKDAsAQnoo": {
+      "prompt": "Hangi mevsimde kızağa binilir?",
+      "answer": "Kış",
+      "wrong": [
+       "Yaz",
+       "Sonbahar",
+       "İlkbahar"
+      ]
+     },
+     "jNdbWghPuaIz": {
+      "prompt": "Yaya ışığı hangi renkteyken yürüyebilirsin?",
+      "answer": "Yeşil",
+      "wrong": [
+       "Kırmızı",
+       "Sarı",
+       "Mavi"
+      ]
+     },
+     "o74gbwYkLPut": {
+      "prompt": "Yolun karşısına geçmeden önce ne yaparsın?",
+      "answer": "Durur ve bakarım",
+      "wrong": [
+       "Hızlı koşarım",
+       "Geri geri yürürüm",
+       "Gözlerimi kaparım"
+      ]
+     },
+     "2hSPiJ4ldmmq": {
+      "prompt": "Yolun karşısına en güvenli nerede geçilir?",
+      "answer": "Yaya geçidinde",
+      "wrong": [
+       "Park etmiş arabaların arasında",
+       "Virajda",
+       "Otobüsün arkasında"
+      ]
+     },
+     "zAfMO1sjzU0w": {
+      "prompt": "İsviçre'de yaya geçidi ne renktir?",
+      "answer": "Sarı",
+      "wrong": [
+       "Beyaz",
+       "Kırmızı",
+       "Mavi"
+      ]
+     },
+     "QHDDCxawt7qs": {
+      "prompt": "Yolun kenarında nerede yürürsün?",
+      "answer": "Kaldırımda",
+      "wrong": [
+       "Taşıt yolunda",
+       "Tramvay raylarında",
+       "Bisiklet yolunda"
+      ]
+     },
+     "-kLflCd3eAqw": {
+      "prompt": "Bisiklete binerken başını ne korur?",
+      "answer": "Bisiklet kaskı",
+      "wrong": [
+       "Yün bere",
+       "Güneş gözlüğü",
+       "Atkı"
+      ]
+     },
+     "_7OKJeVZgCTf": {
+      "prompt": "Karanlıkta sürücülerin seni görmesine ne yardımcı olur?",
+      "answer": "Yansıtıcı şeritler",
+      "wrong": [
+       "Koyu renk giysiler",
+       "Şemsiye",
+       "Büyük bir şapka"
+      ]
+     },
+     "_FrhFToMwXDs": {
+      "prompt": "Bazı yerlerde çocukların yolun karşısına geçmesine kim yardım eder?",
+      "answer": "Okul geçit görevlileri",
+      "wrong": [
+       "Postacılar",
+       "Fırıncılar",
+       "Baca temizleyicileri"
+      ]
+     },
+     "LL1DU7KstVrQ": {
+      "prompt": "Dur işaretinin kaç köşesi var?",
+      "answer": "8",
+      "wrong": [
+       "3",
+       "4",
+       "6"
+      ]
+     },
+     "9bbZyPSioi2F": {
+      "prompt": "Nerede güvenle top atabilirsin?",
+      "answer": "Oyun parkında",
+      "wrong": [
+       "Yolda",
+       "Otoparkta",
+       "Kaldırımda"
+      ]
+     },
+     "kq_Ka9M8yrGr": {
+      "prompt": "Bir çocuk arabada nasıl yolculuk eder?",
+      "answer": "Çocuk koltuğunda, kemeri bağlı",
+      "wrong": [
+       "Birinin kucağında",
+       "Bagajda",
+       "Koltukların arasında ayakta"
+      ]
+     },
+     "JoNmoDGQRYnp": {
+      "prompt": "Sirenli mavi yanıp sönen ışık ne demektir?",
+      "answer": "Bir acil durum aracı geliyor",
+      "wrong": [
+       "Bir parti başlıyor",
+       "Okul bitti",
+       "Dondurma arabası geliyor"
+      ]
+     },
+     "45_acIAgaduo": {
+      "prompt": "Hangi meyve sarı ve kavislidir?",
+      "answer": "Muz",
+      "wrong": [
+       "Elma",
+       "Kiraz",
+       "Üzüm"
+      ]
+     },
+     "PyQvFNY0tMcU": {
+      "prompt": "Ketçapla yediğin ince kızarmış çubuklar neyden yapılır?",
+      "answer": "Patatesten",
+      "wrong": [
+       "Elmadan",
+       "Pirinçten",
+       "Havuçtan"
+      ]
+     },
+     "ai5-waizPz12": {
+      "prompt": "Peynir neyden yapılır?",
+      "answer": "Sütten",
+      "wrong": [
+       "Undan",
+       "Şekerden",
+       "Elmadan"
+      ]
+     },
+     "I9ENJsu0Rv32": {
+      "prompt": "Fırında pişen ekmek neyden yapılır?",
+      "answer": "Undan",
+      "wrong": [
+       "Peynirden",
+       "Etten",
+       "Maruldan"
+      ]
+     },
+     "aw3jQLhEbZOV": {
+      "prompt": "Bunlardan hangisi bir sebzedir?",
+      "answer": "Pırasa",
+      "wrong": [
+       "Elma",
+       "Armut",
+       "Kiraz"
+      ]
+     },
+     "6PIIGfmMsXW3": {
+      "prompt": "24 ve 25 Aralık'ta ne kutlanır?",
+      "answer": "Noel",
+      "wrong": [
+       "Paskalya",
+       "Karnaval",
+       "1 Ağustos"
+      ]
+     },
+     "VyfdAAgSe5dg": {
+      "prompt": "Paskalya'da çocuklar ne arar?",
+      "answer": "Paskalya yumurtaları",
+      "wrong": [
+       "Çam kozalakları",
+       "Kestaneler",
+       "Kar topları"
+      ]
+     },
+     "uhM2unw9jmP7": {
+      "prompt": "Pek çok çocuk ne zaman kostüm giyip maske takar?",
+      "answer": "Karnavalda",
+      "wrong": [
+       "Noel'de",
+       "Paskalya'da",
+       "Yılbaşında"
+      ]
+     },
+     "gRk3OrNjhsNi": {
+      "prompt": "6 Aralık'ta çocukları kim ziyaret eder?",
+      "answer": "Aziz Nikolaos (Samichlaus)",
+      "wrong": [
+       "Paskalya tavşanı",
+       "Diş perisi",
+       "Kardan adam"
+      ]
+     },
+     "_-ZXXtN64k0b": {
+      "prompt": "Aziz Nikolaos genellikle ne getirir?",
+      "answer": "Ceviz, mandalina ve zencefilli kurabiye",
+      "wrong": [
+       "Paskalya yumurtaları",
+       "Balkabakları",
+       "Dondurma"
+      ]
+     },
+     "C9wQDUNaGr8U": {
+      "prompt": "Advent çelenginde kaç mum var?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "10",
+       "24"
+      ]
+     },
+     "b8NBVxjxx462": {
+      "prompt": "Çocuklar 1 Ağustos akşamı ne yapar?",
+      "answer": "Kâğıt fener yakarlar",
+      "wrong": [
+       "Paskalya yumurtası ararlar",
+       "Kızağa binerler",
+       "Şalgam oyarlar"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 1ª classe · Quiz 1",
+    "description": "60 domande per la 1ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-1-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "HaxD4ZyxNUZE": {
+      "prompt": "Con che cosa sentiamo gli odori?",
+      "answer": "Con il naso",
+      "wrong": [
+       "Con le orecchie",
+       "Con la lingua",
+       "Con le mani"
+      ]
+     },
+     "WQXg0IGJ6Yy5": {
+      "prompt": "Con che cosa sentiamo i rumori?",
+      "answer": "Con le orecchie",
+      "wrong": [
+       "Con gli occhi",
+       "Con il naso",
+       "Con le ginocchia"
+      ]
+     },
+     "1HCEIbLGZuq1": {
+      "prompt": "Con che cosa assaggiamo se una cosa è dolce?",
+      "answer": "Con la lingua",
+      "wrong": [
+       "Con le orecchie",
+       "Con gli occhi",
+       "Con i capelli"
+      ]
+     },
+     "c64kJn2O5voB": {
+      "prompt": "Quante dita hai su tutte e due le mani insieme?",
+      "answer": "10",
+      "wrong": [
+       "5",
+       "8",
+       "12"
+      ]
+     },
+     "i77p3qsV4Mb6": {
+      "prompt": "Quante dita hai su un piede?",
+      "answer": "5",
+      "wrong": [
+       "4",
+       "6",
+       "10"
+      ]
+     },
+     "plscJfSR4GYM": {
+      "prompt": "Che cosa c'è tra la testa e le spalle?",
+      "answer": "Il collo",
+      "wrong": [
+       "Il ginocchio",
+       "La pancia",
+       "Il piede"
+      ]
+     },
+     "2_1T8eLyAweY": {
+      "prompt": "Dov'è il tuo gomito?",
+      "answer": "Sul braccio",
+      "wrong": [
+       "Sulla gamba",
+       "Sulla testa",
+       "Sul piede"
+      ]
+     },
+     "uvq6YxXEQ722": {
+      "prompt": "Dov'è il tuo tallone?",
+      "answer": "Sul piede",
+      "wrong": [
+       "Sulla mano",
+       "Sulla testa",
+       "Sulla schiena"
+      ]
+     },
+     "XK-WTGzOAT7L": {
+      "prompt": "Con che cosa senti se l'acqua è calda o fredda?",
+      "answer": "Con la pelle",
+      "wrong": [
+       "Con le orecchie",
+       "Con il naso",
+       "Con i capelli"
+      ]
+     },
+     "MF-iX1z4A8R-": {
+      "prompt": "Che cosa ha un sapore dolce?",
+      "answer": "Il miele",
+      "wrong": [
+       "Il limone",
+       "Il sale",
+       "Il cetriolino sottaceto"
+      ]
+     },
+     "WEQVf4J8xcto": {
+      "prompt": "Che cosa ha un sapore acido?",
+      "answer": "Il limone",
+      "wrong": [
+       "Il miele",
+       "Lo zucchero",
+       "La banana"
+      ]
+     },
+     "0W9aCQ5AyE-9": {
+      "prompt": "Che cosa ti aiuta se non vedi bene?",
+      "answer": "Gli occhiali",
+      "wrong": [
+       "Un cerotto",
+       "Un cappello",
+       "I tappi per le orecchie"
+      ]
+     },
+     "azfHHI17mxG7": {
+      "prompt": "Quale animale ci dà il latte?",
+      "answer": "La mucca",
+      "wrong": [
+       "La gallina",
+       "Il maiale",
+       "Il cane"
+      ]
+     },
+     "VjAlPQT3Hi_s": {
+      "prompt": "Quale animale depone le uova?",
+      "answer": "La gallina",
+      "wrong": [
+       "La mucca",
+       "La pecora",
+       "La capra"
+      ]
+     },
+     "ns--l24e1jJ2": {
+      "prompt": "Quante zampe ha un cane?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     "MWq3a2qoZ98r": {
+      "prompt": "Quante zampe ha un uccello?",
+      "answer": "2",
+      "wrong": [
+       "4",
+       "6",
+       "0"
+      ]
+     },
+     "r65ayqTHBTGJ": {
+      "prompt": "Quale animale porta la sua casa sulla schiena?",
+      "answer": "La lumaca",
+      "wrong": [
+       "Il verme",
+       "La formica",
+       "Il topo"
+      ]
+     },
+     "OjrY4ZQrCbdo": {
+      "prompt": "Che cosa mangia una mucca?",
+      "answer": "Erba",
+      "wrong": [
+       "Carne",
+       "Pesci",
+       "Topi"
+      ]
+     },
+     "FZhRP5CD4IuQ": {
+      "prompt": "Quale animale sa volare?",
+      "answer": "Il merlo",
+      "wrong": [
+       "Il gatto",
+       "La lepre",
+       "Il riccio"
+      ]
+     },
+     "a6mJLH8-m19m": {
+      "prompt": "Quale animale è un animale selvatico?",
+      "answer": "La volpe",
+      "wrong": [
+       "La mucca",
+       "Il cane",
+       "La gallina"
+      ]
+     },
+     "oMP9eGB2e8Gp": {
+      "prompt": "Con che cosa nuota un pesce?",
+      "answer": "Con le pinne",
+      "wrong": [
+       "Con le ali",
+       "Con gli zoccoli",
+       "Con le zampe"
+      ]
+     },
+     "K1RPvaKgt_lU": {
+      "prompt": "Quale animale ha gli aculei?",
+      "answer": "Il riccio",
+      "wrong": [
+       "Il gatto",
+       "La mucca",
+       "L'anatra"
+      ]
+     },
+     "L6jweBYS8PN-": {
+      "prompt": "Quale animale ci dà la lana?",
+      "answer": "La pecora",
+      "wrong": [
+       "Il maiale",
+       "La gallina",
+       "La mucca"
+      ]
+     },
+     "Mm0dipjJQzP9": {
+      "prompt": "Dove vivono le api dell'apicoltrice?",
+      "answer": "In un alveare",
+      "wrong": [
+       "In una stalla",
+       "In uno stagno",
+       "In un pollaio"
+      ]
+     },
+     "0tzuQM3vuZve": {
+      "prompt": "Quante stagioni abbiamo?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "12"
+      ]
+     },
+     "j6fQZRZiCete": {
+      "prompt": "Quando cadono le foglie dagli alberi?",
+      "answer": "In autunno",
+      "wrong": [
+       "In primavera",
+       "In estate",
+       "A Pasqua"
+      ]
+     },
+     "uTf3fIdxMDGi": {
+      "prompt": "Qual è la stagione più calda?",
+      "answer": "L'estate",
+      "wrong": [
+       "L'inverno",
+       "L'autunno",
+       "La primavera"
+      ]
+     },
+     "EAX2LcDM5-nn": {
+      "prompt": "Quale fiore è uno dei primi a sbocciare, a volte quando fa ancora freddo?",
+      "answer": "Il bucaneve",
+      "wrong": [
+       "Il girasole",
+       "La rosa",
+       "La stella di Natale"
+      ]
+     },
+     "8-aBjUWQGb1W": {
+      "prompt": "Che cosa cade dal cielo quando fa molto freddo?",
+      "answer": "La neve",
+      "wrong": [
+       "Le foglie",
+       "La sabbia",
+       "I fiori"
+      ]
+     },
+     "GF6Xw7EtXqhJ": {
+      "prompt": "Di che cosa hai bisogno quando piove?",
+      "answer": "Di un ombrello",
+      "wrong": [
+       "Di occhiali da sole",
+       "Di un costume da bagno",
+       "Di una slitta"
+      ]
+     },
+     "F_YjbNquSo7I": {
+      "prompt": "Con che cosa si fa un pupazzo di neve?",
+      "answer": "Con la neve",
+      "wrong": [
+       "Con la sabbia",
+       "Con la terra",
+       "Con l'ovatta"
+      ]
+     },
+     "yDTonbOIiGMg": {
+      "prompt": "Come si chiama il forte rumore durante un temporale?",
+      "answer": "Il tuono",
+      "wrong": [
+       "Il fulmine",
+       "La grandine",
+       "La nebbia"
+      ]
+     },
+     "vLrEsm53dPje": {
+      "prompt": "Che cos'è la grandine?",
+      "answer": "Palline di ghiaccio che cadono dalle nuvole",
+      "wrong": [
+       "Una pioggia calda",
+       "Un vento forte",
+       "Una nebbia fitta"
+      ]
+     },
+     "ZSwVc7nyuxPo": {
+      "prompt": "Che cosa tiene calde le tue mani d'inverno?",
+      "answer": "I guanti",
+      "wrong": [
+       "I sandali",
+       "Il costume da bagno",
+       "Il cappello da sole"
+      ]
+     },
+     "woo_C-uIe9Re": {
+      "prompt": "Quando gela una pozzanghera?",
+      "answer": "Quando fa molto freddo",
+      "wrong": [
+       "Quando fa molto caldo",
+       "Quando piove",
+       "Quando sbocciano i fiori"
+      ]
+     },
+     "_udKDAsAQnoo": {
+      "prompt": "In quale stagione si va in slitta?",
+      "answer": "L'inverno",
+      "wrong": [
+       "L'estate",
+       "L'autunno",
+       "La primavera"
+      ]
+     },
+     "jNdbWghPuaIz": {
+      "prompt": "Con quale colore del semaforo pedonale puoi camminare?",
+      "answer": "Verde",
+      "wrong": [
+       "Rosso",
+       "Giallo",
+       "Blu"
+      ]
+     },
+     "o74gbwYkLPut": {
+      "prompt": "Che cosa fai prima di attraversare la strada?",
+      "answer": "Mi fermo e guardo",
+      "wrong": [
+       "Corro veloce",
+       "Cammino all'indietro",
+       "Chiudo gli occhi"
+      ]
+     },
+     "2hSPiJ4ldmmq": {
+      "prompt": "Dov'è più sicuro attraversare la strada?",
+      "answer": "Sulle strisce pedonali",
+      "wrong": [
+       "Tra le auto posteggiate",
+       "In una curva",
+       "Dietro un bus"
+      ]
+     },
+     "zAfMO1sjzU0w": {
+      "prompt": "Di che colore sono le strisce pedonali in Svizzera?",
+      "answer": "Gialle",
+      "wrong": [
+       "Bianche",
+       "Rosse",
+       "Blu"
+      ]
+     },
+     "QHDDCxawt7qs": {
+      "prompt": "Dove cammini accanto alla strada?",
+      "answer": "Sul marciapiede",
+      "wrong": [
+       "Sulla carreggiata",
+       "Sui binari del tram",
+       "Sulla corsia ciclabile"
+      ]
+     },
+     "-kLflCd3eAqw": {
+      "prompt": "Che cosa protegge la tua testa quando vai in bici?",
+      "answer": "Il casco da bici",
+      "wrong": [
+       "Un berretto di lana",
+       "Gli occhiali da sole",
+       "Una sciarpa"
+      ]
+     },
+     "_7OKJeVZgCTf": {
+      "prompt": "Che cosa aiuta gli automobilisti a vederti al buio?",
+      "answer": "Le strisce catarifrangenti",
+      "wrong": [
+       "I vestiti scuri",
+       "Un ombrello",
+       "Un grande cappello"
+      ]
+     },
+     "_FrhFToMwXDs": {
+      "prompt": "Chi aiuta i bambini ad attraversare la strada in alcuni posti?",
+      "answer": "I pattugliatori scolastici",
+      "wrong": [
+       "I postini",
+       "I panettieri",
+       "Gli spazzacamini"
+      ]
+     },
+     "LL1DU7KstVrQ": {
+      "prompt": "Quanti angoli ha un cartello di stop?",
+      "answer": "8",
+      "wrong": [
+       "3",
+       "4",
+       "6"
+      ]
+     },
+     "9bbZyPSioi2F": {
+      "prompt": "Dove puoi tirare la palla senza pericolo?",
+      "answer": "Al parco giochi",
+      "wrong": [
+       "Sulla strada",
+       "Al posteggio",
+       "Sul marciapiede"
+      ]
+     },
+     "kq_Ka9M8yrGr": {
+      "prompt": "Come viaggia un bambino in auto?",
+      "answer": "Nel seggiolino, allacciato",
+      "wrong": [
+       "In braccio a qualcuno",
+       "Nel bagagliaio",
+       "In piedi tra i sedili"
+      ]
+     },
+     "JoNmoDGQRYnp": {
+      "prompt": "Che cosa significa una luce blu lampeggiante con la sirena?",
+      "answer": "Arriva un veicolo di soccorso",
+      "wrong": [
+       "Comincia una festa",
+       "La scuola è finita",
+       "Arriva il furgone dei gelati"
+      ]
+     },
+     "45_acIAgaduo": {
+      "prompt": "Quale frutto è giallo e curvo?",
+      "answer": "La banana",
+      "wrong": [
+       "La mela",
+       "La ciliegia",
+       "L'uva"
+      ]
+     },
+     "PyQvFNY0tMcU": {
+      "prompt": "Con che cosa si fanno i bastoncini fritti che mangi con il ketchup?",
+      "answer": "Con le patate",
+      "wrong": [
+       "Con le mele",
+       "Con il riso",
+       "Con le carote"
+      ]
+     },
+     "ai5-waizPz12": {
+      "prompt": "Con che cosa si fa il formaggio?",
+      "answer": "Con il latte",
+      "wrong": [
+       "Con la farina",
+       "Con lo zucchero",
+       "Con le mele"
+      ]
+     },
+     "I9ENJsu0Rv32": {
+      "prompt": "Con che cosa si fa il pane?",
+      "answer": "Con la farina",
+      "wrong": [
+       "Con il formaggio",
+       "Con la carne",
+       "Con l'insalata"
+      ]
+     },
+     "aw3jQLhEbZOV": {
+      "prompt": "Quale di questi è una verdura?",
+      "answer": "Il porro",
+      "wrong": [
+       "La mela",
+       "La pera",
+       "La ciliegia"
+      ]
+     },
+     "6PIIGfmMsXW3": {
+      "prompt": "Che cosa si festeggia il 24 e il 25 dicembre?",
+      "answer": "Il Natale",
+      "wrong": [
+       "La Pasqua",
+       "Il Carnevale",
+       "Il 1° Agosto"
+      ]
+     },
+     "VyfdAAgSe5dg": {
+      "prompt": "Che cosa cercano i bambini a Pasqua?",
+      "answer": "Le uova di Pasqua",
+      "wrong": [
+       "Le pigne",
+       "Le castagne",
+       "Le palle di neve"
+      ]
+     },
+     "uhM2unw9jmP7": {
+      "prompt": "Quando molti bambini si travestono e portano maschere?",
+      "answer": "A Carnevale",
+      "wrong": [
+       "A Natale",
+       "A Pasqua",
+       "A Capodanno"
+      ]
+     },
+     "gRk3OrNjhsNi": {
+      "prompt": "Chi fa visita ai bambini il 6 dicembre?",
+      "answer": "San Nicolao (Samichlaus)",
+      "wrong": [
+       "Il coniglio pasquale",
+       "La fatina dei denti",
+       "Il pupazzo di neve"
+      ]
+     },
+     "_-ZXXtN64k0b": {
+      "prompt": "Che cosa porta spesso San Nicolao?",
+      "answer": "Noci, mandarini e pan di zenzero",
+      "wrong": [
+       "Uova di Pasqua",
+       "Zucche",
+       "Gelati"
+      ]
+     },
+     "C9wQDUNaGr8U": {
+      "prompt": "Quante candele ha una corona dell'Avvento?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "10",
+       "24"
+      ]
+     },
+     "b8NBVxjxx462": {
+      "prompt": "Che cosa fanno i bambini la sera del 1° Agosto?",
+      "answer": "Accendono lanterne di carta",
+      "wrong": [
+       "Cercano le uova di Pasqua",
+       "Vanno in slitta",
+       "Intagliano le rape"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 1.º curso · Quiz 1",
+    "description": "60 preguntas para el 1.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-1-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "HaxD4ZyxNUZE": {
+      "prompt": "¿Con qué olemos?",
+      "answer": "Con la nariz",
+      "wrong": [
+       "Con las orejas",
+       "Con la lengua",
+       "Con las manos"
+      ]
+     },
+     "WQXg0IGJ6Yy5": {
+      "prompt": "¿Con qué oímos?",
+      "answer": "Con las orejas",
+      "wrong": [
+       "Con los ojos",
+       "Con la nariz",
+       "Con las rodillas"
+      ]
+     },
+     "1HCEIbLGZuq1": {
+      "prompt": "¿Con qué notamos si algo es dulce?",
+      "answer": "Con la lengua",
+      "wrong": [
+       "Con las orejas",
+       "Con los ojos",
+       "Con el pelo"
+      ]
+     },
+     "c64kJn2O5voB": {
+      "prompt": "¿Cuántos dedos tienes en las dos manos juntas?",
+      "answer": "10",
+      "wrong": [
+       "5",
+       "8",
+       "12"
+      ]
+     },
+     "i77p3qsV4Mb6": {
+      "prompt": "¿Cuántos dedos tienes en un pie?",
+      "answer": "5",
+      "wrong": [
+       "4",
+       "6",
+       "10"
+      ]
+     },
+     "plscJfSR4GYM": {
+      "prompt": "¿Qué hay entre la cabeza y los hombros?",
+      "answer": "El cuello",
+      "wrong": [
+       "La rodilla",
+       "La barriga",
+       "El pie"
+      ]
+     },
+     "2_1T8eLyAweY": {
+      "prompt": "¿Dónde está tu codo?",
+      "answer": "En el brazo",
+      "wrong": [
+       "En la pierna",
+       "En la cabeza",
+       "En el pie"
+      ]
+     },
+     "uvq6YxXEQ722": {
+      "prompt": "¿Dónde está tu talón?",
+      "answer": "En el pie",
+      "wrong": [
+       "En la mano",
+       "En la cabeza",
+       "En la espalda"
+      ]
+     },
+     "XK-WTGzOAT7L": {
+      "prompt": "¿Con qué notas si el agua está caliente o fría?",
+      "answer": "Con la piel",
+      "wrong": [
+       "Con las orejas",
+       "Con la nariz",
+       "Con el pelo"
+      ]
+     },
+     "MF-iX1z4A8R-": {
+      "prompt": "¿Qué sabe dulce?",
+      "answer": "La miel",
+      "wrong": [
+       "El limón",
+       "La sal",
+       "El pepinillo en vinagre"
+      ]
+     },
+     "WEQVf4J8xcto": {
+      "prompt": "¿Qué sabe ácido?",
+      "answer": "El limón",
+      "wrong": [
+       "La miel",
+       "El azúcar",
+       "El plátano"
+      ]
+     },
+     "0W9aCQ5AyE-9": {
+      "prompt": "¿Qué te ayuda si no ves bien?",
+      "answer": "Las gafas",
+      "wrong": [
+       "Una tirita",
+       "Un sombrero",
+       "Los tapones para los oídos"
+      ]
+     },
+     "azfHHI17mxG7": {
+      "prompt": "¿Qué animal nos da leche?",
+      "answer": "La vaca",
+      "wrong": [
+       "La gallina",
+       "El cerdo",
+       "El perro"
+      ]
+     },
+     "VjAlPQT3Hi_s": {
+      "prompt": "¿Qué animal pone huevos?",
+      "answer": "La gallina",
+      "wrong": [
+       "La vaca",
+       "La oveja",
+       "La cabra"
+      ]
+     },
+     "ns--l24e1jJ2": {
+      "prompt": "¿Cuántas patas tiene un perro?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     "MWq3a2qoZ98r": {
+      "prompt": "¿Cuántas patas tiene un pájaro?",
+      "answer": "2",
+      "wrong": [
+       "4",
+       "6",
+       "0"
+      ]
+     },
+     "r65ayqTHBTGJ": {
+      "prompt": "¿Qué animal lleva su casa a cuestas?",
+      "answer": "El caracol",
+      "wrong": [
+       "El gusano",
+       "La hormiga",
+       "El ratón"
+      ]
+     },
+     "OjrY4ZQrCbdo": {
+      "prompt": "¿Qué come una vaca?",
+      "answer": "Hierba",
+      "wrong": [
+       "Carne",
+       "Peces",
+       "Ratones"
+      ]
+     },
+     "FZhRP5CD4IuQ": {
+      "prompt": "¿Qué animal puede volar?",
+      "answer": "El mirlo",
+      "wrong": [
+       "El gato",
+       "La liebre",
+       "El erizo"
+      ]
+     },
+     "a6mJLH8-m19m": {
+      "prompt": "¿Qué animal es un animal salvaje?",
+      "answer": "El zorro",
+      "wrong": [
+       "La vaca",
+       "El perro",
+       "La gallina"
+      ]
+     },
+     "oMP9eGB2e8Gp": {
+      "prompt": "¿Con qué nada un pez?",
+      "answer": "Con las aletas",
+      "wrong": [
+       "Con las alas",
+       "Con las pezuñas",
+       "Con las patas"
+      ]
+     },
+     "K1RPvaKgt_lU": {
+      "prompt": "¿Qué animal tiene púas?",
+      "answer": "El erizo",
+      "wrong": [
+       "El gato",
+       "La vaca",
+       "El pato"
+      ]
+     },
+     "L6jweBYS8PN-": {
+      "prompt": "¿Qué animal nos da lana?",
+      "answer": "La oveja",
+      "wrong": [
+       "El cerdo",
+       "La gallina",
+       "La vaca"
+      ]
+     },
+     "Mm0dipjJQzP9": {
+      "prompt": "¿Dónde viven las abejas de la apicultora?",
+      "answer": "En una colmena",
+      "wrong": [
+       "En un establo",
+       "En un estanque",
+       "En un gallinero"
+      ]
+     },
+     "0tzuQM3vuZve": {
+      "prompt": "¿Cuántas estaciones tenemos?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "12"
+      ]
+     },
+     "j6fQZRZiCete": {
+      "prompt": "¿Cuándo caen las hojas de los árboles?",
+      "answer": "En otoño",
+      "wrong": [
+       "En primavera",
+       "En verano",
+       "En Pascua"
+      ]
+     },
+     "uTf3fIdxMDGi": {
+      "prompt": "¿Cuál es la estación más calurosa?",
+      "answer": "El verano",
+      "wrong": [
+       "El invierno",
+       "El otoño",
+       "La primavera"
+      ]
+     },
+     "EAX2LcDM5-nn": {
+      "prompt": "¿Qué flor es de las primeras en florecer, a veces todavía en la nieve?",
+      "answer": "La campanilla de invierno",
+      "wrong": [
+       "El girasol",
+       "La rosa",
+       "La flor de Pascua"
+      ]
+     },
+     "8-aBjUWQGb1W": {
+      "prompt": "¿Qué cae del cielo cuando hace mucho frío?",
+      "answer": "La nieve",
+      "wrong": [
+       "Hojas",
+       "Arena",
+       "Flores"
+      ]
+     },
+     "GF6Xw7EtXqhJ": {
+      "prompt": "¿Qué necesitas cuando llueve?",
+      "answer": "Un paraguas",
+      "wrong": [
+       "Gafas de sol",
+       "Un bañador",
+       "Un trineo"
+      ]
+     },
+     "F_YjbNquSo7I": {
+      "prompt": "¿Con qué se hace un muñeco de nieve?",
+      "answer": "Con nieve",
+      "wrong": [
+       "Con arena",
+       "Con tierra",
+       "Con algodón"
+      ]
+     },
+     "yDTonbOIiGMg": {
+      "prompt": "¿Cómo se llama el gran ruido durante una tormenta?",
+      "answer": "El trueno",
+      "wrong": [
+       "El relámpago",
+       "El granizo",
+       "La niebla"
+      ]
+     },
+     "vLrEsm53dPje": {
+      "prompt": "¿Qué es el granizo?",
+      "answer": "Bolitas de hielo que caen de las nubes",
+      "wrong": [
+       "Lluvia caliente",
+       "Viento fuerte",
+       "Niebla espesa"
+      ]
+     },
+     "ZSwVc7nyuxPo": {
+      "prompt": "¿Qué mantiene tus manos calientes en invierno?",
+      "answer": "Los guantes",
+      "wrong": [
+       "Las sandalias",
+       "El bañador",
+       "Un sombrero para el sol"
+      ]
+     },
+     "woo_C-uIe9Re": {
+      "prompt": "¿Cuándo se congela un charco?",
+      "answer": "Cuando hace mucho frío",
+      "wrong": [
+       "Cuando hace mucho calor",
+       "Cuando llueve",
+       "Cuando se abren las flores"
+      ]
+     },
+     "_udKDAsAQnoo": {
+      "prompt": "¿En qué estación se va en trineo?",
+      "answer": "En invierno",
+      "wrong": [
+       "En verano",
+       "En otoño",
+       "En primavera"
+      ]
+     },
+     "jNdbWghPuaIz": {
+      "prompt": "¿Con qué color del semáforo para peatones puedes cruzar?",
+      "answer": "Verde",
+      "wrong": [
+       "Rojo",
+       "Amarillo",
+       "Azul"
+      ]
+     },
+     "o74gbwYkLPut": {
+      "prompt": "¿Qué haces antes de cruzar la calle?",
+      "answer": "Me paro y miro",
+      "wrong": [
+       "Corro rápido",
+       "Camino hacia atrás",
+       "Cierro los ojos"
+      ]
+     },
+     "2hSPiJ4ldmmq": {
+      "prompt": "¿Dónde es más seguro cruzar la calle?",
+      "answer": "En el paso de cebra",
+      "wrong": [
+       "Entre coches aparcados",
+       "En una curva",
+       "Detrás de un autobús"
+      ]
+     },
+     "zAfMO1sjzU0w": {
+      "prompt": "¿De qué color es el paso de cebra en Suiza?",
+      "answer": "Amarillo",
+      "wrong": [
+       "Blanco",
+       "Rojo",
+       "Azul"
+      ]
+     },
+     "QHDDCxawt7qs": {
+      "prompt": "¿Por dónde caminas al lado de la calle?",
+      "answer": "Por la acera",
+      "wrong": [
+       "Por la calzada",
+       "Por las vías del tranvía",
+       "Por el carril bici"
+      ]
+     },
+     "-kLflCd3eAqw": {
+      "prompt": "¿Qué protege tu cabeza cuando vas en bici?",
+      "answer": "Un casco de bici",
+      "wrong": [
+       "Un gorro de lana",
+       "Unas gafas de sol",
+       "Una bufanda"
+      ]
+     },
+     "_7OKJeVZgCTf": {
+      "prompt": "¿Qué ayuda a los conductores a verte en la oscuridad?",
+      "answer": "Tiras reflectantes",
+      "wrong": [
+       "Ropa oscura",
+       "Un paraguas",
+       "Un sombrero grande"
+      ]
+     },
+     "_FrhFToMwXDs": {
+      "prompt": "¿Quién ayuda a los niños a cruzar la calle en algunos sitios?",
+      "answer": "Los patrulleros escolares",
+      "wrong": [
+       "Los carteros",
+       "Los panaderos",
+       "Los deshollinadores"
+      ]
+     },
+     "LL1DU7KstVrQ": {
+      "prompt": "¿Cuántas esquinas tiene una señal de stop?",
+      "answer": "8",
+      "wrong": [
+       "3",
+       "4",
+       "6"
+      ]
+     },
+     "9bbZyPSioi2F": {
+      "prompt": "¿Dónde puedes jugar a la pelota sin peligro?",
+      "answer": "En el parque infantil",
+      "wrong": [
+       "En la calle",
+       "En el aparcamiento",
+       "En la acera"
+      ]
+     },
+     "kq_Ka9M8yrGr": {
+      "prompt": "¿Cómo va un niño en el coche?",
+      "answer": "En una silla infantil, con el cinturón puesto",
+      "wrong": [
+       "En el regazo de alguien",
+       "En el maletero",
+       "De pie entre los asientos"
+      ]
+     },
+     "JoNmoDGQRYnp": {
+      "prompt": "¿Qué significa una luz azul intermitente con sirena?",
+      "answer": "Viene un vehículo de emergencia",
+      "wrong": [
+       "Empieza una fiesta",
+       "Se acabó el colegio",
+       "Viene el camión de los helados"
+      ]
+     },
+     "45_acIAgaduo": {
+      "prompt": "¿Qué fruta es amarilla y curva?",
+      "answer": "El plátano",
+      "wrong": [
+       "La manzana",
+       "La cereza",
+       "La uva"
+      ]
+     },
+     "PyQvFNY0tMcU": {
+      "prompt": "¿Con qué se hacen los palitos fritos que comes con kétchup?",
+      "answer": "Con patatas",
+      "wrong": [
+       "Con manzanas",
+       "Con arroz",
+       "Con zanahorias"
+      ]
+     },
+     "ai5-waizPz12": {
+      "prompt": "¿Con qué se hace el queso?",
+      "answer": "Con leche",
+      "wrong": [
+       "Con harina",
+       "Con azúcar",
+       "Con manzanas"
+      ]
+     },
+     "I9ENJsu0Rv32": {
+      "prompt": "¿Con qué se hace el pan?",
+      "answer": "Con harina",
+      "wrong": [
+       "Con queso",
+       "Con carne",
+       "Con lechuga"
+      ]
+     },
+     "aw3jQLhEbZOV": {
+      "prompt": "¿Cuál de estos es una verdura?",
+      "answer": "El puerro",
+      "wrong": [
+       "La manzana",
+       "La pera",
+       "La cereza"
+      ]
+     },
+     "6PIIGfmMsXW3": {
+      "prompt": "¿Qué se celebra el 24 y el 25 de diciembre?",
+      "answer": "La Navidad",
+      "wrong": [
+       "La Pascua",
+       "El carnaval",
+       "El 1 de agosto"
+      ]
+     },
+     "VyfdAAgSe5dg": {
+      "prompt": "¿Qué buscan los niños en Pascua?",
+      "answer": "Huevos de Pascua",
+      "wrong": [
+       "Piñas",
+       "Castañas",
+       "Bolas de nieve"
+      ]
+     },
+     "uhM2unw9jmP7": {
+      "prompt": "¿Cuándo se disfrazan muchos niños y llevan máscaras?",
+      "answer": "En carnaval",
+      "wrong": [
+       "En Navidad",
+       "En Pascua",
+       "En Año Nuevo"
+      ]
+     },
+     "gRk3OrNjhsNi": {
+      "prompt": "¿Quién visita a los niños el 6 de diciembre?",
+      "answer": "San Nicolás (Samichlaus)",
+      "wrong": [
+       "El conejo de Pascua",
+       "El ratoncito Pérez",
+       "El muñeco de nieve"
+      ]
+     },
+     "_-ZXXtN64k0b": {
+      "prompt": "¿Qué trae a menudo San Nicolás?",
+      "answer": "Nueces, mandarinas y pan de jengibre",
+      "wrong": [
+       "Huevos de Pascua",
+       "Calabazas",
+       "Helados"
+      ]
+     },
+     "C9wQDUNaGr8U": {
+      "prompt": "¿Cuántas velas tiene una corona de Adviento?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "10",
+       "24"
+      ]
+     },
+     "b8NBVxjxx462": {
+      "prompt": "¿Qué hacen los niños la noche del 1 de agosto?",
+      "answer": "Encienden farolillos de papel",
+      "wrong": [
+       "Buscan huevos de Pascua",
+       "Van en trineo",
+       "Tallan nabos"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 1 класс · Викторина 1",
+    "description": "60 вопросов для 1 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-1-1-quiz": "Викторина 1"
+    },
+    "cards": {
+     "HaxD4ZyxNUZE": {
+      "prompt": "Чем мы чувствуем запахи?",
+      "answer": "Носом",
+      "wrong": [
+       "Ушами",
+       "Языком",
+       "Руками"
+      ]
+     },
+     "WQXg0IGJ6Yy5": {
+      "prompt": "Чем мы слышим?",
+      "answer": "Ушами",
+      "wrong": [
+       "Глазами",
+       "Носом",
+       "Коленями"
+      ]
+     },
+     "1HCEIbLGZuq1": {
+      "prompt": "Чем мы пробуем, сладкое ли что-то?",
+      "answer": "Языком",
+      "wrong": [
+       "Ушами",
+       "Глазами",
+       "Волосами"
+      ]
+     },
+     "c64kJn2O5voB": {
+      "prompt": "Сколько пальцев у тебя на обеих руках вместе?",
+      "answer": "10",
+      "wrong": [
+       "5",
+       "8",
+       "12"
+      ]
+     },
+     "i77p3qsV4Mb6": {
+      "prompt": "Сколько пальцев у тебя на одной ноге?",
+      "answer": "5",
+      "wrong": [
+       "4",
+       "6",
+       "10"
+      ]
+     },
+     "plscJfSR4GYM": {
+      "prompt": "Что находится между головой и плечами?",
+      "answer": "Шея",
+      "wrong": [
+       "Колено",
+       "Живот",
+       "Ступня"
+      ]
+     },
+     "2_1T8eLyAweY": {
+      "prompt": "Где твой локоть?",
+      "answer": "На руке",
+      "wrong": [
+       "На ноге",
+       "На голове",
+       "На ступне"
+      ]
+     },
+     "uvq6YxXEQ722": {
+      "prompt": "Где твоя пятка?",
+      "answer": "На ступне",
+      "wrong": [
+       "На руке",
+       "На голове",
+       "На спине"
+      ]
+     },
+     "XK-WTGzOAT7L": {
+      "prompt": "Чем ты чувствуешь, тёплая вода или холодная?",
+      "answer": "Кожей",
+      "wrong": [
+       "Ушами",
+       "Носом",
+       "Волосами"
+      ]
+     },
+     "MF-iX1z4A8R-": {
+      "prompt": "Что на вкус сладкое?",
+      "answer": "Мёд",
+      "wrong": [
+       "Лимон",
+       "Соль",
+       "Солёный огурец"
+      ]
+     },
+     "WEQVf4J8xcto": {
+      "prompt": "Что на вкус кислое?",
+      "answer": "Лимон",
+      "wrong": [
+       "Мёд",
+       "Сахар",
+       "Банан"
+      ]
+     },
+     "0W9aCQ5AyE-9": {
+      "prompt": "Что тебе поможет, если ты плохо видишь?",
+      "answer": "Очки",
+      "wrong": [
+       "Пластырь",
+       "Шляпа",
+       "Беруши"
+      ]
+     },
+     "azfHHI17mxG7": {
+      "prompt": "Какое животное даёт нам молоко?",
+      "answer": "Корова",
+      "wrong": [
+       "Курица",
+       "Свинья",
+       "Собака"
+      ]
+     },
+     "VjAlPQT3Hi_s": {
+      "prompt": "Какое животное несёт яйца?",
+      "answer": "Курица",
+      "wrong": [
+       "Корова",
+       "Овца",
+       "Коза"
+      ]
+     },
+     "ns--l24e1jJ2": {
+      "prompt": "Сколько ног у собаки?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     "MWq3a2qoZ98r": {
+      "prompt": "Сколько ног у птицы?",
+      "answer": "2",
+      "wrong": [
+       "4",
+       "6",
+       "0"
+      ]
+     },
+     "r65ayqTHBTGJ": {
+      "prompt": "Какое животное носит свой домик на спине?",
+      "answer": "Улитка",
+      "wrong": [
+       "Червяк",
+       "Муравей",
+       "Мышь"
+      ]
+     },
+     "OjrY4ZQrCbdo": {
+      "prompt": "Что ест корова?",
+      "answer": "Траву",
+      "wrong": [
+       "Мясо",
+       "Рыбу",
+       "Мышей"
+      ]
+     },
+     "FZhRP5CD4IuQ": {
+      "prompt": "Какое животное умеет летать?",
+      "answer": "Дрозд",
+      "wrong": [
+       "Кошка",
+       "Заяц",
+       "Ёж"
+      ]
+     },
+     "a6mJLH8-m19m": {
+      "prompt": "Какое животное дикое?",
+      "answer": "Лиса",
+      "wrong": [
+       "Корова",
+       "Собака",
+       "Курица"
+      ]
+     },
+     "oMP9eGB2e8Gp": {
+      "prompt": "Чем рыба гребёт в воде?",
+      "answer": "Плавниками",
+      "wrong": [
+       "Крыльями",
+       "Копытами",
+       "Лапами"
+      ]
+     },
+     "K1RPvaKgt_lU": {
+      "prompt": "У какого животного есть иголки?",
+      "answer": "У ежа",
+      "wrong": [
+       "У кошки",
+       "У коровы",
+       "У утки"
+      ]
+     },
+     "L6jweBYS8PN-": {
+      "prompt": "Какое животное даёт нам шерсть?",
+      "answer": "Овца",
+      "wrong": [
+       "Свинья",
+       "Курица",
+       "Корова"
+      ]
+     },
+     "Mm0dipjJQzP9": {
+      "prompt": "Где живут пчёлы пчеловода?",
+      "answer": "В улье",
+      "wrong": [
+       "В конюшне",
+       "В пруду",
+       "В курятнике"
+      ]
+     },
+     "0tzuQM3vuZve": {
+      "prompt": "Сколько у нас времён года?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "12"
+      ]
+     },
+     "j6fQZRZiCete": {
+      "prompt": "Когда листья падают с деревьев?",
+      "answer": "Осенью",
+      "wrong": [
+       "Весной",
+       "Летом",
+       "На Пасху"
+      ]
+     },
+     "uTf3fIdxMDGi": {
+      "prompt": "Какое время года самое тёплое?",
+      "answer": "Лето",
+      "wrong": [
+       "Зима",
+       "Осень",
+       "Весна"
+      ]
+     },
+     "EAX2LcDM5-nn": {
+      "prompt": "Какой цветок распускается одним из первых, иногда когда ещё холодно?",
+      "answer": "Подснежник",
+      "wrong": [
+       "Подсолнух",
+       "Роза",
+       "Рождественская звезда"
+      ]
+     },
+     "8-aBjUWQGb1W": {
+      "prompt": "Что падает с неба, когда очень холодно?",
+      "answer": "Снег",
+      "wrong": [
+       "Листья",
+       "Песок",
+       "Цветы"
+      ]
+     },
+     "GF6Xw7EtXqhJ": {
+      "prompt": "Что тебе нужно, когда идёт дождь?",
+      "answer": "Зонтик",
+      "wrong": [
+       "Солнечные очки",
+       "Плавки",
+       "Санки"
+      ]
+     },
+     "F_YjbNquSo7I": {
+      "prompt": "Из чего лепят снеговика?",
+      "answer": "Из снега",
+      "wrong": [
+       "Из песка",
+       "Из земли",
+       "Из ваты"
+      ]
+     },
+     "yDTonbOIiGMg": {
+      "prompt": "Как называется громкий грохот во время грозы?",
+      "answer": "Гром",
+      "wrong": [
+       "Молния",
+       "Град",
+       "Туман"
+      ]
+     },
+     "vLrEsm53dPje": {
+      "prompt": "Что такое град?",
+      "answer": "Ледяные шарики из облаков",
+      "wrong": [
+       "Тёплый дождь",
+       "Сильный ветер",
+       "Густой туман"
+      ]
+     },
+     "ZSwVc7nyuxPo": {
+      "prompt": "Что греет твои руки зимой?",
+      "answer": "Перчатки",
+      "wrong": [
+       "Сандалии",
+       "Плавки",
+       "Панама"
+      ]
+     },
+     "woo_C-uIe9Re": {
+      "prompt": "Когда лужа замерзает?",
+      "answer": "Когда очень холодно",
+      "wrong": [
+       "Когда очень жарко",
+       "Когда идёт дождь",
+       "Когда цветут цветы"
+      ]
+     },
+     "_udKDAsAQnoo": {
+      "prompt": "В какое время года катаются на санках?",
+      "answer": "Зимой",
+      "wrong": [
+       "Летом",
+       "Осенью",
+       "Весной"
+      ]
+     },
+     "jNdbWghPuaIz": {
+      "prompt": "На какой цвет светофора для пешеходов можно идти?",
+      "answer": "Зелёный",
+      "wrong": [
+       "Красный",
+       "Жёлтый",
+       "Синий"
+      ]
+     },
+     "o74gbwYkLPut": {
+      "prompt": "Что ты делаешь, прежде чем перейти дорогу?",
+      "answer": "Останавливаюсь и смотрю",
+      "wrong": [
+       "Быстро бегу",
+       "Иду задом наперёд",
+       "Закрываю глаза"
+      ]
+     },
+     "2hSPiJ4ldmmq": {
+      "prompt": "Где безопаснее всего переходить дорогу?",
+      "answer": "На пешеходном переходе",
+      "wrong": [
+       "Между припаркованными машинами",
+       "На повороте",
+       "За автобусом"
+      ]
+     },
+     "zAfMO1sjzU0w": {
+      "prompt": "Какого цвета пешеходный переход в Швейцарии?",
+      "answer": "Жёлтого",
+      "wrong": [
+       "Белого",
+       "Красного",
+       "Синего"
+      ]
+     },
+     "QHDDCxawt7qs": {
+      "prompt": "Где ты идёшь рядом с дорогой?",
+      "answer": "По тротуару",
+      "wrong": [
+       "По проезжей части",
+       "По трамвайным рельсам",
+       "По велодорожке"
+      ]
+     },
+     "-kLflCd3eAqw": {
+      "prompt": "Что защищает твою голову, когда ты едешь на велосипеде?",
+      "answer": "Велошлем",
+      "wrong": [
+       "Шерстяная шапка",
+       "Солнечные очки",
+       "Шарф"
+      ]
+     },
+     "_7OKJeVZgCTf": {
+      "prompt": "Что помогает водителям увидеть тебя в темноте?",
+      "answer": "Светоотражающие полоски",
+      "wrong": [
+       "Тёмная одежда",
+       "Зонтик",
+       "Большая шляпа"
+      ]
+     },
+     "_FrhFToMwXDs": {
+      "prompt": "Кто в некоторых местах помогает детям перейти дорогу?",
+      "answer": "Школьные патрульные",
+      "wrong": [
+       "Почтальоны",
+       "Пекари",
+       "Трубочисты"
+      ]
+     },
+     "LL1DU7KstVrQ": {
+      "prompt": "Сколько углов у знака «Стоп»?",
+      "answer": "8",
+      "wrong": [
+       "3",
+       "4",
+       "6"
+      ]
+     },
+     "9bbZyPSioi2F": {
+      "prompt": "Где можно безопасно играть в мяч?",
+      "answer": "На детской площадке",
+      "wrong": [
+       "На дороге",
+       "На парковке",
+       "На тротуаре"
+      ]
+     },
+     "kq_Ka9M8yrGr": {
+      "prompt": "Как ребёнок едет в машине?",
+      "answer": "В детском кресле, пристёгнутый",
+      "wrong": [
+       "У кого-то на коленях",
+       "В багажнике",
+       "Стоя между сиденьями"
+      ]
+     },
+     "JoNmoDGQRYnp": {
+      "prompt": "Что значит синяя мигалка с сиреной?",
+      "answer": "Едет машина экстренной службы",
+      "wrong": [
+       "Начинается праздник",
+       "Уроки закончились",
+       "Едет фургон с мороженым"
+      ]
+     },
+     "45_acIAgaduo": {
+      "prompt": "Какой фрукт жёлтый и изогнутый?",
+      "answer": "Банан",
+      "wrong": [
+       "Яблоко",
+       "Вишня",
+       "Виноград"
+      ]
+     },
+     "PyQvFNY0tMcU": {
+      "prompt": "Из чего делают тонкие жареные палочки, которые едят с кетчупом?",
+      "answer": "Из картошки",
+      "wrong": [
+       "Из яблок",
+       "Из риса",
+       "Из моркови"
+      ]
+     },
+     "ai5-waizPz12": {
+      "prompt": "Из чего делают сыр?",
+      "answer": "Из молока",
+      "wrong": [
+       "Из муки",
+       "Из сахара",
+       "Из яблок"
+      ]
+     },
+     "I9ENJsu0Rv32": {
+      "prompt": "Из чего пекут хлеб?",
+      "answer": "Из муки",
+      "wrong": [
+       "Из сыра",
+       "Из мяса",
+       "Из салата"
+      ]
+     },
+     "aw3jQLhEbZOV": {
+      "prompt": "Что из этого овощ?",
+      "answer": "Лук-порей",
+      "wrong": [
+       "Яблоко",
+       "Груша",
+       "Вишня"
+      ]
+     },
+     "6PIIGfmMsXW3": {
+      "prompt": "Что празднуют 24 и 25 декабря?",
+      "answer": "Рождество",
+      "wrong": [
+       "Пасху",
+       "Карнавал",
+       "1 августа"
+      ]
+     },
+     "VyfdAAgSe5dg": {
+      "prompt": "Что ищут дети на Пасху?",
+      "answer": "Пасхальные яйца",
+      "wrong": [
+       "Еловые шишки",
+       "Каштаны",
+       "Снежки"
+      ]
+     },
+     "uhM2unw9jmP7": {
+      "prompt": "Когда многие дети переодеваются и надевают маски?",
+      "answer": "На карнавал",
+      "wrong": [
+       "На Рождество",
+       "На Пасху",
+       "На Новый год"
+      ]
+     },
+     "gRk3OrNjhsNi": {
+      "prompt": "Кто приходит к детям 6 декабря?",
+      "answer": "Святой Николай (Samichlaus)",
+      "wrong": [
+       "Пасхальный заяц",
+       "Зубная фея",
+       "Снеговик"
+      ]
+     },
+     "_-ZXXtN64k0b": {
+      "prompt": "Что часто приносит Святой Николай?",
+      "answer": "Орехи, мандарины и пряники",
+      "wrong": [
+       "Пасхальные яйца",
+       "Тыквы",
+       "Мороженое"
+      ]
+     },
+     "C9wQDUNaGr8U": {
+      "prompt": "Сколько свечей на адвентском венке?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "10",
+       "24"
+      ]
+     },
+     "b8NBVxjxx462": {
+      "prompt": "Что делают дети вечером 1 августа?",
+      "answer": "Зажигают бумажные фонарики",
+      "wrong": [
+       "Ищут пасхальные яйца",
+       "Катаются на санках",
+       "Вырезают узоры на репе"
+      ]
+     }
+    }
    }
   }
  }

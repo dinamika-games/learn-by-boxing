@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 6. razred · Kviz 1",
+    "description": "60 pitanja za 6. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-6-1-quiz": "Kviz 1"
+    },
+    "cards": {
+     "wvhl4Wgnpjk2": {
+      "prompt": "Koji je najveći otok na Zemlji?",
+      "answer": "Grenland",
+      "wrong": [
+       "Madagaskar",
+       "Island",
+       "Sicilija"
+      ]
+     },
+     "Z6Sqbtfjhduk": {
+      "prompt": "Koja europska zemlja na karti izgleda kao čizma?",
+      "answer": "Italija",
+      "wrong": [
+       "Španija",
+       "Grčka",
+       "Portugal"
+      ]
+     },
+     "R6R9_dEVbiKj": {
+      "prompt": "U kojoj se zemlji nalazi grad Milano?",
+      "answer": "Italija",
+      "wrong": [
+       "Francuska",
+       "Austrija",
+       "Španija"
+      ]
+     },
+     "aX8BJSpEibAZ": {
+      "prompt": "Koji je grad glavni grad Austrije?",
+      "answer": "Beč",
+      "wrong": [
+       "Salzburg",
+       "Innsbruck",
+       "Graz"
+      ]
+     },
+     "ZfzKa47h_xGI": {
+      "prompt": "Koja je najduža rijeka u Europi?",
+      "answer": "Volga",
+      "wrong": [
+       "Rajna",
+       "Dunav",
+       "Rona"
+      ]
+     },
+     "RNu3lBGasJQw": {
+      "prompt": "Koja rijeka teče kroz Pariz?",
+      "answer": "Sena",
+      "wrong": [
+       "Temza",
+       "Rona",
+       "Dunav"
+      ]
+     },
+     "mnDbuJJFykiP": {
+      "prompt": "Inn teče iz Engadine preko Dunava u koje more?",
+      "answer": "Crno more",
+      "wrong": [
+       "Sjeverno more",
+       "Sredozemno more",
+       "Baltičko more"
+      ]
+     },
+     "0klYCG5A4qI8": {
+      "prompt": "Koja je najviša planina u Alpama?",
+      "answer": "Mont Blanc",
+      "wrong": [
+       "Matterhorn",
+       "Zugspitze",
+       "Eiger"
+      ]
+     },
+     "_LGUll4EfWNG": {
+      "prompt": "Koje more leži između Europe i Afrike?",
+      "answer": "Sredozemno more",
+      "wrong": [
+       "Sjeverno more",
+       "Baltičko more",
+       "Crveno more"
+      ]
+     },
+     "fni5PoRXukf6": {
+      "prompt": "Koja je najveća pustinja u Africi?",
+      "answer": "Sahara",
+      "wrong": [
+       "Gobi",
+       "Kalahari",
+       "Atacama"
+      ]
+     },
+     "2cj4wZCpBAP9": {
+      "prompt": "Koja zemlja nije članica Europske unije?",
+      "answer": "Švicarska",
+      "wrong": [
+       "Austrija",
+       "Njemačka",
+       "Italija"
+      ]
+     },
+     "zoFeppYKSree": {
+      "prompt": "Kojom valutom ljudi plaćaju u Njemačkoj?",
+      "answer": "Euro",
+      "wrong": [
+       "Franak",
+       "Funta",
+       "Kruna"
+      ]
+     },
+     "KBBO-ipbxJ0b": {
+      "prompt": "Kakav je zglob rame, koje se može pomicati u gotovo svim smjerovima?",
+      "answer": "Kuglasti zglob",
+      "wrong": [
+       "Šarnirski zglob",
+       "Sedlasti zglob",
+       "Obrtni zglob"
+      ]
+     },
+     "SgzO9hyM3ori": {
+      "prompt": "Koliko vratnih pršljenova ima čovjek – isto koliko i žirafa?",
+      "answer": "7",
+      "wrong": [
+       "3",
+       "12",
+       "33"
+      ]
+     },
+     "PKTMEmq-WrWx": {
+      "prompt": "Koji mišić savija ruku u laktu?",
+      "answer": "Biceps",
+      "wrong": [
+       "Triceps",
+       "Mišić lista",
+       "Trbušni mišić"
+      ]
+     },
+     "Aw7B7rTpAC9Z": {
+      "prompt": "Koliko je otprilike težak mozak odrasle osobe?",
+      "answer": "Oko 1,4 kg",
+      "wrong": [
+       "Oko 100 g",
+       "Oko 5 kg",
+       "Oko 10 kg"
+      ]
+     },
+     "H45mgTFG3G1c": {
+      "prompt": "Što u zglobu drži dvije kosti zajedno?",
+      "answer": "Ligamenti",
+      "wrong": [
+       "Živci",
+       "Krvne žile",
+       "Tetive"
+      ]
+     },
+     "GSorbFM0q0Le": {
+      "prompt": "Kako se zove debeli snop živaca koji je zaštićen u kralježnici?",
+      "answer": "Leđna moždina",
+      "wrong": [
+       "Koštana srž",
+       "Ošit",
+       "Slijepo crijevo"
+      ]
+     },
+     "inqz5yaLXtzD": {
+      "prompt": "Povučeš ruku s vruće ringle i prije nego što pomisliš. Kako se to zove?",
+      "answer": "Refleks",
+      "wrong": [
+       "Upala mišića",
+       "Grč",
+       "Zijevanje"
+      ]
+     },
+     "MYHOGdynyqxO": {
+      "prompt": "Otprilike koliko mišića ima čovjek?",
+      "answer": "Više od 600",
+      "wrong": [
+       "Oko 20",
+       "Oko 60",
+       "Više od 10.000"
+      ]
+     },
+     "XjsYjAE-MJUM": {
+      "prompt": "Što radi mišić kad radi?",
+      "answer": "Steže se",
+      "wrong": [
+       "Postaje duži",
+       "Gura kost od sebe",
+       "Postaje mekan"
+      ]
+     },
+     "2CPkHFCHtJ2R": {
+      "prompt": "Zašto drhtimo kad nam je hladno?",
+      "answer": "Mišići tako stvaraju toplinu",
+      "wrong": [
+       "Kosti su smrznute",
+       "Živci zaspu",
+       "Krv postane gušća"
+      ]
+     },
+     "xgB65j3C4Zni": {
+      "prompt": "Što radi hrskavica u zglobovima?",
+      "answer": "Ublažava udarce na krajevima kostiju",
+      "wrong": [
+       "Prenosi naredbe",
+       "Pumpa krv",
+       "Boji kožu"
+      ]
+     },
+     "2oKjYHEH1yN4": {
+      "prompt": "Što se događa s kostima astronauta koji dugo borave u svemiru?",
+      "answer": "Postaju slabije",
+      "wrong": [
+       "Postaju jače",
+       "Postaju teže",
+       "Postaju deblje"
+      ]
+     },
+     "S7WWpshf9Cpl": {
+      "prompt": "Koja je vrsta energije pohranjena u napetom luku?",
+      "answer": "Elastična energija",
+      "wrong": [
+       "Toplinska energija",
+       "Svjetlosna energija",
+       "Električna energija"
+      ]
+     },
+     "DuglwiqvcVUJ": {
+      "prompt": "Koju vrstu energije ima voda u visoko položenom akumulacijskom jezeru?",
+      "answer": "Potencijalna energija",
+      "wrong": [
+       "Zvučna energija",
+       "Kemijska energija",
+       "Svjetlosna energija"
+      ]
+     },
+     "O0YhpAPIodN2": {
+      "prompt": "Kako se zove energija koja dolazi iz topline duboko u unutrašnjosti Zemlje?",
+      "answer": "Geotermalna energija",
+      "wrong": [
+       "Energija vjetra",
+       "Sunčeva energija",
+       "Nuklearna energija"
+      ]
+     },
+     "40VpAWl7AaH7": {
+      "prompt": "U kojoj se jedinici mjeri snaga električnog uređaja?",
+      "answer": "Vat",
+      "wrong": [
+       "Volt",
+       "Metar",
+       "Stupanj Celzija"
+      ]
+     },
+     "1nUYxnCRttuA": {
+      "prompt": "Kako se zove elektrana koja pumpa vodu gore u više jezero, a kasnije njome opet proizvodi struju?",
+      "answer": "Reverzibilna hidroelektrana",
+      "wrong": [
+       "Protočna hidroelektrana",
+       "Nuklearna elektrana",
+       "Solarna elektrana"
+      ]
+     },
+     "s7AQPDe_vRYt": {
+      "prompt": "Što u kući isključi struju kad je strujni krug preopterećen?",
+      "answer": "Osigurač",
+      "wrong": [
+       "Utičnica",
+       "Lampa",
+       "Prekidač za svjetlo"
+      ]
+     },
+     "EZg3pYjXC9Q5": {
+      "prompt": "Zašto su električni kablovi omotani plastikom?",
+      "answer": "Plastika ne provodi struju",
+      "wrong": [
+       "Da ljepše izgledaju",
+       "Da struja brže teče",
+       "Da budu teži"
+      ]
+     },
+     "Tll8Hmhmwaas": {
+      "prompt": "U kojoj je jedinici potrošnja struje navedena na računu za struju?",
+      "answer": "Kilovat-sati (kWh)",
+      "wrong": [
+       "Volti",
+       "Kilogrami",
+       "Litre"
+      ]
+     },
+     "he3UCRinDroa": {
+      "prompt": "Koje se gorivo koristi u nuklearnoj elektrani?",
+      "answer": "Uran",
+      "wrong": [
+       "Ugljen",
+       "Drvo",
+       "Prirodni plin"
+      ]
+     },
+     "Voi4tKh3yRjo": {
+      "prompt": "Od čega su nastali nafta, ugljen i prirodni plin?",
+      "answer": "Od biljaka i životinja od prije više miliona godina",
+      "wrong": [
+       "Od vulkanskog pepela",
+       "Od meteorita",
+       "Od otopljenog leda"
+      ]
+     },
+     "Lzqt_6K--oxw": {
+      "prompt": "Što stara žarulja osim svjetlosti uglavnom još daje?",
+      "answer": "Toplinu",
+      "wrong": [
+       "Zvuk",
+       "Magnetizam",
+       "Vodu"
+      ]
+     },
+     "7o6P9mWb_y-y": {
+      "prompt": "Koja je vrsta energije pohranjena u našoj hrani?",
+      "answer": "Kemijska energija",
+      "wrong": [
+       "Potencijalna energija",
+       "Zvučna energija",
+       "Svjetlosna energija"
+      ]
+     },
+     "XDtM8rrhX3cs": {
+      "prompt": "Otprilike kada je trajao srednji vijek?",
+      "answer": "Od oko 500. do 1500.",
+      "wrong": [
+       "Od oko 0. do 500.",
+       "Od oko 1500. do 1800.",
+       "Od oko 1800. do 2000."
+      ]
+     },
+     "sY9yYx3Kojn2": {
+      "prompt": "Kako se zvao zanatlija koji je završio izučavanje zanata i putovao od grada do grada?",
+      "answer": "Kalfa",
+      "wrong": [
+       "Šegrt",
+       "Majstor",
+       "Vitez"
+      ]
+     },
+     "dfqd3meD3vY-": {
+      "prompt": "Odakle je većina ljudi u srednjovjekovnom gradu uzimala vodu?",
+      "answer": "Iz bunara",
+      "wrong": [
+       "Iz slavine",
+       "Iz PET boca",
+       "Iz frižidera"
+      ]
+     },
+     "KUF-qjQqNuJ_": {
+      "prompt": "Gdje se u srednjovjekovnom gradu prodavala roba?",
+      "answer": "Na tržnom trgu",
+      "wrong": [
+       "U trgovačkom centru",
+       "Na internetu",
+       "Na aerodromu"
+      ]
+     },
+     "GFD1J1GGZ3Uz": {
+      "prompt": "Što su seljaci u srednjem vijeku morali davati svom gospodaru?",
+      "answer": "Dio svoje žetve",
+      "wrong": [
+       "Svoje knjige",
+       "Svoje bicikle",
+       "Baš ništa"
+      ]
+     },
+     "-lqjs1wwJT99": {
+      "prompt": "Na čemu su redovnici u ranom srednjem vijeku pisali svoje knjige?",
+      "answer": "Na pergamentu od životinjske kože",
+      "wrong": [
+       "Na plastičnoj foliji",
+       "Na aluminijskoj foliji",
+       "Na staklenim pločama"
+      ]
+     },
+     "l21-WRyI-VfV": {
+      "prompt": "Koju biljku ljudi u Europi u srednjem vijeku još nisu poznavali, jer je tek kasnije stigla iz Amerike?",
+      "answer": "Krompir",
+      "wrong": [
+       "Pšenica",
+       "Repa",
+       "Kupus"
+      ]
+     },
+     "S2fX33gZrpgl": {
+      "prompt": "Čime se u srednjem vijeku obično pravilo brašno od žita?",
+      "answer": "Mlinom na vodeni pogon",
+      "wrong": [
+       "Električnim motorom",
+       "U tvornici na paru",
+       "U pećnici"
+      ]
+     },
+     "SfnVh3B2ZUTD": {
+      "prompt": "Kako su se u srednjem vijeku zvali slobodni stanovnici koji su imali prava u svom mjestu?",
+      "answer": "Građani",
+      "wrong": [
+       "Kmetovi",
+       "Vitezovi",
+       "Redovnici"
+      ]
+     },
+     "DyikiIWkhchm": {
+      "prompt": "Što je značio tropoljni sistem srednjovjekovnih seljaka?",
+      "answer": "Svako polje odmaralo je svake treće godine",
+      "wrong": [
+       "Žetva je bila tri puta godišnje",
+       "Svaki seljak imao je samo tri polja",
+       "Oralo se s tri konja"
+      ]
+     },
+     "u_Gew65qttXN": {
+      "prompt": "Preko kojeg je prijevoja u srednjem vijeku vodio važan trgovački put iz Urija u Ticino?",
+      "answer": "Gotthard",
+      "wrong": [
+       "Veliki St. Bernard",
+       "Simplon",
+       "Julier"
+      ]
+     },
+     "tyPysYggNmBk": {
+      "prompt": "Od čega je u srednjem vijeku bila građena većina kuća običnih ljudi?",
+      "answer": "Od drveta",
+      "wrong": [
+       "Od betona",
+       "Od stakla",
+       "Od čelika"
+      ]
+     },
+     "8_SEk-eAH7Wl": {
+      "prompt": "Što je simbioza?",
+      "answer": "Dva živa bića žive zajedno i oba imaju koristi",
+      "wrong": [
+       "Jedna životinja jede drugu",
+       "Biljka raste u sjeni",
+       "Životinja spava zimski san"
+      ]
+     },
+     "bwftcMQVghxG": {
+      "prompt": "Koji plin biljke uzimaju iz zraka za fotosintezu?",
+      "answer": "Ugljen-dioksid",
+      "wrong": [
+       "Kisik",
+       "Dušik",
+       "Helij"
+      ]
+     },
+     "3zVSLJLCCdD_": {
+      "prompt": "Što osim kisika biljka proizvodi tijekom fotosinteze?",
+      "answer": "Šećer",
+      "wrong": [
+       "Kuhinjsku sol",
+       "Vapnenac",
+       "Ugljen-dioksid"
+      ]
+     },
+     "l5nlX3dFiDHP": {
+      "prompt": "Bara sa svim živim bićima, vodom i tlom je …?",
+      "answer": "ekosistem",
+      "wrong": [
+       "organ",
+       "kontinent",
+       "klimatski pojas"
+      ]
+     },
+     "OaxS2knDLnjh": {
+      "prompt": "Koja se biljka iz drugih zemalja u Švicarskoj širi kao invazivna vrsta?",
+      "answer": "Kanadska zlatnica",
+      "wrong": [
+       "Maslačak",
+       "Tratinčica",
+       "Kopriva"
+      ]
+     },
+     "6tZi1i7MjshQ": {
+      "prompt": "Zemlja je između Sunca i Mjeseca, a njezina sjena pada na Mjesec. Kako se to zove?",
+      "answer": "Pomrčina Mjeseca",
+      "wrong": [
+       "Pomrčina Sunca",
+       "Mladi mjesec",
+       "Polarna svjetlost"
+      ]
+     },
+     "9u_T-RN4hc8y": {
+      "prompt": "Kako se zove područje između Marsa i Jupitera s jako mnogo komada stijena?",
+      "answer": "Asteroidni pojas",
+      "wrong": [
+       "Mliječni put",
+       "Ozonski omotač",
+       "Sjeverni polarni krug"
+      ]
+     },
+     "W-Q6glAHhqp9": {
+      "prompt": "Koji je planet najudaljeniji od Sunca?",
+      "answer": "Neptun",
+      "wrong": [
+       "Uran",
+       "Saturn",
+       "Jupiter"
+      ]
+     },
+     "4yhVybxRSiuy": {
+      "prompt": "Što je svjetlosna godina?",
+      "answer": "Udaljenost koju svjetlost pređe za jednu godinu",
+      "wrong": [
+       "Godina s puno sunca",
+       "Sjaj zvijezde",
+       "Jedna godina na Marsu"
+      ]
+     },
+     "DvQf0LzPZJAK": {
+      "prompt": "Koje se nebesko tijelo od 2006. više ne smatra planetom, nego patuljastim planetom?",
+      "answer": "Pluton",
+      "wrong": [
+       "Merkur",
+       "Neptun",
+       "Mars"
+      ]
+     },
+     "snPqNvf_DcPk": {
+      "prompt": "Kako se zove skupina živih bića koja se mogu međusobno razmnožavati i imati zdrave mlade?",
+      "answer": "Vrsta",
+      "wrong": [
+       "Krdo",
+       "Klimatski pojas",
+       "Ekosistem"
+      ]
+     },
+     "b0Jj02InJ8mI": {
+      "prompt": "Što pomaže polarnom medvjedu da mu bude toplo na hladnoći?",
+      "answer": "Debeli sloj masti",
+      "wrong": [
+       "Velike uši",
+       "Tanka, gola koža",
+       "Puno znojenja"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 6-të · Kuiz 1",
+    "description": "60 pyetje për klasën e 6-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-6-1-quiz": "Kuiz 1"
+    },
+    "cards": {
+     "wvhl4Wgnpjk2": {
+      "prompt": "Cili është ishulli më i madh në Tokë?",
+      "answer": "Groenlanda",
+      "wrong": [
+       "Madagaskari",
+       "Islanda",
+       "Sicilia"
+      ]
+     },
+     "Z6Sqbtfjhduk": {
+      "prompt": "Cili vend evropian ka formën e një çizme në hartë?",
+      "answer": "Italia",
+      "wrong": [
+       "Spanja",
+       "Greqia",
+       "Portugalia"
+      ]
+     },
+     "R6R9_dEVbiKj": {
+      "prompt": "Në cilin vend ndodhet qyteti i Milanos?",
+      "answer": "Italia",
+      "wrong": [
+       "Franca",
+       "Austria",
+       "Spanja"
+      ]
+     },
+     "aX8BJSpEibAZ": {
+      "prompt": "Cili qytet është kryeqyteti i Austrisë?",
+      "answer": "Vjena",
+      "wrong": [
+       "Salzburgu",
+       "Innsbrucku",
+       "Graci"
+      ]
+     },
+     "ZfzKa47h_xGI": {
+      "prompt": "Cili është lumi më i gjatë në Evropë?",
+      "answer": "Vollga",
+      "wrong": [
+       "Rini",
+       "Danubi",
+       "Rona"
+      ]
+     },
+     "RNu3lBGasJQw": {
+      "prompt": "Cili lumë rrjedh nëpër Paris?",
+      "answer": "Sena",
+      "wrong": [
+       "Temza",
+       "Rona",
+       "Danubi"
+      ]
+     },
+     "mnDbuJJFykiP": {
+      "prompt": "Lumi Inn rrjedh nga Engadina dhe përmes Danubit derdhet në cilin det?",
+      "answer": "Deti i Zi",
+      "wrong": [
+       "Deti i Veriut",
+       "Deti Mesdhe",
+       "Deti Baltik"
+      ]
+     },
+     "0klYCG5A4qI8": {
+      "prompt": "Cili është mali më i lartë në Alpe?",
+      "answer": "Mont Blanc",
+      "wrong": [
+       "Matterhorn",
+       "Zugspitze",
+       "Eiger"
+      ]
+     },
+     "_LGUll4EfWNG": {
+      "prompt": "Cili det ndodhet midis Evropës dhe Afrikës?",
+      "answer": "Deti Mesdhe",
+      "wrong": [
+       "Deti i Veriut",
+       "Deti Baltik",
+       "Deti i Kuq"
+      ]
+     },
+     "fni5PoRXukf6": {
+      "prompt": "Cila është shkretëtira më e madhe në Afrikë?",
+      "answer": "Sahara",
+      "wrong": [
+       "Gobi",
+       "Kalahari",
+       "Atakama"
+      ]
+     },
+     "2cj4wZCpBAP9": {
+      "prompt": "Cili vend nuk është anëtar i Bashkimit Evropian?",
+      "answer": "Zvicra",
+      "wrong": [
+       "Austria",
+       "Gjermania",
+       "Italia"
+      ]
+     },
+     "zoFeppYKSree": {
+      "prompt": "Me cilën monedhë paguajnë njerëzit në Gjermani?",
+      "answer": "Euro",
+      "wrong": [
+       "Franga",
+       "Paundi",
+       "Korona"
+      ]
+     },
+     "KBBO-ipbxJ0b": {
+      "prompt": "Çfarë lloj nyjeje është supi, që lëviz pothuajse në çdo drejtim?",
+      "answer": "Nyje sferike",
+      "wrong": [
+       "Nyje menteshë",
+       "Nyje shalë",
+       "Nyje rrotulluese"
+      ]
+     },
+     "SgzO9hyM3ori": {
+      "prompt": "Sa rruaza qafore ka njeriu – po aq sa një gjirafë?",
+      "answer": "7",
+      "wrong": [
+       "3",
+       "12",
+       "33"
+      ]
+     },
+     "PKTMEmq-WrWx": {
+      "prompt": "Cili muskul e përkul krahun në bërryl?",
+      "answer": "Bicepsi",
+      "wrong": [
+       "Tricepsi",
+       "Muskuli i pulpës",
+       "Muskuli i barkut"
+      ]
+     },
+     "Aw7B7rTpAC9Z": {
+      "prompt": "Sa peshon afërsisht truri i një të rrituri?",
+      "answer": "Rreth 1,4 kg",
+      "wrong": [
+       "Rreth 100 g",
+       "Rreth 5 kg",
+       "Rreth 10 kg"
+      ]
+     },
+     "H45mgTFG3G1c": {
+      "prompt": "Çfarë i mban bashkë dy kockat në një nyje?",
+      "answer": "Ligamentet",
+      "wrong": [
+       "Nervat",
+       "Enët e gjakut",
+       "Tendinat"
+      ]
+     },
+     "GSorbFM0q0Le": {
+      "prompt": "Si quhet tufa e trashë e nervave që është e mbrojtur brenda shtyllës kurrizore?",
+      "answer": "Palca e shpinës",
+      "wrong": [
+       "Palca e kockave",
+       "Diafragma",
+       "Apendiksi"
+      ]
+     },
+     "inqz5yaLXtzD": {
+      "prompt": "E heq dorën nga soba e nxehtë edhe para se të mendosh. Si quhet kjo?",
+      "answer": "Refleks",
+      "wrong": [
+       "Dhimbje muskujsh",
+       "Ngërç",
+       "Gogësimë"
+      ]
+     },
+     "MYHOGdynyqxO": {
+      "prompt": "Afërsisht sa muskuj ka njeriu?",
+      "answer": "Mbi 600",
+      "wrong": [
+       "Rreth 20",
+       "Rreth 60",
+       "Mbi 10 000"
+      ]
+     },
+     "XjsYjAE-MJUM": {
+      "prompt": "Çfarë bën një muskul kur punon?",
+      "answer": "Tkurret",
+      "wrong": [
+       "Zgjatet",
+       "E shtyn kockën larg",
+       "Zbutet"
+      ]
+     },
+     "2CPkHFCHtJ2R": {
+      "prompt": "Pse dridhemi kur kemi ftohtë?",
+      "answer": "Muskujt prodhojnë kështu nxehtësi",
+      "wrong": [
+       "Kockat janë ngrirë",
+       "Nervat bien në gjumë",
+       "Gjaku bëhet më i trashë"
+      ]
+     },
+     "xgB65j3C4Zni": {
+      "prompt": "Çfarë bën kërci në nyje?",
+      "answer": "Zbut skajet e kockave",
+      "wrong": [
+       "Përcjell urdhra",
+       "Pompon gjak",
+       "I jep ngjyrë lëkurës"
+      ]
+     },
+     "2oKjYHEH1yN4": {
+      "prompt": "Çfarë ndodh me kockat e astronautëve që qëndrojnë gjatë në hapësirë?",
+      "answer": "Dobësohen",
+      "wrong": [
+       "Forcohen",
+       "Bëhen më të rënda",
+       "Bëhen më të trasha"
+      ]
+     },
+     "S7WWpshf9Cpl": {
+      "prompt": "Cila formë energjie ruhet në një hark të tendosur?",
+      "answer": "Energji elastike",
+      "wrong": [
+       "Energji termike",
+       "Energji drite",
+       "Energji elektrike"
+      ]
+     },
+     "DuglwiqvcVUJ": {
+      "prompt": "Çfarë forme energjie ka uji në një rezervuar lart në mal?",
+      "answer": "Energji potenciale",
+      "wrong": [
+       "Energji zanore",
+       "Energji kimike",
+       "Energji drite"
+      ]
+     },
+     "O0YhpAPIodN2": {
+      "prompt": "Si quhet energjia që vjen nga nxehtësia thellë brenda Tokës?",
+      "answer": "Energji gjeotermale",
+      "wrong": [
+       "Energji e erës",
+       "Energji diellore",
+       "Energji bërthamore"
+      ]
+     },
+     "40VpAWl7AaH7": {
+      "prompt": "Me cilën njësi matet fuqia e një pajisjeje elektrike?",
+      "answer": "Vat",
+      "wrong": [
+       "Volt",
+       "Metër",
+       "Gradë Celsius"
+      ]
+     },
+     "1nUYxnCRttuA": {
+      "prompt": "Si quhet centrali që e çon ujin lart në një liqen më të lartë dhe më vonë e përdor sërish për të bërë rrymë?",
+      "answer": "Hidrocentral me pompim",
+      "wrong": [
+       "Hidrocentral në rrjedhë lumi",
+       "Central bërthamor",
+       "Central diellor"
+      ]
+     },
+     "s7AQPDe_vRYt": {
+      "prompt": "Çfarë e ndërpret rrymën në shtëpi kur një qark mbingarkohet?",
+      "answer": "Siguresa",
+      "wrong": [
+       "Priza",
+       "Llamba",
+       "Çelësi i dritës"
+      ]
+     },
+     "EZg3pYjXC9Q5": {
+      "prompt": "Pse kabllot elektrike janë të veshura me plastikë?",
+      "answer": "Plastika nuk e përçon rrymën",
+      "wrong": [
+       "Që të duken më bukur",
+       "Që rryma të rrjedhë më shpejt",
+       "Që të jenë më të rënda"
+      ]
+     },
+     "Tll8Hmhmwaas": {
+      "prompt": "Me cilën njësi tregohet rryma e harxhuar në faturën e energjisë?",
+      "answer": "Kilovat-orë (kWh)",
+      "wrong": [
+       "Volt",
+       "Kilogramë",
+       "Litra"
+      ]
+     },
+     "he3UCRinDroa": {
+      "prompt": "Cila lëndë djegëse përdoret në një central bërthamor?",
+      "answer": "Uraniumi",
+      "wrong": [
+       "Qymyri",
+       "Druri",
+       "Gazi natyror"
+      ]
+     },
+     "Voi4tKh3yRjo": {
+      "prompt": "Nga çfarë janë formuar nafta, qymyri dhe gazi natyror?",
+      "answer": "Nga bimë dhe kafshë para miliona vitesh",
+      "wrong": [
+       "Nga hiri vullkanik",
+       "Nga meteoritët",
+       "Nga akulli i shkrirë"
+      ]
+     },
+     "Lzqt_6K--oxw": {
+      "prompt": "Përveç dritës, çfarë lëshon kryesisht një llambë e vjetër me fije inkandeshente?",
+      "answer": "Nxehtësi",
+      "wrong": [
+       "Zë",
+       "Magnetizëm",
+       "Ujë"
+      ]
+     },
+     "7o6P9mWb_y-y": {
+      "prompt": "Cila formë energjie ruhet në ushqimin tonë?",
+      "answer": "Energji kimike",
+      "wrong": [
+       "Energji potenciale",
+       "Energji zanore",
+       "Energji drite"
+      ]
+     },
+     "XDtM8rrhX3cs": {
+      "prompt": "Përafërsisht kur ishte Mesjeta?",
+      "answer": "Nga rreth 500 deri në 1500",
+      "wrong": [
+       "Nga rreth 0 deri në 500",
+       "Nga rreth 1500 deri në 1800",
+       "Nga rreth 1800 deri në 2000"
+      ]
+     },
+     "sY9yYx3Kojn2": {
+      "prompt": "Si quhej zejtari që e kishte mbaruar mësimin e zanatit dhe udhëtonte nga qyteti në qytet?",
+      "answer": "Kalfa",
+      "wrong": [
+       "Çirak",
+       "Mjeshtër",
+       "Kalorës"
+      ]
+     },
+     "dfqd3meD3vY-": {
+      "prompt": "Nga e merrnin ujin shumica e njerëzve në një qytet mesjetar?",
+      "answer": "Nga kroi ose pusi",
+      "wrong": [
+       "Nga rubineti",
+       "Nga shishet PET",
+       "Nga frigoriferi"
+      ]
+     },
+     "KUF-qjQqNuJ_": {
+      "prompt": "Ku shiteshin mallrat në një qytet mesjetar?",
+      "answer": "Në sheshin e pazarit",
+      "wrong": [
+       "Në qendrën tregtare",
+       "Në internet",
+       "Në aeroport"
+      ]
+     },
+     "GFD1J1GGZ3Uz": {
+      "prompt": "Çfarë duhej t'i jepnin fshatarët në Mesjetë zotit të tyre?",
+      "answer": "Një pjesë të të korrave",
+      "wrong": [
+       "Librat e tyre",
+       "Biçikletat e tyre",
+       "Asgjë fare"
+      ]
+     },
+     "-lqjs1wwJT99": {
+      "prompt": "Mbi çfarë i shkruanin murgjit librat e tyre në Mesjetën e hershme?",
+      "answer": "Mbi pergamenë prej lëkure kafshe",
+      "wrong": [
+       "Mbi film plastik",
+       "Mbi letër alumini",
+       "Mbi pllaka xhami"
+      ]
+     },
+     "l21-WRyI-VfV": {
+      "prompt": "Cilën bimë nuk e njihnin ende njerëzit në Evropë në Mesjetë, sepse erdhi më vonë nga Amerika?",
+      "answer": "Patatja",
+      "wrong": [
+       "Gruri",
+       "Rrepa",
+       "Lakra"
+      ]
+     },
+     "S2fX33gZrpgl": {
+      "prompt": "Me çfarë bluhej zakonisht drithi në Mesjetë?",
+      "answer": "Me një mulli me ujë",
+      "wrong": [
+       "Me një motor elektrik",
+       "Në një fabrikë me avull",
+       "Në furrë"
+      ]
+     },
+     "SfnVh3B2ZUTD": {
+      "prompt": "Si quheshin në Mesjetë banorët e qytetit që kishin të drejta në qytetin e tyre?",
+      "answer": "Borgjezë",
+      "wrong": [
+       "Bujkrobër",
+       "Kalorës",
+       "Murgj"
+      ]
+     },
+     "DyikiIWkhchm": {
+      "prompt": "Çfarë do të thoshte sistemi me tri fusha i fshatarëve mesjetarë?",
+      "answer": "Çdo fushë pushonte çdo të tretin vit",
+      "wrong": [
+       "Korrnin tri herë në vit",
+       "Çdo fshatar kishte vetëm tri fusha",
+       "Lëronin me tre kuaj"
+      ]
+     },
+     "u_Gew65qttXN": {
+      "prompt": "Nëpër cilën qafë mali kalonte në Mesjetë një rrugë e rëndësishme tregtare nga Uri në Ticino?",
+      "answer": "Gotthard",
+      "wrong": [
+       "Great St Bernard",
+       "Simplon",
+       "Julier"
+      ]
+     },
+     "tyPysYggNmBk": {
+      "prompt": "Prej çfarë ishin ndërtuar shumica e shtëpive të njerëzve të thjeshtë në Mesjetë?",
+      "answer": "Prej druri",
+      "wrong": [
+       "Prej betoni",
+       "Prej xhami",
+       "Prej çeliku"
+      ]
+     },
+     "8_SEk-eAH7Wl": {
+      "prompt": "Çfarë është simbioza?",
+      "answer": "Dy qenie të gjalla jetojnë bashkë dhe të dyja përfitojnë",
+      "wrong": [
+       "Një kafshë ha një tjetër",
+       "Një bimë rritet në hije",
+       "Një kafshë fle gjumë dimëror"
+      ]
+     },
+     "bwftcMQVghxG": {
+      "prompt": "Cilin gaz marrin bimët nga ajri për fotosintezën?",
+      "answer": "Dioksidin e karbonit",
+      "wrong": [
+       "Oksigjenin",
+       "Azotin",
+       "Heliumin"
+      ]
+     },
+     "3zVSLJLCCdD_": {
+      "prompt": "Përveç oksigjenit, çfarë prodhon një bimë gjatë fotosintezës?",
+      "answer": "Sheqer",
+      "wrong": [
+       "Kripë gjelle",
+       "Gur gëlqeror",
+       "Dioksid karboni"
+      ]
+     },
+     "l5nlX3dFiDHP": {
+      "prompt": "Një pellg me të gjitha qeniet e gjalla, ujin dhe tokën e tij është …?",
+      "answer": "një ekosistem",
+      "wrong": [
+       "një organ",
+       "një kontinent",
+       "një zonë klimatike"
+      ]
+     },
+     "OaxS2knDLnjh": {
+      "prompt": "Cila bimë përhapet në Zvicër si specie pushtuese e ardhur nga jashtë?",
+      "answer": "Solidago kanadeze",
+      "wrong": [
+       "Luleradhiqja",
+       "Margaritari",
+       "Hithra"
+      ]
+     },
+     "6tZi1i7MjshQ": {
+      "prompt": "Toka është midis Diellit dhe Hënës, dhe hija e saj bie mbi Hënë. Si quhet kjo?",
+      "answer": "Eklips i Hënës",
+      "wrong": [
+       "Eklips i Diellit",
+       "Hëna e re",
+       "Aurora veriore"
+      ]
+     },
+     "9u_T-RN4hc8y": {
+      "prompt": "Si quhet zona midis Marsit dhe Jupiterit me shumë e shumë copa shkëmbi?",
+      "answer": "Brezi i asteroidëve",
+      "wrong": [
+       "Rruga e Qumështit",
+       "Shtresa e ozonit",
+       "Rrethi Polar Arktik"
+      ]
+     },
+     "W-Q6glAHhqp9": {
+      "prompt": "Cili planet është më larg nga Dielli?",
+      "answer": "Neptuni",
+      "wrong": [
+       "Urani",
+       "Saturni",
+       "Jupiteri"
+      ]
+     },
+     "4yhVybxRSiuy": {
+      "prompt": "Çfarë është një vit drite?",
+      "answer": "Largësia që përshkon drita në një vit",
+      "wrong": [
+       "Një vit me shumë diell",
+       "Ndriçimi i një ylli",
+       "Një vit në Mars"
+      ]
+     },
+     "DvQf0LzPZJAK": {
+      "prompt": "Cili trup qiellor nuk llogaritet më si planet që nga viti 2006, por si planet xhuxh?",
+      "answer": "Plutoni",
+      "wrong": [
+       "Merkuri",
+       "Neptuni",
+       "Marsi"
+      ]
+     },
+     "snPqNvf_DcPk": {
+      "prompt": "Si quhet një grup qeniesh të gjalla që mund të shumohen bashkë dhe të kenë të vegjël të shëndetshëm?",
+      "answer": "Një specie",
+      "wrong": [
+       "Një tufë",
+       "Një zonë klimatike",
+       "Një ekosistem"
+      ]
+     },
+     "b0Jj02InJ8mI": {
+      "prompt": "Çfarë e ndihmon arushën polare të qëndrojë ngrohtë në të ftohtë?",
+      "answer": "Një shtresë e trashë dhjami",
+      "wrong": [
+       "Veshë të mëdhenj",
+       "Lëkurë e hollë dhe e zhveshur",
+       "Djersitja e shumtë"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 6. sınıf · Test 1",
+    "description": "Zürih kantonunda 6. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-6-1-quiz": "Test 1"
+    },
+    "cards": {
+     "wvhl4Wgnpjk2": {
+      "prompt": "Dünyanın en büyük adası hangisidir?",
+      "answer": "Grönland",
+      "wrong": [
+       "Madagaskar",
+       "İzlanda",
+       "Sicilya"
+      ]
+     },
+     "Z6Sqbtfjhduk": {
+      "prompt": "Haritada çizme şeklinde görünen Avrupa ülkesi hangisidir?",
+      "answer": "İtalya",
+      "wrong": [
+       "İspanya",
+       "Yunanistan",
+       "Portekiz"
+      ]
+     },
+     "R6R9_dEVbiKj": {
+      "prompt": "Milano şehri hangi ülkededir?",
+      "answer": "İtalya",
+      "wrong": [
+       "Fransa",
+       "Avusturya",
+       "İspanya"
+      ]
+     },
+     "aX8BJSpEibAZ": {
+      "prompt": "Avusturya'nın başkenti hangi şehirdir?",
+      "answer": "Viyana",
+      "wrong": [
+       "Salzburg",
+       "Innsbruck",
+       "Graz"
+      ]
+     },
+     "ZfzKa47h_xGI": {
+      "prompt": "Avrupa'nın en uzun nehri hangisidir?",
+      "answer": "Volga",
+      "wrong": [
+       "Ren",
+       "Tuna",
+       "Ron"
+      ]
+     },
+     "RNu3lBGasJQw": {
+      "prompt": "Paris'ten hangi nehir geçer?",
+      "answer": "Sen",
+      "wrong": [
+       "Thames",
+       "Ron",
+       "Tuna"
+      ]
+     },
+     "mnDbuJJFykiP": {
+      "prompt": "Inn Nehri Engadin'den çıkıp Tuna üzerinden hangi denize akar?",
+      "answer": "Karadeniz",
+      "wrong": [
+       "Kuzey Denizi",
+       "Akdeniz",
+       "Baltık Denizi"
+      ]
+     },
+     "0klYCG5A4qI8": {
+      "prompt": "Alplerin en yüksek dağı hangisidir?",
+      "answer": "Mont Blanc",
+      "wrong": [
+       "Matterhorn",
+       "Zugspitze",
+       "Eiger"
+      ]
+     },
+     "_LGUll4EfWNG": {
+      "prompt": "Avrupa ile Afrika arasında hangi deniz vardır?",
+      "answer": "Akdeniz",
+      "wrong": [
+       "Kuzey Denizi",
+       "Baltık Denizi",
+       "Kızıldeniz"
+      ]
+     },
+     "fni5PoRXukf6": {
+      "prompt": "Afrika'nın en büyük çölü hangisidir?",
+      "answer": "Sahra",
+      "wrong": [
+       "Gobi",
+       "Kalahari",
+       "Atacama"
+      ]
+     },
+     "2cj4wZCpBAP9": {
+      "prompt": "Hangi ülke Avrupa Birliği üyesi değildir?",
+      "answer": "İsviçre",
+      "wrong": [
+       "Avusturya",
+       "Almanya",
+       "İtalya"
+      ]
+     },
+     "zoFeppYKSree": {
+      "prompt": "Almanya'da insanlar hangi para birimiyle öder?",
+      "answer": "Euro",
+      "wrong": [
+       "Frank",
+       "Sterlin",
+       "Kron"
+      ]
+     },
+     "KBBO-ipbxJ0b": {
+      "prompt": "Neredeyse her yöne hareket edebilen omuz nasıl bir eklemdir?",
+      "answer": "Top-yuva eklemi",
+      "wrong": [
+       "Menteşe eklemi",
+       "Eyer eklemi",
+       "Dönel eklem"
+      ]
+     },
+     "SgzO9hyM3ori": {
+      "prompt": "İnsanın kaç boyun omuru vardır? Zürafayla aynı sayıda mı?",
+      "answer": "7",
+      "wrong": [
+       "3",
+       "12",
+       "33"
+      ]
+     },
+     "PKTMEmq-WrWx": {
+      "prompt": "Kolu dirsekten büken kas hangisidir?",
+      "answer": "Biseps",
+      "wrong": [
+       "Triseps",
+       "Baldır kası",
+       "Karın kası"
+      ]
+     },
+     "Aw7B7rTpAC9Z": {
+      "prompt": "Bir yetişkinin beyni yaklaşık ne kadar ağırdır?",
+      "answer": "Yaklaşık 1,4 kg",
+      "wrong": [
+       "Yaklaşık 100 g",
+       "Yaklaşık 5 kg",
+       "Yaklaşık 10 kg"
+      ]
+     },
+     "H45mgTFG3G1c": {
+      "prompt": "Bir eklemde iki kemiği bir arada tutan nedir?",
+      "answer": "Bağlar",
+      "wrong": [
+       "Sinirler",
+       "Kan damarları",
+       "Kirişler"
+      ]
+     },
+     "GSorbFM0q0Le": {
+      "prompt": "Belkemiğinin içinde korunan kalın sinir demetine ne denir?",
+      "answer": "Omurilik",
+      "wrong": [
+       "Kemik iliği",
+       "Diyafram",
+       "Kör bağırsak"
+      ]
+     },
+     "inqz5yaLXtzD": {
+      "prompt": "Daha düşünmeden elini sıcak ocaktan çekersin. Buna ne denir?",
+      "answer": "Refleks",
+      "wrong": [
+       "Kas ağrısı",
+       "Kramp",
+       "Esneme"
+      ]
+     },
+     "MYHOGdynyqxO": {
+      "prompt": "İnsanın yaklaşık kaç kası vardır?",
+      "answer": "600'den fazla",
+      "wrong": [
+       "Yaklaşık 20",
+       "Yaklaşık 60",
+       "10.000'den fazla"
+      ]
+     },
+     "XjsYjAE-MJUM": {
+      "prompt": "Bir kas çalışırken ne yapar?",
+      "answer": "Kısalır",
+      "wrong": [
+       "Uzar",
+       "Kemiği iter",
+       "Yumuşar"
+      ]
+     },
+     "2CPkHFCHtJ2R": {
+      "prompt": "Üşüdüğümüzde neden titreriz?",
+      "answer": "Kaslar böylece ısı üretir",
+      "wrong": [
+       "Kemikler donmuştur",
+       "Sinirler uykuya dalar",
+       "Kan koyulaşır"
+      ]
+     },
+     "xgB65j3C4Zni": {
+      "prompt": "Kıkırdak eklemlerde ne işe yarar?",
+      "answer": "Kemiklerin uçlarını yastık gibi korur",
+      "wrong": [
+       "Komutları iletir",
+       "Kan pompalar",
+       "Deriyi boyar"
+      ]
+     },
+     "2oKjYHEH1yN4": {
+      "prompt": "Uzayda uzun süre kalan astronotların kemiklerine ne olur?",
+      "answer": "Zayıflar",
+      "wrong": [
+       "Güçlenir",
+       "Ağırlaşır",
+       "Kalınlaşır"
+      ]
+     },
+     "S7WWpshf9Cpl": {
+      "prompt": "Gerilmiş bir yayda hangi enerji türü depolanır?",
+      "answer": "Esneklik enerjisi",
+      "wrong": [
+       "Isı enerjisi",
+       "Işık enerjisi",
+       "Elektrik enerjisi"
+      ]
+     },
+     "DuglwiqvcVUJ": {
+      "prompt": "Yüksekteki bir baraj gölünün suyunda hangi enerji türü vardır?",
+      "answer": "Potansiyel enerji",
+      "wrong": [
+       "Ses enerjisi",
+       "Kimyasal enerji",
+       "Işık enerjisi"
+      ]
+     },
+     "O0YhpAPIodN2": {
+      "prompt": "Yerin derinliklerindeki ısıdan elde edilen enerjiye ne denir?",
+      "answer": "Jeotermal enerji",
+      "wrong": [
+       "Rüzgâr enerjisi",
+       "Güneş enerjisi",
+       "Nükleer enerji"
+      ]
+     },
+     "40VpAWl7AaH7": {
+      "prompt": "Bir elektrikli aletin gücü hangi birimle ölçülür?",
+      "answer": "Watt",
+      "wrong": [
+       "Volt",
+       "Metre",
+       "Santigrat derece"
+      ]
+     },
+     "1nUYxnCRttuA": {
+      "prompt": "Suyu daha yukarıdaki bir göle çıkaran ve sonra onunla yeniden elektrik üreten santrale ne denir?",
+      "answer": "Pompaj depolamalı santral",
+      "wrong": [
+       "Nehir tipi santral",
+       "Nükleer santral",
+       "Güneş santrali"
+      ]
+     },
+     "s7AQPDe_vRYt": {
+      "prompt": "Bir devre aşırı yüklenince evde elektriği ne keser?",
+      "answer": "Sigorta",
+      "wrong": [
+       "Priz",
+       "Lamba",
+       "Işık düğmesi"
+      ]
+     },
+     "EZg3pYjXC9Q5": {
+      "prompt": "Elektrik kabloları neden plastikle kaplıdır?",
+      "answer": "Plastik elektriği iletmez",
+      "wrong": [
+       "Daha güzel görünsünler diye",
+       "Akım daha hızlı aksın diye",
+       "Daha ağır olsunlar diye"
+      ]
+     },
+     "Tll8Hmhmwaas": {
+      "prompt": "Elektrik faturasında harcanan elektrik hangi birimle yazılır?",
+      "answer": "Kilovatsaat (kWh)",
+      "wrong": [
+       "Volt",
+       "Kilogram",
+       "Litre"
+      ]
+     },
+     "he3UCRinDroa": {
+      "prompt": "Nükleer santralde hangi yakıt kullanılır?",
+      "answer": "Uranyum",
+      "wrong": [
+       "Kömür",
+       "Odun",
+       "Doğal gaz"
+      ]
+     },
+     "Voi4tKh3yRjo": {
+      "prompt": "Petrol, kömür ve doğal gaz neyden oluştu?",
+      "answer": "Milyonlarca yıl önceki bitki ve hayvanlardan",
+      "wrong": [
+       "Volkan külünden",
+       "Göktaşlarından",
+       "Erimiş buzdan"
+      ]
+     },
+     "Lzqt_6K--oxw": {
+      "prompt": "Eski tip bir ampul ışığın yanında en çok ne yayar?",
+      "answer": "Isı",
+      "wrong": [
+       "Ses",
+       "Manyetizma",
+       "Su"
+      ]
+     },
+     "7o6P9mWb_y-y": {
+      "prompt": "Yiyeceklerimizde hangi enerji türü depolanmıştır?",
+      "answer": "Kimyasal enerji",
+      "wrong": [
+       "Potansiyel enerji",
+       "Ses enerjisi",
+       "Işık enerjisi"
+      ]
+     },
+     "XDtM8rrhX3cs": {
+      "prompt": "Orta Çağ aşağı yukarı ne zamandan ne zamana kadar sürdü?",
+      "answer": "Yaklaşık 500'den 1500'e",
+      "wrong": [
+       "Yaklaşık 0'dan 500'e",
+       "Yaklaşık 1500'den 1800'e",
+       "Yaklaşık 1800'den 2000'e"
+      ]
+     },
+     "sY9yYx3Kojn2": {
+      "prompt": "Mesleğini öğrenmeyi bitirip şehir şehir gezen zanaatkâra ne denirdi?",
+      "answer": "Kalfa",
+      "wrong": [
+       "Çırak",
+       "Usta",
+       "Şövalye"
+      ]
+     },
+     "dfqd3meD3vY-": {
+      "prompt": "Orta Çağ'da bir şehirde çoğu insan suyunu nereden alırdı?",
+      "answer": "Çeşmeden ya da kuyudan",
+      "wrong": [
+       "Musluktan",
+       "PET şişelerden",
+       "Buzdolabından"
+      ]
+     },
+     "KUF-qjQqNuJ_": {
+      "prompt": "Orta Çağ'da bir şehirde mallar nerede satılırdı?",
+      "answer": "Pazar meydanında",
+      "wrong": [
+       "Alışveriş merkezinde",
+       "İnternette",
+       "Havalimanında"
+      ]
+     },
+     "GFD1J1GGZ3Uz": {
+      "prompt": "Orta Çağ'da köylüler beylerine ne vermek zorundaydı?",
+      "answer": "Hasatlarının bir kısmını",
+      "wrong": [
+       "Kitaplarını",
+       "Bisikletlerini",
+       "Hiçbir şey"
+      ]
+     },
+     "-lqjs1wwJT99": {
+      "prompt": "Erken Orta Çağ'da keşişler kitaplarını ne üzerine yazardı?",
+      "answer": "Hayvan derisinden yapılmış parşömene",
+      "wrong": [
+       "Plastik filme",
+       "Alüminyum folyoya",
+       "Cam levhalara"
+      ]
+     },
+     "l21-WRyI-VfV": {
+      "prompt": "Hangi bitkiyi Avrupa'daki insanlar Orta Çağ'da henüz tanımıyordu, çünkü o daha sonra Amerika'dan geldi?",
+      "answer": "Patates",
+      "wrong": [
+       "Buğday",
+       "Şalgam",
+       "Lahana"
+      ]
+     },
+     "S2fX33gZrpgl": {
+      "prompt": "Orta Çağ'da tahıl genellikle neyle öğütülürdü?",
+      "answer": "Su gücüyle çalışan bir değirmenle",
+      "wrong": [
+       "Bir elektrik motoruyla",
+       "Buharlı bir fabrikayla",
+       "Fırınla"
+      ]
+     },
+     "SfnVh3B2ZUTD": {
+      "prompt": "Orta Çağ'da surlarla çevrili bir yerleşimde yaşayan ve orada hakları olan insanlara ne denirdi?",
+      "answer": "Kentliler",
+      "wrong": [
+       "Serfler",
+       "Şövalyeler",
+       "Keşişler"
+      ]
+     },
+     "DyikiIWkhchm": {
+      "prompt": "Orta Çağ köylülerinin üç tarla sistemi ne demekti?",
+      "answer": "Her tarla üç yılda bir dinlendirilirdi",
+      "wrong": [
+       "Yılda üç kez hasat yapılırdı",
+       "Her köylünün yalnızca üç tarlası vardı",
+       "Üç atla toprak sürülürdü"
+      ]
+     },
+     "u_Gew65qttXN": {
+      "prompt": "Orta Çağ'da Uri'den Ticino'ya giden önemli bir ticaret yolu hangi geçitten geçerdi?",
+      "answer": "Gotthard",
+      "wrong": [
+       "Büyük St. Bernard",
+       "Simplon",
+       "Julier"
+      ]
+     },
+     "tyPysYggNmBk": {
+      "prompt": "Orta Çağ'da sıradan insanların evlerinin çoğu neyden yapılırdı?",
+      "answer": "Ahşaptan",
+      "wrong": [
+       "Betondan",
+       "Camdan",
+       "Çelikten"
+      ]
+     },
+     "8_SEk-eAH7Wl": {
+      "prompt": "Simbiyoz nedir?",
+      "answer": "İki canlı birlikte yaşar ve ikisi de yarar görür",
+      "wrong": [
+       "Bir hayvan başka bir hayvanı yer",
+       "Bir bitki gölgede büyür",
+       "Bir hayvan kış uykusuna yatar"
+      ]
+     },
+     "bwftcMQVghxG": {
+      "prompt": "Bitkiler fotosentez için havadan hangi gazı alır?",
+      "answer": "Karbondioksit",
+      "wrong": [
+       "Oksijen",
+       "Azot",
+       "Helyum"
+      ]
+     },
+     "3zVSLJLCCdD_": {
+      "prompt": "Bir bitki fotosentezde oksijenden başka ne üretir?",
+      "answer": "Şeker",
+      "wrong": [
+       "Sofra tuzu",
+       "Kireç taşı",
+       "Karbondioksit"
+      ]
+     },
+     "l5nlX3dFiDHP": {
+      "prompt": "Bütün canlıları, suyu ve toprağıyla birlikte bir gölet nedir?",
+      "answer": "Bir ekosistem",
+      "wrong": [
+       "Bir organ",
+       "Bir kıta",
+       "Bir iklim kuşağı"
+      ]
+     },
+     "OaxS2knDLnjh": {
+      "prompt": "İsviçre'de dışarıdan gelip istilacı olarak yayılan bitki hangisidir?",
+      "answer": "Kanada altınbaşağı",
+      "wrong": [
+       "Karahindiba",
+       "Papatya",
+       "Isırgan otu"
+      ]
+     },
+     "6tZi1i7MjshQ": {
+      "prompt": "Dünya, Güneş ile Ay'ın arasındadır ve gölgesi Ay'ın üstüne düşer. Buna ne denir?",
+      "answer": "Ay tutulması",
+      "wrong": [
+       "Güneş tutulması",
+       "Yeni ay",
+       "Kuzey ışıkları"
+      ]
+     },
+     "9u_T-RN4hc8y": {
+      "prompt": "Mars ile Jüpiter arasında çok sayıda kaya parçası bulunan bölgeye ne denir?",
+      "answer": "Asteroit kuşağı",
+      "wrong": [
+       "Samanyolu",
+       "Ozon tabakası",
+       "Kuzey Kutup Dairesi"
+      ]
+     },
+     "W-Q6glAHhqp9": {
+      "prompt": "Güneş'e en uzak gezegen hangisidir?",
+      "answer": "Neptün",
+      "wrong": [
+       "Uranüs",
+       "Satürn",
+       "Jüpiter"
+      ]
+     },
+     "4yhVybxRSiuy": {
+      "prompt": "Işık yılı nedir?",
+      "answer": "Işığın bir yılda aldığı yol",
+      "wrong": [
+       "Çok güneşli bir yıl",
+       "Bir yıldızın parlaklığı",
+       "Mars'ta bir yıl"
+      ]
+     },
+     "DvQf0LzPZJAK": {
+      "prompt": "Hangi gök cismi 2006'dan beri gezegen değil, cüce gezegen sayılıyor?",
+      "answer": "Plüton",
+      "wrong": [
+       "Merkür",
+       "Neptün",
+       "Mars"
+      ]
+     },
+     "snPqNvf_DcPk": {
+      "prompt": "Birbiriyle çiftleşip sağlıklı yavrular yapabilen canlılar grubuna ne denir?",
+      "answer": "Tür",
+      "wrong": [
+       "Sürü",
+       "İklim kuşağı",
+       "Ekosistem"
+      ]
+     },
+     "b0Jj02InJ8mI": {
+      "prompt": "Kutup ayısının soğukta sıcak kalmasına ne yardım eder?",
+      "answer": "Kalın bir yağ tabakası",
+      "wrong": [
+       "Büyük kulaklar",
+       "İnce, çıplak bir deri",
+       "Çok terlemek"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 6ª classe · Quiz 1",
+    "description": "60 domande per la 6ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-6-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "wvhl4Wgnpjk2": {
+      "prompt": "Qual è l'isola più grande della Terra?",
+      "answer": "La Groenlandia",
+      "wrong": [
+       "Il Madagascar",
+       "L'Islanda",
+       "La Sicilia"
+      ]
+     },
+     "Z6Sqbtfjhduk": {
+      "prompt": "Quale Paese europeo ha la forma di uno stivale sulla cartina?",
+      "answer": "L'Italia",
+      "wrong": [
+       "La Spagna",
+       "La Grecia",
+       "Il Portogallo"
+      ]
+     },
+     "R6R9_dEVbiKj": {
+      "prompt": "In quale Paese si trova la città di Milano?",
+      "answer": "L'Italia",
+      "wrong": [
+       "La Francia",
+       "L'Austria",
+       "La Spagna"
+      ]
+     },
+     "aX8BJSpEibAZ": {
+      "prompt": "Qual è la capitale dell'Austria?",
+      "answer": "Vienna",
+      "wrong": [
+       "Salisburgo",
+       "Innsbruck",
+       "Graz"
+      ]
+     },
+     "ZfzKa47h_xGI": {
+      "prompt": "Qual è il fiume più lungo d'Europa?",
+      "answer": "Il Volga",
+      "wrong": [
+       "Il Reno",
+       "Il Danubio",
+       "Il Rodano"
+      ]
+     },
+     "RNu3lBGasJQw": {
+      "prompt": "Quale fiume attraversa Parigi?",
+      "answer": "La Senna",
+      "wrong": [
+       "Il Tamigi",
+       "Il Rodano",
+       "Il Danubio"
+      ]
+     },
+     "mnDbuJJFykiP": {
+      "prompt": "L'Inn parte dall'Engadina e attraverso il Danubio arriva in quale mare?",
+      "answer": "Il Mar Nero",
+      "wrong": [
+       "Il Mare del Nord",
+       "Il Mar Mediterraneo",
+       "Il Mar Baltico"
+      ]
+     },
+     "0klYCG5A4qI8": {
+      "prompt": "Qual è la montagna più alta delle Alpi?",
+      "answer": "Il Monte Bianco",
+      "wrong": [
+       "Il Cervino",
+       "Lo Zugspitze",
+       "L'Eiger"
+      ]
+     },
+     "_LGUll4EfWNG": {
+      "prompt": "Quale mare si trova tra l'Europa e l'Africa?",
+      "answer": "Il Mar Mediterraneo",
+      "wrong": [
+       "Il Mare del Nord",
+       "Il Mar Baltico",
+       "Il Mar Rosso"
+      ]
+     },
+     "fni5PoRXukf6": {
+      "prompt": "Qual è il deserto più grande dell'Africa?",
+      "answer": "Il Sahara",
+      "wrong": [
+       "Il Gobi",
+       "Il Kalahari",
+       "L'Atacama"
+      ]
+     },
+     "2cj4wZCpBAP9": {
+      "prompt": "Quale Paese non fa parte dell'Unione europea?",
+      "answer": "La Svizzera",
+      "wrong": [
+       "L'Austria",
+       "La Germania",
+       "L'Italia"
+      ]
+     },
+     "zoFeppYKSree": {
+      "prompt": "Con quale moneta si paga in Germania?",
+      "answer": "L'euro",
+      "wrong": [
+       "Il franco",
+       "La sterlina",
+       "La corona"
+      ]
+     },
+     "KBBO-ipbxJ0b": {
+      "prompt": "Che tipo di articolazione è la spalla, che si muove in quasi tutte le direzioni?",
+      "answer": "Un'articolazione sferica",
+      "wrong": [
+       "Un'articolazione a cerniera",
+       "Un'articolazione a sella",
+       "Un'articolazione a perno"
+      ]
+     },
+     "SgzO9hyM3ori": {
+      "prompt": "Quante vertebre del collo ha una persona, tante quante una giraffa?",
+      "answer": "7",
+      "wrong": [
+       "3",
+       "12",
+       "33"
+      ]
+     },
+     "PKTMEmq-WrWx": {
+      "prompt": "Quale muscolo piega il braccio al gomito?",
+      "answer": "Il bicipite",
+      "wrong": [
+       "Il tricipite",
+       "Il polpaccio",
+       "Gli addominali"
+      ]
+     },
+     "Aw7B7rTpAC9Z": {
+      "prompt": "Quanto pesa più o meno il cervello di un adulto?",
+      "answer": "Circa 1,4 kg",
+      "wrong": [
+       "Circa 100 g",
+       "Circa 5 kg",
+       "Circa 10 kg"
+      ]
+     },
+     "H45mgTFG3G1c": {
+      "prompt": "Che cosa tiene insieme le due ossa di un'articolazione?",
+      "answer": "I legamenti",
+      "wrong": [
+       "I nervi",
+       "I vasi sanguigni",
+       "I tendini"
+      ]
+     },
+     "GSorbFM0q0Le": {
+      "prompt": "Come si chiama il grosso fascio di nervi protetto dentro la colonna vertebrale?",
+      "answer": "Il midollo spinale",
+      "wrong": [
+       "Il midollo osseo",
+       "Il diaframma",
+       "L'appendice"
+      ]
+     },
+     "inqz5yaLXtzD": {
+      "prompt": "Togli la mano dalla piastra calda prima ancora di pensarci. Come si chiama?",
+      "answer": "Un riflesso",
+      "wrong": [
+       "Il mal di muscoli",
+       "Un crampo",
+       "Uno sbadiglio"
+      ]
+     },
+     "MYHOGdynyqxO": {
+      "prompt": "Quanti muscoli ha più o meno una persona?",
+      "answer": "Più di 600",
+      "wrong": [
+       "Circa 20",
+       "Circa 60",
+       "Più di 10 000"
+      ]
+     },
+     "XjsYjAE-MJUM": {
+      "prompt": "Che cosa fa un muscolo quando lavora?",
+      "answer": "Si contrae",
+      "wrong": [
+       "Si allunga",
+       "Spinge via l'osso",
+       "Diventa molle"
+      ]
+     },
+     "2CPkHFCHtJ2R": {
+      "prompt": "Perché tremiamo quando abbiamo freddo?",
+      "answer": "Così i muscoli producono calore",
+      "wrong": [
+       "Le ossa sono congelate",
+       "I nervi si addormentano",
+       "Il sangue diventa più denso"
+      ]
+     },
+     "xgB65j3C4Zni": {
+      "prompt": "A che cosa serve la cartilagine nelle articolazioni?",
+      "answer": "Ammortizza le estremità delle ossa",
+      "wrong": [
+       "Trasmette i comandi",
+       "Pompa il sangue",
+       "Colora la pelle"
+      ]
+     },
+     "2oKjYHEH1yN4": {
+      "prompt": "Che cosa succede alle ossa degli astronauti che restano a lungo nello spazio?",
+      "answer": "Si indeboliscono",
+      "wrong": [
+       "Diventano più forti",
+       "Diventano più pesanti",
+       "Diventano più spesse"
+      ]
+     },
+     "S7WWpshf9Cpl": {
+      "prompt": "Quale forma di energia c'è in un arco teso?",
+      "answer": "L'energia elastica",
+      "wrong": [
+       "L'energia termica",
+       "L'energia luminosa",
+       "L'energia elettrica"
+      ]
+     },
+     "DuglwiqvcVUJ": {
+      "prompt": "Quale forma di energia ha l'acqua in un bacino di montagna in alto?",
+      "answer": "L'energia potenziale",
+      "wrong": [
+       "L'energia sonora",
+       "L'energia chimica",
+       "L'energia luminosa"
+      ]
+     },
+     "O0YhpAPIodN2": {
+      "prompt": "Come si chiama l'energia che viene dal calore nelle profondità della Terra?",
+      "answer": "L'energia geotermica",
+      "wrong": [
+       "L'energia eolica",
+       "L'energia solare",
+       "L'energia nucleare"
+      ]
+     },
+     "40VpAWl7AaH7": {
+      "prompt": "In quale unità si misura la potenza di un apparecchio elettrico?",
+      "answer": "Watt",
+      "wrong": [
+       "Volt",
+       "Metro",
+       "Grado Celsius"
+      ]
+     },
+     "1nUYxnCRttuA": {
+      "prompt": "Come si chiama una centrale che porta l'acqua su in un lago più alto e più tardi la usa per fare di nuovo corrente?",
+      "answer": "Centrale di pompaggio",
+      "wrong": [
+       "Centrale ad acqua fluente",
+       "Centrale nucleare",
+       "Centrale solare"
+      ]
+     },
+     "s7AQPDe_vRYt": {
+      "prompt": "Che cosa toglie la corrente in casa quando un circuito è sovraccarico?",
+      "answer": "Il fusibile",
+      "wrong": [
+       "La presa",
+       "La lampada",
+       "L'interruttore della luce"
+      ]
+     },
+     "EZg3pYjXC9Q5": {
+      "prompt": "Perché i cavi elettrici sono ricoperti di plastica?",
+      "answer": "La plastica non conduce la corrente",
+      "wrong": [
+       "Per essere più belli",
+       "Perché la corrente scorra più veloce",
+       "Per essere più pesanti"
+      ]
+     },
+     "Tll8Hmhmwaas": {
+      "prompt": "In quale unità è indicata la corrente consumata sulla fattura dell'elettricità?",
+      "answer": "Chilowattora (kWh)",
+      "wrong": [
+       "Volt",
+       "Chilogrammi",
+       "Litri"
+      ]
+     },
+     "he3UCRinDroa": {
+      "prompt": "Quale combustibile si usa in una centrale nucleare?",
+      "answer": "L'uranio",
+      "wrong": [
+       "Il carbone",
+       "La legna",
+       "Il gas naturale"
+      ]
+     },
+     "Voi4tKh3yRjo": {
+      "prompt": "Da che cosa si sono formati petrolio, carbone e gas naturale?",
+      "answer": "Da piante e animali di milioni di anni fa",
+      "wrong": [
+       "Da cenere vulcanica",
+       "Da meteoriti",
+       "Da ghiaccio sciolto"
+      ]
+     },
+     "Lzqt_6K--oxw": {
+      "prompt": "Oltre alla luce, che cosa emette soprattutto una vecchia lampadina a incandescenza?",
+      "answer": "Calore",
+      "wrong": [
+       "Suono",
+       "Magnetismo",
+       "Acqua"
+      ]
+     },
+     "7o6P9mWb_y-y": {
+      "prompt": "Quale forma di energia è contenuta nel nostro cibo?",
+      "answer": "L'energia chimica",
+      "wrong": [
+       "L'energia potenziale",
+       "L'energia sonora",
+       "L'energia luminosa"
+      ]
+     },
+     "XDtM8rrhX3cs": {
+      "prompt": "Più o meno quando c'è stato il Medioevo?",
+      "answer": "Dal 500 al 1500 circa",
+      "wrong": [
+       "Dallo 0 al 500 circa",
+       "Dal 1500 al 1800 circa",
+       "Dal 1800 al 2000 circa"
+      ]
+     },
+     "sY9yYx3Kojn2": {
+      "prompt": "Come si chiamava un artigiano che aveva finito l'apprendistato e girava di città in città?",
+      "answer": "Il lavorante",
+      "wrong": [
+       "L'apprendista",
+       "Il maestro",
+       "Il cavaliere"
+      ]
+     },
+     "dfqd3meD3vY-": {
+      "prompt": "Dove prendeva l'acqua la maggior parte della gente in una città medievale?",
+      "answer": "Alla fontana o al pozzo",
+      "wrong": [
+       "Dal rubinetto",
+       "Da bottiglie in PET",
+       "Dal frigorifero"
+      ]
+     },
+     "KUF-qjQqNuJ_": {
+      "prompt": "Dove si vendevano le merci in una città medievale?",
+      "answer": "In piazza del mercato",
+      "wrong": [
+       "Al centro commerciale",
+       "Su Internet",
+       "All'aeroporto"
+      ]
+     },
+     "GFD1J1GGZ3Uz": {
+      "prompt": "Che cosa dovevano dare al loro signore i contadini nel Medioevo?",
+      "answer": "Una parte del raccolto",
+      "wrong": [
+       "I loro libri",
+       "Le loro biciclette",
+       "Niente di niente"
+      ]
+     },
+     "-lqjs1wwJT99": {
+      "prompt": "Su che cosa scrivevano i loro libri i monaci dell'alto Medioevo?",
+      "answer": "Su pergamena fatta di pelle di animale",
+      "wrong": [
+       "Su pellicola di plastica",
+       "Su carta stagnola",
+       "Su lastre di vetro"
+      ]
+     },
+     "l21-WRyI-VfV": {
+      "prompt": "Quale pianta in Europa non si conosceva ancora nel Medioevo, perché è arrivata solo più tardi dall'America?",
+      "answer": "La patata",
+      "wrong": [
+       "Il frumento",
+       "La rapa",
+       "Il cavolo"
+      ]
+     },
+     "S2fX33gZrpgl": {
+      "prompt": "Con che cosa si macinava di solito il grano nel Medioevo?",
+      "answer": "Con un mulino ad acqua",
+      "wrong": [
+       "Con un motore elettrico",
+       "Con una fabbrica a vapore",
+       "Con il forno"
+      ]
+     },
+     "SfnVh3B2ZUTD": {
+      "prompt": "Come si chiamavano nel Medioevo gli abitanti che avevano dei diritti nella loro città?",
+      "answer": "I borghesi",
+      "wrong": [
+       "I servi della gleba",
+       "I cavalieri",
+       "I monaci"
+      ]
+     },
+     "DyikiIWkhchm": {
+      "prompt": "Che cosa voleva dire la rotazione triennale dei contadini medievali?",
+      "answer": "Ogni campo riposava un anno su tre",
+      "wrong": [
+       "Si raccoglieva tre volte all'anno",
+       "Ogni contadino aveva solo tre campi",
+       "Si arava con tre cavalli"
+      ]
+     },
+     "u_Gew65qttXN": {
+      "prompt": "Quale passo portava nel Medioevo un'importante via commerciale da Uri al Ticino?",
+      "answer": "Il San Gottardo",
+      "wrong": [
+       "Il Gran San Bernardo",
+       "Il Sempione",
+       "Il Giulia"
+      ]
+     },
+     "tyPysYggNmBk": {
+      "prompt": "Di che cosa erano fatte nel Medioevo le case della maggior parte della gente comune?",
+      "answer": "Di legno",
+      "wrong": [
+       "Di cemento",
+       "Di vetro",
+       "Di acciaio"
+      ]
+     },
+     "8_SEk-eAH7Wl": {
+      "prompt": "Che cos'è la simbiosi?",
+      "answer": "Due esseri viventi vivono insieme ed entrambi ci guadagnano",
+      "wrong": [
+       "Un animale ne mangia un altro",
+       "Una pianta cresce all'ombra",
+       "Un animale va in letargo"
+      ]
+     },
+     "bwftcMQVghxG": {
+      "prompt": "Quale gas prendono le piante dall'aria per la fotosintesi?",
+      "answer": "L'anidride carbonica",
+      "wrong": [
+       "L'ossigeno",
+       "L'azoto",
+       "L'elio"
+      ]
+     },
+     "3zVSLJLCCdD_": {
+      "prompt": "Oltre all'ossigeno, che cosa produce una pianta durante la fotosintesi?",
+      "answer": "Zucchero",
+      "wrong": [
+       "Sale da cucina",
+       "Calcare",
+       "Anidride carbonica"
+      ]
+     },
+     "l5nlX3dFiDHP": {
+      "prompt": "Uno stagno con tutti i suoi esseri viventi, la sua acqua e il suo fondo è …?",
+      "answer": "un ecosistema",
+      "wrong": [
+       "un organo",
+       "un continente",
+       "una zona climatica"
+      ]
+     },
+     "OaxS2knDLnjh": {
+      "prompt": "Quale pianta venuta dall'estero si diffonde in Svizzera come specie invasiva?",
+      "answer": "La verga d'oro del Canada",
+      "wrong": [
+       "Il dente di leone",
+       "La margheritina",
+       "L'ortica"
+      ]
+     },
+     "6tZi1i7MjshQ": {
+      "prompt": "La Terra si trova tra il Sole e la Luna, e la sua ombra cade sulla Luna. Come si chiama?",
+      "answer": "Eclissi di Luna",
+      "wrong": [
+       "Eclissi di Sole",
+       "Luna nuova",
+       "Aurora boreale"
+      ]
+     },
+     "9u_T-RN4hc8y": {
+      "prompt": "Come si chiama la zona tra Marte e Giove con tantissimi blocchi di roccia?",
+      "answer": "La fascia degli asteroidi",
+      "wrong": [
+       "La Via Lattea",
+       "Lo strato di ozono",
+       "Il Circolo polare artico"
+      ]
+     },
+     "W-Q6glAHhqp9": {
+      "prompt": "Quale pianeta è il più lontano dal Sole?",
+      "answer": "Nettuno",
+      "wrong": [
+       "Urano",
+       "Saturno",
+       "Giove"
+      ]
+     },
+     "4yhVybxRSiuy": {
+      "prompt": "Che cos'è un anno luce?",
+      "answer": "La distanza che la luce percorre in un anno",
+      "wrong": [
+       "Un anno con tanto sole",
+       "La luminosità di una stella",
+       "Un anno su Marte"
+      ]
+     },
+     "DvQf0LzPZJAK": {
+      "prompt": "Quale corpo celeste dal 2006 non conta più come pianeta, ma come pianeta nano?",
+      "answer": "Plutone",
+      "wrong": [
+       "Mercurio",
+       "Nettuno",
+       "Marte"
+      ]
+     },
+     "snPqNvf_DcPk": {
+      "prompt": "Come si chiama un gruppo di esseri viventi che possono riprodursi tra loro e avere piccoli sani?",
+      "answer": "Una specie",
+      "wrong": [
+       "Una mandria",
+       "Una zona climatica",
+       "Un ecosistema"
+      ]
+     },
+     "b0Jj02InJ8mI": {
+      "prompt": "Che cosa aiuta l'orso polare a stare al caldo nel freddo?",
+      "answer": "Uno spesso strato di grasso",
+      "wrong": [
+       "Orecchie grandi",
+       "Una pelle sottile e nuda",
+       "Sudare tanto"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 6.º curso · Quiz 1",
+    "description": "60 preguntas para el 6.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-6-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "wvhl4Wgnpjk2": {
+      "prompt": "¿Cuál es la isla más grande de la Tierra?",
+      "answer": "Groenlandia",
+      "wrong": [
+       "Madagascar",
+       "Islandia",
+       "Sicilia"
+      ]
+     },
+     "Z6Sqbtfjhduk": {
+      "prompt": "¿Qué país de Europa tiene forma de bota en el mapa?",
+      "answer": "Italia",
+      "wrong": [
+       "España",
+       "Grecia",
+       "Portugal"
+      ]
+     },
+     "R6R9_dEVbiKj": {
+      "prompt": "¿En qué país está la ciudad de Milán?",
+      "answer": "Italia",
+      "wrong": [
+       "Francia",
+       "Austria",
+       "España"
+      ]
+     },
+     "aX8BJSpEibAZ": {
+      "prompt": "¿Qué ciudad es la capital de Austria?",
+      "answer": "Viena",
+      "wrong": [
+       "Salzburgo",
+       "Innsbruck",
+       "Graz"
+      ]
+     },
+     "ZfzKa47h_xGI": {
+      "prompt": "¿Cuál es el río más largo de Europa?",
+      "answer": "El Volga",
+      "wrong": [
+       "El Rin",
+       "El Danubio",
+       "El Ródano"
+      ]
+     },
+     "RNu3lBGasJQw": {
+      "prompt": "¿Qué río pasa por París?",
+      "answer": "El Sena",
+      "wrong": [
+       "El Támesis",
+       "El Ródano",
+       "El Danubio"
+      ]
+     },
+     "mnDbuJJFykiP": {
+      "prompt": "El Inn sale de la Engadina y, a través del Danubio, ¿a qué mar llega?",
+      "answer": "Al mar Negro",
+      "wrong": [
+       "Al mar del Norte",
+       "Al mar Mediterráneo",
+       "Al mar Báltico"
+      ]
+     },
+     "0klYCG5A4qI8": {
+      "prompt": "¿Cuál es la montaña más alta de los Alpes?",
+      "answer": "El Mont Blanc",
+      "wrong": [
+       "El Cervino",
+       "El Zugspitze",
+       "El Eiger"
+      ]
+     },
+     "_LGUll4EfWNG": {
+      "prompt": "¿Qué mar está entre Europa y África?",
+      "answer": "El mar Mediterráneo",
+      "wrong": [
+       "El mar del Norte",
+       "El mar Báltico",
+       "El mar Rojo"
+      ]
+     },
+     "fni5PoRXukf6": {
+      "prompt": "¿Cuál es el desierto más grande de África?",
+      "answer": "El Sahara",
+      "wrong": [
+       "El Gobi",
+       "El Kalahari",
+       "El Atacama"
+      ]
+     },
+     "2cj4wZCpBAP9": {
+      "prompt": "¿Qué país no es miembro de la Unión Europea?",
+      "answer": "Suiza",
+      "wrong": [
+       "Austria",
+       "Alemania",
+       "Italia"
+      ]
+     },
+     "zoFeppYKSree": {
+      "prompt": "¿Con qué moneda se paga en Alemania?",
+      "answer": "El euro",
+      "wrong": [
+       "El franco",
+       "La libra",
+       "La corona"
+      ]
+     },
+     "KBBO-ipbxJ0b": {
+      "prompt": "¿Qué tipo de articulación es el hombro, que se puede mover en casi todas las direcciones?",
+      "answer": "Una articulación esférica",
+      "wrong": [
+       "Una bisagra",
+       "Una articulación en silla de montar",
+       "Un pivote"
+      ]
+     },
+     "SgzO9hyM3ori": {
+      "prompt": "¿Cuántas vértebras en el cuello tiene una persona, las mismas que una jirafa?",
+      "answer": "7",
+      "wrong": [
+       "3",
+       "12",
+       "33"
+      ]
+     },
+     "PKTMEmq-WrWx": {
+      "prompt": "¿Qué músculo dobla el brazo por el codo?",
+      "answer": "El bíceps",
+      "wrong": [
+       "El tríceps",
+       "El gemelo",
+       "Los abdominales"
+      ]
+     },
+     "Aw7B7rTpAC9Z": {
+      "prompt": "¿Cuánto pesa más o menos el cerebro de un adulto?",
+      "answer": "Unos 1,4 kg",
+      "wrong": [
+       "Unos 100 g",
+       "Unos 5 kg",
+       "Unos 10 kg"
+      ]
+     },
+     "H45mgTFG3G1c": {
+      "prompt": "¿Qué mantiene unidos los dos huesos en una articulación?",
+      "answer": "Los ligamentos",
+      "wrong": [
+       "Los nervios",
+       "Los vasos sanguíneos",
+       "Los tendones"
+      ]
+     },
+     "GSorbFM0q0Le": {
+      "prompt": "¿Cómo se llama el grueso cordón de nervios que está protegido dentro de la columna vertebral?",
+      "answer": "La médula espinal",
+      "wrong": [
+       "La médula ósea",
+       "El diafragma",
+       "El apéndice"
+      ]
+     },
+     "inqz5yaLXtzD": {
+      "prompt": "Quitas la mano de la placa caliente antes incluso de pensarlo. ¿Cómo se llama esto?",
+      "answer": "Un reflejo",
+      "wrong": [
+       "Agujetas",
+       "Un calambre",
+       "Un bostezo"
+      ]
+     },
+     "MYHOGdynyqxO": {
+      "prompt": "¿Más o menos cuántos músculos tiene una persona?",
+      "answer": "Más de 600",
+      "wrong": [
+       "Unos 20",
+       "Unos 60",
+       "Más de 10 000"
+      ]
+     },
+     "XjsYjAE-MJUM": {
+      "prompt": "¿Qué hace un músculo cuando trabaja?",
+      "answer": "Se contrae",
+      "wrong": [
+       "Se alarga",
+       "Empuja el hueso hacia fuera",
+       "Se pone blando"
+      ]
+     },
+     "2CPkHFCHtJ2R": {
+      "prompt": "¿Por qué temblamos cuando tenemos frío?",
+      "answer": "Así los músculos producen calor",
+      "wrong": [
+       "Los huesos están congelados",
+       "Los nervios se duermen",
+       "La sangre se vuelve más espesa"
+      ]
+     },
+     "xgB65j3C4Zni": {
+      "prompt": "¿Qué hace el cartílago en las articulaciones?",
+      "answer": "Amortigua las puntas de los huesos",
+      "wrong": [
+       "Transmite órdenes",
+       "Bombea sangre",
+       "Da color a la piel"
+      ]
+     },
+     "2oKjYHEH1yN4": {
+      "prompt": "¿Qué les pasa a los huesos de los astronautas que pasan mucho tiempo en el espacio?",
+      "answer": "Se vuelven más débiles",
+      "wrong": [
+       "Se vuelven más fuertes",
+       "Se vuelven más pesados",
+       "Se vuelven más gruesos"
+      ]
+     },
+     "S7WWpshf9Cpl": {
+      "prompt": "¿Qué forma de energía hay en un arco tensado?",
+      "answer": "Energía elástica",
+      "wrong": [
+       "Energía térmica",
+       "Energía luminosa",
+       "Energía eléctrica"
+      ]
+     },
+     "DuglwiqvcVUJ": {
+      "prompt": "¿Qué forma de energía tiene el agua de un embalse situado en lo alto?",
+      "answer": "Energía potencial",
+      "wrong": [
+       "Energía sonora",
+       "Energía química",
+       "Energía luminosa"
+      ]
+     },
+     "O0YhpAPIodN2": {
+      "prompt": "¿Cómo se llama la energía que se saca del calor del interior profundo de la Tierra?",
+      "answer": "Energía geotérmica",
+      "wrong": [
+       "Energía eólica",
+       "Energía solar",
+       "Energía nuclear"
+      ]
+     },
+     "40VpAWl7AaH7": {
+      "prompt": "¿En qué unidad se mide la potencia de un aparato eléctrico?",
+      "answer": "Vatio",
+      "wrong": [
+       "Voltio",
+       "Metro",
+       "Grado Celsius"
+      ]
+     },
+     "1nUYxnCRttuA": {
+      "prompt": "¿Cómo se llama la central que sube agua a un lago más alto y luego la usa para volver a producir electricidad?",
+      "answer": "Central de bombeo",
+      "wrong": [
+       "Central de agua fluyente",
+       "Central nuclear",
+       "Central solar"
+      ]
+     },
+     "s7AQPDe_vRYt": {
+      "prompt": "¿Qué corta la corriente en una casa cuando un circuito está sobrecargado?",
+      "answer": "El fusible",
+      "wrong": [
+       "El enchufe",
+       "La lámpara",
+       "El interruptor de la luz"
+      ]
+     },
+     "EZg3pYjXC9Q5": {
+      "prompt": "¿Por qué los cables eléctricos están cubiertos de plástico?",
+      "answer": "El plástico no conduce la electricidad",
+      "wrong": [
+       "Para que se vean más bonitos",
+       "Para que la corriente vaya más rápido",
+       "Para que pesen más"
+      ]
+     },
+     "Tll8Hmhmwaas": {
+      "prompt": "¿En qué unidad aparece la electricidad gastada en la factura de la luz?",
+      "answer": "Kilovatios hora (kWh)",
+      "wrong": [
+       "Voltios",
+       "Kilogramos",
+       "Litros"
+      ]
+     },
+     "he3UCRinDroa": {
+      "prompt": "¿Qué combustible se usa en una central nuclear?",
+      "answer": "Uranio",
+      "wrong": [
+       "Carbón",
+       "Madera",
+       "Gas natural"
+      ]
+     },
+     "Voi4tKh3yRjo": {
+      "prompt": "¿De qué se formaron el petróleo, el carbón y el gas natural?",
+      "answer": "De plantas y animales de hace millones de años",
+      "wrong": [
+       "De ceniza volcánica",
+       "De meteoritos",
+       "De hielo derretido"
+      ]
+     },
+     "Lzqt_6K--oxw": {
+      "prompt": "Además de luz, ¿qué desprende sobre todo una bombilla antigua de filamento?",
+      "answer": "Calor",
+      "wrong": [
+       "Sonido",
+       "Magnetismo",
+       "Agua"
+      ]
+     },
+     "7o6P9mWb_y-y": {
+      "prompt": "¿Qué forma de energía hay en nuestra comida?",
+      "answer": "Energía química",
+      "wrong": [
+       "Energía potencial",
+       "Energía sonora",
+       "Energía luminosa"
+      ]
+     },
+     "XDtM8rrhX3cs": {
+      "prompt": "¿Más o menos de cuándo a cuándo duró la Edad Media?",
+      "answer": "De hacia el 500 al 1500",
+      "wrong": [
+       "De hacia el 0 al 500",
+       "De hacia el 1500 al 1800",
+       "De hacia el 1800 al 2000"
+      ]
+     },
+     "sY9yYx3Kojn2": {
+      "prompt": "¿Cómo se llamaba el artesano que había terminado su aprendizaje y viajaba de ciudad en ciudad?",
+      "answer": "Oficial",
+      "wrong": [
+       "Aprendiz",
+       "Maestro",
+       "Caballero"
+      ]
+     },
+     "dfqd3meD3vY-": {
+      "prompt": "¿De dónde sacaba el agua la mayoría de la gente en una ciudad medieval?",
+      "answer": "De la fuente o el pozo",
+      "wrong": [
+       "Del grifo",
+       "De botellas de PET",
+       "De la nevera"
+      ]
+     },
+     "KUF-qjQqNuJ_": {
+      "prompt": "¿Dónde se vendían las mercancías en una ciudad medieval?",
+      "answer": "En la plaza del mercado",
+      "wrong": [
+       "En el centro comercial",
+       "En internet",
+       "En el aeropuerto"
+      ]
+     },
+     "GFD1J1GGZ3Uz": {
+      "prompt": "¿Qué tenían que dar los campesinos de la Edad Media a su señor?",
+      "answer": "Parte de su cosecha",
+      "wrong": [
+       "Sus libros",
+       "Sus bicicletas",
+       "Nada de nada"
+      ]
+     },
+     "-lqjs1wwJT99": {
+      "prompt": "¿Sobre qué escribían sus libros los monjes a principios de la Edad Media?",
+      "answer": "Pergamino hecho de piel de animal",
+      "wrong": [
+       "Película de plástico",
+       "Papel de aluminio",
+       "Placas de vidrio"
+      ]
+     },
+     "l21-WRyI-VfV": {
+      "prompt": "¿Qué planta no conocían todavía los europeos en la Edad Media, porque llegó más tarde de América?",
+      "answer": "La patata",
+      "wrong": [
+       "El trigo",
+       "El nabo",
+       "La col"
+      ]
+     },
+     "S2fX33gZrpgl": {
+      "prompt": "¿Con qué se molía normalmente el grano en la Edad Media?",
+      "answer": "Con un molino de agua",
+      "wrong": [
+       "Con un motor eléctrico",
+       "En una fábrica de vapor",
+       "En el horno"
+      ]
+     },
+     "SfnVh3B2ZUTD": {
+      "prompt": "¿Cómo se llamaba en la Edad Media a los habitantes con derechos en su ciudad?",
+      "answer": "Burgueses",
+      "wrong": [
+       "Siervos",
+       "Caballeros",
+       "Monjes"
+      ]
+     },
+     "DyikiIWkhchm": {
+      "prompt": "¿Qué significaba el sistema de tres campos de los campesinos medievales?",
+      "answer": "Cada campo descansaba un año de cada tres",
+      "wrong": [
+       "Cosechaban tres veces al año",
+       "Cada campesino tenía solo tres campos",
+       "Araban con tres caballos"
+      ]
+     },
+     "u_Gew65qttXN": {
+      "prompt": "¿Por qué puerto de montaña pasaba en la Edad Media una ruta comercial importante de Uri al Ticino?",
+      "answer": "El Gotthard",
+      "wrong": [
+       "El Gran San Bernardo",
+       "El Simplon",
+       "El Julier"
+      ]
+     },
+     "tyPysYggNmBk": {
+      "prompt": "¿De qué estaban hechas casi todas las casas de la gente sencilla en la Edad Media?",
+      "answer": "De madera",
+      "wrong": [
+       "De hormigón",
+       "De vidrio",
+       "De acero"
+      ]
+     },
+     "8_SEk-eAH7Wl": {
+      "prompt": "¿Qué es una simbiosis?",
+      "answer": "Dos seres vivos viven juntos y los dos salen ganando",
+      "wrong": [
+       "Un animal se come a otro",
+       "Una planta crece a la sombra",
+       "Un animal hiberna"
+      ]
+     },
+     "bwftcMQVghxG": {
+      "prompt": "¿Qué gas toman las plantas del aire para la fotosíntesis?",
+      "answer": "Dióxido de carbono",
+      "wrong": [
+       "Oxígeno",
+       "Nitrógeno",
+       "Helio"
+      ]
+     },
+     "3zVSLJLCCdD_": {
+      "prompt": "Además de oxígeno, ¿qué produce una planta en la fotosíntesis?",
+      "answer": "Azúcar",
+      "wrong": [
+       "Sal de cocina",
+       "Caliza",
+       "Dióxido de carbono"
+      ]
+     },
+     "l5nlX3dFiDHP": {
+      "prompt": "Un estanque con todos sus seres vivos, su agua y su suelo es …?",
+      "answer": "un ecosistema",
+      "wrong": [
+       "un órgano",
+       "un continente",
+       "una zona climática"
+      ]
+     },
+     "OaxS2knDLnjh": {
+      "prompt": "¿Qué planta se extiende en Suiza como especie invasora venida de fuera?",
+      "answer": "La vara de oro canadiense",
+      "wrong": [
+       "El diente de león",
+       "La margarita",
+       "La ortiga"
+      ]
+     },
+     "6tZi1i7MjshQ": {
+      "prompt": "La Tierra está entre el Sol y la Luna, y su sombra cae sobre la Luna. ¿Cómo se llama esto?",
+      "answer": "Eclipse lunar",
+      "wrong": [
+       "Eclipse solar",
+       "Luna nueva",
+       "Aurora boreal"
+      ]
+     },
+     "9u_T-RN4hc8y": {
+      "prompt": "¿Cómo se llama la zona entre Marte y Júpiter con muchísimos trozos de roca?",
+      "answer": "Cinturón de asteroides",
+      "wrong": [
+       "Vía Láctea",
+       "Capa de ozono",
+       "Círculo polar ártico"
+      ]
+     },
+     "W-Q6glAHhqp9": {
+      "prompt": "¿Qué planeta está más lejos del Sol?",
+      "answer": "Neptuno",
+      "wrong": [
+       "Urano",
+       "Saturno",
+       "Júpiter"
+      ]
+     },
+     "4yhVybxRSiuy": {
+      "prompt": "¿Qué es un año luz?",
+      "answer": "La distancia que recorre la luz en un año",
+      "wrong": [
+       "Un año con mucho sol",
+       "El brillo de una estrella",
+       "Un año en Marte"
+      ]
+     },
+     "DvQf0LzPZJAK": {
+      "prompt": "¿Qué cuerpo celeste ya no cuenta como planeta desde 2006, sino como planeta enano?",
+      "answer": "Plutón",
+      "wrong": [
+       "Mercurio",
+       "Neptuno",
+       "Marte"
+      ]
+     },
+     "snPqNvf_DcPk": {
+      "prompt": "¿Cómo se llama un grupo de seres vivos que pueden reproducirse entre sí y tener crías sanas?",
+      "answer": "Una especie",
+      "wrong": [
+       "Una manada",
+       "Una zona climática",
+       "Un ecosistema"
+      ]
+     },
+     "b0Jj02InJ8mI": {
+      "prompt": "¿Qué ayuda al oso polar a mantenerse caliente con el frío?",
+      "answer": "Una gruesa capa de grasa",
+      "wrong": [
+       "Orejas grandes",
+       "Piel fina y desnuda",
+       "Sudar mucho"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 6 класс · Викторина 1",
+    "description": "60 вопросов для 6 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-6-1-quiz": "Викторина 1"
+    },
+    "cards": {
+     "wvhl4Wgnpjk2": {
+      "prompt": "Какой самый большой остров на Земле?",
+      "answer": "Гренландия",
+      "wrong": [
+       "Мадагаскар",
+       "Исландия",
+       "Сицилия"
+      ]
+     },
+     "Z6Sqbtfjhduk": {
+      "prompt": "Какая европейская страна на карте похожа на сапог?",
+      "answer": "Италия",
+      "wrong": [
+       "Испания",
+       "Греция",
+       "Португалия"
+      ]
+     },
+     "R6R9_dEVbiKj": {
+      "prompt": "В какой стране находится город Милан?",
+      "answer": "Италия",
+      "wrong": [
+       "Франция",
+       "Австрия",
+       "Испания"
+      ]
+     },
+     "aX8BJSpEibAZ": {
+      "prompt": "Какой город столица Австрии?",
+      "answer": "Вена",
+      "wrong": [
+       "Зальцбург",
+       "Инсбрук",
+       "Грац"
+      ]
+     },
+     "ZfzKa47h_xGI": {
+      "prompt": "Какая река самая длинная в Европе?",
+      "answer": "Волга",
+      "wrong": [
+       "Рейн",
+       "Дунай",
+       "Рона"
+      ]
+     },
+     "RNu3lBGasJQw": {
+      "prompt": "Какая река течёт через Париж?",
+      "answer": "Сена",
+      "wrong": [
+       "Темза",
+       "Рона",
+       "Дунай"
+      ]
+     },
+     "mnDbuJJFykiP": {
+      "prompt": "Инн течёт из Энгадина через Дунай в какое море?",
+      "answer": "Чёрное море",
+      "wrong": [
+       "Северное море",
+       "Средиземное море",
+       "Балтийское море"
+      ]
+     },
+     "0klYCG5A4qI8": {
+      "prompt": "Какая гора самая высокая в Альпах?",
+      "answer": "Монблан",
+      "wrong": [
+       "Маттерхорн",
+       "Цугшпитце",
+       "Эйгер"
+      ]
+     },
+     "_LGUll4EfWNG": {
+      "prompt": "Какое море находится между Европой и Африкой?",
+      "answer": "Средиземное море",
+      "wrong": [
+       "Северное море",
+       "Балтийское море",
+       "Красное море"
+      ]
+     },
+     "fni5PoRXukf6": {
+      "prompt": "Какая пустыня самая большая в Африке?",
+      "answer": "Сахара",
+      "wrong": [
+       "Гоби",
+       "Калахари",
+       "Атакама"
+      ]
+     },
+     "2cj4wZCpBAP9": {
+      "prompt": "Какая страна не входит в Европейский союз?",
+      "answer": "Швейцария",
+      "wrong": [
+       "Австрия",
+       "Германия",
+       "Италия"
+      ]
+     },
+     "zoFeppYKSree": {
+      "prompt": "Какой валютой платят в Германии?",
+      "answer": "Евро",
+      "wrong": [
+       "Франк",
+       "Фунт",
+       "Крона"
+      ]
+     },
+     "KBBO-ipbxJ0b": {
+      "prompt": "Какой тип сустава у плеча, которое может двигаться почти во все стороны?",
+      "answer": "Шаровидный сустав",
+      "wrong": [
+       "Блоковидный сустав",
+       "Седловидный сустав",
+       "Цилиндрический сустав"
+      ]
+     },
+     "SgzO9hyM3ori": {
+      "prompt": "Сколько шейных позвонков у человека – столько же, сколько у жирафа?",
+      "answer": "7",
+      "wrong": [
+       "3",
+       "12",
+       "33"
+      ]
+     },
+     "PKTMEmq-WrWx": {
+      "prompt": "Какая мышца сгибает руку в локте?",
+      "answer": "Бицепс",
+      "wrong": [
+       "Трицепс",
+       "Икроножная мышца",
+       "Мышца живота"
+      ]
+     },
+     "Aw7B7rTpAC9Z": {
+      "prompt": "Сколько примерно весит мозг взрослого человека?",
+      "answer": "Около 1,4 кг",
+      "wrong": [
+       "Около 100 г",
+       "Около 5 кг",
+       "Около 10 кг"
+      ]
+     },
+     "H45mgTFG3G1c": {
+      "prompt": "Что скрепляет две кости в суставе?",
+      "answer": "Связки",
+      "wrong": [
+       "Нервы",
+       "Кровеносные сосуды",
+       "Сухожилия"
+      ]
+     },
+     "GSorbFM0q0Le": {
+      "prompt": "Как называется толстый пучок нервов, защищённый внутри позвоночника?",
+      "answer": "Спинной мозг",
+      "wrong": [
+       "Костный мозг",
+       "Диафрагма",
+       "Аппендикс"
+      ]
+     },
+     "inqz5yaLXtzD": {
+      "prompt": "Ты отдёргиваешь руку от горячей плиты ещё до того, как подумаешь. Как это называется?",
+      "answer": "Рефлекс",
+      "wrong": [
+       "Боль в мышцах",
+       "Судорога",
+       "Зевок"
+      ]
+     },
+     "MYHOGdynyqxO": {
+      "prompt": "Сколько примерно мышц у человека?",
+      "answer": "Больше 600",
+      "wrong": [
+       "Около 20",
+       "Около 60",
+       "Больше 10 000"
+      ]
+     },
+     "XjsYjAE-MJUM": {
+      "prompt": "Что делает мышца, когда работает?",
+      "answer": "Она сокращается",
+      "wrong": [
+       "Она становится длиннее",
+       "Она отталкивает кость",
+       "Она становится мягкой"
+      ]
+     },
+     "2CPkHFCHtJ2R": {
+      "prompt": "Почему мы дрожим, когда нам холодно?",
+      "answer": "Так мышцы вырабатывают тепло",
+      "wrong": [
+       "Кости замёрзли",
+       "Нервы засыпают",
+       "Кровь становится гуще"
+      ]
+     },
+     "xgB65j3C4Zni": {
+      "prompt": "Что делает хрящ в суставах?",
+      "answer": "Он смягчает удары на концах костей",
+      "wrong": [
+       "Он передаёт команды",
+       "Он качает кровь",
+       "Он окрашивает кожу"
+      ]
+     },
+     "2oKjYHEH1yN4": {
+      "prompt": "Что происходит с костями космонавтов, которые долго находятся в космосе?",
+      "answer": "Они становятся слабее",
+      "wrong": [
+       "Они становятся сильнее",
+       "Они становятся тяжелее",
+       "Они становятся толще"
+      ]
+     },
+     "S7WWpshf9Cpl": {
+      "prompt": "Какой вид энергии запасён в натянутом луке?",
+      "answer": "Энергия упругости",
+      "wrong": [
+       "Тепловая энергия",
+       "Световая энергия",
+       "Электрическая энергия"
+      ]
+     },
+     "DuglwiqvcVUJ": {
+      "prompt": "Какой вид энергии есть у воды в высокогорном водохранилище?",
+      "answer": "Потенциальная энергия",
+      "wrong": [
+       "Звуковая энергия",
+       "Химическая энергия",
+       "Световая энергия"
+      ]
+     },
+     "O0YhpAPIodN2": {
+      "prompt": "Как называется энергия, которую получают из тепла глубоко внутри Земли?",
+      "answer": "Геотермальная энергия",
+      "wrong": [
+       "Энергия ветра",
+       "Солнечная энергия",
+       "Атомная энергия"
+      ]
+     },
+     "40VpAWl7AaH7": {
+      "prompt": "В каких единицах измеряют мощность электроприбора?",
+      "answer": "Ватт",
+      "wrong": [
+       "Вольт",
+       "Метр",
+       "Градус Цельсия"
+      ]
+     },
+     "1nUYxnCRttuA": {
+      "prompt": "Как называется электростанция, которая закачивает воду в озеро повыше, а потом снова делает из неё электричество?",
+      "answer": "Гидроаккумулирующая электростанция",
+      "wrong": [
+       "Русловая гидроэлектростанция",
+       "Атомная электростанция",
+       "Солнечная электростанция"
+      ]
+     },
+     "s7AQPDe_vRYt": {
+      "prompt": "Что отключает ток в доме, если электрическая сеть перегружена?",
+      "answer": "Предохранитель",
+      "wrong": [
+       "Розетка",
+       "Лампа",
+       "Выключатель"
+      ]
+     },
+     "EZg3pYjXC9Q5": {
+      "prompt": "Почему электрические провода покрыты пластиком?",
+      "answer": "Пластик не проводит ток",
+      "wrong": [
+       "Чтобы они выглядели красивее",
+       "Чтобы ток тёк быстрее",
+       "Чтобы они были тяжелее"
+      ]
+     },
+     "Tll8Hmhmwaas": {
+      "prompt": "В каких единицах в счёте за электричество указано, сколько его израсходовали?",
+      "answer": "Киловатт-часы",
+      "wrong": [
+       "Вольты",
+       "Килограммы",
+       "Литры"
+      ]
+     },
+     "he3UCRinDroa": {
+      "prompt": "Какое топливо используют на атомной электростанции?",
+      "answer": "Уран",
+      "wrong": [
+       "Уголь",
+       "Дрова",
+       "Природный газ"
+      ]
+     },
+     "Voi4tKh3yRjo": {
+      "prompt": "Из чего образовались нефть, уголь и природный газ?",
+      "answer": "Из растений и животных миллионы лет назад",
+      "wrong": [
+       "Из вулканического пепла",
+       "Из метеоритов",
+       "Из растаявшего льда"
+      ]
+     },
+     "Lzqt_6K--oxw": {
+      "prompt": "Что, кроме света, в основном выделяет старая лампа накаливания?",
+      "answer": "Тепло",
+      "wrong": [
+       "Звук",
+       "Магнетизм",
+       "Воду"
+      ]
+     },
+     "7o6P9mWb_y-y": {
+      "prompt": "Какой вид энергии запасён в нашей еде?",
+      "answer": "Химическая энергия",
+      "wrong": [
+       "Потенциальная энергия",
+       "Звуковая энергия",
+       "Световая энергия"
+      ]
+     },
+     "XDtM8rrhX3cs": {
+      "prompt": "Когда примерно были Средние века?",
+      "answer": "Примерно с 500 до 1500 года",
+      "wrong": [
+       "Примерно с 0 до 500 года",
+       "Примерно с 1500 до 1800 года",
+       "Примерно с 1800 до 2000 года"
+      ]
+     },
+     "sY9yYx3Kojn2": {
+      "prompt": "Как назывался ремесленник, который закончил обучение и ходил из города в город?",
+      "answer": "Подмастерье",
+      "wrong": [
+       "Ученик",
+       "Мастер",
+       "Рыцарь"
+      ]
+     },
+     "dfqd3meD3vY-": {
+      "prompt": "Откуда брали воду большинство жителей средневекового города?",
+      "answer": "Из колодца или фонтана",
+      "wrong": [
+       "Из-под крана",
+       "Из пластиковых бутылок",
+       "Из холодильника"
+      ]
+     },
+     "KUF-qjQqNuJ_": {
+      "prompt": "Где продавали товары в средневековом городе?",
+      "answer": "На рыночной площади",
+      "wrong": [
+       "В торговом центре",
+       "В интернете",
+       "В аэропорту"
+      ]
+     },
+     "GFD1J1GGZ3Uz": {
+      "prompt": "Что крестьяне в Средние века должны были отдавать своему господину?",
+      "answer": "Часть урожая",
+      "wrong": [
+       "Свои книги",
+       "Свои велосипеды",
+       "Совсем ничего"
+      ]
+     },
+     "-lqjs1wwJT99": {
+      "prompt": "На чём монахи в раннем Средневековье писали свои книги?",
+      "answer": "На пергаменте из кожи животных",
+      "wrong": [
+       "На пластиковой плёнке",
+       "На фольге",
+       "На стеклянных пластинах"
+      ]
+     },
+     "l21-WRyI-VfV": {
+      "prompt": "Какое растение люди в Европе в Средние века ещё не знали, потому что его позже привезли из Америки?",
+      "answer": "Картофель",
+      "wrong": [
+       "Пшеница",
+       "Репа",
+       "Капуста"
+      ]
+     },
+     "S2fX33gZrpgl": {
+      "prompt": "Что в Средние века чаще всего превращало зерно в муку?",
+      "answer": "Водяная мельница",
+      "wrong": [
+       "Электромотор",
+       "Паровая фабрика",
+       "Печь"
+      ]
+     },
+     "SfnVh3B2ZUTD": {
+      "prompt": "Как в Средние века называли жителей города, у которых были права в своём городе?",
+      "answer": "Бюргеры",
+      "wrong": [
+       "Крепостные",
+       "Рыцари",
+       "Монахи"
+      ]
+     },
+     "DyikiIWkhchm": {
+      "prompt": "Что означало трёхполье у средневековых крестьян?",
+      "answer": "Каждое поле отдыхало каждый третий год",
+      "wrong": [
+       "Урожай собирали три раза в год",
+       "У каждого крестьянина было только три поля",
+       "Пахали на трёх лошадях"
+      ]
+     },
+     "u_Gew65qttXN": {
+      "prompt": "Через какой перевал в Средние века шёл важный торговый путь из Ури в Тичино?",
+      "answer": "Готтард",
+      "wrong": [
+       "Большой Сен-Бернар",
+       "Симплон",
+       "Юлиер"
+      ]
+     },
+     "tyPysYggNmBk": {
+      "prompt": "Из чего в Средние века строили дома большинства простых людей?",
+      "answer": "Из дерева",
+      "wrong": [
+       "Из бетона",
+       "Из стекла",
+       "Из стали"
+      ]
+     },
+     "8_SEk-eAH7Wl": {
+      "prompt": "Что такое симбиоз?",
+      "answer": "Два живых существа живут вместе, и оба получают пользу",
+      "wrong": [
+       "Одно животное ест другое",
+       "Растение растёт в тени",
+       "Животное впадает в спячку"
+      ]
+     },
+     "bwftcMQVghxG": {
+      "prompt": "Какой газ растения берут из воздуха для фотосинтеза?",
+      "answer": "Углекислый газ",
+      "wrong": [
+       "Кислород",
+       "Азот",
+       "Гелий"
+      ]
+     },
+     "3zVSLJLCCdD_": {
+      "prompt": "Что, кроме кислорода, растение производит при фотосинтезе?",
+      "answer": "Сахар",
+      "wrong": [
+       "Поваренную соль",
+       "Известняк",
+       "Углекислый газ"
+      ]
+     },
+     "l5nlX3dFiDHP": {
+      "prompt": "Пруд со всеми его живыми существами, водой и почвой называют …?",
+      "answer": "экосистемой",
+      "wrong": [
+       "органом",
+       "континентом",
+       "климатической зоной"
+      ]
+     },
+     "OaxS2knDLnjh": {
+      "prompt": "Какое растение из-за границы распространяется в Швейцарии как инвазивный вид?",
+      "answer": "Канадский золотарник",
+      "wrong": [
+       "Одуванчик",
+       "Маргаритка",
+       "Крапива"
+      ]
+     },
+     "6tZi1i7MjshQ": {
+      "prompt": "Земля находится между Солнцем и Луной, и её тень падает на Луну. Как это называется?",
+      "answer": "Лунное затмение",
+      "wrong": [
+       "Солнечное затмение",
+       "Новолуние",
+       "Северное сияние"
+      ]
+     },
+     "9u_T-RN4hc8y": {
+      "prompt": "Как называется область между Марсом и Юпитером, где очень много каменных глыб?",
+      "answer": "Пояс астероидов",
+      "wrong": [
+       "Млечный Путь",
+       "Озоновый слой",
+       "Северный полярный круг"
+      ]
+     },
+     "W-Q6glAHhqp9": {
+      "prompt": "Какая планета дальше всех от Солнца?",
+      "answer": "Нептун",
+      "wrong": [
+       "Уран",
+       "Сатурн",
+       "Юпитер"
+      ]
+     },
+     "4yhVybxRSiuy": {
+      "prompt": "Что такое световой год?",
+      "answer": "Расстояние, которое свет проходит за год",
+      "wrong": [
+       "Год, когда много солнца",
+       "Яркость звезды",
+       "Год на Марсе"
+      ]
+     },
+     "DvQf0LzPZJAK": {
+      "prompt": "Какое небесное тело с 2006 года считается не планетой, а карликовой планетой?",
+      "answer": "Плутон",
+      "wrong": [
+       "Меркурий",
+       "Нептун",
+       "Марс"
+      ]
+     },
+     "snPqNvf_DcPk": {
+      "prompt": "Как называется группа живых существ, которые могут размножаться друг с другом и иметь здоровое потомство?",
+      "answer": "Вид",
+      "wrong": [
+       "Стадо",
+       "Климатическая зона",
+       "Экосистема"
+      ]
+     },
+     "b0Jj02InJ8mI": {
+      "prompt": "Что помогает белому медведю не мёрзнуть в холоде?",
+      "answer": "Толстый слой жира",
+      "wrong": [
+       "Большие уши",
+       "Тонкая голая кожа",
+       "Сильная потливость"
+      ]
+     }
+    }
    }
   }
  }

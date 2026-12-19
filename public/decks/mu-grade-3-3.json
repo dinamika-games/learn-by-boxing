@@ -1717,6 +1717,3300 @@
       ]
      }
     }
+   },
+   "hbs": {
+    "title": "Čovjek i okolina · 3. razred · Kviz 3",
+    "description": "60 pitanja za 3. razred u kantonu Zürich (Lehrplan 21, NMG): jedan nivo, otvoren od početka, napravljen za sparing.",
+    "levels": {
+     "mu-grade-3-3-quiz": "Kviz 3"
+    },
+    "cards": {
+     "RXL6-7YVm-K1": {
+      "prompt": "Koji grm već u februaru ima žute viseće rese?",
+      "answer": "Lijeska",
+      "wrong": [
+       "Ruža",
+       "Kupina",
+       "Jorgovan"
+      ]
+     },
+     "luPKNESNfInU": {
+      "prompt": "Koja se biljka penje po zidovima i drveću i ostaje zelena i zimi?",
+      "answer": "Bršljan",
+      "wrong": [
+       "Tulipan",
+       "Suncokret",
+       "Tratinčica"
+      ]
+     },
+     "r1dOusW_jNW7": {
+      "prompt": "Što prvo izraste iz sjemenke?",
+      "answer": "Korijen",
+      "wrong": [
+       "Cvijet",
+       "Plod",
+       "List"
+      ]
+     },
+     "lGVchgLgBYqU": {
+      "prompt": "Koji dio biljke postaje plod?",
+      "answer": "Cvijet",
+      "wrong": [
+       "Korijen",
+       "Stabljika",
+       "List"
+      ]
+     },
+     "BzvJXIdv02V1": {
+      "prompt": "Koji dio biljke jedeš kod zelene salate?",
+      "answer": "Listove",
+      "wrong": [
+       "Korijen",
+       "Cvijet",
+       "Sjemenke"
+      ]
+     },
+     "kytuuBjrvPPZ": {
+      "prompt": "Koja biljka ima trnje na stabljici?",
+      "answer": "Ruža",
+      "wrong": [
+       "Tulipan",
+       "Tratinčica",
+       "Djetelina"
+      ]
+     },
+     "nM-v3Xrk7CZk": {
+      "prompt": "Iz čega izraste nova biljka krumpira?",
+      "answer": "Iz krumpira",
+      "wrong": [
+       "Iz luka",
+       "Iz šišarke",
+       "Iz oraha"
+      ]
+     },
+     "tjP9kjjyqtUr": {
+      "prompt": "Koji dijelovi biljke hvataju sunčevu svjetlost?",
+      "answer": "Listovi",
+      "wrong": [
+       "Korijenje",
+       "Sjemenke",
+       "Kora"
+      ]
+     },
+     "HcHdOROzgfXI": {
+      "prompt": "Koja je biljka žitarica?",
+      "answer": "Ječam",
+      "wrong": [
+       "Krumpir",
+       "Mrkva",
+       "Jabuka"
+      ]
+     },
+     "ArfdyNXSf8bD": {
+      "prompt": "Na kojem drvetu rastu kesteni koje možeš jesti?",
+      "answer": "Pitomi kesten",
+      "wrong": [
+       "Divlji kesten",
+       "Bukva",
+       "Jela"
+      ]
+     },
+     "rZho_zrfXhQ8": {
+      "prompt": "Koji stroj danas žanje velika polja žita?",
+      "answer": "Kombajn",
+      "wrong": [
+       "Bager",
+       "Dizalica",
+       "Valjak"
+      ]
+     },
+     "3tohrUPr5o1X": {
+      "prompt": "Koja ptica skriva žireve iz kojih kasnije izrastu novi hrastovi?",
+      "answer": "Šojka",
+      "wrong": [
+       "Lastavica",
+       "Labud",
+       "Roda"
+      ]
+     },
+     "YL7g0byf12UJ": {
+      "prompt": "Koje osjetilo primijeti da se mlijeko pokvarilo prije nego što ga popiješ?",
+      "answer": "Nos",
+      "wrong": [
+       "Uho",
+       "Lakat",
+       "Koljeno"
+      ]
+     },
+     "FkR4eb0wUxeU": {
+      "prompt": "Što pomaže ljudima koji slabo čuju?",
+      "answer": "Slušni aparat",
+      "wrong": [
+       "Naočale",
+       "Kaciga za bicikl",
+       "Bijeli štap"
+      ]
+     },
+     "UPMvpPXAQGQD": {
+      "prompt": "Što ti zimi u planinama štiti oči od blještavog snijega?",
+      "answer": "Skijaške naočale",
+      "wrong": [
+       "Šal",
+       "Rukavice",
+       "Štitnici za uši"
+      ]
+     },
+     "f5BNh1y8Z-gB": {
+      "prompt": "Gdje ti je osjet dodira posebno fin?",
+      "answer": "U vršcima prstiju",
+      "wrong": [
+       "Na laktovima",
+       "Na leđima",
+       "Na petama"
+      ]
+     },
+     "knj3ysT-9iQz": {
+      "prompt": "Čime slijepi ljudi često pipaju put po ulici?",
+      "answer": "Bijelim štapom",
+      "wrong": [
+       "Crvenom zastavom",
+       "Žutim kišobranom",
+       "Zelenom torbom"
+      ]
+     },
+     "cK1JRKvrkkxO": {
+      "prompt": "Što radiš ako si opekao prst?",
+      "answer": "Držiš ga pod hladnom vodom",
+      "wrong": [
+       "Namažeš ga maslacem",
+       "Staviš sol na njega",
+       "Staviš brašno na njega"
+      ]
+     },
+     "WPho0VACSgkU": {
+      "prompt": "Što radiš ako nađeš šibice?",
+      "answer": "Daš ih odrasloj osobi",
+      "wrong": [
+       "Igraš se njima",
+       "Zapališ lišće",
+       "Sakriješ ih pod krevet"
+      ]
+     },
+     "j0B3VVV13avb": {
+      "prompt": "Što znači mrtvačka glava na boci?",
+      "answer": "Otrovno, opasno",
+      "wrong": [
+       "Gusarski sok",
+       "Posebno ukusno",
+       "Za djecu"
+      ]
+     },
+     "9nJWrEgEgvHs": {
+      "prompt": "Na što upozorava žuti znak s crnom munjom?",
+      "answer": "Na električnu struju",
+      "wrong": [
+       "Na grmljavinu",
+       "Na buku",
+       "Na pse"
+      ]
+     },
+     "FwEqunhTqrPv": {
+      "prompt": "Što radiš prije nego što skočiš u jezero?",
+      "answer": "Provjeriš je li voda dovoljno duboka i slobodna",
+      "wrong": [
+       "Puno pojedeš",
+       "Zatvoriš oči",
+       "Sam otplivaš do sredine"
+      ]
+     },
+     "mW61GAqsTlGE": {
+      "prompt": "Koje je boje znak za izlaz u nuždi?",
+      "answer": "Zelene",
+      "wrong": [
+       "Crvene",
+       "Plave",
+       "Žute"
+      ]
+     },
+     "K_bSenuuuX0n": {
+      "prompt": "Što radiš kad se u školi oglasi požarni alarm?",
+      "answer": "Mirno izađeš iz zgrade sa svojim razredom",
+      "wrong": [
+       "Sakriješ se pod stol",
+       "Uđeš u lift",
+       "Odeš po svoju školsku torbu"
+      ]
+     },
+     "-rewRgiGscUM": {
+      "prompt": "U kojem mjesecu počinje ljeto?",
+      "answer": "Juni",
+      "wrong": [
+       "Mart",
+       "Septembar",
+       "Decembar"
+      ]
+     },
+     "EaMktQbb7OVe": {
+      "prompt": "U kojem godišnjem dobu dani postaju duži, a cvijeće počinje cvjetati?",
+      "answer": "Proljeće",
+      "wrong": [
+       "Jesen",
+       "Zima",
+       "Ljeto"
+      ]
+     },
+     "G09bu_5tT9yh": {
+      "prompt": "U kojem se mjesecu u Švicarskoj satovi pomiču na ljetno vrijeme?",
+      "answer": "Mart",
+      "wrong": [
+       "Juli",
+       "Oktobar",
+       "Decembar"
+      ]
+     },
+     "PWUJLoRIedez": {
+      "prompt": "Kako se zove skupina od sedam sjajnih zvijezda koja izgleda kao tava s drškom?",
+      "answer": "Velika kola",
+      "wrong": [
+       "Veliki kotač",
+       "Velika kuća",
+       "Veliko drvo"
+      ]
+     },
+     "EFDVGObcDk_g": {
+      "prompt": "U kojem mjesecu počinje jesen?",
+      "answer": "Septembar",
+      "wrong": [
+       "Juni",
+       "Decembar",
+       "Mart"
+      ]
+     },
+     "3klbCSSTlX7y": {
+      "prompt": "Kako se zove vrijeme navečer kad se nakon zalaska sunca polako smrkava?",
+      "answer": "Sumrak",
+      "wrong": [
+       "Podne",
+       "Ponoć",
+       "Izlazak sunca"
+      ]
+     },
+     "w1Lw8iMmwo2G": {
+      "prompt": "Ručak počinje u 12 sati i traje pola sata. Kad je gotov?",
+      "answer": "U 12:30",
+      "wrong": [
+       "U 12:15",
+       "U 13:30",
+       "U 11:30"
+      ]
+     },
+     "vTP5tz9m8F95": {
+      "prompt": "Što kruži oko Zemlje?",
+      "answer": "Mjesec",
+      "wrong": [
+       "Sunce",
+       "Mars",
+       "Zvijezde"
+      ]
+     },
+     "QkzmqU63HZUX": {
+      "prompt": "Koja je zvijezda najbliža Zemlji?",
+      "answer": "Sunce",
+      "wrong": [
+       "Sjevernjača",
+       "Mjesec",
+       "Mars"
+      ]
+     },
+     "YyKpryt6NG8T": {
+      "prompt": "Što pokazuje kalendar?",
+      "answer": "Dane, sedmice i mjesece",
+      "wrong": [
+       "Vrijeme napolju",
+       "Put do škole",
+       "Temperaturu"
+      ]
+     },
+     "Ha9hMOkpzIdD": {
+      "prompt": "Kako izgleda pun mjesec?",
+      "answer": "Kao okrugli disk",
+      "wrong": [
+       "Kao tanki srp",
+       "Kao polukrug",
+       "Uopće se ne vidi"
+      ]
+     },
+     "I47vb99QDTN-": {
+      "prompt": "Čime su ljudi nekad iz sjene štapa čitali koliko je sati?",
+      "answer": "Sunčanim satom",
+      "wrong": [
+       "Kompasom",
+       "Termometrom",
+       "Barometrom"
+      ]
+     },
+     "ZBJYx9zHVpug": {
+      "prompt": "Što se može napraviti od starog papira?",
+      "answer": "Novi papir",
+      "wrong": [
+       "Staklo",
+       "Limenke",
+       "Nafta"
+      ]
+     },
+     "u4xdbLtB9BmP": {
+      "prompt": "Što ne ide na kompost?",
+      "answer": "Čašica od jogurta",
+      "wrong": [
+       "Kora jabuke",
+       "Opalo lišće",
+       "Ljuske od povrća"
+      ]
+     },
+     "bumYNgATYDB1": {
+      "prompt": "Kako možeš štedjeti vodu?",
+      "answer": "Zatvoriš slavinu dok pereš zube",
+      "wrong": [
+       "Pustiš da voda teče",
+       "Svaki dan se dugo kupaš u kadi",
+       "Zalijevaš vrt u podne"
+      ]
+     },
+     "VoNXd20H57Zo": {
+      "prompt": "Kako možeš štedjeti struju?",
+      "answer": "Ugasiš svjetlo kad izađeš iz sobe",
+      "wrong": [
+       "Ostaviš televizor u stanju pripravnosti",
+       "Često ostaviš hladnjak otvoren",
+       "Ostaviš sve lampe upaljene"
+      ]
+     },
+     "upWR9G4lEAvh": {
+      "prompt": "Što je kompost?",
+      "answer": "Zemlja od kuhinjskog i vrtnog otpada",
+      "wrong": [
+       "Vrsta plastike",
+       "Mašina",
+       "Vreća za smeće"
+      ]
+     },
+     "eR7zdtgVGfA5": {
+      "prompt": "Koji je put do škole najbolji za okoliš?",
+      "answer": "Pješice ili biciklom",
+      "wrong": [
+       "Sam u autu",
+       "Taksijem",
+       "Helikopterom"
+      ]
+     },
+     "7qXZ0wKRprSJ": {
+      "prompt": "Zašto su livade s puno cvijeća važne?",
+      "answer": "Daju hranu pčelama i leptirima",
+      "wrong": [
+       "Čine zrak slanim",
+       "Drže snijeg",
+       "Prave buku"
+      ]
+     },
+     "NJupGq4CERlc": {
+      "prompt": "Zašto je smeće u prirodi opasno?",
+      "answer": "Životinje ga mogu pojesti i razboljeti se",
+      "wrong": [
+       "Od njega raste cvijeće",
+       "Hrani tlo",
+       "Uopće nije opasno"
+      ]
+     },
+     "EXI5aQy3YXhT": {
+      "prompt": "Od čega nastaje najmanje smeća?",
+      "answer": "Od voća bez ambalaže",
+      "wrong": [
+       "Od bombona zamotanih jedan po jedan",
+       "Od pića u malim plastičnim bocama",
+       "Od kapsula za kavu"
+      ]
+     },
+     "1TWm32rZPcPw": {
+      "prompt": "Što znači znak s tri strelice u krugu?",
+      "answer": "Može se reciklirati",
+      "wrong": [
+       "Otrovno",
+       "Lomljivo",
+       "Samo za djecu"
+      ]
+     },
+     "Eya-fXt9irW9": {
+      "prompt": "Zašto ljudi postavljaju kućicu za gniježđenje?",
+      "answer": "Da ptice u njoj izlegu mlade",
+      "wrong": [
+       "Za spremanje alata",
+       "Za pisma",
+       "Kao hranilište za mačke"
+      ]
+     },
+     "8p4DGhEdDALd": {
+      "prompt": "Čemu služi živica u prirodi?",
+      "answer": "Dom je pticama, ježevima i kukcima",
+      "wrong": [
+       "Čini tlo slanim",
+       "Tjera sve životinje",
+       "Proizvodi struju"
+      ]
+     },
+     "dIggZycdcF3G": {
+      "prompt": "Kako se zove svečanost kad se krave u jesen spuštaju s planinskog pašnjaka?",
+      "answer": "Alpabzug",
+      "wrong": [
+       "Karneval",
+       "Sechseläuten",
+       "Silvestrovo"
+      ]
+     },
+     "022r5SH39UOi": {
+      "prompt": "Što se pravi od mlijeka gore na planinskom pašnjaku?",
+      "answer": "Sir",
+      "wrong": [
+       "Čokolada",
+       "Džem",
+       "Kruh"
+      ]
+     },
+     "qU1FH0C1U31q": {
+      "prompt": "Tko slaže cigle kad se gradi kuća?",
+      "answer": "Zidar",
+      "wrong": [
+       "Pekar",
+       "Frizer",
+       "Vrtlar"
+      ]
+     },
+     "RE382K94HSm_": {
+      "prompt": "Tko se brine o drveću i odlučuje koja će se stabla posjeći?",
+      "answer": "Šumar",
+      "wrong": [
+       "Pilot",
+       "Pekar",
+       "Poštar"
+      ]
+     },
+     "NHJfIsE3RX1T": {
+      "prompt": "Što je u njemačkom dijelu Švicarske „Chilbi”?",
+      "answer": "Seoski sajam s vrtuljcima i štandovima",
+      "wrong": [
+       "Jelo od sira",
+       "Muzički instrument",
+       "Planinski vrh"
+      ]
+     },
+     "nCPg856Nplbw": {
+      "prompt": "Tko pregledava karte u vlaku?",
+      "answer": "Kondukter",
+      "wrong": [
+       "Pilot",
+       "Seljak",
+       "Šumar"
+      ]
+     },
+     "ZApiwsh9nQCo": {
+      "prompt": "Gdje se za Božić često stavljaju pokloni?",
+      "answer": "Ispod božićnog drvca",
+      "wrong": [
+       "U poštanski sandučić",
+       "U hladnjak",
+       "U vrt"
+      ]
+     },
+     "4AEynJ4QG2qn": {
+      "prompt": "Kako se zove skupina ljudi koji zajedno imaju isti hobi, na primjer nogomet?",
+      "answer": "Klub",
+      "wrong": [
+       "Općina",
+       "Kanton",
+       "Obitelj"
+      ]
+     },
+     "3KRI8PaeuRqy": {
+      "prompt": "Kako razred pošteno zajedno nešto odluči?",
+      "answer": "Glasa",
+      "wrong": [
+       "Odluči najbučniji",
+       "Odluči najviši",
+       "Svi viču"
+      ]
+     },
+     "swhbhDMwSJXF": {
+      "prompt": "Čemu služe pravila?",
+      "answer": "Da lijepo živimo zajedno",
+      "wrong": [
+       "Da se nitko ne smije igrati",
+       "Da bude dosadno",
+       "Ničemu"
+      ]
+     },
+     "18wgDC-Zgsi4": {
+      "prompt": "Kako se zovu ljudi koji žive odmah do tebe?",
+      "answer": "Susjedi",
+      "wrong": [
+       "Gosti",
+       "Turisti",
+       "Rođaci"
+      ]
+     },
+     "Kk-d-66scBcv": {
+      "prompt": "Koji jezik govori većina ljudi u kantonu Zürich?",
+      "answer": "Njemački",
+      "wrong": [
+       "Francuski",
+       "Talijanski",
+       "Retoromanski"
+      ]
+     }
+    }
+   },
+   "sq": {
+    "title": "Njeriu dhe mjedisi · Klasa e 3-të · Kuiz 3",
+    "description": "60 pyetje për klasën e 3-të në kantonin e Cyrihut (Lehrplan 21, NMG): një nivel, i hapur që në fillim, për ndeshje miqësore.",
+    "levels": {
+     "mu-grade-3-3-quiz": "Kuiz 3"
+    },
+    "cards": {
+     "RXL6-7YVm-K1": {
+      "prompt": "Cila shkurre ka që në shkurt vathë të verdhë që varen?",
+      "answer": "Lajthia",
+      "wrong": [
+       "Trëndafili",
+       "Manaferra",
+       "Jargavani"
+      ]
+     },
+     "luPKNESNfInU": {
+      "prompt": "Cila bimë ngjitet nëpër mure e pemë dhe mbetet e gjelbër edhe në dimër?",
+      "answer": "Urthi",
+      "wrong": [
+       "Tulipani",
+       "Luledielli",
+       "Luleshqerra"
+      ]
+     },
+     "r1dOusW_jNW7": {
+      "prompt": "Çfarë del e para nga një farë?",
+      "answer": "Rrënja",
+      "wrong": [
+       "Lulja",
+       "Fruti",
+       "Gjethja"
+      ]
+     },
+     "lGVchgLgBYqU": {
+      "prompt": "Cila pjesë e bimës bëhet frut?",
+      "answer": "Lulja",
+      "wrong": [
+       "Rrënja",
+       "Kërcelli",
+       "Gjethja"
+      ]
+     },
+     "BzvJXIdv02V1": {
+      "prompt": "Cilën pjesë të bimës ha te sallata jeshile?",
+      "answer": "Gjethet",
+      "wrong": [
+       "Rrënjën",
+       "Lulen",
+       "Farat"
+      ]
+     },
+     "kytuuBjrvPPZ": {
+      "prompt": "Cila bimë ka gjemba në kërcell?",
+      "answer": "Trëndafili",
+      "wrong": [
+       "Tulipani",
+       "Luleshqerra",
+       "Tërfili"
+      ]
+     },
+     "nM-v3Xrk7CZk": {
+      "prompt": "Nga se rritet një bimë e re patateje?",
+      "answer": "Nga një patate",
+      "wrong": [
+       "Nga një qepë",
+       "Nga një boçe pishe",
+       "Nga një arrë"
+      ]
+     },
+     "tjP9kjjyqtUr": {
+      "prompt": "Cilat pjesë të bimës kapin dritën e diellit?",
+      "answer": "Gjethet",
+      "wrong": [
+       "Rrënjët",
+       "Farat",
+       "Lëvorja"
+      ]
+     },
+     "HcHdOROzgfXI": {
+      "prompt": "Cila bimë është drithë?",
+      "answer": "Elbi",
+      "wrong": [
+       "Patatja",
+       "Karota",
+       "Molla"
+      ]
+     },
+     "ArfdyNXSf8bD": {
+      "prompt": "Në cilën pemë rriten gështenjat që mund t'i hash?",
+      "answer": "Gështenja e butë",
+      "wrong": [
+       "Gështenja e egër",
+       "Ahu",
+       "Bredhi"
+      ]
+     },
+     "rZho_zrfXhQ8": {
+      "prompt": "Cila makinë korr sot arat e mëdha me drithë?",
+      "answer": "Kombajna",
+      "wrong": [
+       "Ekskavatori",
+       "Vinçi",
+       "Rulja"
+      ]
+     },
+     "3tohrUPr5o1X": {
+      "prompt": "Cili zog fsheh lende që më vonë bëhen lisa të rinj?",
+      "answer": "Grifsha",
+      "wrong": [
+       "Dallëndyshja",
+       "Mjellma",
+       "Lejleku"
+      ]
+     },
+     "YL7g0byf12UJ": {
+      "prompt": "Cili organ shqisor e kupton që qumështi është prishur para se ta pish?",
+      "answer": "Hunda",
+      "wrong": [
+       "Veshi",
+       "Bërryli",
+       "Gjuri"
+      ]
+     },
+     "FkR4eb0wUxeU": {
+      "prompt": "Çfarë i ndihmon njerëzit që kanë probleme me veshët?",
+      "answer": "Aparati i dëgjimit",
+      "wrong": [
+       "Syzet",
+       "Helmeta e biçikletës",
+       "Shkopi i bardhë"
+      ]
+     },
+     "UPMvpPXAQGQD": {
+      "prompt": "Çfarë t'i mbron sytë nga bora që verbon në mal në dimër?",
+      "answer": "Syzet e skive",
+      "wrong": [
+       "Shalli",
+       "Dorezat",
+       "Kufjet kundër zhurmës"
+      ]
+     },
+     "f5BNh1y8Z-gB": {
+      "prompt": "Ku është shqisa jote e prekjes veçanërisht e hollë?",
+      "answer": "Në majat e gishtave",
+      "wrong": [
+       "Te bërrylat",
+       "Në shpinë",
+       "Te thembrat"
+      ]
+     },
+     "knj3ysT-9iQz": {
+      "prompt": "Me çfarë e gjejnë shpesh rrugën njerëzit e verbër?",
+      "answer": "Me një shkop të bardhë",
+      "wrong": [
+       "Me një flamur të kuq",
+       "Me një çadër të verdhë",
+       "Me një çantë jeshile"
+      ]
+     },
+     "cK1JRKvrkkxO": {
+      "prompt": "Çfarë bën nëse e ke djegur gishtin?",
+      "answer": "E mban nën ujë të ftohtë",
+      "wrong": [
+       "I vë gjalpë",
+       "I vë kripë",
+       "I vë miell"
+      ]
+     },
+     "WPho0VACSgkU": {
+      "prompt": "Çfarë bën nëse gjen shkrepëse?",
+      "answer": "Ia jep një të rrituri",
+      "wrong": [
+       "Luan me to",
+       "Ndez disa gjethe",
+       "I fsheh nën shtrat"
+      ]
+     },
+     "j0B3VVV13avb": {
+      "prompt": "Çfarë do të thotë një kafkë mbi një shishe?",
+      "answer": "Helmuese, e rrezikshme",
+      "wrong": [
+       "Lëng piratësh",
+       "Shumë e shijshme",
+       "Për fëmijë"
+      ]
+     },
+     "9nJWrEgEgvHs": {
+      "prompt": "Për çfarë paralajmëron një tabelë e verdhë me një vetëtimë të zezë?",
+      "answer": "Për rrymën elektrike",
+      "wrong": [
+       "Për stuhinë",
+       "Për zhurmën",
+       "Për qentë"
+      ]
+     },
+     "FwEqunhTqrPv": {
+      "prompt": "Çfarë bën para se të hidhesh në një liqen?",
+      "answer": "Shikon nëse uji është mjaft i thellë dhe i lirë",
+      "wrong": [
+       "Ha shumë",
+       "Mbyll sytë",
+       "Noton vetëm deri në mes"
+      ]
+     },
+     "mW61GAqsTlGE": {
+      "prompt": "Çfarë ngjyre ka tabela e daljes së emergjencës?",
+      "answer": "Jeshile",
+      "wrong": [
+       "E kuqe",
+       "Blu",
+       "E verdhë"
+      ]
+     },
+     "K_bSenuuuX0n": {
+      "prompt": "Çfarë bën kur bie alarmi i zjarrit në shkollë?",
+      "answer": "Del me qetësi nga ndërtesa me klasën",
+      "wrong": [
+       "Fshihesh nën tavolinë",
+       "Merr ashensorin",
+       "Shkon të marrësh çantën e shkollës"
+      ]
+     },
+     "-rewRgiGscUM": {
+      "prompt": "Në cilin muaj fillon vera?",
+      "answer": "Qershor",
+      "wrong": [
+       "Mars",
+       "Shtator",
+       "Dhjetor"
+      ]
+     },
+     "EaMktQbb7OVe": {
+      "prompt": "Në cilën stinë ditët zgjaten dhe lulet fillojnë të çelin?",
+      "answer": "Pranvera",
+      "wrong": [
+       "Vjeshta",
+       "Dimri",
+       "Vera"
+      ]
+     },
+     "G09bu_5tT9yh": {
+      "prompt": "Në cilin muaj kalon ora në Zvicër në orën verore?",
+      "answer": "Mars",
+      "wrong": [
+       "Korrik",
+       "Tetor",
+       "Dhjetor"
+      ]
+     },
+     "PWUJLoRIedez": {
+      "prompt": "Si quhet grupi i shtatë yjeve të ndritshëm që duket si një karrocë (ose një tenxhere)?",
+      "answer": "Arusha e Madhe",
+      "wrong": [
+       "Rrota e Madhe",
+       "Shtëpia e Madhe",
+       "Pema e Madhe"
+      ]
+     },
+     "EFDVGObcDk_g": {
+      "prompt": "Në cilin muaj fillon vjeshta?",
+      "answer": "Shtator",
+      "wrong": [
+       "Qershor",
+       "Dhjetor",
+       "Mars"
+      ]
+     },
+     "3klbCSSTlX7y": {
+      "prompt": "Si quhet koha e mbrëmjes kur pas perëndimit të diellit errësohet dalëngadalë?",
+      "answer": "Muzgu",
+      "wrong": [
+       "Mesdita",
+       "Mesnata",
+       "Lindja e diellit"
+      ]
+     },
+     "w1Lw8iMmwo2G": {
+      "prompt": "Dreka fillon në orën 12 dhe zgjat gjysmë ore. Kur mbaron?",
+      "answer": "Në 12:30",
+      "wrong": [
+       "Në 12:15",
+       "Në 13:30",
+       "Në 11:30"
+      ]
+     },
+     "vTP5tz9m8F95": {
+      "prompt": "Çfarë rrotullohet rreth Tokës?",
+      "answer": "Hëna",
+      "wrong": [
+       "Dielli",
+       "Marsi",
+       "Yjet"
+      ]
+     },
+     "QkzmqU63HZUX": {
+      "prompt": "Cili yll është më afër Tokës?",
+      "answer": "Dielli",
+      "wrong": [
+       "Ylli Polar",
+       "Hëna",
+       "Marsi"
+      ]
+     },
+     "YyKpryt6NG8T": {
+      "prompt": "Çfarë tregon një kalendar?",
+      "answer": "Ditët, javët dhe muajt",
+      "wrong": [
+       "Motin",
+       "Rrugën për në shkollë",
+       "Temperaturën"
+      ]
+     },
+     "Ha9hMOkpzIdD": {
+      "prompt": "Si duket hëna e plotë?",
+      "answer": "Si një disk i rrumbullakët",
+      "wrong": [
+       "Si një drapër i hollë",
+       "Si një gjysmërreth",
+       "Nuk duket fare"
+      ]
+     },
+     "I47vb99QDTN-": {
+      "prompt": "Me çfarë e lexonin dikur njerëzit orën nga hija e një shkopi?",
+      "answer": "Me orën diellore",
+      "wrong": [
+       "Me busullën",
+       "Me termometrin",
+       "Me barometrin"
+      ]
+     },
+     "ZBJYx9zHVpug": {
+      "prompt": "Çfarë mund të bëhet nga letra e vjetër?",
+      "answer": "Letër e re",
+      "wrong": [
+       "Xhami",
+       "Kanoçe",
+       "Naftë"
+      ]
+     },
+     "u4xdbLtB9BmP": {
+      "prompt": "Çfarë nuk shkon në kompost?",
+      "answer": "Një kuti kosi",
+      "wrong": [
+       "Lëvozhga molle",
+       "Gjethe të rëna",
+       "Lëvore perimesh"
+      ]
+     },
+     "bumYNgATYDB1": {
+      "prompt": "Si mund të kursesh ujë?",
+      "answer": "Mbyll rubinetin kur lan dhëmbët",
+      "wrong": [
+       "Lë rubinetin të rrjedhë",
+       "Bën banjë të gjatë çdo ditë",
+       "Ujit kopshtin në mesditë"
+      ]
+     },
+     "VoNXd20H57Zo": {
+      "prompt": "Si mund të kursesh rrymë?",
+      "answer": "Fik dritën kur del nga dhoma",
+      "wrong": [
+       "Lë televizorin në gatishmëri",
+       "Lë shpesh frigoriferin hapur",
+       "Lë të gjitha llambat ndezur"
+      ]
+     },
+     "upWR9G4lEAvh": {
+      "prompt": "Çfarë është komposti?",
+      "answer": "Dhe i bërë nga mbeturinat e kuzhinës dhe të kopshtit",
+      "wrong": [
+       "Një lloj plastike",
+       "Një makinë",
+       "Një qese plehrash"
+      ]
+     },
+     "eR7zdtgVGfA5": {
+      "prompt": "Cila rrugë për në shkollë është më e mira për mjedisin?",
+      "answer": "Në këmbë ose me biçikletë",
+      "wrong": [
+       "Vetëm me makinë",
+       "Me taksi",
+       "Me helikopter"
+      ]
+     },
+     "7qXZ0wKRprSJ": {
+      "prompt": "Pse janë të rëndësishme livadhet me shumë lule?",
+      "answer": "U japin ushqim bletëve dhe fluturave",
+      "wrong": [
+       "E bëjnë ajrin të kripur",
+       "Mbajnë borën",
+       "Bëjnë zhurmë"
+      ]
+     },
+     "NJupGq4CERlc": {
+      "prompt": "Pse janë të rrezikshme mbeturinat në natyrë?",
+      "answer": "Kafshët mund t'i hanë dhe të sëmuren",
+      "wrong": [
+       "Bëjnë lulet të rriten",
+       "Ushqejnë tokën",
+       "Nuk janë fare të rrezikshme"
+      ]
+     },
+     "EXI5aQy3YXhT": {
+      "prompt": "Çfarë bën më pak mbeturina?",
+      "answer": "Frutat pa ambalazh",
+      "wrong": [
+       "Karamelet e mbështjella një nga një",
+       "Pijet në shishe të vogla plastike",
+       "Kapsulat e kafesë"
+      ]
+     },
+     "1TWm32rZPcPw": {
+      "prompt": "Çfarë do të thotë shenja me tri shigjeta në rreth?",
+      "answer": "Riciklohet",
+      "wrong": [
+       "Helmuese",
+       "E thyeshme",
+       "Vetëm për fëmijë"
+      ]
+     },
+     "Eya-fXt9irW9": {
+      "prompt": "Pse njerëzit vendosin një shtëpizë foleje?",
+      "answer": "Që zogjtë të çelin të vegjlit e tyre aty",
+      "wrong": [
+       "Për të ruajtur vegla",
+       "Për letrat",
+       "Si vend ushqimi për macet"
+      ]
+     },
+     "8p4DGhEdDALd": {
+      "prompt": "Për çfarë është e mirë një gardh i gjallë në natyrë?",
+      "answer": "Është shtëpi për zogj, iriqë dhe insekte",
+      "wrong": [
+       "E bën tokën të kripur",
+       "I dëbon të gjitha kafshët",
+       "Prodhon rrymë"
+      ]
+     },
+     "dIggZycdcF3G": {
+      "prompt": "Si quhet festa kur lopët zbresin nga kullota alpine në vjeshtë?",
+      "answer": "Alpabzug",
+      "wrong": [
+       "Karnavali",
+       "Sechseläuten",
+       "Nata e Vitit të Ri"
+      ]
+     },
+     "022r5SH39UOi": {
+      "prompt": "Çfarë bëhet nga qumështi lart në kullotën alpine?",
+      "answer": "Djathë",
+      "wrong": [
+       "Çokollatë",
+       "Reçel",
+       "Bukë"
+      ]
+     },
+     "qU1FH0C1U31q": {
+      "prompt": "Kush i vendos tullat njëra mbi tjetrën kur ndërtohet një shtëpi?",
+      "answer": "Muratori",
+      "wrong": [
+       "Bukëpjekësi",
+       "Parukieri",
+       "Kopshtari"
+      ]
+     },
+     "RE382K94HSm_": {
+      "prompt": "Kush kujdeset për pemët dhe vendos cilat pemë priten?",
+      "answer": "Pylltari",
+      "wrong": [
+       "Piloti",
+       "Bukëpjekësi",
+       "Postieri"
+      ]
+     },
+     "NHJfIsE3RX1T": {
+      "prompt": "Në Zvicrën gjermanofolëse, çfarë është një „Chilbi”?",
+      "answer": "Një panair fshati me karusele dhe tezga",
+      "wrong": [
+       "Një gjellë me djathë",
+       "Një vegël muzikore",
+       "Një majë mali"
+      ]
+     },
+     "nCPg856Nplbw": {
+      "prompt": "Kush i kontrollon biletat në tren?",
+      "answer": "Konduktori",
+      "wrong": [
+       "Piloti",
+       "Fermeri",
+       "Pylltari"
+      ]
+     },
+     "ZApiwsh9nQCo": {
+      "prompt": "Ku vendosen shpesh dhuratat për Krishtlindje?",
+      "answer": "Nën pemën e Krishtlindjes",
+      "wrong": [
+       "Në kutinë e postës",
+       "Në frigorifer",
+       "Në kopsht"
+      ]
+     },
+     "4AEynJ4QG2qn": {
+      "prompt": "Si quhet një grup njerëzish që kanë të njëjtin hobi, për shembull futbollin?",
+      "answer": "Klub",
+      "wrong": [
+       "Komunë",
+       "Kanton",
+       "Familje"
+      ]
+     },
+     "3KRI8PaeuRqy": {
+      "prompt": "Si vendos një klasë diçka bashkë në mënyrë të drejtë?",
+      "answer": "Voton",
+      "wrong": [
+       "Vendos ai që bërtet më shumë",
+       "Vendos më i gjati",
+       "Të gjithë bërtasin"
+      ]
+     },
+     "swhbhDMwSJXF": {
+      "prompt": "Për çfarë shërbejnë rregullat?",
+      "answer": "Që të jetojmë mirë së bashku",
+      "wrong": [
+       "Që askush të mos luajë",
+       "Që të bëhet mërzitshëm",
+       "Për asgjë"
+      ]
+     },
+     "18wgDC-Zgsi4": {
+      "prompt": "Si i quan njerëzit që jetojnë në shtëpinë ngjitur?",
+      "answer": "Fqinjët",
+      "wrong": [
+       "Mysafirët",
+       "Turistët",
+       "Të afërmit"
+      ]
+     },
+     "Kk-d-66scBcv": {
+      "prompt": "Cilën gjuhë flasin shumica e njerëzve në kantonin e Cyrihut?",
+      "answer": "Gjermanisht",
+      "wrong": [
+       "Frëngjisht",
+       "Italisht",
+       "Retoromanisht"
+      ]
+     }
+    }
+   },
+   "tr": {
+    "title": "İnsan ve çevre · 3. sınıf · Test 3",
+    "description": "Zürih kantonunda 3. sınıf için 60 soru (Lehrplan 21, NMG): baştan açık tek seviye, dostluk maçı için.",
+    "levels": {
+     "mu-grade-3-3-quiz": "Test 3"
+    },
+    "cards": {
+     "RXL6-7YVm-K1": {
+      "prompt": "Hangi çalının şubatta bile sarı, sarkan püskülleri vardır?",
+      "answer": "Fındık",
+      "wrong": [
+       "Gül",
+       "Böğürtlen",
+       "Leylak"
+      ]
+     },
+     "luPKNESNfInU": {
+      "prompt": "Hangi bitki duvarlara ve ağaçlara tırmanır ve kışın bile yeşil kalır?",
+      "answer": "Sarmaşık",
+      "wrong": [
+       "Lale",
+       "Ayçiçeği",
+       "Papatya"
+      ]
+     },
+     "r1dOusW_jNW7": {
+      "prompt": "Bir tohumdan ilk önce ne çıkar?",
+      "answer": "Kök",
+      "wrong": [
+       "Çiçek",
+       "Meyve",
+       "Yaprak"
+      ]
+     },
+     "lGVchgLgBYqU": {
+      "prompt": "Bitkinin hangi bölümü meyveye dönüşür?",
+      "answer": "Çiçek",
+      "wrong": [
+       "Kök",
+       "Sap",
+       "Yaprak"
+      ]
+     },
+     "BzvJXIdv02V1": {
+      "prompt": "Marulda bitkinin hangi bölümünü yersin?",
+      "answer": "Yapraklarını",
+      "wrong": [
+       "Kökünü",
+       "Çiçeğini",
+       "Tohumlarını"
+      ]
+     },
+     "kytuuBjrvPPZ": {
+      "prompt": "Hangi bitkinin sapında dikenler vardır?",
+      "answer": "Gül",
+      "wrong": [
+       "Lale",
+       "Papatya",
+       "Yonca"
+      ]
+     },
+     "nM-v3Xrk7CZk": {
+      "prompt": "Yeni bir patates bitkisi neyden büyür?",
+      "answer": "Bir patatesten",
+      "wrong": [
+       "Bir soğandan",
+       "Bir çam kozalağından",
+       "Bir cevizden"
+      ]
+     },
+     "tjP9kjjyqtUr": {
+      "prompt": "Bitkinin hangi bölümleri güneş ışığını yakalar?",
+      "answer": "Yapraklar",
+      "wrong": [
+       "Kökler",
+       "Tohumlar",
+       "Kabuk"
+      ]
+     },
+     "HcHdOROzgfXI": {
+      "prompt": "Hangi bitki bir tahıldır?",
+      "answer": "Arpa",
+      "wrong": [
+       "Patates",
+       "Havuç",
+       "Elma"
+      ]
+     },
+     "ArfdyNXSf8bD": {
+      "prompt": "Yenebilen kestaneler hangi ağaçta yetişir?",
+      "answer": "Kestane ağacı",
+      "wrong": [
+       "At kestanesi",
+       "Kayın",
+       "Köknar"
+      ]
+     },
+     "rZho_zrfXhQ8": {
+      "prompt": "Bugün büyük tahıl tarlalarında hasadı hangi makine yapar?",
+      "answer": "Biçerdöver",
+      "wrong": [
+       "Kepçe",
+       "Vinç",
+       "Silindir"
+      ]
+     },
+     "3tohrUPr5o1X": {
+      "prompt": "Hangi kuş, sonradan yeni meşe ağaçlarına dönüşen palamutları saklar?",
+      "answer": "Alakarga",
+      "wrong": [
+       "Kırlangıç",
+       "Kuğu",
+       "Leylek"
+      ]
+     },
+     "YL7g0byf12UJ": {
+      "prompt": "Sütü içmeden önce bozulduğunu hangi duyu organı fark eder?",
+      "answer": "Burun",
+      "wrong": [
+       "Kulak",
+       "Dirsek",
+       "Diz"
+      ]
+     },
+     "FkR4eb0wUxeU": {
+      "prompt": "Kulakları iyi duymayan insanlara ne yardım eder?",
+      "answer": "İşitme cihazı",
+      "wrong": [
+       "Gözlük",
+       "Bisiklet kaskı",
+       "Beyaz baston"
+      ]
+     },
+     "UPMvpPXAQGQD": {
+      "prompt": "Kışın dağda gözlerini parlak kardan ne korur?",
+      "answer": "Kayak gözlüğü",
+      "wrong": [
+       "Atkı",
+       "Eldiven",
+       "Kulak koruyucu"
+      ]
+     },
+     "f5BNh1y8Z-gB": {
+      "prompt": "Dokunma duyun en çok nerede hassastır?",
+      "answer": "Parmak uçlarında",
+      "wrong": [
+       "Dirseklerinde",
+       "Sırtında",
+       "Topuklarında"
+      ]
+     },
+     "knj3ysT-9iQz": {
+      "prompt": "Görme engelli insanlar sokakta yollarını çoğunlukla neyle bulur?",
+      "answer": "Beyaz bir bastonla",
+      "wrong": [
+       "Kırmızı bir bayrakla",
+       "Sarı bir şemsiyeyle",
+       "Yeşil bir çantayla"
+      ]
+     },
+     "cK1JRKvrkkxO": {
+      "prompt": "Parmağını yaktıysan ne yaparsın?",
+      "answer": "Soğuk suyun altında tutarsın",
+      "wrong": [
+       "Üstüne tereyağı sürersin",
+       "Üstüne tuz koyarsın",
+       "Üstüne un koyarsın"
+      ]
+     },
+     "WPho0VACSgkU": {
+      "prompt": "Kibrit bulursan ne yaparsın?",
+      "answer": "Bir yetişkine verirsin",
+      "wrong": [
+       "Onlarla oynarsın",
+       "Yaprakları yakarsın",
+       "Yatağın altına saklarsın"
+      ]
+     },
+     "j0B3VVV13avb": {
+      "prompt": "Bir şişenin üstündeki kurukafa ne demektir?",
+      "answer": "Zehirli, tehlikeli",
+      "wrong": [
+       "Korsan suyu",
+       "Çok lezzetli",
+       "Çocuklar için"
+      ]
+     },
+     "9nJWrEgEgvHs": {
+      "prompt": "Siyah şimşekli sarı bir levha neye karşı uyarır?",
+      "answer": "Elektrik akımına",
+      "wrong": [
+       "Fırtınaya",
+       "Gürültüye",
+       "Köpeklere"
+      ]
+     },
+     "FwEqunhTqrPv": {
+      "prompt": "Bir göle atlamadan önce ne yaparsın?",
+      "answer": "Suyun yeterince derin ve boş olduğuna bakarsın",
+      "wrong": [
+       "Çok yemek yersin",
+       "Gözlerini kaparsın",
+       "Tek başına ortaya yüzersin"
+      ]
+     },
+     "mW61GAqsTlGE": {
+      "prompt": "Acil çıkış levhası ne renktir?",
+      "answer": "Yeşil",
+      "wrong": [
+       "Kırmızı",
+       "Mavi",
+       "Sarı"
+      ]
+     },
+     "K_bSenuuuX0n": {
+      "prompt": "Okulda yangın alarmı çalınca ne yaparsın?",
+      "answer": "Sınıfınla birlikte sakince binadan çıkarsın",
+      "wrong": [
+       "Masanın altına saklanırsın",
+       "Asansöre binersin",
+       "Okul çantanı almaya gidersin"
+      ]
+     },
+     "-rewRgiGscUM": {
+      "prompt": "Yaz hangi ayda başlar?",
+      "answer": "Haziran",
+      "wrong": [
+       "Mart",
+       "Eylül",
+       "Aralık"
+      ]
+     },
+     "EaMktQbb7OVe": {
+      "prompt": "Hangi mevsimde günler uzar ve çiçekler açmaya başlar?",
+      "answer": "İlkbahar",
+      "wrong": [
+       "Sonbahar",
+       "Kış",
+       "Yaz"
+      ]
+     },
+     "G09bu_5tT9yh": {
+      "prompt": "İsviçre'de saatler hangi ayda yaz saatine alınır?",
+      "answer": "Mart",
+      "wrong": [
+       "Temmuz",
+       "Ekim",
+       "Aralık"
+      ]
+     },
+     "PWUJLoRIedez": {
+      "prompt": "Bir arabaya (ya da bir tencereye) benzeyen yedi parlak yıldızdan oluşan gruba ne denir?",
+      "answer": "Büyük Ayı",
+      "wrong": [
+       "Büyük Tekerlek",
+       "Büyük Ev",
+       "Büyük Ağaç"
+      ]
+     },
+     "EFDVGObcDk_g": {
+      "prompt": "Sonbahar hangi ayda başlar?",
+      "answer": "Eylül",
+      "wrong": [
+       "Haziran",
+       "Aralık",
+       "Mart"
+      ]
+     },
+     "3klbCSSTlX7y": {
+      "prompt": "Akşam güneş battıktan sonra yavaş yavaş karardığı zamana ne denir?",
+      "answer": "Alacakaranlık",
+      "wrong": [
+       "Öğle",
+       "Gece yarısı",
+       "Gün doğumu"
+      ]
+     },
+     "w1Lw8iMmwo2G": {
+      "prompt": "Öğle yemeği saat 12'de başlıyor ve yarım saat sürüyor. Ne zaman biter?",
+      "answer": "12.30'da",
+      "wrong": [
+       "12.15'te",
+       "13.30'da",
+       "11.30'da"
+      ]
+     },
+     "vTP5tz9m8F95": {
+      "prompt": "Dünya'nın etrafında ne döner?",
+      "answer": "Ay",
+      "wrong": [
+       "Güneş",
+       "Mars",
+       "Yıldızlar"
+      ]
+     },
+     "QkzmqU63HZUX": {
+      "prompt": "Dünya'ya en yakın yıldız hangisidir?",
+      "answer": "Güneş",
+      "wrong": [
+       "Kutup Yıldızı",
+       "Ay",
+       "Mars"
+      ]
+     },
+     "YyKpryt6NG8T": {
+      "prompt": "Takvim neyi gösterir?",
+      "answer": "Günleri, haftaları ve ayları",
+      "wrong": [
+       "Hava durumunu",
+       "Okul yolunu",
+       "Sıcaklığı"
+      ]
+     },
+     "Ha9hMOkpzIdD": {
+      "prompt": "Dolunay neye benzer?",
+      "answer": "Yuvarlak bir diske",
+      "wrong": [
+       "İnce bir hilale",
+       "Yarım bir daireye",
+       "Hiç görünmez"
+      ]
+     },
+     "I47vb99QDTN-": {
+      "prompt": "Eskiden insanlar bir çubuğun gölgesinden saati neyle okurdu?",
+      "answer": "Güneş saatiyle",
+      "wrong": [
+       "Pusulayla",
+       "Termometreyle",
+       "Barometreyle"
+      ]
+     },
+     "ZBJYx9zHVpug": {
+      "prompt": "Eski kâğıttan ne yapılabilir?",
+      "answer": "Yeni kâğıt",
+      "wrong": [
+       "Cam",
+       "Teneke kutu",
+       "Petrol"
+      ]
+     },
+     "u4xdbLtB9BmP": {
+      "prompt": "Hangisi komposta atılmaz?",
+      "answer": "Yoğurt kabı",
+      "wrong": [
+       "Elma kabuğu",
+       "Düşmüş yapraklar",
+       "Sebze kabukları"
+      ]
+     },
+     "bumYNgATYDB1": {
+      "prompt": "Suyu nasıl tasarruf edebilirsin?",
+      "answer": "Dişlerini fırçalarken musluğu kapatarak",
+      "wrong": [
+       "Musluğu açık bırakarak",
+       "Her gün uzun banyo yaparak",
+       "Bahçeyi öğlen sulayarak"
+      ]
+     },
+     "VoNXd20H57Zo": {
+      "prompt": "Elektriği nasıl tasarruf edebilirsin?",
+      "answer": "Odadan çıkarken ışığı kapatarak",
+      "wrong": [
+       "Televizyonu bekleme modunda bırakarak",
+       "Buzdolabını sık sık açık bırakarak",
+       "Bütün lambaları açık bırakarak"
+      ]
+     },
+     "upWR9G4lEAvh": {
+      "prompt": "Kompost nedir?",
+      "answer": "Mutfak ve bahçe atıklarından oluşan toprak",
+      "wrong": [
+       "Bir çeşit plastik",
+       "Bir makine",
+       "Bir çöp torbası"
+      ]
+     },
+     "eR7zdtgVGfA5": {
+      "prompt": "Okula gitmenin çevre için en iyi yolu hangisidir?",
+      "answer": "Yürüyerek ya da bisikletle",
+      "wrong": [
+       "Tek başına arabayla",
+       "Taksiyle",
+       "Helikopterle"
+      ]
+     },
+     "7qXZ0wKRprSJ": {
+      "prompt": "Çok çiçekli çayırlar neden önemlidir?",
+      "answer": "Arılara ve kelebeklere yiyecek verirler",
+      "wrong": [
+       "Havayı tuzlu yaparlar",
+       "Karı tutarlar",
+       "Gürültü yaparlar"
+      ]
+     },
+     "NJupGq4CERlc": {
+      "prompt": "Doğadaki çöp neden tehlikelidir?",
+      "answer": "Hayvanlar onu yiyip hastalanabilir",
+      "wrong": [
+       "Çiçekleri büyütür",
+       "Toprağı besler",
+       "Hiç tehlikeli değildir"
+      ]
+     },
+     "EXI5aQy3YXhT": {
+      "prompt": "En az çöpü hangisi çıkarır?",
+      "answer": "Ambalajsız meyve",
+      "wrong": [
+       "Tek tek paketlenmiş şekerler",
+       "Küçük plastik şişelerde içecekler",
+       "Kahve kapsülleri"
+      ]
+     },
+     "1TWm32rZPcPw": {
+      "prompt": "Bir daire içinde üç ok olan işaret ne demektir?",
+      "answer": "Geri dönüştürülebilir",
+      "wrong": [
+       "Zehirli",
+       "Kırılabilir",
+       "Sadece çocuklar için"
+      ]
+     },
+     "Eya-fXt9irW9": {
+      "prompt": "İnsanlar neden yuva kutusu asar?",
+      "answer": "Kuşlar içinde yavrulasın diye",
+      "wrong": [
+       "Alet saklamak için",
+       "Mektuplar için",
+       "Kedilere yemek yeri olarak"
+      ]
+     },
+     "8p4DGhEdDALd": {
+      "prompt": "Doğada bir çalı çiti ne işe yarar?",
+      "answer": "Kuşlara, kirpilere ve böceklere ev olur",
+      "wrong": [
+       "Toprağı tuzlu yapar",
+       "Bütün hayvanları kovar",
+       "Elektrik üretir"
+      ]
+     },
+     "dIggZycdcF3G": {
+      "prompt": "Sonbaharda ineklerin yayladan indiği şenliğe ne denir?",
+      "answer": "Alpabzug",
+      "wrong": [
+       "Karnaval",
+       "Sechseläuten",
+       "Yılbaşı gecesi"
+      ]
+     },
+     "022r5SH39UOi": {
+      "prompt": "Yaylada sütten ne yapılır?",
+      "answer": "Peynir",
+      "wrong": [
+       "Çikolata",
+       "Reçel",
+       "Ekmek"
+      ]
+     },
+     "qU1FH0C1U31q": {
+      "prompt": "Bir ev yapılırken tuğlaları kim üst üste dizer?",
+      "answer": "Duvarcı",
+      "wrong": [
+       "Fırıncı",
+       "Kuaför",
+       "Bahçıvan"
+      ]
+     },
+     "RE382K94HSm_": {
+      "prompt": "Ağaçlara kim bakar ve hangi ağaçların kesileceğine kim karar verir?",
+      "answer": "Ormancı",
+      "wrong": [
+       "Pilot",
+       "Fırıncı",
+       "Postacı"
+      ]
+     },
+     "NHJfIsE3RX1T": {
+      "prompt": "İsviçre'nin Almanca konuşulan bölgesinde \"Chilbi\" nedir?",
+      "answer": "Atlıkarıncaları ve tezgâhları olan bir köy panayırı",
+      "wrong": [
+       "Peynirli bir yemek",
+       "Bir müzik aleti",
+       "Bir dağ zirvesi"
+      ]
+     },
+     "nCPg856Nplbw": {
+      "prompt": "Trende biletleri kim kontrol eder?",
+      "answer": "Kondüktör",
+      "wrong": [
+       "Pilot",
+       "Çiftçi",
+       "Ormancı"
+      ]
+     },
+     "ZApiwsh9nQCo": {
+      "prompt": "Noel'de hediyeler çoğunlukla nereye konur?",
+      "answer": "Noel ağacının altına",
+      "wrong": [
+       "Posta kutusuna",
+       "Buzdolabına",
+       "Bahçeye"
+      ]
+     },
+     "4AEynJ4QG2qn": {
+      "prompt": "Futbol gibi aynı hobiyi paylaşan insanların oluşturduğu gruba ne denir?",
+      "answer": "Kulüp",
+      "wrong": [
+       "Belediye",
+       "Kanton",
+       "Aile"
+      ]
+     },
+     "3KRI8PaeuRqy": {
+      "prompt": "Bir sınıf bir şeye birlikte adil bir şekilde nasıl karar verir?",
+      "answer": "Oylama yapar",
+      "wrong": [
+       "En gürültücü olan karar verir",
+       "En uzun boylu olan karar verir",
+       "Herkes bağırır"
+      ]
+     },
+     "swhbhDMwSJXF": {
+      "prompt": "Kurallar ne işe yarar?",
+      "answer": "Birlikte iyi yaşayalım diye",
+      "wrong": [
+       "Kimse oynamasın diye",
+       "Sıkıcı olsun diye",
+       "Hiçbir işe yaramaz"
+      ]
+     },
+     "18wgDC-Zgsi4": {
+      "prompt": "Hemen yanında oturan insanlara ne denir?",
+      "answer": "Komşular",
+      "wrong": [
+       "Misafirler",
+       "Turistler",
+       "Akrabalar"
+      ]
+     },
+     "Kk-d-66scBcv": {
+      "prompt": "Zürih kantonunda insanların çoğu hangi dili konuşur?",
+      "answer": "Almanca",
+      "wrong": [
+       "Fransızca",
+       "İtalyanca",
+       "Romanşça"
+      ]
+     }
+    }
+   },
+   "it": {
+    "title": "L'uomo e l'ambiente · 3ª classe · Quiz 3",
+    "description": "60 domande per la 3ª classe nel Cantone di Zurigo (Lehrplan 21, NMG): un solo livello, aperto fin dall'inizio, fatto per lo sparring.",
+    "levels": {
+     "mu-grade-3-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "RXL6-7YVm-K1": {
+      "prompt": "Quale arbusto ha già a febbraio amenti gialli e pendenti?",
+      "answer": "Il nocciolo",
+      "wrong": [
+       "La rosa",
+       "Il rovo",
+       "Il lillà"
+      ]
+     },
+     "luPKNESNfInU": {
+      "prompt": "Quale pianta si arrampica su muri e alberi e resta verde anche d'inverno?",
+      "answer": "L'edera",
+      "wrong": [
+       "Il tulipano",
+       "Il girasole",
+       "La margheritina"
+      ]
+     },
+     "r1dOusW_jNW7": {
+      "prompt": "Che cosa esce per primo da un seme?",
+      "answer": "La radice",
+      "wrong": [
+       "Il fiore",
+       "Il frutto",
+       "La foglia"
+      ]
+     },
+     "lGVchgLgBYqU": {
+      "prompt": "Quale parte della pianta diventa il frutto?",
+      "answer": "Il fiore",
+      "wrong": [
+       "La radice",
+       "Il fusto",
+       "La foglia"
+      ]
+     },
+     "BzvJXIdv02V1": {
+      "prompt": "Quale parte della pianta mangi nell'insalata?",
+      "answer": "Le foglie",
+      "wrong": [
+       "La radice",
+       "Il fiore",
+       "I semi"
+      ]
+     },
+     "kytuuBjrvPPZ": {
+      "prompt": "Quale pianta ha le spine sul fusto?",
+      "answer": "La rosa",
+      "wrong": [
+       "Il tulipano",
+       "La margheritina",
+       "Il trifoglio"
+      ]
+     },
+     "nM-v3Xrk7CZk": {
+      "prompt": "Da che cosa cresce una nuova pianta di patate?",
+      "answer": "Da una patata",
+      "wrong": [
+       "Da una cipolla",
+       "Da una pigna",
+       "Da una noce"
+      ]
+     },
+     "tjP9kjjyqtUr": {
+      "prompt": "Quali parti della pianta catturano la luce del sole?",
+      "answer": "Le foglie",
+      "wrong": [
+       "Le radici",
+       "I semi",
+       "La corteccia"
+      ]
+     },
+     "HcHdOROzgfXI": {
+      "prompt": "Quale pianta è un cereale?",
+      "answer": "L'orzo",
+      "wrong": [
+       "La patata",
+       "La carota",
+       "La mela"
+      ]
+     },
+     "ArfdyNXSf8bD": {
+      "prompt": "Su quale albero crescono le castagne che si possono mangiare?",
+      "answer": "Il castagno",
+      "wrong": [
+       "L'ippocastano",
+       "Il faggio",
+       "L'abete"
+      ]
+     },
+     "rZho_zrfXhQ8": {
+      "prompt": "Quale macchina raccoglie oggi i grandi campi di cereali?",
+      "answer": "La mietitrebbia",
+      "wrong": [
+       "La scavatrice",
+       "La gru",
+       "Il rullo compressore"
+      ]
+     },
+     "3tohrUPr5o1X": {
+      "prompt": "Quale uccello nasconde le ghiande che più tardi diventano nuove querce?",
+      "answer": "La ghiandaia",
+      "wrong": [
+       "La rondine",
+       "Il cigno",
+       "La cicogna"
+      ]
+     },
+     "YL7g0byf12UJ": {
+      "prompt": "Quale organo di senso si accorge che il latte è andato a male prima che tu lo beva?",
+      "answer": "Il naso",
+      "wrong": [
+       "L'orecchio",
+       "Il gomito",
+       "Il ginocchio"
+      ]
+     },
+     "FkR4eb0wUxeU": {
+      "prompt": "Che cosa aiuta le persone che sentono poco?",
+      "answer": "Un apparecchio acustico",
+      "wrong": [
+       "Gli occhiali",
+       "Un casco da bici",
+       "Un bastone bianco"
+      ]
+     },
+     "UPMvpPXAQGQD": {
+      "prompt": "D'inverno in montagna, che cosa protegge i tuoi occhi dalla neve abbagliante?",
+      "answer": "La maschera da sci",
+      "wrong": [
+       "Una sciarpa",
+       "I guanti",
+       "Le cuffie antirumore"
+      ]
+     },
+     "f5BNh1y8Z-gB": {
+      "prompt": "Dove il tuo senso del tatto è particolarmente fine?",
+      "answer": "Sulla punta delle dita",
+      "wrong": [
+       "Sui gomiti",
+       "Sulla schiena",
+       "Sui talloni"
+      ]
+     },
+     "knj3ysT-9iQz": {
+      "prompt": "Con che cosa le persone cieche trovano spesso la strada tastando?",
+      "answer": "Con un bastone bianco",
+      "wrong": [
+       "Con una bandiera rossa",
+       "Con un ombrello giallo",
+       "Con una borsa verde"
+      ]
+     },
+     "cK1JRKvrkkxO": {
+      "prompt": "Che cosa fai se ti sei bruciato un dito?",
+      "answer": "Lo tieni sotto l'acqua fredda",
+      "wrong": [
+       "Ci metti sopra del burro",
+       "Ci metti sopra del sale",
+       "Ci metti sopra della farina"
+      ]
+     },
+     "WPho0VACSgkU": {
+      "prompt": "Che cosa fai se trovi dei fiammiferi?",
+      "answer": "Li dai a un adulto",
+      "wrong": [
+       "Ci giochi",
+       "Accendi delle foglie",
+       "Li nascondi sotto il letto"
+      ]
+     },
+     "j0B3VVV13avb": {
+      "prompt": "Che cosa significa un teschio su una bottiglia?",
+      "answer": "Velenoso, pericoloso",
+      "wrong": [
+       "Succo dei pirati",
+       "Buonissimo",
+       "Per bambini"
+      ]
+     },
+     "9nJWrEgEgvHs": {
+      "prompt": "Da che cosa mette in guardia un cartello giallo con un fulmine nero?",
+      "answer": "Dalla corrente elettrica",
+      "wrong": [
+       "Dai temporali",
+       "Dal rumore",
+       "Dai cani"
+      ]
+     },
+     "FwEqunhTqrPv": {
+      "prompt": "Che cosa fai prima di tuffarti in un lago?",
+      "answer": "Controlli che l'acqua sia abbastanza profonda e libera",
+      "wrong": [
+       "Mangi tanto",
+       "Chiudi gli occhi",
+       "Nuoti da solo fino al centro"
+      ]
+     },
+     "mW61GAqsTlGE": {
+      "prompt": "Di che colore è il cartello dell'uscita di sicurezza?",
+      "answer": "Verde",
+      "wrong": [
+       "Rosso",
+       "Blu",
+       "Giallo"
+      ]
+     },
+     "K_bSenuuuX0n": {
+      "prompt": "Che cosa fai quando a scuola suona l'allarme antincendio?",
+      "answer": "Esci con calma dall'edificio con la tua classe",
+      "wrong": [
+       "Ti nascondi sotto il banco",
+       "Prendi l'ascensore",
+       "Vai a prendere la cartella"
+      ]
+     },
+     "-rewRgiGscUM": {
+      "prompt": "In quale mese comincia l'estate?",
+      "answer": "Giugno",
+      "wrong": [
+       "Marzo",
+       "Settembre",
+       "Dicembre"
+      ]
+     },
+     "EaMktQbb7OVe": {
+      "prompt": "In quale stagione le giornate si allungano e i fiori cominciano a sbocciare?",
+      "answer": "La primavera",
+      "wrong": [
+       "L'autunno",
+       "L'inverno",
+       "L'estate"
+      ]
+     },
+     "G09bu_5tT9yh": {
+      "prompt": "In quale mese in Svizzera si spostano gli orologi all'ora legale?",
+      "answer": "Marzo",
+      "wrong": [
+       "Luglio",
+       "Ottobre",
+       "Dicembre"
+      ]
+     },
+     "PWUJLoRIedez": {
+      "prompt": "Come si chiama il gruppo di sette stelle luminose che sembra un pentolino con il manico?",
+      "answer": "Il Grande Carro",
+      "wrong": [
+       "La Grande Ruota",
+       "La Grande Casa",
+       "Il Grande Albero"
+      ]
+     },
+     "EFDVGObcDk_g": {
+      "prompt": "In quale mese comincia l'autunno?",
+      "answer": "Settembre",
+      "wrong": [
+       "Giugno",
+       "Dicembre",
+       "Marzo"
+      ]
+     },
+     "3klbCSSTlX7y": {
+      "prompt": "Come si chiama il momento della sera in cui, dopo il tramonto, si fa buio piano piano?",
+      "answer": "Il crepuscolo",
+      "wrong": [
+       "Mezzogiorno",
+       "Mezzanotte",
+       "L'alba"
+      ]
+     },
+     "w1Lw8iMmwo2G": {
+      "prompt": "Il pranzo comincia a mezzogiorno e dura mezz'ora. Quando finisce?",
+      "answer": "Alle 12:30",
+      "wrong": [
+       "Alle 12:15",
+       "Alle 13:30",
+       "Alle 11:30"
+      ]
+     },
+     "vTP5tz9m8F95": {
+      "prompt": "Che cosa gira intorno alla Terra?",
+      "answer": "La Luna",
+      "wrong": [
+       "Il Sole",
+       "Marte",
+       "Le stelle"
+      ]
+     },
+     "QkzmqU63HZUX": {
+      "prompt": "Quale stella è la più vicina alla Terra?",
+      "answer": "Il Sole",
+      "wrong": [
+       "La Stella Polare",
+       "La Luna",
+       "Marte"
+      ]
+     },
+     "YyKpryt6NG8T": {
+      "prompt": "Che cosa mostra un calendario?",
+      "answer": "I giorni, le settimane e i mesi",
+      "wrong": [
+       "Il tempo che fa",
+       "La strada per la scuola",
+       "La temperatura"
+      ]
+     },
+     "Ha9hMOkpzIdD": {
+      "prompt": "Che aspetto ha la luna piena?",
+      "answer": "Un disco rotondo",
+      "wrong": [
+       "Una falce sottile",
+       "Un mezzo cerchio",
+       "Non si vede per niente"
+      ]
+     },
+     "I47vb99QDTN-": {
+      "prompt": "Una volta, con che cosa si leggeva l'ora dall'ombra di un bastone?",
+      "answer": "Con la meridiana",
+      "wrong": [
+       "Con la bussola",
+       "Con il termometro",
+       "Con il barometro"
+      ]
+     },
+     "ZBJYx9zHVpug": {
+      "prompt": "Che cosa si può fare con la carta vecchia?",
+      "answer": "Carta nuova",
+      "wrong": [
+       "Vetro",
+       "Lattine",
+       "Petrolio"
+      ]
+     },
+     "u4xdbLtB9BmP": {
+      "prompt": "Che cosa non va nel compost?",
+      "answer": "Un vasetto di yogurt",
+      "wrong": [
+       "La buccia di mela",
+       "Le foglie cadute",
+       "Le bucce di verdura"
+      ]
+     },
+     "bumYNgATYDB1": {
+      "prompt": "Come puoi risparmiare acqua?",
+      "answer": "Chiudere il rubinetto mentre ti lavi i denti",
+      "wrong": [
+       "Lasciar scorrere il rubinetto",
+       "Fare un lungo bagno ogni giorno",
+       "Annaffiare il giardino a mezzogiorno"
+      ]
+     },
+     "VoNXd20H57Zo": {
+      "prompt": "Come puoi risparmiare corrente?",
+      "answer": "Spegnere la luce quando esci dalla stanza",
+      "wrong": [
+       "Lasciare la TV in standby",
+       "Lasciare spesso aperto il frigorifero",
+       "Lasciare accese tutte le lampade"
+      ]
+     },
+     "upWR9G4lEAvh": {
+      "prompt": "Che cos'è il compost?",
+      "answer": "Terra fatta con gli scarti di cucina e giardino",
+      "wrong": [
+       "Un tipo di plastica",
+       "Una macchina",
+       "Un sacco della spazzatura"
+      ]
+     },
+     "eR7zdtgVGfA5": {
+      "prompt": "Quale modo di andare a scuola è il migliore per l'ambiente?",
+      "answer": "A piedi o in bici",
+      "wrong": [
+       "Da solo in auto",
+       "In taxi",
+       "In elicottero"
+      ]
+     },
+     "7qXZ0wKRprSJ": {
+      "prompt": "Perché i prati con tanti fiori sono importanti?",
+      "answer": "Danno cibo alle api e alle farfalle",
+      "wrong": [
+       "Rendono l'aria salata",
+       "Tengono la neve",
+       "Fanno rumore"
+      ]
+     },
+     "NJupGq4CERlc": {
+      "prompt": "Perché i rifiuti nella natura sono pericolosi?",
+      "answer": "Gli animali possono mangiarli e ammalarsi",
+      "wrong": [
+       "Fanno crescere i fiori",
+       "Nutrono il terreno",
+       "Non sono per niente pericolosi"
+      ]
+     },
+     "EXI5aQy3YXhT": {
+      "prompt": "Che cosa produce meno rifiuti?",
+      "answer": "Frutta senza imballaggio",
+      "wrong": [
+       "Caramelle incartate una per una",
+       "Bibite in piccole bottiglie di plastica",
+       "Capsule di caffè"
+      ]
+     },
+     "1TWm32rZPcPw": {
+      "prompt": "Che cosa significa il simbolo con tre frecce in cerchio?",
+      "answer": "Riciclabile",
+      "wrong": [
+       "Velenoso",
+       "Fragile",
+       "Solo per bambini"
+      ]
+     },
+     "Eya-fXt9irW9": {
+      "prompt": "Perché si appende una cassetta nido?",
+      "answer": "Perché gli uccelli possano covarci",
+      "wrong": [
+       "Per metterci gli attrezzi",
+       "Per le lettere",
+       "Come mangiatoia per i gatti"
+      ]
+     },
+     "8p4DGhEdDALd": {
+      "prompt": "A che cosa serve una siepe nella natura?",
+      "answer": "È una casa per uccelli, ricci e insetti",
+      "wrong": [
+       "Rende salato il terreno",
+       "Scaccia tutti gli animali",
+       "Produce corrente"
+      ]
+     },
+     "dIggZycdcF3G": {
+      "prompt": "Come si chiama la festa in cui in autunno le mucche scendono dall'alpe?",
+      "answer": "Alpabzug",
+      "wrong": [
+       "Il carnevale",
+       "Sechseläuten",
+       "San Silvestro"
+      ]
+     },
+     "022r5SH39UOi": {
+      "prompt": "Che cosa si fa con il latte su all'alpe?",
+      "answer": "Il formaggio",
+      "wrong": [
+       "Il cioccolato",
+       "La marmellata",
+       "Il pane"
+      ]
+     },
+     "qU1FH0C1U31q": {
+      "prompt": "Chi mette i mattoni uno sopra l'altro quando si costruisce una casa?",
+      "answer": "Il muratore",
+      "wrong": [
+       "Il panettiere",
+       "Il parrucchiere",
+       "Il giardiniere"
+      ]
+     },
+     "RE382K94HSm_": {
+      "prompt": "Chi si prende cura degli alberi e decide quali tagliare?",
+      "answer": "La guardia forestale",
+      "wrong": [
+       "Il pilota",
+       "Il panettiere",
+       "Il postino"
+      ]
+     },
+     "NHJfIsE3RX1T": {
+      "prompt": "Nella Svizzera tedesca, che cos'è una «Chilbi»?",
+      "answer": "Una sagra di paese con giostre e bancarelle",
+      "wrong": [
+       "Un piatto al formaggio",
+       "Uno strumento musicale",
+       "Una cima di montagna"
+      ]
+     },
+     "nCPg856Nplbw": {
+      "prompt": "Chi ti chiede il biglietto sul treno?",
+      "answer": "Il controllore",
+      "wrong": [
+       "Il pilota",
+       "Il contadino",
+       "La guardia forestale"
+      ]
+     },
+     "ZApiwsh9nQCo": {
+      "prompt": "Dove vengono messi spesso i regali a Natale?",
+      "answer": "Sotto l'albero di Natale",
+      "wrong": [
+       "Nella bucalettere",
+       "Nel frigorifero",
+       "In giardino"
+      ]
+     },
+     "4AEynJ4QG2qn": {
+      "prompt": "Come si chiama un gruppo di persone che hanno lo stesso hobby, per esempio il calcio?",
+      "answer": "Una società (un club)",
+      "wrong": [
+       "Un Comune",
+       "Un Cantone",
+       "Una famiglia"
+      ]
+     },
+     "3KRI8PaeuRqy": {
+      "prompt": "Come decide una classe qualcosa insieme in modo giusto?",
+      "answer": "Vota",
+      "wrong": [
+       "Decide chi grida di più",
+       "Decide il più alto",
+       "Tutti gridano"
+      ]
+     },
+     "swhbhDMwSJXF": {
+      "prompt": "A che cosa servono le regole?",
+      "answer": "A vivere bene insieme",
+      "wrong": [
+       "A non far giocare nessuno",
+       "A rendere tutto noioso",
+       "A niente"
+      ]
+     },
+     "18wgDC-Zgsi4": {
+      "prompt": "Come si chiamano le persone che abitano accanto a te?",
+      "answer": "I vicini",
+      "wrong": [
+       "Gli ospiti",
+       "I turisti",
+       "I parenti"
+      ]
+     },
+     "Kk-d-66scBcv": {
+      "prompt": "Quale lingua parla la maggior parte delle persone nel Cantone di Zurigo?",
+      "answer": "Il tedesco",
+      "wrong": [
+       "Il francese",
+       "L'italiano",
+       "Il romancio"
+      ]
+     }
+    }
+   },
+   "es": {
+    "title": "Las personas y el entorno · 3.º curso · Quiz 3",
+    "description": "60 preguntas para el 3.º curso en el cantón de Zúrich (Lehrplan 21, NMG): un solo nivel, abierto desde el principio, hecho para el sparring.",
+    "levels": {
+     "mu-grade-3-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "RXL6-7YVm-K1": {
+      "prompt": "¿Qué arbusto tiene ya en febrero amentos amarillos colgantes?",
+      "answer": "El avellano",
+      "wrong": [
+       "El rosal",
+       "La zarzamora",
+       "La lila"
+      ]
+     },
+     "luPKNESNfInU": {
+      "prompt": "¿Qué planta trepa por paredes y árboles y sigue verde incluso en invierno?",
+      "answer": "La hiedra",
+      "wrong": [
+       "El tulipán",
+       "El girasol",
+       "La margarita"
+      ]
+     },
+     "r1dOusW_jNW7": {
+      "prompt": "¿Qué sale primero de una semilla?",
+      "answer": "La raíz",
+      "wrong": [
+       "La flor",
+       "El fruto",
+       "La hoja"
+      ]
+     },
+     "lGVchgLgBYqU": {
+      "prompt": "¿Qué parte de la planta se convierte en el fruto?",
+      "answer": "La flor",
+      "wrong": [
+       "La raíz",
+       "El tallo",
+       "La hoja"
+      ]
+     },
+     "BzvJXIdv02V1": {
+      "prompt": "¿Qué parte de la planta comes en una lechuga?",
+      "answer": "Las hojas",
+      "wrong": [
+       "La raíz",
+       "La flor",
+       "Las semillas"
+      ]
+     },
+     "kytuuBjrvPPZ": {
+      "prompt": "¿Qué planta tiene espinas en el tallo?",
+      "answer": "La rosa",
+      "wrong": [
+       "El tulipán",
+       "La margarita",
+       "El trébol"
+      ]
+     },
+     "nM-v3Xrk7CZk": {
+      "prompt": "¿De qué crece una nueva planta de patata?",
+      "answer": "De una patata",
+      "wrong": [
+       "De una cebolla",
+       "De una piña de pino",
+       "De una nuez"
+      ]
+     },
+     "tjP9kjjyqtUr": {
+      "prompt": "¿Qué partes de la planta atrapan la luz del sol?",
+      "answer": "Las hojas",
+      "wrong": [
+       "Las raíces",
+       "Las semillas",
+       "La corteza"
+      ]
+     },
+     "HcHdOROzgfXI": {
+      "prompt": "¿Qué planta es un cereal?",
+      "answer": "La cebada",
+      "wrong": [
+       "La patata",
+       "La zanahoria",
+       "La manzana"
+      ]
+     },
+     "ArfdyNXSf8bD": {
+      "prompt": "¿En qué árbol crecen las castañas que se pueden comer?",
+      "answer": "El castaño",
+      "wrong": [
+       "El castaño de Indias",
+       "El haya",
+       "El abeto"
+      ]
+     },
+     "rZho_zrfXhQ8": {
+      "prompt": "¿Qué máquina recoge hoy el cereal de los grandes campos?",
+      "answer": "La cosechadora",
+      "wrong": [
+       "La excavadora",
+       "La grúa",
+       "La apisonadora"
+      ]
+     },
+     "3tohrUPr5o1X": {
+      "prompt": "¿Qué pájaro esconde bellotas que más tarde se convierten en nuevos robles?",
+      "answer": "El arrendajo",
+      "wrong": [
+       "La golondrina",
+       "El cisne",
+       "La cigüeña"
+      ]
+     },
+     "YL7g0byf12UJ": {
+      "prompt": "¿Qué órgano de los sentidos nota que la leche se ha estropeado antes de que la bebas?",
+      "answer": "La nariz",
+      "wrong": [
+       "La oreja",
+       "El codo",
+       "La rodilla"
+      ]
+     },
+     "FkR4eb0wUxeU": {
+      "prompt": "¿Qué ayuda a las personas que oyen mal?",
+      "answer": "Un audífono",
+      "wrong": [
+       "Unas gafas",
+       "Un casco de bici",
+       "Un bastón blanco"
+      ]
+     },
+     "UPMvpPXAQGQD": {
+      "prompt": "En invierno en la montaña, ¿qué protege tus ojos de la nieve que deslumbra?",
+      "answer": "Las gafas de esquí",
+      "wrong": [
+       "Una bufanda",
+       "Unos guantes",
+       "Unas orejeras antirruido"
+      ]
+     },
+     "f5BNh1y8Z-gB": {
+      "prompt": "¿Dónde es tu sentido del tacto especialmente fino?",
+      "answer": "En las yemas de los dedos",
+      "wrong": [
+       "En los codos",
+       "En la espalda",
+       "En los talones"
+      ]
+     },
+     "knj3ysT-9iQz": {
+      "prompt": "¿Con qué encuentran a menudo su camino por la calle las personas ciegas?",
+      "answer": "Con un bastón blanco",
+      "wrong": [
+       "Con una bandera roja",
+       "Con un paraguas amarillo",
+       "Con una bolsa verde"
+      ]
+     },
+     "cK1JRKvrkkxO": {
+      "prompt": "¿Qué haces si te has quemado un dedo?",
+      "answer": "Lo pones bajo agua fría",
+      "wrong": [
+       "Le pones mantequilla",
+       "Le pones sal",
+       "Le pones harina"
+      ]
+     },
+     "WPho0VACSgkU": {
+      "prompt": "¿Qué haces si encuentras cerillas?",
+      "answer": "Se las das a un adulto",
+      "wrong": [
+       "Juegas con ellas",
+       "Enciendes unas hojas",
+       "Las escondes debajo de la cama"
+      ]
+     },
+     "j0B3VVV13avb": {
+      "prompt": "¿Qué significa una calavera en una botella?",
+      "answer": "Venenoso, peligroso",
+      "wrong": [
+       "Zumo de piratas",
+       "Riquísimo",
+       "Para niños"
+      ]
+     },
+     "9nJWrEgEgvHs": {
+      "prompt": "¿De qué avisa una señal amarilla con un rayo negro?",
+      "answer": "De la corriente eléctrica",
+      "wrong": [
+       "De las tormentas",
+       "Del ruido",
+       "De los perros"
+      ]
+     },
+     "FwEqunhTqrPv": {
+      "prompt": "¿Qué haces antes de saltar a un lago?",
+      "answer": "Compruebas que el agua es bastante profunda y está libre",
+      "wrong": [
+       "Comes mucho",
+       "Cierras los ojos",
+       "Nadas solo hasta el centro"
+      ]
+     },
+     "mW61GAqsTlGE": {
+      "prompt": "¿De qué color es la señal de salida de emergencia?",
+      "answer": "Verde",
+      "wrong": [
+       "Rojo",
+       "Azul",
+       "Amarillo"
+      ]
+     },
+     "K_bSenuuuX0n": {
+      "prompt": "¿Qué haces cuando suena la alarma de incendio en la escuela?",
+      "answer": "Sales tranquilamente del edificio con tu clase",
+      "wrong": [
+       "Te escondes debajo de la mesa",
+       "Coges el ascensor",
+       "Vas a buscar tu mochila"
+      ]
+     },
+     "-rewRgiGscUM": {
+      "prompt": "¿En qué mes empieza el verano?",
+      "answer": "Junio",
+      "wrong": [
+       "Marzo",
+       "Septiembre",
+       "Diciembre"
+      ]
+     },
+     "EaMktQbb7OVe": {
+      "prompt": "¿En qué estación los días se hacen más largos y las flores empiezan a abrirse?",
+      "answer": "La primavera",
+      "wrong": [
+       "El otoño",
+       "El invierno",
+       "El verano"
+      ]
+     },
+     "G09bu_5tT9yh": {
+      "prompt": "¿En qué mes se cambian los relojes en Suiza al horario de verano?",
+      "answer": "Marzo",
+      "wrong": [
+       "Julio",
+       "Octubre",
+       "Diciembre"
+      ]
+     },
+     "PWUJLoRIedez": {
+      "prompt": "¿Cómo se llama el grupo de siete estrellas brillantes que parece un carro (o un cazo)?",
+      "answer": "La Osa Mayor",
+      "wrong": [
+       "La Gran Rueda",
+       "La Gran Casa",
+       "El Gran Árbol"
+      ]
+     },
+     "EFDVGObcDk_g": {
+      "prompt": "¿En qué mes empieza el otoño?",
+      "answer": "Septiembre",
+      "wrong": [
+       "Junio",
+       "Diciembre",
+       "Marzo"
+      ]
+     },
+     "3klbCSSTlX7y": {
+      "prompt": "¿Cómo se llama el momento de la tarde en que, después de la puesta de sol, poco a poco se hace de noche?",
+      "answer": "El crepúsculo",
+      "wrong": [
+       "El mediodía",
+       "La medianoche",
+       "El amanecer"
+      ]
+     },
+     "w1Lw8iMmwo2G": {
+      "prompt": "La comida empieza a las 12 y dura media hora. ¿Cuándo termina?",
+      "answer": "A las 12:30",
+      "wrong": [
+       "A las 12:15",
+       "A las 13:30",
+       "A las 11:30"
+      ]
+     },
+     "vTP5tz9m8F95": {
+      "prompt": "¿Qué gira alrededor de la Tierra?",
+      "answer": "La Luna",
+      "wrong": [
+       "El Sol",
+       "Marte",
+       "Las estrellas"
+      ]
+     },
+     "QkzmqU63HZUX": {
+      "prompt": "¿Qué estrella está más cerca de la Tierra?",
+      "answer": "El Sol",
+      "wrong": [
+       "La estrella polar",
+       "La Luna",
+       "Marte"
+      ]
+     },
+     "YyKpryt6NG8T": {
+      "prompt": "¿Qué muestra un calendario?",
+      "answer": "Los días, las semanas y los meses",
+      "wrong": [
+       "El tiempo que hace",
+       "El camino a la escuela",
+       "La temperatura"
+      ]
+     },
+     "Ha9hMOkpzIdD": {
+      "prompt": "¿Cómo es la luna llena?",
+      "answer": "Un disco redondo",
+      "wrong": [
+       "Una media luna fina",
+       "Un semicírculo",
+       "No se ve nada"
+      ]
+     },
+     "I47vb99QDTN-": {
+      "prompt": "Antiguamente, ¿con qué se sabía la hora por la sombra de un palo?",
+      "answer": "Con un reloj de sol",
+      "wrong": [
+       "Con una brújula",
+       "Con un termómetro",
+       "Con un barómetro"
+      ]
+     },
+     "ZBJYx9zHVpug": {
+      "prompt": "¿Qué se puede hacer con papel viejo?",
+      "answer": "Papel nuevo",
+      "wrong": [
+       "Vidrio",
+       "Latas",
+       "Petróleo"
+      ]
+     },
+     "u4xdbLtB9BmP": {
+      "prompt": "¿Qué no va al compost?",
+      "answer": "Un vasito de yogur",
+      "wrong": [
+       "Piel de manzana",
+       "Hojas caídas",
+       "Peladuras de verdura"
+      ]
+     },
+     "bumYNgATYDB1": {
+      "prompt": "¿Cómo puedes ahorrar agua?",
+      "answer": "Cerrar el grifo mientras te lavas los dientes",
+      "wrong": [
+       "Dejar el grifo abierto",
+       "Darte un baño largo cada día",
+       "Regar el jardín a mediodía"
+      ]
+     },
+     "VoNXd20H57Zo": {
+      "prompt": "¿Cómo puedes ahorrar electricidad?",
+      "answer": "Apagar la luz al salir de la habitación",
+      "wrong": [
+       "Dejar la tele en espera",
+       "Dejar a menudo la nevera abierta",
+       "Dejar todas las lámparas encendidas"
+      ]
+     },
+     "upWR9G4lEAvh": {
+      "prompt": "¿Qué es el compost?",
+      "answer": "Tierra hecha con restos de la cocina y del jardín",
+      "wrong": [
+       "Un tipo de plástico",
+       "Una máquina",
+       "Una bolsa de basura"
+      ]
+     },
+     "eR7zdtgVGfA5": {
+      "prompt": "¿Qué forma de ir a la escuela es la mejor para el medio ambiente?",
+      "answer": "A pie o en bici",
+      "wrong": [
+       "Solo en coche",
+       "En taxi",
+       "En helicóptero"
+      ]
+     },
+     "7qXZ0wKRprSJ": {
+      "prompt": "¿Por qué son importantes los prados con muchas flores?",
+      "answer": "Dan comida a las abejas y las mariposas",
+      "wrong": [
+       "Hacen el aire salado",
+       "Sujetan la nieve",
+       "Hacen ruido"
+      ]
+     },
+     "NJupGq4CERlc": {
+      "prompt": "¿Por qué es peligrosa la basura en la naturaleza?",
+      "answer": "Los animales pueden comerla y enfermar",
+      "wrong": [
+       "Hace crecer las flores",
+       "Alimenta el suelo",
+       "No es nada peligrosa"
+      ]
+     },
+     "EXI5aQy3YXhT": {
+      "prompt": "¿Qué produce menos basura?",
+      "answer": "Fruta sin envase",
+      "wrong": [
+       "Caramelos envueltos uno a uno",
+       "Bebidas en botellitas de plástico",
+       "Cápsulas de café"
+      ]
+     },
+     "1TWm32rZPcPw": {
+      "prompt": "¿Qué significa el símbolo con tres flechas en círculo?",
+      "answer": "Reciclable",
+      "wrong": [
+       "Venenoso",
+       "Frágil",
+       "Solo para niños"
+      ]
+     },
+     "Eya-fXt9irW9": {
+      "prompt": "¿Por qué se cuelga una caja nido?",
+      "answer": "Para que los pájaros puedan criar en ella",
+      "wrong": [
+       "Para guardar herramientas",
+       "Para las cartas",
+       "Como comedero para gatos"
+      ]
+     },
+     "8p4DGhEdDALd": {
+      "prompt": "¿Para qué sirve un seto en la naturaleza?",
+      "answer": "Es un hogar para pájaros, erizos e insectos",
+      "wrong": [
+       "Hace el suelo salado",
+       "Espanta a todos los animales",
+       "Produce electricidad"
+      ]
+     },
+     "dIggZycdcF3G": {
+      "prompt": "¿Cómo se llama la fiesta en que las vacas bajan de los pastos de montaña en otoño?",
+      "answer": "Alpabzug",
+      "wrong": [
+       "El carnaval",
+       "Sechseläuten",
+       "Nochevieja"
+      ]
+     },
+     "022r5SH39UOi": {
+      "prompt": "¿Qué se hace con la leche arriba en los pastos de montaña?",
+      "answer": "Queso",
+      "wrong": [
+       "Chocolate",
+       "Mermelada",
+       "Pan"
+      ]
+     },
+     "qU1FH0C1U31q": {
+      "prompt": "¿Quién construye las paredes de ladrillo de una casa?",
+      "answer": "El albañil",
+      "wrong": [
+       "El panadero",
+       "El peluquero",
+       "El jardinero"
+      ]
+     },
+     "RE382K94HSm_": {
+      "prompt": "¿Quién cuida los árboles y decide cuáles se talan?",
+      "answer": "El guardabosques",
+      "wrong": [
+       "El piloto",
+       "El panadero",
+       "El cartero"
+      ]
+     },
+     "NHJfIsE3RX1T": {
+      "prompt": "En la Suiza de habla alemana, ¿qué es una «Chilbi»?",
+      "answer": "Una feria de pueblo con atracciones y puestos",
+      "wrong": [
+       "Un plato de queso",
+       "Un instrumento musical",
+       "Una cumbre"
+      ]
+     },
+     "nCPg856Nplbw": {
+      "prompt": "¿Quién te pide el billete en el tren?",
+      "answer": "El revisor",
+      "wrong": [
+       "El piloto",
+       "El agricultor",
+       "El guardabosques"
+      ]
+     },
+     "ZApiwsh9nQCo": {
+      "prompt": "¿Dónde se ponen a menudo los regalos en Navidad?",
+      "answer": "Debajo del árbol de Navidad",
+      "wrong": [
+       "En el buzón",
+       "En la nevera",
+       "En el jardín"
+      ]
+     },
+     "4AEynJ4QG2qn": {
+      "prompt": "¿Cómo se llama un grupo de personas que comparten una afición, por ejemplo el fútbol?",
+      "answer": "Un club",
+      "wrong": [
+       "Un municipio",
+       "Un cantón",
+       "Una familia"
+      ]
+     },
+     "3KRI8PaeuRqy": {
+      "prompt": "¿Cómo decide una clase algo juntos de forma justa?",
+      "answer": "Vota",
+      "wrong": [
+       "Decide el que grita más",
+       "Decide el más alto",
+       "Todos gritan"
+      ]
+     },
+     "swhbhDMwSJXF": {
+      "prompt": "¿Para qué sirven las normas?",
+      "answer": "Para convivir bien",
+      "wrong": [
+       "Para que nadie pueda jugar",
+       "Para que sea aburrido",
+       "Para nada"
+      ]
+     },
+     "18wgDC-Zgsi4": {
+      "prompt": "¿Cómo se llama a la gente que vive al lado?",
+      "answer": "Los vecinos",
+      "wrong": [
+       "Los invitados",
+       "Los turistas",
+       "Los parientes"
+      ]
+     },
+     "Kk-d-66scBcv": {
+      "prompt": "¿Qué idioma habla la mayoría de la gente en el cantón de Zúrich?",
+      "answer": "El alemán",
+      "wrong": [
+       "El francés",
+       "El italiano",
+       "El romanche"
+      ]
+     }
+    }
+   },
+   "ru": {
+    "title": "Человек и окружающая среда · 3 класс · Викторина 3",
+    "description": "60 вопросов для 3 класса в кантоне Цюрих (Lehrplan 21, NMG): один уровень, открыт с самого начала, для спарринга.",
+    "levels": {
+     "mu-grade-3-3-quiz": "Викторина 3"
+    },
+    "cards": {
+     "RXL6-7YVm-K1": {
+      "prompt": "У какого кустарника уже в феврале висят жёлтые серёжки?",
+      "answer": "Лещина",
+      "wrong": [
+       "Роза",
+       "Ежевика",
+       "Сирень"
+      ]
+     },
+     "luPKNESNfInU": {
+      "prompt": "Какое растение взбирается по стенам и деревьям и остаётся зелёным даже зимой?",
+      "answer": "Плющ",
+      "wrong": [
+       "Тюльпан",
+       "Подсолнух",
+       "Маргаритка"
+      ]
+     },
+     "r1dOusW_jNW7": {
+      "prompt": "Что первым вырастает из семечка?",
+      "answer": "Корень",
+      "wrong": [
+       "Цветок",
+       "Плод",
+       "Лист"
+      ]
+     },
+     "lGVchgLgBYqU": {
+      "prompt": "Какая часть растения становится плодом?",
+      "answer": "Цветок",
+      "wrong": [
+       "Корень",
+       "Стебель",
+       "Лист"
+      ]
+     },
+     "BzvJXIdv02V1": {
+      "prompt": "Какую часть растения ты ешь у салата?",
+      "answer": "Листья",
+      "wrong": [
+       "Корень",
+       "Цветок",
+       "Семена"
+      ]
+     },
+     "kytuuBjrvPPZ": {
+      "prompt": "У какого растения на стебле шипы?",
+      "answer": "Роза",
+      "wrong": [
+       "Тюльпан",
+       "Маргаритка",
+       "Клевер"
+      ]
+     },
+     "nM-v3Xrk7CZk": {
+      "prompt": "Из чего вырастает новое растение картофеля?",
+      "answer": "Из картофелины",
+      "wrong": [
+       "Из луковицы",
+       "Из сосновой шишки",
+       "Из ореха"
+      ]
+     },
+     "tjP9kjjyqtUr": {
+      "prompt": "Какие части растения ловят солнечный свет?",
+      "answer": "Листья",
+      "wrong": [
+       "Корни",
+       "Семена",
+       "Кора"
+      ]
+     },
+     "HcHdOROzgfXI": {
+      "prompt": "Какое растение является злаком?",
+      "answer": "Ячмень",
+      "wrong": [
+       "Картофель",
+       "Морковь",
+       "Яблоня"
+      ]
+     },
+     "ArfdyNXSf8bD": {
+      "prompt": "На каком дереве растут каштаны, которые можно есть?",
+      "answer": "Каштан съедобный",
+      "wrong": [
+       "Конский каштан",
+       "Бук",
+       "Пихта"
+      ]
+     },
+     "rZho_zrfXhQ8": {
+      "prompt": "Какая машина сегодня убирает урожай с больших полей зерна?",
+      "answer": "Комбайн",
+      "wrong": [
+       "Экскаватор",
+       "Подъёмный кран",
+       "Каток"
+      ]
+     },
+     "3tohrUPr5o1X": {
+      "prompt": "Какая птица прячет жёлуди, из которых потом вырастают новые дубы?",
+      "answer": "Сойка",
+      "wrong": [
+       "Ласточка",
+       "Лебедь",
+       "Аист"
+      ]
+     },
+     "YL7g0byf12UJ": {
+      "prompt": "Какой орган чувств замечает, что молоко прокисло, ещё до того, как ты его выпьешь?",
+      "answer": "Нос",
+      "wrong": [
+       "Ухо",
+       "Локоть",
+       "Колено"
+      ]
+     },
+     "FkR4eb0wUxeU": {
+      "prompt": "Что помогает людям, которые глуховаты?",
+      "answer": "Слуховой аппарат",
+      "wrong": [
+       "Очки",
+       "Велошлем",
+       "Белая трость"
+      ]
+     },
+     "UPMvpPXAQGQD": {
+      "prompt": "Что зимой в горах защищает твои глаза от слепящего снега?",
+      "answer": "Лыжная маска",
+      "wrong": [
+       "Шарф",
+       "Перчатки",
+       "Наушники от шума"
+      ]
+     },
+     "f5BNh1y8Z-gB": {
+      "prompt": "Где твоё осязание особенно тонкое?",
+      "answer": "В кончиках пальцев",
+      "wrong": [
+       "На локтях",
+       "На спине",
+       "На пятках"
+      ]
+     },
+     "knj3ysT-9iQz": {
+      "prompt": "С помощью чего слепые люди часто нащупывают дорогу на улице?",
+      "answer": "Белой трости",
+      "wrong": [
+       "Красного флага",
+       "Жёлтого зонтика",
+       "Зелёной сумки"
+      ]
+     },
+     "cK1JRKvrkkxO": {
+      "prompt": "Что ты делаешь, если обжёг палец?",
+      "answer": "Держишь его под холодной водой",
+      "wrong": [
+       "Мажешь маслом",
+       "Посыпаешь солью",
+       "Посыпаешь мукой"
+      ]
+     },
+     "WPho0VACSgkU": {
+      "prompt": "Что ты делаешь, если нашёл спички?",
+      "answer": "Отдаёшь их взрослому",
+      "wrong": [
+       "Играешь с ними",
+       "Поджигаешь листья",
+       "Прячешь их под кровать"
+      ]
+     },
+     "j0B3VVV13avb": {
+      "prompt": "Что значит череп на бутылке?",
+      "answer": "Ядовито, опасно",
+      "wrong": [
+       "Пиратский сок",
+       "Очень вкусно",
+       "Для детей"
+      ]
+     },
+     "9nJWrEgEgvHs": {
+      "prompt": "О чём предупреждает жёлтый знак с чёрной молнией?",
+      "answer": "Об электрическом токе",
+      "wrong": [
+       "О грозе",
+       "О шуме",
+       "О собаках"
+      ]
+     },
+     "FwEqunhTqrPv": {
+      "prompt": "Что ты делаешь, прежде чем прыгнуть в озеро?",
+      "answer": "Проверяешь, что вода достаточно глубокая и там никого нет",
+      "wrong": [
+       "Много ешь",
+       "Закрываешь глаза",
+       "Один плывёшь до середины"
+      ]
+     },
+     "mW61GAqsTlGE": {
+      "prompt": "Какого цвета знак запасного выхода?",
+      "answer": "Зелёного",
+      "wrong": [
+       "Красного",
+       "Синего",
+       "Жёлтого"
+      ]
+     },
+     "K_bSenuuuX0n": {
+      "prompt": "Что ты делаешь, когда в школе звучит пожарная тревога?",
+      "answer": "Спокойно выходишь из здания со своим классом",
+      "wrong": [
+       "Прячешься под парту",
+       "Едешь на лифте",
+       "Идёшь за своим рюкзаком"
+      ]
+     },
+     "-rewRgiGscUM": {
+      "prompt": "В каком месяце начинается лето?",
+      "answer": "В июне",
+      "wrong": [
+       "В марте",
+       "В сентябре",
+       "В декабре"
+      ]
+     },
+     "EaMktQbb7OVe": {
+      "prompt": "В какое время года дни становятся длиннее, а цветы начинают распускаться?",
+      "answer": "Весной",
+      "wrong": [
+       "Осенью",
+       "Зимой",
+       "Летом"
+      ]
+     },
+     "G09bu_5tT9yh": {
+      "prompt": "В каком месяце в Швейцарии переводят часы на летнее время?",
+      "answer": "В марте",
+      "wrong": [
+       "В июле",
+       "В октябре",
+       "В декабре"
+      ]
+     },
+     "PWUJLoRIedez": {
+      "prompt": "Как называется группа из семи ярких звёзд, похожая на тележку (или на ковшик)?",
+      "answer": "Большая Медведица",
+      "wrong": [
+       "Большое Колесо",
+       "Большой Дом",
+       "Большое Дерево"
+      ]
+     },
+     "EFDVGObcDk_g": {
+      "prompt": "В каком месяце начинается осень?",
+      "answer": "В сентябре",
+      "wrong": [
+       "В июне",
+       "В декабре",
+       "В марте"
+      ]
+     },
+     "3klbCSSTlX7y": {
+      "prompt": "Как называется время вечером, когда после заката постепенно темнеет?",
+      "answer": "Сумерки",
+      "wrong": [
+       "Полдень",
+       "Полночь",
+       "Восход"
+      ]
+     },
+     "w1Lw8iMmwo2G": {
+      "prompt": "Обед начинается в 12 часов и длится полчаса. Когда он заканчивается?",
+      "answer": "В 12:30",
+      "wrong": [
+       "В 12:15",
+       "В 13:30",
+       "В 11:30"
+      ]
+     },
+     "vTP5tz9m8F95": {
+      "prompt": "Что вращается вокруг Земли?",
+      "answer": "Луна",
+      "wrong": [
+       "Солнце",
+       "Марс",
+       "Звёзды"
+      ]
+     },
+     "QkzmqU63HZUX": {
+      "prompt": "Какая звезда ближе всего к Земле?",
+      "answer": "Солнце",
+      "wrong": [
+       "Полярная звезда",
+       "Луна",
+       "Марс"
+      ]
+     },
+     "YyKpryt6NG8T": {
+      "prompt": "Что показывает календарь?",
+      "answer": "Дни, недели и месяцы",
+      "wrong": [
+       "Погоду",
+       "Дорогу в школу",
+       "Температуру"
+      ]
+     },
+     "Ha9hMOkpzIdD": {
+      "prompt": "Как выглядит полная луна?",
+      "answer": "Как круглый диск",
+      "wrong": [
+       "Как тонкий серп",
+       "Как половинка круга",
+       "Её совсем не видно"
+      ]
+     },
+     "I47vb99QDTN-": {
+      "prompt": "С помощью чего люди раньше узнавали время по тени от палки?",
+      "answer": "Солнечных часов",
+      "wrong": [
+       "Компаса",
+       "Термометра",
+       "Барометра"
+      ]
+     },
+     "ZBJYx9zHVpug": {
+      "prompt": "Что можно сделать из макулатуры?",
+      "answer": "Новую бумагу",
+      "wrong": [
+       "Стекло",
+       "Консервные банки",
+       "Нефть"
+      ]
+     },
+     "u4xdbLtB9BmP": {
+      "prompt": "Что нельзя класть в компост?",
+      "answer": "Стаканчик от йогурта",
+      "wrong": [
+       "Кожуру яблока",
+       "Опавшие листья",
+       "Очистки овощей"
+      ]
+     },
+     "bumYNgATYDB1": {
+      "prompt": "Как можно экономить воду?",
+      "answer": "Закрывать кран, пока чистишь зубы",
+      "wrong": [
+       "Оставлять кран открытым",
+       "Каждый день долго лежать в ванне",
+       "Поливать сад в полдень"
+      ]
+     },
+     "VoNXd20H57Zo": {
+      "prompt": "Как можно экономить электричество?",
+      "answer": "Выключать свет, когда выходишь из комнаты",
+      "wrong": [
+       "Оставлять телевизор в режиме ожидания",
+       "Часто оставлять холодильник открытым",
+       "Оставлять все лампы включёнными"
+      ]
+     },
+     "upWR9G4lEAvh": {
+      "prompt": "Что такое компост?",
+      "answer": "Земля из кухонных и садовых отходов",
+      "wrong": [
+       "Вид пластмассы",
+       "Машина",
+       "Мешок для мусора"
+      ]
+     },
+     "eR7zdtgVGfA5": {
+      "prompt": "Какой путь в школу лучше всего для природы?",
+      "answer": "Пешком или на велосипеде",
+      "wrong": [
+       "Одному на машине",
+       "На такси",
+       "На вертолёте"
+      ]
+     },
+     "7qXZ0wKRprSJ": {
+      "prompt": "Почему луга с множеством цветов важны?",
+      "answer": "Они дают корм пчёлам и бабочкам",
+      "wrong": [
+       "Они делают воздух солёным",
+       "Они держат снег",
+       "Они шумят"
+      ]
+     },
+     "NJupGq4CERlc": {
+      "prompt": "Почему мусор в природе опасен?",
+      "answer": "Животные могут его съесть и заболеть",
+      "wrong": [
+       "От него растут цветы",
+       "Он кормит почву",
+       "Он совсем не опасен"
+      ]
+     },
+     "EXI5aQy3YXhT": {
+      "prompt": "Что даёт меньше всего мусора?",
+      "answer": "Фрукты без упаковки",
+      "wrong": [
+       "Конфеты, завёрнутые по одной",
+       "Напитки в маленьких пластиковых бутылках",
+       "Кофейные капсулы"
+      ]
+     },
+     "1TWm32rZPcPw": {
+      "prompt": "Что значит знак с тремя стрелками по кругу?",
+      "answer": "Можно переработать",
+      "wrong": [
+       "Ядовито",
+       "Хрупкое",
+       "Только для детей"
+      ]
+     },
+     "Eya-fXt9irW9": {
+      "prompt": "Зачем люди вешают скворечник?",
+      "answer": "Чтобы птицы выводили в нём птенцов",
+      "wrong": [
+       "Чтобы хранить инструменты",
+       "Для писем",
+       "Как кормушку для кошек"
+      ]
+     },
+     "8p4DGhEdDALd": {
+      "prompt": "Зачем в природе нужна живая изгородь?",
+      "answer": "Это дом для птиц, ежей и насекомых",
+      "wrong": [
+       "Она делает почву солёной",
+       "Она прогоняет всех животных",
+       "Она вырабатывает электричество"
+      ]
+     },
+     "dIggZycdcF3G": {
+      "prompt": "Как называется праздник, когда осенью коровы спускаются с альпийского пастбища?",
+      "answer": "Alpabzug",
+      "wrong": [
+       "Карнавал",
+       "Sechseläuten",
+       "Новогодняя ночь"
+      ]
+     },
+     "022r5SH39UOi": {
+      "prompt": "Что делают из молока наверху, на альпийском пастбище?",
+      "answer": "Сыр",
+      "wrong": [
+       "Шоколад",
+       "Варенье",
+       "Хлеб"
+      ]
+     },
+     "qU1FH0C1U31q": {
+      "prompt": "Кто кладёт кирпичи, когда строят дом?",
+      "answer": "Каменщик",
+      "wrong": [
+       "Пекарь",
+       "Парикмахер",
+       "Садовник"
+      ]
+     },
+     "RE382K94HSm_": {
+      "prompt": "Кто ухаживает за деревьями и решает, какие из них срубить?",
+      "answer": "Лесник",
+      "wrong": [
+       "Пилот",
+       "Пекарь",
+       "Почтальон"
+      ]
+     },
+     "NHJfIsE3RX1T": {
+      "prompt": "Что такое «Chilbi» в немецкоязычной Швейцарии?",
+      "answer": "Деревенская ярмарка с каруселями и палатками",
+      "wrong": [
+       "Блюдо из сыра",
+       "Музыкальный инструмент",
+       "Горная вершина"
+      ]
+     },
+     "nCPg856Nplbw": {
+      "prompt": "Кто проверяет билеты в поезде?",
+      "answer": "Контролёр",
+      "wrong": [
+       "Пилот",
+       "Фермер",
+       "Лесник"
+      ]
+     },
+     "ZApiwsh9nQCo": {
+      "prompt": "Куда на Рождество часто кладут подарки?",
+      "answer": "Под ёлку",
+      "wrong": [
+       "В почтовый ящик",
+       "В холодильник",
+       "В сад"
+      ]
+     },
+     "4AEynJ4QG2qn": {
+      "prompt": "Как называется группа людей, у которых общее хобби, например футбол?",
+      "answer": "Клуб",
+      "wrong": [
+       "Община",
+       "Кантон",
+       "Семья"
+      ]
+     },
+     "3KRI8PaeuRqy": {
+      "prompt": "Как класс может честно решить что-то вместе?",
+      "answer": "Голосованием",
+      "wrong": [
+       "Решает самый громкий",
+       "Решает самый высокий",
+       "Все кричат"
+      ]
+     },
+     "swhbhDMwSJXF": {
+      "prompt": "Для чего нужны правила?",
+      "answer": "Чтобы хорошо жить вместе",
+      "wrong": [
+       "Чтобы никто не мог играть",
+       "Чтобы было скучно",
+       "Ни для чего"
+      ]
+     },
+     "18wgDC-Zgsi4": {
+      "prompt": "Как называют людей, которые живут рядом с тобой?",
+      "answer": "Соседи",
+      "wrong": [
+       "Гости",
+       "Туристы",
+       "Родственники"
+      ]
+     },
+     "Kk-d-66scBcv": {
+      "prompt": "На каком языке говорит большинство людей в кантоне Цюрих?",
+      "answer": "На немецком",
+      "wrong": [
+       "На французском",
+       "На итальянском",
+       "На ретороманском"
+      ]
+     }
+    }
    }
   }
  }
