@@ -3,6 +3,11 @@
 // wrong answers come from the other cards of the level. The prompt and the
 // answers are fragments of HTML, always sanitized (see sanitize.ts) before
 // they are stored or shown.
+//
+// A deck is written in one language (its `lang`) and may carry translations
+// into others: the title, the description, the titles of the levels and the
+// texts of the cards, by their ids. It is shown in the language of the game
+// if it has it, else in English, else in its own (see `localized`).
 
 import { t, tn } from "../i18n";
 
@@ -42,8 +47,26 @@ export interface Deck {
    */
   lang: string;
   levels: Level[];
+  /** The texts in other languages, by language (BCP 47, e.g., "de"); what a translation leaves out stays as written. */
+  translations: Record<string, DeckTexts>;
   created: number;
   updated: number;
+}
+
+/** The texts of a deck in another language: the levels' titles and the cards' texts by their ids. */
+export interface DeckTexts {
+  title: string;
+  /** Plain text. */
+  description: string;
+  levels: Record<string, string>;
+  cards: Record<string, CardTexts>;
+}
+
+/** The texts of a card in another language, as sanitized HTML. */
+export interface CardTexts {
+  prompt: string;
+  answer: string;
+  wrong: string[];
 }
 
 export function newId(): string {
@@ -62,15 +85,92 @@ export function newLevel(title = t("model.new_level"), choices: Choices = 4): Le
 
 export function newDeck(title = t("model.new_deck")): Deck {
   const now = Date.now();
-  return { id: newId(), title, description: "", lang: "", levels: [newLevel(t("model.level_title", { n: 1 }))], created: now, updated: now };
+  return { id: newId(), title, description: "", lang: "", levels: [newLevel(t("model.level_title", { n: 1 }))], translations: {}, created: now, updated: now };
 }
 
 /** A deep copy with fresh ids (duplicating a deck, or importing one which is already there). */
 export function withFreshIds(deck: Deck): Deck {
+  const ids = new Map<string, string>();
+  const fresh = (old: string) => {
+    const id = newId();
+    ids.set(old, id);
+    return id;
+  };
+  const levels = deck.levels.map((level) => ({
+    ...level,
+    id: fresh(level.id),
+    cards: level.cards.map((card) => ({ ...card, id: fresh(card.id), wrong: [...card.wrong] })),
+  }));
+  const rekey = <T>(texts: Record<string, T>, copy: (value: T) => T) =>
+    Object.fromEntries(Object.entries(texts).flatMap(([old, value]) => (ids.has(old) ? [[ids.get(old)!, copy(value)]] : [])));
+  const translations = Object.fromEntries(
+    Object.entries(deck.translations).map(([code, texts]) => [
+      code,
+      { ...texts, levels: rekey(texts.levels, (title) => title), cards: rekey(texts.cards, (card) => ({ ...card, wrong: [...card.wrong] })) },
+    ]),
+  );
+  return { ...deck, id: newId(), levels, translations };
+}
+
+/** The empty texts of a new translation. */
+export function newTranslation(): DeckTexts {
+  return { title: "", description: "", levels: {}, cards: {} };
+}
+
+/** The languages a deck is in: its own first (if it says it), then its translations. */
+export function deckLanguages(deck: Deck): string[] {
+  return [...(deck.lang ? [deck.lang] : []), ...Object.keys(deck.translations).filter((code) => code !== deck.lang)];
+}
+
+/** The primary language of a tag ("de-CH" → "de"). */
+function primary(code: string): string {
+  return code.toLowerCase().split("-")[0];
+}
+
+/** Of the languages a text is in, the one to show in a game in `code`: that one if it is there, else English, else the first. */
+export function pickLanguage(languages: string[], code: string): string | undefined {
+  const has = (wanted: string) => languages.find((l) => primary(l) === primary(wanted));
+  return has(code) ?? has("en") ?? languages[0];
+}
+
+/** The language a deck is shown in, in a game in `code`: that one if the deck has it, else English, else its own. */
+export function shownLanguage(deck: Deck, code: string): string {
+  return pickLanguage(deckLanguages(deck), code) ?? deck.lang;
+}
+
+/**
+ * The deck as shown in a game in the language `code` (see `shownLanguage`): a copy with the texts of that language,
+ * and those of its own where the translation leaves one out. It is only to show and play: never store it.
+ */
+export function localized(deck: Deck, code: string): Deck {
+  return inLanguage(deck, shownLanguage(deck, code));
+}
+
+/** The deck in the language `chosen`, one it has: its own texts, or those of the translation and its own where it leaves one out. */
+export function inLanguage(deck: Deck, chosen: string): Deck {
+  const texts = chosen === deck.lang ? undefined : deck.translations[chosen];
+  if (texts === undefined) {
+    return deck;
+  }
+  const or = (translated: string | undefined, own: string) => (translated !== undefined && translated.trim() !== "" ? translated : own);
   return {
     ...deck,
-    id: newId(),
-    levels: deck.levels.map((level) => ({ ...level, id: newId(), cards: level.cards.map((card) => ({ ...card, id: newId(), wrong: [...card.wrong] })) })),
+    lang: chosen,
+    title: or(texts.title, deck.title),
+    description: or(texts.description, deck.description),
+    translations: {},
+    levels: deck.levels.map((level) => ({
+      ...level,
+      title: or(texts.levels[level.id], level.title),
+      cards: level.cards.map((card) => {
+        const c = texts.cards[card.id];
+        if (c === undefined) {
+          return card;
+        }
+        const wrong = c.wrong.filter((w) => w.trim() !== "");
+        return { ...card, prompt: or(c.prompt, card.prompt), answer: or(c.answer, card.answer), wrong: wrong.length > 0 ? wrong : card.wrong };
+      }),
+    })),
   };
 }
 

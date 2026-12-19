@@ -3,11 +3,15 @@
 // pick one; on the right, the form of the one thing picked: a deck, a level or
 // a single card. Every change is saved at once (sanitized); the fields keep
 // what was typed, and the preview shows what the game will show.
+//
+// The texts are those of the deck as written, or of one of its translations
+// (picked above the form): then the fields show the texts as written as their
+// placeholders, and what is left empty shows as written in the game.
 
 import { deckFromFile, deckToHtml, deckToJson } from "../content/interchange";
-import { CHOICES, levelProblems, newCard, newDeck, newLevel, withFreshIds, type Choices, type Deck } from "../content/model";
+import { CHOICES, inLanguage, levelProblems, newCard, newDeck, newLevel, newTranslation, withFreshIds, type CardTexts, type Choices, type Deck, type DeckTexts } from "../content/model";
 import { escapeHtml, plainText, renderInto, safeImageUrl, sanitize, sanitizeChecked } from "../content/sanitize";
-import { t, th, tn } from "../i18n";
+import { language, t, th, tn } from "../i18n";
 import type { Storage } from "../storage";
 import { download, pickFile, pickImage } from "./files";
 
@@ -31,6 +35,18 @@ function fileName(title: string, extension: string): string {
   return `${base || "deck"}.${extension}`;
 }
 
+/** The name of a language, in the language of the game ("de" → "German"), else its code. */
+function languageLabel(code: string): string {
+  try {
+    const ui = language() === "hbs" ? "sr-Latn" : language();
+    return new Intl.DisplayNames([ui], { type: "language" }).of(code) ?? code;
+  } catch {
+    return code;
+  }
+}
+
+const LANGUAGE_CODE = /^[a-z]{2,3}(-[a-z0-9]{1,8})*$/i;
+
 /** The text of a card for the list on the left. */
 function cardLabel(prompt: string, answer: string): string {
   const p = plainText(prompt) || t("editor.no_prompt");
@@ -42,6 +58,8 @@ export class Editor {
   isOpen = false;
   private deckId: string | null = null;
   private view: View = { kind: "deck" };
+  /** The translation whose texts the form edits, else null: the deck's own. */
+  private editing: string | null = null;
   private saveTimer = 0;
 
   constructor(
@@ -79,6 +97,65 @@ export class Editor {
 
   private get deck(): Deck | null {
     return this.storage.deck(this.deckId);
+  }
+
+  /** The texts of the translation being edited, else null (also when the deck no longer has it). */
+  private get texts(): DeckTexts | null {
+    const deck = this.deck;
+    if (deck === null || this.editing === null || deck.translations[this.editing] === undefined) {
+      this.editing = null;
+      return null;
+    }
+    return deck.translations[this.editing];
+  }
+
+  /** The deck as the form shows it: in the language being edited. */
+  private shownDeck(deck: Deck): Deck {
+    return this.texts === null ? deck : inLanguage(deck, this.editing!);
+  }
+
+  /** The texts of a card in the translation being edited (made empty if it has none yet). */
+  private cardTexts(texts: DeckTexts, id: string): CardTexts {
+    return (texts.cards[id] ??= { prompt: "", answer: "", wrong: [] });
+  }
+
+  /** The bar above the form: whose texts it edits, the deck's own or a translation's, and the adding and removing of one. */
+  private languageBar(deck: Deck): string {
+    const own = deck.lang ? t("editor.lang.own", { lang: languageLabel(deck.lang) }) : t("editor.lang.own_unknown");
+    const options = [
+      `<option value="" ${this.editing === null ? "selected" : ""}>${escapeHtml(own)}</option>`,
+      ...Object.keys(deck.translations).map(
+        (code) => `<option value="${escapeHtml(code)}" ${this.editing === code ? "selected" : ""}>${escapeHtml(languageLabel(code))}</option>`,
+      ),
+      `<option value="+">${th("editor.lang.add")}</option>`,
+    ].join("");
+    return `
+      <div class="ed-lang">
+        <label>${th("editor.lang")} <select data-edit-lang>${options}</select></label>
+        ${this.editing === null ? "" : `<button class="danger" data-action="remove-translation">${th("editor.lang.remove")}</button>`}
+        ${Object.keys(deck.translations).length > 0 ? `<p class="ed-note">${th("editor.lang.note")}</p>` : ""}
+      </div>`;
+  }
+
+  /** Add a translation, asking its language, and edit it. */
+  private addTranslation(deck: Deck): void {
+    if (!deck.lang) {
+      alert(t("editor.lang.need_own"));
+      return;
+    }
+    const answer = prompt(t("editor.lang.add.prompt"));
+    if (answer === null) {
+      return;
+    }
+    const code = answer.trim();
+    const known = [deck.lang, ...Object.keys(deck.translations)].map((c) => c.toLowerCase());
+    if (!LANGUAGE_CODE.test(code) || known.includes(code.toLowerCase())) {
+      alert(t("editor.lang.add.invalid", { code }));
+      return;
+    }
+    deck.translations[code] = newTranslation();
+    this.editing = code;
+    this.flush();
   }
 
   // ------------------------------------------------------------ saving
@@ -127,7 +204,7 @@ export class Editor {
       </header>
       <div class="ed-body">
         <nav class="ed-nav">${this.navHtml()}</nav>
-        <main class="ed-form">${deck === null ? `<p class="ed-empty">${th("editor.empty")}</p>` : this.formHtml(deck)}</main>
+        <main class="ed-form">${deck === null ? `<p class="ed-empty">${th("editor.empty")}</p>` : this.languageBar(deck) + this.formHtml(deck)}</main>
       </div>`;
     this.root.querySelector(".ed-nav")!.scrollTop = scroll;
     if (deck !== null) {
@@ -139,8 +216,9 @@ export class Editor {
     const v = this.view;
     const openLevel = v.kind === "deck" ? -1 : v.level;
     const decks = this.storage.decks
-      .map((deck) => {
-        const current = deck.id === this.deckId;
+      .map((stored) => {
+        const current = stored.id === this.deckId;
+        const deck = current ? this.shownDeck(stored) : stored;
         let tree = "";
         if (current) {
           const levels = deck.levels
@@ -176,8 +254,12 @@ export class Editor {
         <h2>${th("editor.deck.heading")}</h2>
         <label>${th("editor.title")} <input type="text" data-deck="title" maxlength="200" /></label>
         <label>${th("editor.deck.description")} <textarea data-deck="description" rows="3" maxlength="4000"></textarea></label>
-        <label class="short">${th("editor.deck.lang")} <small>${th("editor.optional")}</small> <input type="text" data-deck="lang" maxlength="35" placeholder="${th("editor.deck.lang.placeholder")}" /></label>
-        <p class="ed-note">${th("editor.deck.lang.note_html")}</p>
+        ${
+          this.editing !== null
+            ? ""
+            : `<label class="short">${th("editor.deck.lang")} <small>${th("editor.optional")}</small> <input type="text" data-deck="lang" maxlength="35" placeholder="${th("editor.deck.lang.placeholder")}" /></label>
+        <p class="ed-note">${th("editor.deck.lang.note_html")}</p>`
+        }
         <div class="ed-buttons">
           <button data-action="export-json">${th("editor.deck.export_json")}</button>
           <button data-action="export-html">${th("editor.deck.export_html")}</button>
@@ -201,14 +283,17 @@ export class Editor {
         </div>`;
     }
     const card = level.cards[v.card];
+    const texts = this.texts;
+    // NOTE: A translation has as many wrong answers as it has, and at least a field for each of those as written.
+    const wrongCount = texts === null ? card.wrong.length : Math.max(card.wrong.length, texts.cards[card.id]?.wrong.length ?? 0);
     return `
-      <h2>${th("editor.card.heading", { n: v.card + 1, total: level.cards.length })} <small>· ${escapeHtml(level.title)}</small></h2>
+      <h2>${th("editor.card.heading", { n: v.card + 1, total: level.cards.length })} <small>· ${escapeHtml(this.shownDeck(deck).levels[v.level].title)}</small></h2>
       <label>${th("editor.card.prompt")} <small>${th("editor.card.prompt.hint")}</small> <textarea data-card="prompt" rows="2"></textarea></label>
       <div class="ed-picture">${th("editor.card.picture")} <button data-action="image-file">${th("editor.card.picture.file")}</button> <button data-action="image-url">${th("editor.card.picture.url")}</button></div>
       <label>${th("editor.card.answer")} <small>${th("editor.card.answer.hint")}</small> <input type="text" data-card="answer" /></label>
       <div class="ed-wrong">
         <div class="ed-label">${th("editor.card.wrong")} <small>${th("editor.card.wrong.hint")}</small></div>
-        ${card.wrong.map((_, i) => this.wrongHtml(i)).join("")}
+        ${Array.from({ length: wrongCount }, (_, i) => this.wrongHtml(i)).join("")}
         <button data-action="add-wrong">＋ ${th("editor.card.wrong.add")}</button>
       </div>
       <div class="ed-label">${th("editor.card.preview")}</div>
@@ -227,28 +312,33 @@ export class Editor {
 
   /** Put the values in: as values of the fields and as sanitized nodes of the preview, never as markup. */
   private fill(deck: Deck): void {
-    const set = (selector: string, value: string) => {
+    const texts = this.texts;
+    // NOTE: In a translation, the field holds the translated text, and shows the text as written as its placeholder.
+    const set = (selector: string, own: string, translated?: string) => {
       const field = this.root.querySelector<HTMLInputElement | HTMLTextAreaElement>(selector);
-      if (field !== null) field.value = value;
+      if (field === null) return;
+      field.value = texts === null ? own : (translated ?? "");
+      if (texts !== null) field.placeholder = plainText(own);
     };
     const v = this.view;
     if (v.kind === "deck") {
-      set('[data-deck="title"]', deck.title);
-      set('[data-deck="description"]', deck.description);
+      set('[data-deck="title"]', deck.title, texts?.title);
+      set('[data-deck="description"]', deck.description, texts?.description);
       set('[data-deck="lang"]', deck.lang);
       return;
     }
     const level = deck.levels[v.level];
     if (v.kind === "level") {
-      set('[data-level="title"]', level.title);
+      set('[data-level="title"]', level.title, texts?.levels[level.id]);
       this.root.querySelector<HTMLInputElement>('[data-level="review"]')!.checked = level.review;
       this.updateProblems();
       return;
     }
     const card = level.cards[v.card];
-    set('[data-card="prompt"]', card.prompt);
-    set('[data-card="answer"]', card.answer);
-    card.wrong.forEach((w, i) => set(`[data-wrong="${i}"]`, w));
+    const c = texts?.cards[card.id];
+    set('[data-card="prompt"]', card.prompt, c?.prompt);
+    set('[data-card="answer"]', card.answer, c?.answer);
+    this.root.querySelectorAll<HTMLInputElement>("[data-wrong]").forEach((_, i) => set(`[data-wrong="${i}"]`, card.wrong[i] ?? "", c?.wrong[i]));
     this.updatePreview();
   }
 
@@ -259,14 +349,24 @@ export class Editor {
     }
     const fields = [...this.root.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>("[data-card], [data-wrong]")];
     const prompt = box.querySelector(".ed-preview-prompt")!;
-    renderInto(prompt, this.root.querySelector<HTMLTextAreaElement>('[data-card="prompt"]')!.value);
-    if (this.deck?.lang) prompt.setAttribute("lang", this.deck.lang);
-    const answers = [...this.root.querySelectorAll<HTMLInputElement>('[data-card="answer"], [data-wrong]')]
-      .filter((f) => f.value.trim() !== "")
-      .map((f) => {
+    // NOTE: In a translation, what is left empty shows as written, as in the game (see inLanguage).
+    const own = this.texts === null ? undefined : this.ownCard();
+    const field = (selector: string) => this.root.querySelector<HTMLInputElement | HTMLTextAreaElement>(selector)!.value;
+    const or = (translated: string, written: string | undefined) => (translated.trim() === "" && written !== undefined ? written : translated);
+    renderInto(prompt, or(field('[data-card="prompt"]'), own?.prompt));
+    const lang = this.editing ?? this.deck?.lang;
+    if (lang) prompt.setAttribute("lang", lang);
+    const typed = [...this.root.querySelectorAll<HTMLInputElement>("[data-wrong]")].map((f) => f.value).filter((w) => w.trim() !== "");
+    const wrong = typed.length === 0 && own !== undefined ? own.wrong : typed;
+    const answers = [
+      { html: or(field('[data-card="answer"]'), own?.answer), right: true },
+      ...wrong.map((html) => ({ html, right: false })),
+    ]
+      .filter(({ html }) => html.trim() !== "")
+      .map(({ html, right }) => {
         const item = document.createElement("span");
-        item.className = f.dataset.card === "answer" ? "right" : "wrong";
-        renderInto(item, f.value);
+        item.className = right ? "right" : "wrong";
+        renderInto(item, html);
         return item;
       });
     const nodes: Node[] = [...answers];
@@ -279,6 +379,12 @@ export class Editor {
     box.querySelector(".ed-preview-answers")!.replaceChildren(...nodes);
   }
 
+  /** The card the form edits, with its texts as written. */
+  private ownCard() {
+    const v = this.view;
+    return v.kind === "card" ? this.deck?.levels[v.level]?.cards[v.card] : undefined;
+  }
+
   private updateProblems(): void {
     const deck = this.deck;
     const list = this.root.querySelector(".ed-problems");
@@ -286,7 +392,7 @@ export class Editor {
       return;
     }
     list.replaceChildren(
-      ...levelProblems(deck, this.view.level, plainText).map((p) => {
+      ...levelProblems(this.shownDeck(deck), this.view.level, plainText).map((p) => {
         const li = document.createElement("li");
         li.textContent = p;
         return li;
@@ -316,20 +422,32 @@ export class Editor {
     if (deck === null) {
       return;
     }
+    const texts = this.texts;
+    const or = (translated: string, own: string) => (translated.trim() === "" ? own : translated);
     if (target.dataset.deck !== undefined) {
       const key = target.dataset.deck as "title" | "description" | "lang";
-      deck[key] = key === "lang" ? target.value.trim() : target.value;
-      if (key === "title") this.updateNav(target.value);
+      if (texts !== null && key !== "lang") {
+        texts[key] = target.value;
+      } else {
+        deck[key] = key === "lang" ? target.value.trim() : target.value;
+      }
+      if (key === "title") this.updateNav(texts === null ? target.value : or(target.value, deck.title));
     } else if (target.dataset.level === "title" && v.kind === "level") {
-      deck.levels[v.level].title = target.value;
-      this.updateNav(target.value);
+      const level = deck.levels[v.level];
+      if (texts !== null) {
+        texts.levels[level.id] = target.value;
+      } else {
+        level.title = target.value;
+      }
+      this.updateNav(texts === null ? target.value : or(target.value, level.title));
     } else if (v.kind === "card" && (target.dataset.card !== undefined || target.dataset.wrong !== undefined)) {
       const card = deck.levels[v.level].cards[v.card];
-      if (target.dataset.card === "prompt") card.prompt = sanitize(target.value);
-      if (target.dataset.card === "answer") card.answer = sanitize(target.value);
-      card.wrong = [...this.root.querySelectorAll<HTMLInputElement>("[data-wrong]")].map((f) => sanitize(f.value)).filter((w) => w.trim() !== "");
+      const edited = texts === null ? card : this.cardTexts(texts, card.id);
+      if (target.dataset.card === "prompt") edited.prompt = sanitize(target.value);
+      if (target.dataset.card === "answer") edited.answer = sanitize(target.value);
+      edited.wrong = [...this.root.querySelectorAll<HTMLInputElement>("[data-wrong]")].map((f) => sanitize(f.value)).filter((w) => w.trim() !== "");
       this.updatePreview();
-      this.updateNav(cardLabel(card.prompt, card.answer));
+      this.updateNav(cardLabel(or(edited.prompt, card.prompt), or(edited.answer, card.answer)));
     } else {
       return;
     }
@@ -345,6 +463,16 @@ export class Editor {
     const deck = this.deck;
     const target = e.target as HTMLInputElement | HTMLSelectElement;
     const v = this.view;
+    if (deck !== null && target.dataset.editLang !== undefined) {
+      this.flush();
+      if (target.value === "+") {
+        this.addTranslation(deck);
+      } else {
+        this.editing = target.value === "" ? null : target.value;
+      }
+      this.render();
+      return;
+    }
     if (deck === null || v.kind !== "level") {
       return;
     }
@@ -442,6 +570,7 @@ export class Editor {
       if (button.dataset.go !== undefined) {
         if (button.dataset.go === "deck") {
           this.flush();
+          if (button.dataset.deck !== this.deckId) this.editing = null;
           this.deckId = button.dataset.deck!;
           this.go({ kind: "deck" });
         } else if (button.dataset.go === "level") {
@@ -481,6 +610,13 @@ export class Editor {
         case "export-html":
           this.flush();
           download(fileName(deck.title, "html"), deckToHtml(deck), "text/html");
+          break;
+        case "remove-translation":
+          if (this.editing !== null && confirm(t("editor.lang.remove.confirm", { lang: languageLabel(this.editing) }))) {
+            delete deck.translations[this.editing];
+            this.editing = null;
+            this.go(this.view);
+          }
           break;
         case "delete-deck":
           if (confirm(t("editor.deck.delete.confirm", { title: deck.title }))) {

@@ -50,7 +50,8 @@ Beat the opponent to win the level and open the next one. Before a fight, the tw
 
 The menus, the fights, the flashcards, "How to box" and the editor are in English, العربية (Arabic, right to left), Bosanski / Hrvatski / Srpski, Deutsch, Español, Français, हिन्दी (Hindi), Italiano, 日本語, 한국어, Português, Shqip, Türkçe and 中文 (simplified).
 The game starts in the language of the browser (else English); 🌐 on the title screen changes it.
-The decks are not translated: a deck is in the language its author wrote it in.
+A deck is in the language its author wrote it in, and may carry translations into other languages (see the editor below): the game shows it in its own language if the deck has it, else in English, else as written.
+The progress is the same in every language of a deck.
 
 The texts are in `i18n/<code>.json`, English (`en.json`) first: a key and its text, with `{placeholders}`; a text which depends on a number has a form per plural category of its language (`.one`, `.few`, `.other`, …, as `Intl.PluralRules` picks), and only the keys ending in `_html` may hold `<b>`, `<i>`, `<code>` and `<br>`.
 `i18n/notes/notes.json` explains some texts to the translators.
@@ -88,7 +89,8 @@ Only the basic features are covered, and a package which uses any other is **ref
 * the decks, their levels (2, 4 or 6 answers; whether they mix in the levels before them) and their cards, each with a live preview;
 * the prompts and the answers are HTML: plain text, formatting (`<b>`, `<sub>`, `<ruby>`, …), tables, and images by URL, as an inline data URL (`data:image/svg+xml;base64,…` keeps a drawing tiny), or from a file (shrunk and kept in the deck);
 * "Add many cards…" takes lines of `prompt; answer; wrong; wrong…`, or rows pasted from a spreadsheet;
-* every deck **exports and imports as JSON or as HTML**: the HTML is a page of its own with a table per level (one card a row: the prompt, the answer, then the wrong answers), which opens in any browser, prints, and imports back; a page with tables written in any other editor imports too (`<h1>` for the title, `<h2>` before each table for the level, `data-choices="6"` on a table for 6 answers).
+* **translations**: "Texts in" above the form picks the deck as written or one of its translations (or adds one, by its language code, e.g. `de`); then the fields hold the texts of the translation and show those as written as their placeholders, and what a translation leaves empty shows as written in the game. The language of the deck ("Language of the prompts") must be set first;
+* every deck **exports and imports as JSON or as HTML**: the HTML is a page of its own with a table per level (one card a row: the prompt, the answer, then the wrong answers), which opens in any browser, prints, and imports back; a page with tables written in any other editor imports too (`<h1>` for the title, `<h2>` before each table for the level, `data-choices="6"` on a table for 6 answers). The translations follow the deck on the page, each an `<article data-learn-by-boxing="translation" lang="de">` with the same tables, row for row.
 
 ### Safety of the content
 

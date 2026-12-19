@@ -3,7 +3,7 @@
 // arena. The editor of the decks is in editor/editor.ts.
 
 import "./style.css";
-import { poolCards, type Deck } from "./content/model";
+import { localized, poolCards, type Deck } from "./content/model";
 import { escapeHtml, plainText } from "./content/sanitize";
 import { contactLink } from "./contact";
 import { Editor } from "./editor/editor";
@@ -247,7 +247,7 @@ function playersScreen(): void {
     storage.touch(s);
     if (s.mode === "single") {
       const deck = storage.deck(s.deckId);
-      deck !== null ? modeScreen(deck) : decksScreen();
+      deck !== null ? modeScreen(shown(deck)) : decksScreen();
     } else {
       // NOTE: Before two box, both boxers side by side: who is who, and how they look (picked as they were last).
       boxersScreen(s, [0, 1], {
@@ -264,6 +264,11 @@ function playersScreen(): void {
   on(".back", "click", () => sessionsScreen());
 }
 
+/** A deck as it is shown and played: in the language of the game, if the deck has it (see `localized`). Never store it. */
+function shown(deck: Deck): Deck {
+  return localized(deck, language());
+}
+
 /** The names of the two boxers, for the heads of the screens. */
 function pairNames(): string {
   const [a, b] = session!.boxers;
@@ -274,6 +279,7 @@ function duelDecksScreen(): void {
   vision.stop();
   arena.setCamera("menu");
   const cards = storage.decks
+    .map(shown)
     .map(
       (deck) => `
       <button class="deck" data-id="${escapeHtml(deck.id)}">
@@ -289,7 +295,7 @@ function duelDecksScreen(): void {
       <div class="decks">${cards || `<p class="small">${th("decks.none")}</p>`}</div>
       <div class="menu row"><button class="back">${th("common.back")}</button></div>
     </div>`, true);
-  on(".deck", "click", (el) => duelLevelsScreen(storage.deck(el.dataset.id!)!));
+  on(".deck", "click", (el) => duelLevelsScreen(shown(storage.deck(el.dataset.id!)!)));
   on(".back", "click", () => playersScreen());
 }
 
@@ -617,6 +623,7 @@ function decksScreen(): void {
   vision.stop();
   arena.setCamera("menu");
   const cards = storage.decks
+    .map(shown)
     .map((deck) => {
       const progress = s.progress[deck.id];
       const won = progress === undefined ? 0 : deck.levels.filter((l) => (progress.stars[l.id] ?? 0) > 0).length;
@@ -640,7 +647,7 @@ function decksScreen(): void {
       </div>
     </div>`, true);
   on(".deck", "click", (el) => {
-    const deck = storage.deck(el.dataset.id!)!;
+    const deck = shown(storage.deck(el.dataset.id!)!);
     s.deckId = deck.id;
     storage.touch(s);
     modeScreen(deck);
@@ -1486,25 +1493,25 @@ async function boot(): Promise<void> {
     const s = storage.lastSession() ?? storage.createSession("Demo");
     s.input = "keys";
     session = s;
-    startFight(storage.decks[Number(params.get("deck") ?? 0)] ?? storage.decks[0], Number(params.get("level") ?? 0));
+    startFight(shown(storage.decks[Number(params.get("deck") ?? 0)] ?? storage.decks[0]), Number(params.get("level") ?? 0));
   } else if (demo === "flashcards" && storage.decks.length > 0) {
     (window as any).lb = { arena, get fight() { return fight; } };
     const s = storage.lastSession() ?? storage.createSession("Demo");
     s.input = "keys";
     session = s;
-    startFlashcards(storage.decks[Number(params.get("deck") ?? 0)] ?? storage.decks[0]);
+    startFlashcards(shown(storage.decks[Number(params.get("deck") ?? 0)] ?? storage.decks[0]));
   } else if (demo === "coach" && storage.decks.length > 0) {
     (window as any).lb = { arena, get fight() { return fight; } };
     const s = storage.lastSession() ?? storage.createSession("Demo");
     s.input = params.get("input") === "camera" ? "camera" : "keys";
     session = s;
-    startCoach(storage.decks[0]);
+    startCoach(shown(storage.decks[0]));
   } else if (demo === "deck" && storage.decks.length > 0) {
     // NOTE: ?demo=deck the choice of the levels or the flashcards (&deck=<index>); &screen=levels or &screen=flashcards opens one.
     const s = storage.lastSession() ?? storage.createSession("Demo");
     s.input = "keys";
     session = s;
-    const deck = storage.decks[Number(params.get("deck") ?? 0)] ?? storage.decks[0];
+    const deck = shown(storage.decks[Number(params.get("deck") ?? 0)] ?? storage.decks[0]);
     const next = params.get("screen");
     (next === "levels" ? levelsScreen : next === "flashcards" ? flashcardsScreen : modeScreen)(deck);
   } else if (demo === "editor") {

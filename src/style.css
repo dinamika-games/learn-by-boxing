@@ -2086,6 +2086,21 @@ body.editing #camera-panel {
   opacity: 0.7;
 }
 
+/* The bar above the form: whose texts it edits, the deck's own or a translation's. */
+.ed-lang {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em 1em;
+  padding-bottom: 0.8em;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.ed-lang .ed-note {
+  flex-basis: 100%;
+  margin: 0;
+}
+
 .ed-buttons {
   display: flex;
   flex-wrap: wrap;

@@ -20,5 +20,7 @@
   "model.problem.too_few_answers._note": "{count} is the number of the wrong answers the card has (it picks the plural form); {choices} is 2, 4 or 6; {needed} is {choices} less one. \"wrong one(s)\" are wrong answers.",
   "storage.not_ours_export._note": "Said when a file to import is not an export of everything from this game. \"Learn by Boxing\" is the name of the game.",
   "vision.could_not_load._note": "{url} is the address of a model file, {status} the HTTP status code (404, say).",
-  "vision.error._note": "An error from the browser or the vision runtime, usually in English: keep just {message}, or put a short sentence around it."
+  "vision.error._note": "An error from the browser or the vision runtime, usually in English: keep just {message}, or put a short sentence around it.",
+  "editor.lang.add.prompt._note": "de, fr and en are language codes: keep them as they are.",
+  "editor.lang.own._note": "{lang} is the name of a language (e.g. \"English\"), in the language of the game: the deck's own texts, as its author wrote them."
 }

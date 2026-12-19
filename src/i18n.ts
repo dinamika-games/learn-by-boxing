@@ -1,6 +1,6 @@
 // The texts of the game in the chosen language (i18n/<code>.json), with
-// English as the fallback. The content of the decks is not translated: a deck
-// is in the language its author wrote it in.
+// English as the fallback. The decks carry their own translations, if any
+// (see localized in content/model.ts).
 
 import en from "../i18n/en.json" with { type: "json" };
 

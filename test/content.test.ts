@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { deckFromFile, deckFromHtml, deckFromJson, deckToHtml, deckToJson, readDeck, readSession } from "../src/content/interchange";
-import { levelProblems, newCard, newDeck, poolCards, withFreshIds, type Deck } from "../src/content/model";
+import { deckLanguages, levelProblems, localized, newCard, newDeck, poolCards, shownLanguage, withFreshIds, type Deck } from "../src/content/model";
 import { plainText } from "../src/content/sanitize";
 import { keyMap, punchesOf, rowsOf } from "../src/quiz/punches";
 import { Quiz, makeQuestion, recordAnswer } from "../src/quiz/quiz";
@@ -24,6 +24,26 @@ function sampleDeck(): Deck {
     { id: "fr", prompt: "France", answer: "Paris", wrong: [] },
     { id: "it", prompt: "<b>Italy</b>", answer: '<img src="https://example.org/rome.png" alt="Rome">', wrong: [] },
   ];
+  return deck;
+}
+
+/** The sample deck, written in English, translated into German (the second card left out) and French (only its title). */
+function translatedDeck(): Deck {
+  const deck = sampleDeck();
+  deck.lang = "en";
+  const level = deck.levels[0];
+  deck.translations = {
+    de: {
+      title: "Hauptstädte",
+      description: "Welche Stadt?",
+      levels: { [level.id]: "Stufe eins" },
+      cards: {
+        ch: { prompt: "Schweiz", answer: "Bern", wrong: ["Zürich", "Genf"] },
+        fr: { prompt: "Frankreich", answer: "", wrong: [] },
+      },
+    },
+    fr: { title: "Capitales", description: "", levels: {}, cards: {} },
+  };
   return deck;
 }
 
@@ -114,6 +134,90 @@ describe("timing", () => {
     const before = t.limit;
     t = adaptTiming(t, "keys", false, null);
     expect(t.limit).toBeGreaterThan(before);
+  });
+});
+
+describe("translations", () => {
+  it("shows a deck in the language of the game if it has it, else in English, else as written", () => {
+    const deck = translatedDeck();
+    expect(deckLanguages(deck)).toEqual(["en", "de", "fr"]);
+    expect(shownLanguage(deck, "de")).toBe("de");
+    expect(shownLanguage(deck, "de-CH")).toBe("de");
+    expect(shownLanguage(deck, "ja")).toBe("en");
+    const japanese = { ...translatedDeck(), lang: "ja", translations: { de: translatedDeck().translations.de } };
+    expect(shownLanguage(japanese, "it")).toBe("ja");
+    expect(localized(deck, "ja")).toBe(deck);
+  });
+
+  it("takes the texts of the translation, and those as written where it leaves one out", () => {
+    const deck = translatedDeck();
+    const de = localized(deck, "de");
+    expect(de.lang).toBe("de");
+    expect([de.title, de.description, de.levels[0].title]).toEqual(["Hauptstädte", "Welche Stadt?", "Stufe eins"]);
+    expect(de.levels[0].cards.map((c) => [c.id, c.prompt, c.answer, c.wrong])).toEqual([
+      ["ch", "Schweiz", "Bern", ["Zürich", "Genf"]],
+      ["de", "Germany", "Berlin", ["Munich"]],
+      ["fr", "Frankreich", "Paris", []],
+      ["it", "<b>Italy</b>", '<img src="https://example.org/rome.png" alt="Rome">', []],
+    ]);
+    const fr = localized(deck, "fr");
+    expect([fr.title, fr.description, fr.levels[0].title]).toEqual(["Capitales", deck.description, deck.levels[0].title]);
+    // NOTE: What is shown is a copy: the deck stays as it was.
+    expect(deck.title).toBe("Capitals");
+    expect(deck.levels[0].cards[0].prompt).toBe("Switzerland");
+  });
+
+  it("round-trips the translations through JSON and HTML", () => {
+    const deck = translatedDeck();
+    expect(deckFromJson(deckToJson(deck)).translations).toEqual(deck.translations);
+    const back = deckFromHtml(deckToHtml(deck));
+    expect(back.lang).toBe("en");
+    expect(back.levels.flatMap((l) => l.cards)).toEqual(deck.levels.flatMap((l) => l.cards));
+    expect(back.title).toBe("Capitals");
+    expect(back.translations.de).toEqual(deck.translations.de);
+    expect(back.translations.fr).toEqual({ ...deck.translations.fr, levels: { [deck.levels[0].id]: "" } });
+  });
+
+  it("reads the translations of a page written by hand, row by row", () => {
+    const deck = deckFromHtml(`
+      <html lang="en"><body>
+      <h1>Animals</h1><h2>Pets</h2>
+      <table><tr><td>dog</td><td>a pet</td></tr><tr><td>cat</td><td>a pet too</td></tr></table>
+      <article data-learn-by-boxing="translation" lang="de">
+        <h1>Tiere</h1><h2>Haustiere</h2>
+        <table><tr><td>Hund</td><td>ein Haustier</td></tr><tr><td>Katze</td><td>auch ein Haustier</td></tr></table>
+      </article>
+      </body></html>`);
+    expect(deck.levels).toHaveLength(1);
+    expect(deck.levels[0].cards.map((c) => c.prompt)).toEqual(["dog", "cat"]);
+    const de = localized(deck, "de");
+    expect([de.title, de.levels[0].title]).toEqual(["Tiere", "Haustiere"]);
+    expect(de.levels[0].cards.map((c) => [c.prompt, c.answer])).toEqual([["Hund", "ein Haustier"], ["Katze", "auch ein Haustier"]]);
+  });
+
+  it("keeps only translations into other languages, of the levels and the cards the deck has, sanitized", () => {
+    const deck = readDeck({
+      lang: "en",
+      levels: [{ id: "l1", cards: [{ id: "c1", prompt: "a", answer: "b" }] }],
+      translations: {
+        de: { title: "T", levels: { l1: "Eins", gone: "x" }, cards: { c1: { prompt: "<script>x</script>A", answer: "B", wrong: "no" }, gone: { prompt: "x" } } },
+        en: { title: "Its own language" },
+        "../x": { title: "Not a language" },
+      },
+    });
+    expect(Object.keys(deck.translations)).toEqual(["de"]);
+    expect(deck.translations.de).toEqual({ title: "T", description: "", levels: { l1: "Eins" }, cards: { c1: { prompt: "A", answer: "B", wrong: [] } } });
+    expect(readDeck({ levels: [] }).translations).toEqual({});
+  });
+
+  it("gives the translations of a copy the fresh ids", () => {
+    const deck = translatedDeck();
+    const copy = withFreshIds(deck);
+    const [ch] = copy.levels[0].cards;
+    expect(copy.translations.de.cards[ch.id]?.prompt).toBe("Schweiz");
+    expect(copy.translations.de.levels[copy.levels[0].id]).toBe("Stufe eins");
+    expect(copy.translations.de.cards.ch).toBeUndefined();
+    expect(localized(copy, "de").levels[0].cards[0].prompt).toBe("Schweiz");
   });
 });
 
