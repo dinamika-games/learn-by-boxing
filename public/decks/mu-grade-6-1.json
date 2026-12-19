@@ -36,12 +36,12 @@
      },
      {
       "id": "R6R9_dEVbiKj",
-      "prompt": "Which country does not border Switzerland?",
-      "answer": "Belgium",
+      "prompt": "In which country is the city of Milan?",
+      "answer": "Italy",
       "wrong": [
+       "France",
        "Austria",
-       "Liechtenstein",
-       "Italy"
+       "Spain"
       ]
      },
      {
@@ -646,12 +646,12 @@
       ]
      },
      "R6R9_dEVbiKj": {
-      "prompt": "Welches Land grenzt nicht an die Schweiz?",
-      "answer": "Belgien",
+      "prompt": "In welchem Land liegt die Stadt Mailand?",
+      "answer": "Italien",
       "wrong": [
+       "Frankreich",
        "Österreich",
-       "Liechtenstein",
-       "Italien"
+       "Spanien"
       ]
      },
      "aX8BJSpEibAZ": {
@@ -1195,12 +1195,12 @@
       ]
      },
      "R6R9_dEVbiKj": {
-      "prompt": "Quel pays n'a pas de frontière avec la Suisse ?",
-      "answer": "La Belgique",
+      "prompt": "Dans quel pays se trouve la ville de Milan ?",
+      "answer": "L'Italie",
       "wrong": [
+       "La France",
        "L'Autriche",
-       "Le Liechtenstein",
-       "L'Italie"
+       "L'Espagne"
       ]
      },
      "aX8BJSpEibAZ": {

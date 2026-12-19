@@ -18,9 +18,9 @@ Spelling is Swiss: "ss", not "ß".
 - FR: Quel pays d'Europe a la forme d'une botte sur la carte ? — **L'Italie** · L'Espagne · La Grèce · Le Portugal
 
 **3.**
-- DE: Welches Land grenzt nicht an die Schweiz? — **Belgien** · Österreich · Liechtenstein · Italien
-- EN: Which country does not border Switzerland? — **Belgium** · Austria · Liechtenstein · Italy
-- FR: Quel pays n'a pas de frontière avec la Suisse ? — **La Belgique** · L'Autriche · Le Liechtenstein · L'Italie
+- DE: In welchem Land liegt die Stadt Mailand? — **Italien** · Frankreich · Österreich · Spanien
+- EN: In which country is the city of Milan? — **Italy** · France · Austria · Spain
+- FR: Dans quel pays se trouve la ville de Milan ? — **L'Italie** · La France · L'Autriche · L'Espagne
 
 **4.**
 - DE: Welche Stadt ist die Hauptstadt von Österreich? — **Wien** · Salzburg · Innsbruck · Graz
