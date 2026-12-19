@@ -299,17 +299,24 @@ describe("interchange", () => {
     const index = JSON.parse(readFileSync(join(LIBRARY, "index.json"), "utf8")) as { file: string; id: string }[];
     expect(index.length).toBeGreaterThanOrEqual(4);
     for (const entry of index) {
-      const deck = deckFromFile(readFileSync(join(LIBRARY, entry.file), "utf8"));
-      expect(deck.id).toBe(entry.id);
-      deck.levels.forEach((level, i) => {
-        expect(levelProblems(deck, i, plainText), `${deck.title}: ${level.title}`).toEqual([]);
-        const quiz = new Quiz(poolCards(deck, i), {}, level.choices);
-        for (let n = 0; n < 30; n++) {
-          const q = quiz.next();
-          expect(q.options.every((o) => o !== null), `${deck.title}: ${level.title}`).toBe(true);
-          expect(new Set(q.options).size).toBe(level.choices);
+      const written = deckFromFile(readFileSync(join(LIBRARY, entry.file), "utf8"));
+      expect(written.id).toBe(entry.id);
+      // NOTE: Every language of a deck is played in full: a translation leaves no card out.
+      for (const code of deckLanguages(written).length > 0 ? deckLanguages(written) : [""]) {
+        const deck = localized(written, code);
+        for (const texts of Object.values(written.translations)) {
+          expect(Object.keys(texts.cards).sort()).toEqual(written.levels.flatMap((l) => l.cards.map((c) => c.id)).sort());
         }
-      });
+        deck.levels.forEach((level, i) => {
+          expect(levelProblems(deck, i, plainText), `${deck.title}: ${level.title}`).toEqual([]);
+          const quiz = new Quiz(poolCards(deck, i), {}, level.choices);
+          for (let n = 0; n < 30; n++) {
+            const q = quiz.next();
+            expect(q.options.every((o) => o !== null), `${deck.title}: ${level.title}`).toBe(true);
+            expect(new Set(q.options).size).toBe(level.choices);
+          }
+        });
+      }
     }
   });
 });

@@ -1,0 +1,1723 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "mu-grade-4-1",
+  "title": "People and the environment · Grade 4 · Quiz 1",
+  "description": "60 questions for grade 4 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+  "lang": "en",
+  "levels": [
+   {
+    "id": "mu-grade-4-1-quiz",
+    "title": "Quiz 1",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "DZ1CIaETNvXb",
+      "prompt": "Which animal truly hibernates in winter?",
+      "answer": "Hedgehog",
+      "wrong": [
+       "Squirrel",
+       "Fox",
+       "Roe deer"
+      ]
+     },
+     {
+      "id": "f1W3BH-58Hw9",
+      "prompt": "Plants use sunlight to make a gas that we need to breathe. Which one?",
+      "answer": "Oxygen",
+      "wrong": [
+       "Carbon dioxide",
+       "Smoke",
+       "Dust"
+      ]
+     },
+     {
+      "id": "foAPe7Nf7V0J",
+      "prompt": "How many legs does an insect have?",
+      "answer": "6",
+      "wrong": [
+       "4",
+       "8",
+       "10"
+      ]
+     },
+     {
+      "id": "shvCnnsUXn0V",
+      "prompt": "Which animal is a mammal?",
+      "answer": "Bat",
+      "wrong": [
+       "Frog",
+       "Blackbird",
+       "Trout"
+      ]
+     },
+     {
+      "id": "a8TQFLY3oubP",
+      "prompt": "What is a young frog called that still lives in the water and has a tail?",
+      "answer": "Tadpole",
+      "wrong": [
+       "Caterpillar",
+       "Pupa",
+       "Chick"
+      ]
+     },
+     {
+      "id": "mH3BHmq3xaC9",
+      "prompt": "Which conifer loses its needles in autumn?",
+      "answer": "Larch",
+      "wrong": [
+       "Spruce",
+       "Fir",
+       "Pine"
+      ]
+     },
+     {
+      "id": "p6HO18nC2rP_",
+      "prompt": "Leaf → caterpillar → tit → ? Who eats the tit?",
+      "answer": "Sparrowhawk",
+      "wrong": [
+       "Earthworm",
+       "Snail",
+       "Ladybird"
+      ]
+     },
+     {
+      "id": "4OQS38NUhgx1",
+      "prompt": "Which bird is out and about at night?",
+      "answer": "Tawny owl",
+      "wrong": [
+       "Blackbird",
+       "Sparrow",
+       "Woodpecker"
+      ]
+     },
+     {
+      "id": "0CDAClnh6em0",
+      "prompt": "Which part of a plant takes water from the soil?",
+      "answer": "Root",
+      "wrong": [
+       "Flower",
+       "Leaf",
+       "Stem"
+      ]
+     },
+     {
+      "id": "TsDOwSkpA0rW",
+      "prompt": "What do swallows do in autumn?",
+      "answer": "They fly to Africa",
+      "wrong": [
+       "They hibernate",
+       "They dig into the ground",
+       "They turn white"
+      ]
+     },
+     {
+      "id": "eKA08RFgxHwQ",
+      "prompt": "How many senses do people have?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "7",
+       "10"
+      ]
+     },
+     {
+      "id": "9o5bBJXGnimI",
+      "prompt": "Which organ pumps the blood around the body?",
+      "answer": "Heart",
+      "wrong": [
+       "Lungs",
+       "Stomach",
+       "Liver"
+      ]
+     },
+     {
+      "id": "rTr1jnAqoGi8",
+      "prompt": "Which organ do we breathe with?",
+      "answer": "Lungs",
+      "wrong": [
+       "Heart",
+       "Stomach",
+       "Kidneys"
+      ]
+     },
+     {
+      "id": "w2bRNGJOAWJM",
+      "prompt": "How many baby teeth does a child have?",
+      "answer": "20",
+      "wrong": [
+       "10",
+       "28",
+       "32"
+      ]
+     },
+     {
+      "id": "VayJPUt727N4",
+      "prompt": "How many teeth does an adult have, wisdom teeth included?",
+      "answer": "32",
+      "wrong": [
+       "20",
+       "24",
+       "40"
+      ]
+     },
+     {
+      "id": "md5mRflxPKlu",
+      "prompt": "What protects the brain?",
+      "answer": "Skull",
+      "wrong": [
+       "Ribs",
+       "Pelvis",
+       "Kneecap"
+      ]
+     },
+     {
+      "id": "ZsDTCO-1ahet",
+      "prompt": "What is the largest organ of the human body?",
+      "answer": "Skin",
+      "wrong": [
+       "Heart",
+       "Lungs",
+       "Stomach"
+      ]
+     },
+     {
+      "id": "PvJmmB4vaZ7f",
+      "prompt": "How long should you brush your teeth?",
+      "answer": "2 minutes",
+      "wrong": [
+       "10 seconds",
+       "30 seconds",
+       "20 minutes"
+      ]
+     },
+     {
+      "id": "AT8JBqnAAFGC",
+      "prompt": "According to the food pyramid, what should you drink most?",
+      "answer": "Water",
+      "wrong": [
+       "Fruit syrup",
+       "Cola",
+       "Iced tea"
+      ]
+     },
+     {
+      "id": "FXWC4dsyYJP6",
+      "prompt": "What joins two bones so that they can move?",
+      "answer": "Joint",
+      "wrong": [
+       "Nerve",
+       "Vein",
+       "Hair"
+      ]
+     },
+     {
+      "id": "u8wF2hsmjxfJ",
+      "prompt": "At what temperature does water freeze?",
+      "answer": "0 °C",
+      "wrong": [
+       "10 °C",
+       "−10 °C",
+       "100 °C"
+      ]
+     },
+     {
+      "id": "pOY2XAZ8XlXf",
+      "prompt": "At what temperature does water boil at sea level?",
+      "answer": "100 °C",
+      "wrong": [
+       "50 °C",
+       "0 °C",
+       "200 °C"
+      ]
+     },
+     {
+      "id": "6eDXMaXvvECD",
+      "prompt": "Water can be solid, liquid or …?",
+      "answer": "a gas",
+      "wrong": [
+       "wooden",
+       "magnetic",
+       "electric"
+      ]
+     },
+     {
+      "id": "4mB3Ktzmotll",
+      "prompt": "What forms when water vapour cools high up in the air?",
+      "answer": "Clouds",
+      "wrong": [
+       "Wind",
+       "Lightning",
+       "Rainbows"
+      ]
+     },
+     {
+      "id": "QzKEvA_lVQeP",
+      "prompt": "What does a magnet attract?",
+      "answer": "An iron nail",
+      "wrong": [
+       "A wooden bead",
+       "A plastic spoon",
+       "A sheet of paper"
+      ]
+     },
+     {
+      "id": "aeyzsUZ4CZF6",
+      "prompt": "When does the bulb in a circuit light up?",
+      "answer": "When the circuit is closed",
+      "wrong": [
+       "When the circuit is open",
+       "When the battery is empty",
+       "When a piece of wood is in between"
+      ]
+     },
+     {
+      "id": "URpHRn7athm4",
+      "prompt": "Which material conducts electricity?",
+      "answer": "Copper",
+      "wrong": [
+       "Rubber",
+       "Wood",
+       "Glass"
+      ]
+     },
+     {
+      "id": "qWBxJ5XzGMHH",
+      "prompt": "What do you measure temperature with?",
+      "answer": "Thermometer",
+      "wrong": [
+       "Barometer",
+       "Compass",
+       "Scales"
+      ]
+     },
+     {
+      "id": "nDF6khfhgMvt",
+      "prompt": "In which direction does the sun rise?",
+      "answer": "East",
+      "wrong": [
+       "West",
+       "North",
+       "South"
+      ]
+     },
+     {
+      "id": "C7jdueqlj1xO",
+      "prompt": "How long does the Earth take to go once around the sun?",
+      "answer": "1 year",
+      "wrong": [
+       "1 day",
+       "1 week",
+       "1 month"
+      ]
+     },
+     {
+      "id": "9Ita2XbZT6l2",
+      "prompt": "Which river flows out of Lake Zurich in the city of Zurich?",
+      "answer": "Limmat",
+      "wrong": [
+       "Rhine",
+       "Aare",
+       "Reuss"
+      ]
+     },
+     {
+      "id": "fvsiTY1noXLg",
+      "prompt": "What is the name of Zurich's local mountain?",
+      "answer": "Uetliberg",
+      "wrong": [
+       "Pilatus",
+       "Säntis",
+       "Rigi"
+      ]
+     },
+     {
+      "id": "HC3v-OGm_G2Z",
+      "prompt": "What is burnt at the Sechseläuten festival?",
+      "answer": "The Böögg, a snowman",
+      "wrong": [
+       "A Christmas tree",
+       "A wooden dragon",
+       "An old boat"
+      ]
+     },
+     {
+      "id": "KvxJ7aKM2yuy",
+      "prompt": "What did the Romans call Zurich?",
+      "answer": "Turicum",
+      "wrong": [
+       "Vindonissa",
+       "Aventicum",
+       "Augusta Raurica"
+      ]
+     },
+     {
+      "id": "CiNVb_UUKynB",
+      "prompt": "Who lived by Lake Zurich about 5000 years ago, in houses on stilts?",
+      "answer": "The lake dwellers",
+      "wrong": [
+       "The Romans",
+       "The knights",
+       "The dinosaurs"
+      ]
+     },
+     {
+      "id": "LisUbta6QKxn",
+      "prompt": "How many cantons does Switzerland have?",
+      "answer": "26",
+      "wrong": [
+       "20",
+       "23",
+       "30"
+      ]
+     },
+     {
+      "id": "021J7e5bIBjI",
+      "prompt": "In which canton is Winterthur?",
+      "answer": "Zurich",
+      "wrong": [
+       "Thurgau",
+       "St. Gallen",
+       "Schaffhausen"
+      ]
+     },
+     {
+      "id": "oqW-merLMmdy",
+      "prompt": "Which language is not a national language of Switzerland?",
+      "answer": "English",
+      "wrong": [
+       "Romansh",
+       "Italian",
+       "French"
+      ]
+     },
+     {
+      "id": "r2gWyD7ti0Wn",
+      "prompt": "Where does an empty PET bottle go?",
+      "answer": "Into the PET collection",
+      "wrong": [
+       "Into the compost",
+       "Into the glass container",
+       "Into the forest"
+      ]
+     },
+     {
+      "id": "gdx2_xjsTB5O",
+      "prompt": "What does Switzerland celebrate on 1 August?",
+      "answer": "Its national day",
+      "wrong": [
+       "New Year",
+       "The start of spring",
+       "The end of school"
+      ]
+     },
+     {
+      "id": "3IusRKw572VI",
+      "prompt": "What can you separate with a sieve?",
+      "answer": "Sand and pebbles",
+      "wrong": [
+       "Salt and water",
+       "Sugar and tea",
+       "Syrup and water"
+      ]
+     },
+     {
+      "id": "qTxgWOk2Pbiv",
+      "prompt": "How do you get the salt back out of salt water?",
+      "answer": "Let the water evaporate",
+      "wrong": [
+       "Shake it",
+       "Stir it with a magnet",
+       "Pour it through a sieve"
+      ]
+     },
+     {
+      "id": "xsvgQAyy7KOb",
+      "prompt": "Why does a guitar string make a sound?",
+      "answer": "It vibrates",
+      "wrong": [
+       "It gets warm",
+       "It becomes magnetic",
+       "It glows"
+      ]
+     },
+     {
+      "id": "ZAfyW2XEFWK4",
+      "prompt": "How is a shadow made?",
+      "answer": "An object blocks the light",
+      "wrong": [
+       "The light changes colour",
+       "The air turns dark",
+       "The ground gets cold"
+      ]
+     },
+     {
+      "id": "Ix5Fbpb02zSC",
+      "prompt": "Which plant grows in a pond?",
+      "answer": "Water lily",
+      "wrong": [
+       "Cactus",
+       "Edelweiss",
+       "Sunflower"
+      ]
+     },
+     {
+      "id": "Fh2uJDQOLxpe",
+      "prompt": "Which animal loosens the soil and makes it fertile?",
+      "answer": "Earthworm",
+      "wrong": [
+       "Mosquito",
+       "Fly",
+       "Wasp"
+      ]
+     },
+     {
+      "id": "kOWRek7P3LZa",
+      "prompt": "Which material comes from nature?",
+      "answer": "Wool",
+      "wrong": [
+       "Plastic",
+       "Nylon",
+       "Polystyrene"
+      ]
+     },
+     {
+      "id": "bR6jAavYXXnT",
+      "prompt": "What is it called when ice turns into water?",
+      "answer": "Melting",
+      "wrong": [
+       "Freezing",
+       "Evaporating",
+       "Condensing"
+      ]
+     },
+     {
+      "id": "_yEvQ-b9XBUv",
+      "prompt": "Why does a ball rolling on grass slow down and stop?",
+      "answer": "Because of friction",
+      "wrong": [
+       "Because of magnetism",
+       "Because it gets tired",
+       "Because the sun brakes it"
+      ]
+     },
+     {
+      "id": "KzGVJRypM8xi",
+      "prompt": "What do bees carry from flower to flower?",
+      "answer": "Pollen",
+      "wrong": [
+       "Water",
+       "Seeds",
+       "Leaves"
+      ]
+     },
+     {
+      "id": "uDkp-ygHMcRq",
+      "prompt": "Which planet is closest to the sun?",
+      "answer": "Mercury",
+      "wrong": [
+       "Earth",
+       "Mars",
+       "Jupiter"
+      ]
+     },
+     {
+      "id": "rhY1ZnxH4flv",
+      "prompt": "Which is the largest planet?",
+      "answer": "Jupiter",
+      "wrong": [
+       "Earth",
+       "Mars",
+       "Venus"
+      ]
+     },
+     {
+      "id": "exsVyTtJGx7I",
+      "prompt": "What is the sun?",
+      "answer": "A star",
+      "wrong": [
+       "A planet",
+       "A moon",
+       "A comet"
+      ]
+     },
+     {
+      "id": "jaKCSrQ1EYpx",
+      "prompt": "Why does the moon shine at night?",
+      "answer": "It reflects the sunlight",
+      "wrong": [
+       "It is on fire",
+       "There are lamps on it",
+       "It is a star"
+      ]
+     },
+     {
+      "id": "Z31BlZ8HSJv5",
+      "prompt": "Why are there day and night?",
+      "answer": "The Earth spins around itself",
+      "wrong": [
+       "The sun switches off",
+       "The clouds cover the sun",
+       "The moon covers the sun"
+      ]
+     },
+     {
+      "id": "3aojQ5GcJsJD",
+      "prompt": "What does a fire need to burn?",
+      "answer": "Air",
+      "wrong": [
+       "Water",
+       "Sand",
+       "Ice"
+      ]
+     },
+     {
+      "id": "mlte1H5gUfS8",
+      "prompt": "Who turns fallen leaves into new soil?",
+      "answer": "Small soil animals, fungi and bacteria",
+      "wrong": [
+       "The wind",
+       "The snow",
+       "The moon"
+      ]
+     },
+     {
+      "id": "2avJQJsaHziL",
+      "prompt": "Which of these is a rock?",
+      "answer": "Granite",
+      "wrong": [
+       "Wood",
+       "Plastic",
+       "Paper"
+      ]
+     },
+     {
+      "id": "ZLccHlDE3szX",
+      "prompt": "Where does a compass needle point?",
+      "answer": "North",
+      "wrong": [
+       "At the sun",
+       "Down",
+       "At the nearest house"
+      ]
+     },
+     {
+      "id": "786hOtbCBxnE",
+      "prompt": "What is it called when water turns into water vapour?",
+      "answer": "Evaporating",
+      "wrong": [
+       "Freezing",
+       "Melting",
+       "Condensing"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000,
+  "translations": {
+   "de": {
+    "title": "Mensch und Umwelt · 4. Klasse · Quiz 1",
+    "description": "60 Fragen für die 4. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.",
+    "levels": {
+     "mu-grade-4-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "DZ1CIaETNvXb": {
+      "prompt": "Welches Tier hält einen richtigen Winterschlaf?",
+      "answer": "Igel",
+      "wrong": [
+       "Eichhörnchen",
+       "Fuchs",
+       "Reh"
+      ]
+     },
+     "f1W3BH-58Hw9": {
+      "prompt": "Welches Gas, das wir zum Atmen brauchen, stellen Pflanzen mit Sonnenlicht her?",
+      "answer": "Sauerstoff",
+      "wrong": [
+       "Kohlendioxid",
+       "Rauch",
+       "Staub"
+      ]
+     },
+     "foAPe7Nf7V0J": {
+      "prompt": "Wie viele Beine hat ein Insekt?",
+      "answer": "6",
+      "wrong": [
+       "4",
+       "8",
+       "10"
+      ]
+     },
+     "shvCnnsUXn0V": {
+      "prompt": "Welches Tier ist ein Säugetier?",
+      "answer": "Fledermaus",
+      "wrong": [
+       "Frosch",
+       "Amsel",
+       "Forelle"
+      ]
+     },
+     "a8TQFLY3oubP": {
+      "prompt": "Wie heisst ein junger Frosch, der noch im Wasser lebt und einen Schwanz hat?",
+      "answer": "Kaulquappe",
+      "wrong": [
+       "Raupe",
+       "Puppe",
+       "Küken"
+      ]
+     },
+     "mH3BHmq3xaC9": {
+      "prompt": "Welcher Nadelbaum verliert im Herbst seine Nadeln?",
+      "answer": "Lärche",
+      "wrong": [
+       "Fichte",
+       "Tanne",
+       "Föhre"
+      ]
+     },
+     "p6HO18nC2rP_": {
+      "prompt": "Blatt → Raupe → Meise → ? Wer frisst die Meise?",
+      "answer": "Sperber",
+      "wrong": [
+       "Regenwurm",
+       "Schnecke",
+       "Marienkäfer"
+      ]
+     },
+     "4OQS38NUhgx1": {
+      "prompt": "Welcher Vogel ist in der Nacht unterwegs?",
+      "answer": "Waldkauz",
+      "wrong": [
+       "Amsel",
+       "Spatz",
+       "Specht"
+      ]
+     },
+     "0CDAClnh6em0": {
+      "prompt": "Welcher Teil der Pflanze nimmt das Wasser aus dem Boden auf?",
+      "answer": "Wurzel",
+      "wrong": [
+       "Blüte",
+       "Blatt",
+       "Stängel"
+      ]
+     },
+     "TsDOwSkpA0rW": {
+      "prompt": "Was machen die Schwalben im Herbst?",
+      "answer": "Sie fliegen nach Afrika",
+      "wrong": [
+       "Sie halten Winterschlaf",
+       "Sie graben sich in die Erde ein",
+       "Sie werden weiss"
+      ]
+     },
+     "eKA08RFgxHwQ": {
+      "prompt": "Wie viele Sinne hat der Mensch?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "7",
+       "10"
+      ]
+     },
+     "9o5bBJXGnimI": {
+      "prompt": "Welches Organ pumpt das Blut durch den Körper?",
+      "answer": "Herz",
+      "wrong": [
+       "Lunge",
+       "Magen",
+       "Leber"
+      ]
+     },
+     "rTr1jnAqoGi8": {
+      "prompt": "Mit welchem Organ atmen wir?",
+      "answer": "Lunge",
+      "wrong": [
+       "Herz",
+       "Magen",
+       "Nieren"
+      ]
+     },
+     "w2bRNGJOAWJM": {
+      "prompt": "Wie viele Milchzähne hat ein Kind?",
+      "answer": "20",
+      "wrong": [
+       "10",
+       "28",
+       "32"
+      ]
+     },
+     "VayJPUt727N4": {
+      "prompt": "Wie viele Zähne hat ein Erwachsener mit den Weisheitszähnen?",
+      "answer": "32",
+      "wrong": [
+       "20",
+       "24",
+       "40"
+      ]
+     },
+     "md5mRflxPKlu": {
+      "prompt": "Was schützt das Gehirn?",
+      "answer": "Schädel",
+      "wrong": [
+       "Rippen",
+       "Becken",
+       "Kniescheibe"
+      ]
+     },
+     "ZsDTCO-1ahet": {
+      "prompt": "Welches ist das grösste Organ des Menschen?",
+      "answer": "Haut",
+      "wrong": [
+       "Herz",
+       "Lunge",
+       "Magen"
+      ]
+     },
+     "PvJmmB4vaZ7f": {
+      "prompt": "Wie lange soll man die Zähne putzen?",
+      "answer": "2 Minuten",
+      "wrong": [
+       "10 Sekunden",
+       "30 Sekunden",
+       "20 Minuten"
+      ]
+     },
+     "AT8JBqnAAFGC": {
+      "prompt": "Was sollte man laut Lebensmittelpyramide am meisten trinken?",
+      "answer": "Wasser",
+      "wrong": [
+       "Sirup",
+       "Cola",
+       "Eistee"
+      ]
+     },
+     "FXWC4dsyYJP6": {
+      "prompt": "Was verbindet zwei Knochen so, dass sie sich bewegen können?",
+      "answer": "Gelenk",
+      "wrong": [
+       "Nerv",
+       "Ader",
+       "Haar"
+      ]
+     },
+     "u8wF2hsmjxfJ": {
+      "prompt": "Bei welcher Temperatur gefriert Wasser?",
+      "answer": "0 °C",
+      "wrong": [
+       "10 °C",
+       "−10 °C",
+       "100 °C"
+      ]
+     },
+     "pOY2XAZ8XlXf": {
+      "prompt": "Bei welcher Temperatur kocht Wasser auf Meereshöhe?",
+      "answer": "100 °C",
+      "wrong": [
+       "50 °C",
+       "0 °C",
+       "200 °C"
+      ]
+     },
+     "6eDXMaXvvECD": {
+      "prompt": "Wasser kann fest, flüssig oder … sein?",
+      "answer": "gasförmig",
+      "wrong": [
+       "hölzern",
+       "magnetisch",
+       "elektrisch"
+      ]
+     },
+     "4mB3Ktzmotll": {
+      "prompt": "Was entsteht, wenn Wasserdampf hoch oben in der Luft abkühlt?",
+      "answer": "Wolken",
+      "wrong": [
+       "Wind",
+       "Blitze",
+       "Regenbogen"
+      ]
+     },
+     "QzKEvA_lVQeP": {
+      "prompt": "Was zieht ein Magnet an?",
+      "answer": "einen Eisennagel",
+      "wrong": [
+       "eine Holzperle",
+       "einen Plastiklöffel",
+       "ein Blatt Papier"
+      ]
+     },
+     "aeyzsUZ4CZF6": {
+      "prompt": "Wann leuchtet die Lampe in einem Stromkreis?",
+      "answer": "wenn der Stromkreis geschlossen ist",
+      "wrong": [
+       "wenn der Stromkreis offen ist",
+       "wenn die Batterie leer ist",
+       "wenn ein Stück Holz dazwischen ist"
+      ]
+     },
+     "URpHRn7athm4": {
+      "prompt": "Welches Material leitet den Strom?",
+      "answer": "Kupfer",
+      "wrong": [
+       "Gummi",
+       "Holz",
+       "Glas"
+      ]
+     },
+     "qWBxJ5XzGMHH": {
+      "prompt": "Womit misst man die Temperatur?",
+      "answer": "Thermometer",
+      "wrong": [
+       "Barometer",
+       "Kompass",
+       "Waage"
+      ]
+     },
+     "nDF6khfhgMvt": {
+      "prompt": "In welcher Himmelsrichtung geht die Sonne auf?",
+      "answer": "Osten",
+      "wrong": [
+       "Westen",
+       "Norden",
+       "Süden"
+      ]
+     },
+     "C7jdueqlj1xO": {
+      "prompt": "Wie lange braucht die Erde für eine Runde um die Sonne?",
+      "answer": "1 Jahr",
+      "wrong": [
+       "1 Tag",
+       "1 Woche",
+       "1 Monat"
+      ]
+     },
+     "9Ita2XbZT6l2": {
+      "prompt": "Welcher Fluss fliesst in Zürich aus dem Zürichsee?",
+      "answer": "Limmat",
+      "wrong": [
+       "Rhein",
+       "Aare",
+       "Reuss"
+      ]
+     },
+     "fvsiTY1noXLg": {
+      "prompt": "Wie heisst der Hausberg von Zürich?",
+      "answer": "Uetliberg",
+      "wrong": [
+       "Pilatus",
+       "Säntis",
+       "Rigi"
+      ]
+     },
+     "HC3v-OGm_G2Z": {
+      "prompt": "Was wird am Sechseläuten verbrannt?",
+      "answer": "der Böögg, ein Schneemann",
+      "wrong": [
+       "ein Weihnachtsbaum",
+       "ein Drache aus Holz",
+       "ein altes Schiff"
+      ]
+     },
+     "KvxJ7aKM2yuy": {
+      "prompt": "Wie nannten die Römer Zürich?",
+      "answer": "Turicum",
+      "wrong": [
+       "Vindonissa",
+       "Aventicum",
+       "Augusta Raurica"
+      ]
+     },
+     "CiNVb_UUKynB": {
+      "prompt": "Wer wohnte vor etwa 5000 Jahren am Zürichsee in Häusern auf Pfählen?",
+      "answer": "die Pfahlbauer",
+      "wrong": [
+       "die Römer",
+       "die Ritter",
+       "die Dinosaurier"
+      ]
+     },
+     "LisUbta6QKxn": {
+      "prompt": "Wie viele Kantone hat die Schweiz?",
+      "answer": "26",
+      "wrong": [
+       "20",
+       "23",
+       "30"
+      ]
+     },
+     "021J7e5bIBjI": {
+      "prompt": "In welchem Kanton liegt Winterthur?",
+      "answer": "Zürich",
+      "wrong": [
+       "Thurgau",
+       "St. Gallen",
+       "Schaffhausen"
+      ]
+     },
+     "oqW-merLMmdy": {
+      "prompt": "Welche Sprache ist keine Landessprache der Schweiz?",
+      "answer": "Englisch",
+      "wrong": [
+       "Rätoromanisch",
+       "Italienisch",
+       "Französisch"
+      ]
+     },
+     "r2gWyD7ti0Wn": {
+      "prompt": "Wohin gehört eine leere PET-Flasche?",
+      "answer": "in die PET-Sammlung",
+      "wrong": [
+       "in den Kompost",
+       "in den Glascontainer",
+       "in den Wald"
+      ]
+     },
+     "gdx2_xjsTB5O": {
+      "prompt": "Was feiert die Schweiz am 1. August?",
+      "answer": "den Nationalfeiertag",
+      "wrong": [
+       "Neujahr",
+       "den Frühlingsanfang",
+       "das Ende der Schule"
+      ]
+     },
+     "3IusRKw572VI": {
+      "prompt": "Was kann man mit einem Sieb trennen?",
+      "answer": "Sand und Kieselsteine",
+      "wrong": [
+       "Salz und Wasser",
+       "Zucker und Tee",
+       "Sirup und Wasser"
+      ]
+     },
+     "qTxgWOk2Pbiv": {
+      "prompt": "Wie bekommt man das Salz aus Salzwasser zurück?",
+      "answer": "Man lässt das Wasser verdunsten",
+      "wrong": [
+       "Man schüttelt es",
+       "Man rührt mit einem Magneten",
+       "Man giesst es durch ein Sieb"
+      ]
+     },
+     "xsvgQAyy7KOb": {
+      "prompt": "Warum macht eine Gitarrensaite einen Ton?",
+      "answer": "Sie schwingt",
+      "wrong": [
+       "Sie wird warm",
+       "Sie wird magnetisch",
+       "Sie leuchtet"
+      ]
+     },
+     "ZAfyW2XEFWK4": {
+      "prompt": "Wie entsteht ein Schatten?",
+      "answer": "Ein Gegenstand hält das Licht auf",
+      "wrong": [
+       "Das Licht wird farbig",
+       "Die Luft wird dunkel",
+       "Der Boden wird kalt"
+      ]
+     },
+     "Ix5Fbpb02zSC": {
+      "prompt": "Welche Pflanze wächst in einem Teich?",
+      "answer": "Seerose",
+      "wrong": [
+       "Kaktus",
+       "Edelweiss",
+       "Sonnenblume"
+      ]
+     },
+     "Fh2uJDQOLxpe": {
+      "prompt": "Welches Tier lockert den Boden und macht ihn fruchtbar?",
+      "answer": "Regenwurm",
+      "wrong": [
+       "Mücke",
+       "Fliege",
+       "Wespe"
+      ]
+     },
+     "kOWRek7P3LZa": {
+      "prompt": "Welches Material kommt so in der Natur vor?",
+      "answer": "Wolle",
+      "wrong": [
+       "Plastik",
+       "Nylon",
+       "Styropor"
+      ]
+     },
+     "bR6jAavYXXnT": {
+      "prompt": "Wie nennt man es, wenn Eis zu Wasser wird?",
+      "answer": "Schmelzen",
+      "wrong": [
+       "Gefrieren",
+       "Verdunsten",
+       "Kondensieren"
+      ]
+     },
+     "_yEvQ-b9XBUv": {
+      "prompt": "Warum rollt ein Ball im Gras langsamer und bleibt stehen?",
+      "answer": "wegen der Reibung",
+      "wrong": [
+       "wegen des Magnetismus",
+       "weil er müde wird",
+       "weil die Sonne bremst"
+      ]
+     },
+     "KzGVJRypM8xi": {
+      "prompt": "Was tragen Bienen von Blüte zu Blüte?",
+      "answer": "Blütenstaub (Pollen)",
+      "wrong": [
+       "Wasser",
+       "Samen",
+       "Blätter"
+      ]
+     },
+     "uDkp-ygHMcRq": {
+      "prompt": "Welcher Planet ist der Sonne am nächsten?",
+      "answer": "Merkur",
+      "wrong": [
+       "Erde",
+       "Mars",
+       "Jupiter"
+      ]
+     },
+     "rhY1ZnxH4flv": {
+      "prompt": "Welches ist der grösste Planet?",
+      "answer": "Jupiter",
+      "wrong": [
+       "Erde",
+       "Mars",
+       "Venus"
+      ]
+     },
+     "exsVyTtJGx7I": {
+      "prompt": "Was ist die Sonne?",
+      "answer": "ein Stern",
+      "wrong": [
+       "ein Planet",
+       "ein Mond",
+       "ein Komet"
+      ]
+     },
+     "jaKCSrQ1EYpx": {
+      "prompt": "Warum leuchtet der Mond in der Nacht?",
+      "answer": "Er wirft das Sonnenlicht zurück",
+      "wrong": [
+       "Er brennt",
+       "Auf ihm stehen Lampen",
+       "Er ist ein Stern"
+      ]
+     },
+     "Z31BlZ8HSJv5": {
+      "prompt": "Warum gibt es Tag und Nacht?",
+      "answer": "Die Erde dreht sich um sich selbst",
+      "wrong": [
+       "Die Sonne schaltet sich aus",
+       "Die Wolken decken die Sonne zu",
+       "Der Mond deckt die Sonne zu"
+      ]
+     },
+     "3aojQ5GcJsJD": {
+      "prompt": "Was braucht ein Feuer, um zu brennen?",
+      "answer": "Luft",
+      "wrong": [
+       "Wasser",
+       "Sand",
+       "Eis"
+      ]
+     },
+     "mlte1H5gUfS8": {
+      "prompt": "Wer macht aus abgefallenen Blättern neue Erde?",
+      "answer": "kleine Bodentiere, Pilze und Bakterien",
+      "wrong": [
+       "der Wind",
+       "der Schnee",
+       "der Mond"
+      ]
+     },
+     "2avJQJsaHziL": {
+      "prompt": "Was davon ist ein Gestein?",
+      "answer": "Granit",
+      "wrong": [
+       "Holz",
+       "Plastik",
+       "Papier"
+      ]
+     },
+     "ZLccHlDE3szX": {
+      "prompt": "Wohin zeigt eine Kompassnadel?",
+      "answer": "nach Norden",
+      "wrong": [
+       "zur Sonne",
+       "nach unten",
+       "zum nächsten Haus"
+      ]
+     },
+     "786hOtbCBxnE": {
+      "prompt": "Wie nennt man es, wenn Wasser zu Wasserdampf wird?",
+      "answer": "Verdunsten",
+      "wrong": [
+       "Gefrieren",
+       "Schmelzen",
+       "Kondensieren"
+      ]
+     }
+    }
+   },
+   "fr": {
+    "title": "L'homme et l'environnement · 4e classe (6H) · Quiz 1",
+    "description": "60 questions pour la 4e classe (6H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring.",
+    "levels": {
+     "mu-grade-4-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "DZ1CIaETNvXb": {
+      "prompt": "Quel animal hiberne vraiment en hiver ?",
+      "answer": "Le hérisson",
+      "wrong": [
+       "L'écureuil",
+       "Le renard",
+       "Le chevreuil"
+      ]
+     },
+     "f1W3BH-58Hw9": {
+      "prompt": "Grâce au soleil, les plantes produisent un gaz dont nous avons besoin pour respirer. Lequel ?",
+      "answer": "L'oxygène",
+      "wrong": [
+       "Le gaz carbonique",
+       "La fumée",
+       "La poussière"
+      ]
+     },
+     "foAPe7Nf7V0J": {
+      "prompt": "Combien de pattes a un insecte ?",
+      "answer": "6",
+      "wrong": [
+       "4",
+       "8",
+       "10"
+      ]
+     },
+     "shvCnnsUXn0V": {
+      "prompt": "Quel animal est un mammifère ?",
+      "answer": "La chauve-souris",
+      "wrong": [
+       "La grenouille",
+       "Le merle",
+       "La truite"
+      ]
+     },
+     "a8TQFLY3oubP": {
+      "prompt": "Comment appelle-t-on la jeune grenouille qui vit dans l'eau et a une queue ?",
+      "answer": "Le têtard",
+      "wrong": [
+       "La chenille",
+       "La chrysalide",
+       "Le poussin"
+      ]
+     },
+     "mH3BHmq3xaC9": {
+      "prompt": "Quel conifère perd ses aiguilles en automne ?",
+      "answer": "Le mélèze",
+      "wrong": [
+       "L'épicéa",
+       "Le sapin",
+       "Le pin"
+      ]
+     },
+     "p6HO18nC2rP_": {
+      "prompt": "Feuille → chenille → mésange → ? Qui mange la mésange ?",
+      "answer": "L'épervier",
+      "wrong": [
+       "Le ver de terre",
+       "L'escargot",
+       "La coccinelle"
+      ]
+     },
+     "4OQS38NUhgx1": {
+      "prompt": "Quel oiseau est actif la nuit ?",
+      "answer": "La chouette hulotte",
+      "wrong": [
+       "Le merle",
+       "Le moineau",
+       "Le pic"
+      ]
+     },
+     "0CDAClnh6em0": {
+      "prompt": "Quelle partie de la plante puise l'eau dans le sol ?",
+      "answer": "La racine",
+      "wrong": [
+       "La fleur",
+       "La feuille",
+       "La tige"
+      ]
+     },
+     "TsDOwSkpA0rW": {
+      "prompt": "Que font les hirondelles en automne ?",
+      "answer": "Elles s'envolent vers l'Afrique",
+      "wrong": [
+       "Elles hibernent",
+       "Elles s'enterrent",
+       "Elles deviennent blanches"
+      ]
+     },
+     "eKA08RFgxHwQ": {
+      "prompt": "Combien de sens a l'être humain ?",
+      "answer": "5",
+      "wrong": [
+       "3",
+       "7",
+       "10"
+      ]
+     },
+     "9o5bBJXGnimI": {
+      "prompt": "Quel organe fait circuler le sang dans le corps ?",
+      "answer": "Le cœur",
+      "wrong": [
+       "Les poumons",
+       "L'estomac",
+       "Le foie"
+      ]
+     },
+     "rTr1jnAqoGi8": {
+      "prompt": "Avec quel organe respirons-nous ?",
+      "answer": "Les poumons",
+      "wrong": [
+       "Le cœur",
+       "L'estomac",
+       "Les reins"
+      ]
+     },
+     "w2bRNGJOAWJM": {
+      "prompt": "Combien de dents de lait a un enfant ?",
+      "answer": "20",
+      "wrong": [
+       "10",
+       "28",
+       "32"
+      ]
+     },
+     "VayJPUt727N4": {
+      "prompt": "Combien de dents a un adulte, dents de sagesse comprises ?",
+      "answer": "32",
+      "wrong": [
+       "20",
+       "24",
+       "40"
+      ]
+     },
+     "md5mRflxPKlu": {
+      "prompt": "Qu'est-ce qui protège le cerveau ?",
+      "answer": "Le crâne",
+      "wrong": [
+       "Les côtes",
+       "Le bassin",
+       "La rotule"
+      ]
+     },
+     "ZsDTCO-1ahet": {
+      "prompt": "Quel est le plus grand organe du corps humain ?",
+      "answer": "La peau",
+      "wrong": [
+       "Le cœur",
+       "Les poumons",
+       "L'estomac"
+      ]
+     },
+     "PvJmmB4vaZ7f": {
+      "prompt": "Combien de temps faut-il se brosser les dents ?",
+      "answer": "2 minutes",
+      "wrong": [
+       "10 secondes",
+       "30 secondes",
+       "20 minutes"
+      ]
+     },
+     "AT8JBqnAAFGC": {
+      "prompt": "Selon la pyramide alimentaire, que faut-il boire le plus ?",
+      "answer": "De l'eau",
+      "wrong": [
+       "Du sirop",
+       "Du cola",
+       "Du thé froid"
+      ]
+     },
+     "FXWC4dsyYJP6": {
+      "prompt": "Qu'est-ce qui relie deux os pour qu'ils puissent bouger ?",
+      "answer": "L'articulation",
+      "wrong": [
+       "Le nerf",
+       "La veine",
+       "Le cheveu"
+      ]
+     },
+     "u8wF2hsmjxfJ": {
+      "prompt": "À quelle température l'eau gèle-t-elle ?",
+      "answer": "0 °C",
+      "wrong": [
+       "10 °C",
+       "−10 °C",
+       "100 °C"
+      ]
+     },
+     "pOY2XAZ8XlXf": {
+      "prompt": "À quelle température l'eau bout-elle au niveau de la mer ?",
+      "answer": "100 °C",
+      "wrong": [
+       "50 °C",
+       "0 °C",
+       "200 °C"
+      ]
+     },
+     "6eDXMaXvvECD": {
+      "prompt": "L'eau peut être solide, liquide ou … ?",
+      "answer": "gazeuse",
+      "wrong": [
+       "en bois",
+       "magnétique",
+       "électrique"
+      ]
+     },
+     "4mB3Ktzmotll": {
+      "prompt": "Que se forme-t-il quand la vapeur d'eau se refroidit en altitude ?",
+      "answer": "Des nuages",
+      "wrong": [
+       "Du vent",
+       "Des éclairs",
+       "Des arcs-en-ciel"
+      ]
+     },
+     "QzKEvA_lVQeP": {
+      "prompt": "Qu'est-ce qu'un aimant attire ?",
+      "answer": "Un clou en fer",
+      "wrong": [
+       "Une perle en bois",
+       "Une cuillère en plastique",
+       "Une feuille de papier"
+      ]
+     },
+     "aeyzsUZ4CZF6": {
+      "prompt": "Quand l'ampoule d'un circuit s'allume-t-elle ?",
+      "answer": "Quand le circuit est fermé",
+      "wrong": [
+       "Quand le circuit est ouvert",
+       "Quand la pile est vide",
+       "Quand un morceau de bois est au milieu"
+      ]
+     },
+     "URpHRn7athm4": {
+      "prompt": "Quel matériau conduit l'électricité ?",
+      "answer": "Le cuivre",
+      "wrong": [
+       "Le caoutchouc",
+       "Le bois",
+       "Le verre"
+      ]
+     },
+     "qWBxJ5XzGMHH": {
+      "prompt": "Avec quoi mesure-t-on la température ?",
+      "answer": "Un thermomètre",
+      "wrong": [
+       "Un baromètre",
+       "Une boussole",
+       "Une balance"
+      ]
+     },
+     "nDF6khfhgMvt": {
+      "prompt": "De quel côté le soleil se lève-t-il ?",
+      "answer": "À l'est",
+      "wrong": [
+       "À l'ouest",
+       "Au nord",
+       "Au sud"
+      ]
+     },
+     "C7jdueqlj1xO": {
+      "prompt": "Combien de temps la Terre met-elle pour faire le tour du soleil ?",
+      "answer": "1 an",
+      "wrong": [
+       "1 jour",
+       "1 semaine",
+       "1 mois"
+      ]
+     },
+     "9Ita2XbZT6l2": {
+      "prompt": "Quelle rivière sort du lac de Zurich, en ville de Zurich ?",
+      "answer": "La Limmat",
+      "wrong": [
+       "Le Rhin",
+       "L'Aar",
+       "La Reuss"
+      ]
+     },
+     "fvsiTY1noXLg": {
+      "prompt": "Comment s'appelle la montagne de Zurich ?",
+      "answer": "L'Uetliberg",
+      "wrong": [
+       "Le Pilate",
+       "Le Säntis",
+       "Le Rigi"
+      ]
+     },
+     "HC3v-OGm_G2Z": {
+      "prompt": "Que brûle-t-on au Sechseläuten ?",
+      "answer": "Le Böögg, un bonhomme de neige",
+      "wrong": [
+       "Un sapin de Noël",
+       "Un dragon en bois",
+       "Un vieux bateau"
+      ]
+     },
+     "KvxJ7aKM2yuy": {
+      "prompt": "Comment les Romains appelaient-ils Zurich ?",
+      "answer": "Turicum",
+      "wrong": [
+       "Vindonissa",
+       "Aventicum",
+       "Augusta Raurica"
+      ]
+     },
+     "CiNVb_UUKynB": {
+      "prompt": "Qui habitait au bord du lac de Zurich il y a environ 5000 ans, dans des maisons sur pilotis ?",
+      "answer": "Les habitants des palafittes",
+      "wrong": [
+       "Les Romains",
+       "Les chevaliers",
+       "Les dinosaures"
+      ]
+     },
+     "LisUbta6QKxn": {
+      "prompt": "Combien de cantons compte la Suisse ?",
+      "answer": "26",
+      "wrong": [
+       "20",
+       "23",
+       "30"
+      ]
+     },
+     "021J7e5bIBjI": {
+      "prompt": "Dans quel canton se trouve Winterthour ?",
+      "answer": "Zurich",
+      "wrong": [
+       "Thurgovie",
+       "Saint-Gall",
+       "Schaffhouse"
+      ]
+     },
+     "oqW-merLMmdy": {
+      "prompt": "Quelle langue n'est pas une langue nationale de la Suisse ?",
+      "answer": "L'anglais",
+      "wrong": [
+       "Le romanche",
+       "L'italien",
+       "L'allemand"
+      ]
+     },
+     "r2gWyD7ti0Wn": {
+      "prompt": "Où va une bouteille en PET vide ?",
+      "answer": "Au point de collecte PET",
+      "wrong": [
+       "Au compost",
+       "Dans le conteneur à verre",
+       "Dans la forêt"
+      ]
+     },
+     "gdx2_xjsTB5O": {
+      "prompt": "Que fête la Suisse le 1er août ?",
+      "answer": "La fête nationale",
+      "wrong": [
+       "Le Nouvel An",
+       "Le début du printemps",
+       "La fin de l'école"
+      ]
+     },
+     "3IusRKw572VI": {
+      "prompt": "Qu'est-ce qu'on peut séparer avec une passoire ?",
+      "answer": "Du sable et des cailloux",
+      "wrong": [
+       "Du sel et de l'eau",
+       "Du sucre et du thé",
+       "Du sirop et de l'eau"
+      ]
+     },
+     "qTxgWOk2Pbiv": {
+      "prompt": "Comment récupérer le sel de l'eau salée ?",
+      "answer": "On laisse l'eau s'évaporer",
+      "wrong": [
+       "On la secoue",
+       "On la remue avec un aimant",
+       "On la verse dans une passoire"
+      ]
+     },
+     "xsvgQAyy7KOb": {
+      "prompt": "Pourquoi une corde de guitare produit-elle un son ?",
+      "answer": "Elle vibre",
+      "wrong": [
+       "Elle chauffe",
+       "Elle devient magnétique",
+       "Elle brille"
+      ]
+     },
+     "ZAfyW2XEFWK4": {
+      "prompt": "Comment se forme une ombre ?",
+      "answer": "Un objet arrête la lumière",
+      "wrong": [
+       "La lumière change de couleur",
+       "L'air devient sombre",
+       "Le sol devient froid"
+      ]
+     },
+     "Ix5Fbpb02zSC": {
+      "prompt": "Quelle plante pousse dans un étang ?",
+      "answer": "Le nénuphar",
+      "wrong": [
+       "Le cactus",
+       "L'edelweiss",
+       "Le tournesol"
+      ]
+     },
+     "Fh2uJDQOLxpe": {
+      "prompt": "Quel animal ameublit le sol et le rend fertile ?",
+      "answer": "Le ver de terre",
+      "wrong": [
+       "Le moustique",
+       "La mouche",
+       "La guêpe"
+      ]
+     },
+     "kOWRek7P3LZa": {
+      "prompt": "Quelle matière vient de la nature ?",
+      "answer": "La laine",
+      "wrong": [
+       "Le plastique",
+       "Le nylon",
+       "Le polystyrène"
+      ]
+     },
+     "bR6jAavYXXnT": {
+      "prompt": "Comment appelle-t-on le passage de la glace à l'eau ?",
+      "answer": "La fusion",
+      "wrong": [
+       "La congélation",
+       "L'évaporation",
+       "La condensation"
+      ]
+     },
+     "_yEvQ-b9XBUv": {
+      "prompt": "Pourquoi un ballon qui roule dans l'herbe ralentit-il puis s'arrête-t-il ?",
+      "answer": "À cause du frottement",
+      "wrong": [
+       "À cause du magnétisme",
+       "Parce qu'il est fatigué",
+       "Parce que le soleil le freine"
+      ]
+     },
+     "KzGVJRypM8xi": {
+      "prompt": "Que transportent les abeilles de fleur en fleur ?",
+      "answer": "Le pollen",
+      "wrong": [
+       "De l'eau",
+       "Des graines",
+       "Des feuilles"
+      ]
+     },
+     "uDkp-ygHMcRq": {
+      "prompt": "Quelle planète est la plus proche du soleil ?",
+      "answer": "Mercure",
+      "wrong": [
+       "La Terre",
+       "Mars",
+       "Jupiter"
+      ]
+     },
+     "rhY1ZnxH4flv": {
+      "prompt": "Quelle est la plus grande planète ?",
+      "answer": "Jupiter",
+      "wrong": [
+       "La Terre",
+       "Mars",
+       "Vénus"
+      ]
+     },
+     "exsVyTtJGx7I": {
+      "prompt": "Qu'est-ce que le soleil ?",
+      "answer": "Une étoile",
+      "wrong": [
+       "Une planète",
+       "Une lune",
+       "Une comète"
+      ]
+     },
+     "jaKCSrQ1EYpx": {
+      "prompt": "Pourquoi la lune brille-t-elle la nuit ?",
+      "answer": "Elle renvoie la lumière du soleil",
+      "wrong": [
+       "Elle brûle",
+       "Il y a des lampes dessus",
+       "C'est une étoile"
+      ]
+     },
+     "Z31BlZ8HSJv5": {
+      "prompt": "Pourquoi y a-t-il le jour et la nuit ?",
+      "answer": "La Terre tourne sur elle-même",
+      "wrong": [
+       "Le soleil s'éteint",
+       "Les nuages cachent le soleil",
+       "La lune cache le soleil"
+      ]
+     },
+     "3aojQ5GcJsJD": {
+      "prompt": "De quoi un feu a-t-il besoin pour brûler ?",
+      "answer": "D'air",
+      "wrong": [
+       "D'eau",
+       "De sable",
+       "De glace"
+      ]
+     },
+     "mlte1H5gUfS8": {
+      "prompt": "Qui transforme les feuilles mortes en terre ?",
+      "answer": "Les petits animaux du sol, les champignons et les bactéries",
+      "wrong": [
+       "Le vent",
+       "La neige",
+       "La lune"
+      ]
+     },
+     "2avJQJsaHziL": {
+      "prompt": "Lequel de ces matériaux est une roche ?",
+      "answer": "Le granit",
+      "wrong": [
+       "Le bois",
+       "Le plastique",
+       "Le papier"
+      ]
+     },
+     "ZLccHlDE3szX": {
+      "prompt": "Où pointe l'aiguille d'une boussole ?",
+      "answer": "Vers le nord",
+      "wrong": [
+       "Vers le soleil",
+       "Vers le bas",
+       "Vers la maison la plus proche"
+      ]
+     },
+     "786hOtbCBxnE": {
+      "prompt": "Comment appelle-t-on le passage de l'eau à la vapeur ?",
+      "answer": "L'évaporation",
+      "wrong": [
+       "La congélation",
+       "La fusion",
+       "La condensation"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

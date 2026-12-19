@@ -1,0 +1,1723 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "mu-grade-4-2",
+  "title": "People and the environment · Grade 4 · Quiz 2",
+  "description": "60 questions for grade 4 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+  "lang": "en",
+  "levels": [
+   {
+    "id": "mu-grade-4-2-quiz",
+    "title": "Quiz 2",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "AAASMB9eUK6c",
+      "prompt": "Which animal eats only plants?",
+      "answer": "Roe deer",
+      "wrong": [
+       "Fox",
+       "Lynx",
+       "Wolf"
+      ]
+     },
+     {
+      "id": "EiEumx_Fjr1D",
+      "prompt": "Which wild cat lives in the Swiss forests again?",
+      "answer": "Lynx",
+      "wrong": [
+       "Lion",
+       "Tiger",
+       "Cheetah"
+      ]
+     },
+     {
+      "id": "Tf6kkaj8wSiJ",
+      "prompt": "How can you tell the age of a felled tree?",
+      "answer": "By its growth rings",
+      "wrong": [
+       "By the colour of the bark",
+       "By the number of leaves",
+       "By the length of the roots"
+      ]
+     },
+     {
+      "id": "LxqC88wI5bFO",
+      "prompt": "What do fish breathe with?",
+      "answer": "Gills",
+      "wrong": [
+       "Lungs",
+       "Fins",
+       "Scales"
+      ]
+     },
+     {
+      "id": "xRF1mc9E4oQK",
+      "prompt": "Which animal is an amphibian?",
+      "answer": "Fire salamander",
+      "wrong": [
+       "Lizard",
+       "Slow worm",
+       "Grass snake"
+      ]
+     },
+     {
+      "id": "ofTZ3g_kKqgZ",
+      "prompt": "Which animal is a reptile, although it has no legs and is not a snake?",
+      "answer": "Slow worm",
+      "wrong": [
+       "Earthworm",
+       "Toad",
+       "Newt"
+      ]
+     },
+     {
+      "id": "6QEZqn1XVrh6",
+      "prompt": "What are the fruits of the oak called?",
+      "answer": "Acorns",
+      "wrong": [
+       "Chestnuts",
+       "Beechnuts",
+       "Fir cones"
+      ]
+     },
+     {
+      "id": "j19xu86Lhg5n",
+      "prompt": "How many legs does a spider have?",
+      "answer": "8",
+      "wrong": [
+       "6",
+       "4",
+       "10"
+      ]
+     },
+     {
+      "id": "T9orgxCl1KNF",
+      "prompt": "In which order does a butterfly develop?",
+      "answer": "Egg → caterpillar → pupa → butterfly",
+      "wrong": [
+       "Egg → pupa → caterpillar → butterfly",
+       "Caterpillar → egg → pupa → butterfly",
+       "Pupa → egg → caterpillar → butterfly"
+      ]
+     },
+     {
+      "id": "HcArAKX1X030",
+      "prompt": "Which broadleaf tree is the most common in Swiss forests?",
+      "answer": "Beech",
+      "wrong": [
+       "Oak",
+       "Maple",
+       "Lime tree"
+      ]
+     },
+     {
+      "id": "JQh2THE6pPGG",
+      "prompt": "What does a squirrel like to eat most?",
+      "answer": "Nuts and seeds",
+      "wrong": [
+       "Fish",
+       "Grass",
+       "Snails"
+      ]
+     },
+     {
+      "id": "T58sm6GqbQ5D",
+      "prompt": "What do you do with wild mushrooms you picked before eating them?",
+      "answer": "Have them checked by a mushroom inspector",
+      "wrong": [
+       "Taste them raw",
+       "Keep only the red ones",
+       "Wash them with soap"
+      ]
+     },
+     {
+      "id": "eYwpBHDyiYXh",
+      "prompt": "About how many bones does an adult have?",
+      "answer": "206",
+      "wrong": [
+       "26",
+       "50",
+       "1000"
+      ]
+     },
+     {
+      "id": "wq1Xcu_X2ODW",
+      "prompt": "Where is food broken up first?",
+      "answer": "In the mouth",
+      "wrong": [
+       "In the stomach",
+       "In the intestine",
+       "In the liver"
+      ]
+     },
+     {
+      "id": "0_gFI2KhkaxL",
+      "prompt": "Which organs clean the blood and make urine?",
+      "answer": "Kidneys",
+      "wrong": [
+       "Lungs",
+       "Heart",
+       "Stomach"
+      ]
+     },
+     {
+      "id": "P7BqRJxVwJhQ",
+      "prompt": "What is a healthy morning snack at school?",
+      "answer": "An apple",
+      "wrong": [
+       "Gummy bears",
+       "Crisps",
+       "A chocolate bar"
+      ]
+     },
+     {
+      "id": "0i9GBZtuS-xN",
+      "prompt": "About how much sleep does a 10-year-old need each night?",
+      "answer": "About 10 hours",
+      "wrong": [
+       "About 4 hours",
+       "About 6 hours",
+       "About 16 hours"
+      ]
+     },
+     {
+      "id": "5cTowhl7KIyd",
+      "prompt": "What helps most to stop colds from spreading?",
+      "answer": "Washing hands with soap",
+      "wrong": [
+       "Drinking cold water",
+       "Singing loudly",
+       "Never opening the windows"
+      ]
+     },
+     {
+      "id": "FMqGwLEi_3W5",
+      "prompt": "Which sense organ helps us keep our balance?",
+      "answer": "The ear",
+      "wrong": [
+       "The nose",
+       "The tongue",
+       "The hair"
+      ]
+     },
+     {
+      "id": "Dh_eoLDSxQSu",
+      "prompt": "What are the teeth at the very front, which we bite off with, called?",
+      "answer": "Incisors",
+      "wrong": [
+       "Molars",
+       "Canines",
+       "Wisdom teeth"
+      ]
+     },
+     {
+      "id": "8X_0xcW_ccg7",
+      "prompt": "What does the pupil do in the dark?",
+      "answer": "It gets bigger",
+      "wrong": [
+       "It gets smaller",
+       "It turns green",
+       "It disappears"
+      ]
+     },
+     {
+      "id": "4mpXGTXJRYX7",
+      "prompt": "About how often does a child's heart beat per minute at rest?",
+      "answer": "About 80 times",
+      "wrong": [
+       "About 8 times",
+       "About 300 times",
+       "About 1000 times"
+      ]
+     },
+     {
+      "id": "Qt3M2ypWeB62",
+      "prompt": "What floats on water?",
+      "answer": "A piece of wood",
+      "wrong": [
+       "A stone",
+       "An iron nail",
+       "A glass marble"
+      ]
+     },
+     {
+      "id": "h9Vezqm65OVi",
+      "prompt": "Why does ice float on water?",
+      "answer": "Ice is lighter than the same amount of water",
+      "wrong": [
+       "Ice is warmer than water",
+       "There are little fish in the ice",
+       "Ice is magnetic"
+      ]
+     },
+     {
+      "id": "1604NpXhbUee",
+      "prompt": "Which energy source never runs out (is renewable)?",
+      "answer": "The sun",
+      "wrong": [
+       "Oil",
+       "Coal",
+       "Natural gas"
+      ]
+     },
+     {
+      "id": "61MSWxo_iDig",
+      "prompt": "What produces most of Switzerland's electricity?",
+      "answer": "Hydropower",
+      "wrong": [
+       "Coal",
+       "Wind",
+       "Oil"
+      ]
+     },
+     {
+      "id": "tNDWfZ732mbk",
+      "prompt": "Which piece of playground equipment is a lever?",
+      "answer": "The seesaw",
+      "wrong": [
+       "The slide",
+       "The sandpit",
+       "The climbing frame"
+      ]
+     },
+     {
+      "id": "TOij8kNPFk9m",
+      "prompt": "How dangerous is the electricity from a wall socket?",
+      "answer": "It can kill",
+      "wrong": [
+       "Harmless",
+       "It only tickles",
+       "Only dangerous for animals"
+      ]
+     },
+     {
+      "id": "f2VOWLfY7htq",
+      "prompt": "Why can't you hear a bang in space?",
+      "answer": "There is no air there",
+      "wrong": [
+       "It is too cold there",
+       "It is too dark there",
+       "The stars are too loud"
+      ]
+     },
+     {
+      "id": "nNav8NF1vBFI",
+      "prompt": "Why do you see the lightning before you hear the thunder?",
+      "answer": "Light is faster than sound",
+      "wrong": [
+       "The thunder waits",
+       "The eyes are closer to the sky",
+       "The thunder is heavier"
+      ]
+     },
+     {
+      "id": "f4TeqwopdAcT",
+      "prompt": "What do you need for a rainbow?",
+      "answer": "Sunshine and raindrops",
+      "wrong": [
+       "The moon and snow",
+       "Only clouds",
+       "Wind and darkness"
+      ]
+     },
+     {
+      "id": "FoLMIvTJI3v7",
+      "prompt": "Which lamp uses the least electricity?",
+      "answer": "LED lamp",
+      "wrong": [
+       "Incandescent bulb",
+       "Halogen lamp",
+       "Fluorescent tube"
+      ]
+     },
+     {
+      "id": "Y49H-CWV-D7a",
+      "prompt": "What does a magnifying glass do?",
+      "answer": "It shows things bigger",
+      "wrong": [
+       "It shows things smaller",
+       "It makes things colourful",
+       "It makes things quieter"
+      ]
+     },
+     {
+      "id": "JofZWn0KQ0GI",
+      "prompt": "What is glass made from?",
+      "answer": "Sand",
+      "wrong": [
+       "Wood",
+       "Wool",
+       "Oil"
+      ]
+     },
+     {
+      "id": "Jl56rGPM8KvL",
+      "prompt": "How many days does a leap year have?",
+      "answer": "366",
+      "wrong": [
+       "365",
+       "360",
+       "400"
+      ]
+     },
+     {
+      "id": "RxhipE8SE9oF",
+      "prompt": "How long does the Earth take to spin once around itself?",
+      "answer": "1 day",
+      "wrong": [
+       "1 hour",
+       "1 week",
+       "1 year"
+      ]
+     },
+     {
+      "id": "fKBxcde-qrcM",
+      "prompt": "About how long is it from one full moon to the next?",
+      "answer": "About 1 month",
+      "wrong": [
+       "About 1 day",
+       "About 1 week",
+       "About 1 year"
+      ]
+     },
+     {
+      "id": "umNJt5u2u4ap",
+      "prompt": "Counting from the sun, which planet is the Earth?",
+      "answer": "The third",
+      "wrong": [
+       "The first",
+       "The fifth",
+       "The eighth"
+      ]
+     },
+     {
+      "id": "kbUwbNkk29bO",
+      "prompt": "Which planet is called \"the red planet\"?",
+      "answer": "Mars",
+      "wrong": [
+       "Venus",
+       "Saturn",
+       "Neptune"
+      ]
+     },
+     {
+      "id": "pL1ZtI-EEYAd",
+      "prompt": "Which planet has the most famous rings?",
+      "answer": "Saturn",
+      "wrong": [
+       "Mars",
+       "Mercury",
+       "Venus"
+      ]
+     },
+     {
+      "id": "NIX8kXA9T8kE",
+      "prompt": "Which age came first?",
+      "answer": "The Stone Age",
+      "wrong": [
+       "Roman times",
+       "The Middle Ages",
+       "Modern times"
+      ]
+     },
+     {
+      "id": "8XPVGNpDPWdJ",
+      "prompt": "According to the Federal Charter, in which year was the Swiss Confederation founded?",
+      "answer": "1291",
+      "wrong": [
+       "1515",
+       "1848",
+       "1991"
+      ]
+     },
+     {
+      "id": "4HH5Uzg16BvA",
+      "prompt": "Which three places made that alliance?",
+      "answer": "Uri, Schwyz and Unterwalden",
+      "wrong": [
+       "Zurich, Bern and Basel",
+       "Geneva, Vaud and Valais",
+       "Ticino, Graubünden and Glarus"
+      ]
+     },
+     {
+      "id": "NOMBrV6MoyD-",
+      "prompt": "Who lived in castles in the Middle Ages?",
+      "answer": "Knights and nobles",
+      "wrong": [
+       "Lake dwellers",
+       "Stone Age hunters",
+       "Astronauts"
+      ]
+     },
+     {
+      "id": "2-_c3rQ_xzw3",
+      "prompt": "Which church in Zurich has two matching towers?",
+      "answer": "Grossmünster",
+      "wrong": [
+       "Fraumünster",
+       "St. Peter",
+       "Predigerkirche"
+      ]
+     },
+     {
+      "id": "_UxGEnMATFgG",
+      "prompt": "How many members does the Federal Council have?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "9",
+       "26"
+      ]
+     },
+     {
+      "id": "4mTe7H3eWSHs",
+      "prompt": "From what age can you vote in Swiss federal votes?",
+      "answer": "18",
+      "wrong": [
+       "12",
+       "14",
+       "25"
+      ]
+     },
+     {
+      "id": "iNZOdPmwuAlO",
+      "prompt": "What colour is the border of a prohibition sign?",
+      "answer": "Red",
+      "wrong": [
+       "Blue",
+       "Green",
+       "Yellow"
+      ]
+     },
+     {
+      "id": "2kjkQ1OUjG6H",
+      "prompt": "What does a roadworthy bike need?",
+      "answer": "Brakes, lights and a bell",
+      "wrong": [
+       "A basket",
+       "A flag",
+       "Stabilisers"
+      ]
+     },
+     {
+      "id": "VLcnBEU22mho",
+      "prompt": "Where does most of the City of Zurich's drinking water come from?",
+      "answer": "Lake Zurich",
+      "wrong": [
+       "The sea",
+       "Lake Constance",
+       "Bottles from the shop"
+      ]
+     },
+     {
+      "id": "CEk5oPy-HyxT",
+      "prompt": "What goes into the green waste?",
+      "answer": "Vegetable peelings",
+      "wrong": [
+       "Batteries",
+       "Plastic bags",
+       "Glass bottles"
+      ]
+     },
+     {
+      "id": "LQFgeJA9giAv",
+      "prompt": "Where do you take old batteries?",
+      "answer": "Back to the shop",
+      "wrong": [
+       "Into the rubbish",
+       "Into the compost",
+       "Into the lake"
+      ]
+     },
+     {
+      "id": "IcM4SSMuT9kD",
+      "prompt": "What is the rubbish bag you have to buy in the City of Zurich called?",
+      "answer": "Züri-Sack",
+      "wrong": [
+       "Limmat-Sack",
+       "See-Sack",
+       "Berg-Sack"
+      ]
+     },
+     {
+      "id": "QO08c6F54gTX",
+      "prompt": "What are the colours of the coat of arms of the canton of Zurich?",
+      "answer": "Blue and white",
+      "wrong": [
+       "Red and white",
+       "Black and yellow",
+       "Green and red"
+      ]
+     },
+     {
+      "id": "xnEVlrtwRe4m",
+      "prompt": "About how many people live in the City of Zurich?",
+      "answer": "About 450,000",
+      "wrong": [
+       "About 45,000",
+       "About 1.5 million",
+       "About 9 million"
+      ]
+     },
+     {
+      "id": "02AGnI_qW0xx",
+      "prompt": "About how many people live in Switzerland?",
+      "answer": "About 9 million",
+      "wrong": [
+       "About 1 million",
+       "About 50 million",
+       "About 90 million"
+      ]
+     },
+     {
+      "id": "T_x0HiCM1hNS",
+      "prompt": "What is the highest mountain in Switzerland?",
+      "answer": "Dufourspitze",
+      "wrong": [
+       "Matterhorn",
+       "Eiger",
+       "Jungfrau"
+      ]
+     },
+     {
+      "id": "LOghCN-ilYUK",
+      "prompt": "Which is the longest river that flows only through Switzerland?",
+      "answer": "Aare",
+      "wrong": [
+       "Limmat",
+       "Rhine",
+       "Reuss"
+      ]
+     },
+     {
+      "id": "qK_VJglZ_dKb",
+      "prompt": "Which canton does not border the canton of Zurich?",
+      "answer": "Bern",
+      "wrong": [
+       "Aargau",
+       "Thurgau",
+       "Schwyz"
+      ]
+     },
+     {
+      "id": "834pkC_CACYW",
+      "prompt": "Which country borders the canton of Zurich?",
+      "answer": "Germany",
+      "wrong": [
+       "Italy",
+       "France",
+       "Austria"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000,
+  "translations": {
+   "de": {
+    "title": "Mensch und Umwelt · 4. Klasse · Quiz 2",
+    "description": "60 Fragen für die 4. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.",
+    "levels": {
+     "mu-grade-4-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "AAASMB9eUK6c": {
+      "prompt": "Welches Tier frisst nur Pflanzen?",
+      "answer": "Reh",
+      "wrong": [
+       "Fuchs",
+       "Luchs",
+       "Wolf"
+      ]
+     },
+     "EiEumx_Fjr1D": {
+      "prompt": "Welche Wildkatze lebt wieder in den Schweizer Wäldern?",
+      "answer": "Luchs",
+      "wrong": [
+       "Löwe",
+       "Tiger",
+       "Gepard"
+      ]
+     },
+     "Tf6kkaj8wSiJ": {
+      "prompt": "Woran erkennt man das Alter eines gefällten Baumes?",
+      "answer": "an den Jahrringen",
+      "wrong": [
+       "an der Farbe der Rinde",
+       "an der Zahl der Blätter",
+       "an der Länge der Wurzeln"
+      ]
+     },
+     "LxqC88wI5bFO": {
+      "prompt": "Womit atmen Fische?",
+      "answer": "mit Kiemen",
+      "wrong": [
+       "mit Lungen",
+       "mit den Flossen",
+       "mit den Schuppen"
+      ]
+     },
+     "xRF1mc9E4oQK": {
+      "prompt": "Welches Tier ist ein Amphibium (Lurch)?",
+      "answer": "Feuersalamander",
+      "wrong": [
+       "Eidechse",
+       "Blindschleiche",
+       "Ringelnatter"
+      ]
+     },
+     "ofTZ3g_kKqgZ": {
+      "prompt": "Welches Tier ist ein Reptil, obwohl es keine Beine hat und keine Schlange ist?",
+      "answer": "Blindschleiche",
+      "wrong": [
+       "Regenwurm",
+       "Kröte",
+       "Molch"
+      ]
+     },
+     "6QEZqn1XVrh6": {
+      "prompt": "Wie heissen die Früchte der Eiche?",
+      "answer": "Eicheln",
+      "wrong": [
+       "Kastanien",
+       "Bucheckern",
+       "Tannzapfen"
+      ]
+     },
+     "j19xu86Lhg5n": {
+      "prompt": "Wie viele Beine hat eine Spinne?",
+      "answer": "8",
+      "wrong": [
+       "6",
+       "4",
+       "10"
+      ]
+     },
+     "T9orgxCl1KNF": {
+      "prompt": "In welcher Reihenfolge entsteht ein Schmetterling?",
+      "answer": "Ei → Raupe → Puppe → Falter",
+      "wrong": [
+       "Ei → Puppe → Raupe → Falter",
+       "Raupe → Ei → Puppe → Falter",
+       "Puppe → Ei → Raupe → Falter"
+      ]
+     },
+     "HcArAKX1X030": {
+      "prompt": "Welcher Laubbaum ist im Schweizer Wald am häufigsten?",
+      "answer": "Buche",
+      "wrong": [
+       "Eiche",
+       "Ahorn",
+       "Linde"
+      ]
+     },
+     "JQh2THE6pPGG": {
+      "prompt": "Was frisst ein Eichhörnchen am liebsten?",
+      "answer": "Nüsse und Samen",
+      "wrong": [
+       "Fische",
+       "Gras",
+       "Schnecken"
+      ]
+     },
+     "T58sm6GqbQ5D": {
+      "prompt": "Was macht man mit gesammelten Pilzen, bevor man sie isst?",
+      "answer": "Man zeigt sie der Pilzkontrolle",
+      "wrong": [
+       "Man probiert sie roh",
+       "Man nimmt nur die roten",
+       "Man wäscht sie mit Seife"
+      ]
+     },
+     "eYwpBHDyiYXh": {
+      "prompt": "Wie viele Knochen hat ein erwachsener Mensch ungefähr?",
+      "answer": "206",
+      "wrong": [
+       "26",
+       "50",
+       "1000"
+      ]
+     },
+     "wq1Xcu_X2ODW": {
+      "prompt": "Wo wird die Nahrung zuerst zerkleinert?",
+      "answer": "im Mund",
+      "wrong": [
+       "im Magen",
+       "im Darm",
+       "in der Leber"
+      ]
+     },
+     "0_gFI2KhkaxL": {
+      "prompt": "Welche Organe reinigen das Blut und machen den Urin?",
+      "answer": "Nieren",
+      "wrong": [
+       "Lungen",
+       "Herz",
+       "Magen"
+      ]
+     },
+     "P7BqRJxVwJhQ": {
+      "prompt": "Was ist ein gesundes Znüni?",
+      "answer": "ein Apfel",
+      "wrong": [
+       "Gummibärchen",
+       "Chips",
+       "ein Schokoriegel"
+      ]
+     },
+     "0i9GBZtuS-xN": {
+      "prompt": "Wie viel Schlaf braucht ein Kind von 10 Jahren ungefähr pro Nacht?",
+      "answer": "etwa 10 Stunden",
+      "wrong": [
+       "etwa 4 Stunden",
+       "etwa 6 Stunden",
+       "etwa 16 Stunden"
+      ]
+     },
+     "5cTowhl7KIyd": {
+      "prompt": "Was hilft am besten, damit sich Erkältungen nicht verbreiten?",
+      "answer": "Hände mit Seife waschen",
+      "wrong": [
+       "Kaltes Wasser trinken",
+       "Laut singen",
+       "Die Fenster nie öffnen"
+      ]
+     },
+     "FMqGwLEi_3W5": {
+      "prompt": "Welches Sinnesorgan hilft uns, das Gleichgewicht zu halten?",
+      "answer": "das Ohr",
+      "wrong": [
+       "die Nase",
+       "die Zunge",
+       "die Haare"
+      ]
+     },
+     "Dh_eoLDSxQSu": {
+      "prompt": "Wie heissen die Zähne ganz vorne, mit denen wir abbeissen?",
+      "answer": "Schneidezähne",
+      "wrong": [
+       "Backenzähne",
+       "Eckzähne",
+       "Weisheitszähne"
+      ]
+     },
+     "8X_0xcW_ccg7": {
+      "prompt": "Was macht die Pupille im Dunkeln?",
+      "answer": "Sie wird grösser",
+      "wrong": [
+       "Sie wird kleiner",
+       "Sie wird grün",
+       "Sie verschwindet"
+      ]
+     },
+     "4mpXGTXJRYX7": {
+      "prompt": "Wie oft schlägt das Herz eines Kindes in Ruhe ungefähr pro Minute?",
+      "answer": "etwa 80-mal",
+      "wrong": [
+       "etwa 8-mal",
+       "etwa 300-mal",
+       "etwa 1000-mal"
+      ]
+     },
+     "Qt3M2ypWeB62": {
+      "prompt": "Was schwimmt auf dem Wasser?",
+      "answer": "ein Stück Holz",
+      "wrong": [
+       "ein Stein",
+       "ein Eisennagel",
+       "eine Glasmurmel"
+      ]
+     },
+     "h9Vezqm65OVi": {
+      "prompt": "Warum schwimmt Eis auf dem Wasser?",
+      "answer": "Eis ist leichter als gleich viel Wasser",
+      "wrong": [
+       "Eis ist wärmer als Wasser",
+       "Im Eis sind kleine Fische",
+       "Eis ist magnetisch"
+      ]
+     },
+     "1604NpXhbUee": {
+      "prompt": "Welche Energiequelle geht nie aus (ist erneuerbar)?",
+      "answer": "die Sonne",
+      "wrong": [
+       "Erdöl",
+       "Kohle",
+       "Erdgas"
+      ]
+     },
+     "61MSWxo_iDig": {
+      "prompt": "Womit wird in der Schweiz der meiste Strom erzeugt?",
+      "answer": "mit Wasserkraft",
+      "wrong": [
+       "mit Kohle",
+       "mit Wind",
+       "mit Erdöl"
+      ]
+     },
+     "tNDWfZ732mbk": {
+      "prompt": "Welches Spielgerät ist ein Hebel?",
+      "answer": "die Wippe",
+      "wrong": [
+       "die Rutschbahn",
+       "der Sandkasten",
+       "das Klettergerüst"
+      ]
+     },
+     "TOij8kNPFk9m": {
+      "prompt": "Wie gefährlich ist der Strom aus der Steckdose?",
+      "answer": "lebensgefährlich",
+      "wrong": [
+       "harmlos",
+       "er kitzelt nur",
+       "nur für Tiere gefährlich"
+      ]
+     },
+     "f2VOWLfY7htq": {
+      "prompt": "Warum hört man im Weltall keinen Knall?",
+      "answer": "Dort gibt es keine Luft",
+      "wrong": [
+       "Es ist dort zu kalt",
+       "Es ist dort zu dunkel",
+       "Die Sterne sind zu laut"
+      ]
+     },
+     "nNav8NF1vBFI": {
+      "prompt": "Warum sieht man den Blitz, bevor man den Donner hört?",
+      "answer": "Licht ist schneller als Schall",
+      "wrong": [
+       "Der Donner wartet",
+       "Die Augen sind näher am Himmel",
+       "Der Donner ist schwerer"
+      ]
+     },
+     "f4TeqwopdAcT": {
+      "prompt": "Was braucht es für einen Regenbogen?",
+      "answer": "Sonne und Regentropfen",
+      "wrong": [
+       "Mond und Schnee",
+       "nur Wolken",
+       "Wind und Dunkelheit"
+      ]
+     },
+     "FoLMIvTJI3v7": {
+      "prompt": "Welche Lampe braucht am wenigsten Strom?",
+      "answer": "LED-Lampe",
+      "wrong": [
+       "Glühbirne",
+       "Halogenlampe",
+       "Leuchtstoffröhre"
+      ]
+     },
+     "Y49H-CWV-D7a": {
+      "prompt": "Was macht eine Lupe?",
+      "answer": "Sie zeigt Dinge grösser",
+      "wrong": [
+       "Sie zeigt Dinge kleiner",
+       "Sie macht Dinge farbig",
+       "Sie macht Dinge leiser"
+      ]
+     },
+     "JofZWn0KQ0GI": {
+      "prompt": "Woraus wird Glas hergestellt?",
+      "answer": "aus Sand",
+      "wrong": [
+       "aus Holz",
+       "aus Wolle",
+       "aus Erdöl"
+      ]
+     },
+     "Jl56rGPM8KvL": {
+      "prompt": "Wie viele Tage hat ein Schaltjahr?",
+      "answer": "366",
+      "wrong": [
+       "365",
+       "360",
+       "400"
+      ]
+     },
+     "RxhipE8SE9oF": {
+      "prompt": "Wie lange braucht die Erde, um sich einmal um sich selbst zu drehen?",
+      "answer": "1 Tag",
+      "wrong": [
+       "1 Stunde",
+       "1 Woche",
+       "1 Jahr"
+      ]
+     },
+     "fKBxcde-qrcM": {
+      "prompt": "Wie lange dauert es ungefähr von einem Vollmond zum nächsten?",
+      "answer": "etwa 1 Monat",
+      "wrong": [
+       "etwa 1 Tag",
+       "etwa 1 Woche",
+       "etwa 1 Jahr"
+      ]
+     },
+     "umNJt5u2u4ap": {
+      "prompt": "Der wievielte Planet von der Sonne aus ist die Erde?",
+      "answer": "der dritte",
+      "wrong": [
+       "der erste",
+       "der fünfte",
+       "der achte"
+      ]
+     },
+     "kbUwbNkk29bO": {
+      "prompt": "Welcher Planet heisst «der rote Planet»?",
+      "answer": "Mars",
+      "wrong": [
+       "Venus",
+       "Saturn",
+       "Neptun"
+      ]
+     },
+     "pL1ZtI-EEYAd": {
+      "prompt": "Welcher Planet hat die bekanntesten Ringe?",
+      "answer": "Saturn",
+      "wrong": [
+       "Mars",
+       "Merkur",
+       "Venus"
+      ]
+     },
+     "NIX8kXA9T8kE": {
+      "prompt": "Welche Zeit kam zuerst?",
+      "answer": "die Steinzeit",
+      "wrong": [
+       "die Römerzeit",
+       "das Mittelalter",
+       "die Neuzeit"
+      ]
+     },
+     "8XPVGNpDPWdJ": {
+      "prompt": "In welchem Jahr wurde die Eidgenossenschaft nach dem Bundesbrief gegründet?",
+      "answer": "1291",
+      "wrong": [
+       "1515",
+       "1848",
+       "1991"
+      ]
+     },
+     "4HH5Uzg16BvA": {
+      "prompt": "Welche drei Orte schlossen damals den Bund?",
+      "answer": "Uri, Schwyz und Unterwalden",
+      "wrong": [
+       "Zürich, Bern und Basel",
+       "Genf, Waadt und Wallis",
+       "Tessin, Graubünden und Glarus"
+      ]
+     },
+     "NOMBrV6MoyD-": {
+      "prompt": "Wer wohnte im Mittelalter auf Burgen?",
+      "answer": "Ritter und Adlige",
+      "wrong": [
+       "Pfahlbauer",
+       "Steinzeitjäger",
+       "Astronauten"
+      ]
+     },
+     "2-_c3rQ_xzw3": {
+      "prompt": "Welche Kirche in Zürich hat zwei gleiche Türme?",
+      "answer": "Grossmünster",
+      "wrong": [
+       "Fraumünster",
+       "St. Peter",
+       "Predigerkirche"
+      ]
+     },
+     "_UxGEnMATFgG": {
+      "prompt": "Wie viele Mitglieder hat der Bundesrat?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "9",
+       "26"
+      ]
+     },
+     "4mTe7H3eWSHs": {
+      "prompt": "Ab welchem Alter darf man in der Schweiz eidgenössisch abstimmen?",
+      "answer": "18",
+      "wrong": [
+       "12",
+       "14",
+       "25"
+      ]
+     },
+     "iNZOdPmwuAlO": {
+      "prompt": "Welche Farbe hat der Rand eines Verbotsschildes?",
+      "answer": "rot",
+      "wrong": [
+       "blau",
+       "grün",
+       "gelb"
+      ]
+     },
+     "2kjkQ1OUjG6H": {
+      "prompt": "Was gehört zu einem verkehrssicheren Velo?",
+      "answer": "Bremsen, Licht und Glocke",
+      "wrong": [
+       "ein Korb",
+       "eine Fahne",
+       "Stützräder"
+      ]
+     },
+     "VLcnBEU22mho": {
+      "prompt": "Woher kommt das meiste Trinkwasser der Stadt Zürich?",
+      "answer": "aus dem Zürichsee",
+      "wrong": [
+       "aus dem Meer",
+       "aus dem Bodensee",
+       "aus Flaschen aus dem Laden"
+      ]
+     },
+     "CEk5oPy-HyxT": {
+      "prompt": "Was gehört ins Grüngut?",
+      "answer": "Rüstabfälle von Gemüse",
+      "wrong": [
+       "Batterien",
+       "Plastiksäcke",
+       "Glasflaschen"
+      ]
+     },
+     "LQFgeJA9giAv": {
+      "prompt": "Wohin bringt man alte Batterien?",
+      "answer": "zurück in den Laden",
+      "wrong": [
+       "in den Kehricht",
+       "in den Kompost",
+       "in den See"
+      ]
+     },
+     "IcM4SSMuT9kD": {
+      "prompt": "Wie heisst der Abfallsack, den man in der Stadt Zürich kaufen muss?",
+      "answer": "Züri-Sack",
+      "wrong": [
+       "Limmat-Sack",
+       "See-Sack",
+       "Berg-Sack"
+      ]
+     },
+     "QO08c6F54gTX": {
+      "prompt": "Welche Farben hat das Wappen des Kantons Zürich?",
+      "answer": "Blau und Weiss",
+      "wrong": [
+       "Rot und Weiss",
+       "Schwarz und Gelb",
+       "Grün und Rot"
+      ]
+     },
+     "xnEVlrtwRe4m": {
+      "prompt": "Wie viele Menschen leben ungefähr in der Stadt Zürich?",
+      "answer": "rund 450'000",
+      "wrong": [
+       "rund 45'000",
+       "rund 1,5 Millionen",
+       "rund 9 Millionen"
+      ]
+     },
+     "02AGnI_qW0xx": {
+      "prompt": "Wie viele Menschen leben ungefähr in der Schweiz?",
+      "answer": "rund 9 Millionen",
+      "wrong": [
+       "rund 1 Million",
+       "rund 50 Millionen",
+       "rund 90 Millionen"
+      ]
+     },
+     "T_x0HiCM1hNS": {
+      "prompt": "Wie heisst der höchste Berg der Schweiz?",
+      "answer": "Dufourspitze",
+      "wrong": [
+       "Matterhorn",
+       "Eiger",
+       "Jungfrau"
+      ]
+     },
+     "LOghCN-ilYUK": {
+      "prompt": "Welcher ist der längste Fluss, der nur durch die Schweiz fliesst?",
+      "answer": "Aare",
+      "wrong": [
+       "Limmat",
+       "Rhein",
+       "Reuss"
+      ]
+     },
+     "qK_VJglZ_dKb": {
+      "prompt": "Welcher Kanton grenzt nicht an den Kanton Zürich?",
+      "answer": "Bern",
+      "wrong": [
+       "Aargau",
+       "Thurgau",
+       "Schwyz"
+      ]
+     },
+     "834pkC_CACYW": {
+      "prompt": "An welches Land grenzt der Kanton Zürich?",
+      "answer": "Deutschland",
+      "wrong": [
+       "Italien",
+       "Frankreich",
+       "Österreich"
+      ]
+     }
+    }
+   },
+   "fr": {
+    "title": "L'homme et l'environnement · 4e classe (6H) · Quiz 2",
+    "description": "60 questions pour la 4e classe (6H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring.",
+    "levels": {
+     "mu-grade-4-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "AAASMB9eUK6c": {
+      "prompt": "Quel animal ne mange que des plantes ?",
+      "answer": "Le chevreuil",
+      "wrong": [
+       "Le renard",
+       "Le lynx",
+       "Le loup"
+      ]
+     },
+     "EiEumx_Fjr1D": {
+      "prompt": "Quel félin sauvage vit de nouveau dans les forêts suisses ?",
+      "answer": "Le lynx",
+      "wrong": [
+       "Le lion",
+       "Le tigre",
+       "Le guépard"
+      ]
+     },
+     "Tf6kkaj8wSiJ": {
+      "prompt": "Comment connaît-on l'âge d'un arbre abattu ?",
+      "answer": "Grâce aux cernes",
+      "wrong": [
+       "Grâce à la couleur de l'écorce",
+       "Grâce au nombre de feuilles",
+       "Grâce à la longueur des racines"
+      ]
+     },
+     "LxqC88wI5bFO": {
+      "prompt": "Avec quoi les poissons respirent-ils ?",
+      "answer": "Avec des branchies",
+      "wrong": [
+       "Avec des poumons",
+       "Avec leurs nageoires",
+       "Avec leurs écailles"
+      ]
+     },
+     "xRF1mc9E4oQK": {
+      "prompt": "Quel animal est un amphibien ?",
+      "answer": "La salamandre tachetée",
+      "wrong": [
+       "Le lézard",
+       "L'orvet",
+       "La couleuvre à collier"
+      ]
+     },
+     "ofTZ3g_kKqgZ": {
+      "prompt": "Quel animal est un reptile, bien qu'il n'ait pas de pattes et ne soit pas un serpent ?",
+      "answer": "L'orvet",
+      "wrong": [
+       "Le ver de terre",
+       "Le crapaud",
+       "Le triton"
+      ]
+     },
+     "6QEZqn1XVrh6": {
+      "prompt": "Comment s'appellent les fruits du chêne ?",
+      "answer": "Les glands",
+      "wrong": [
+       "Les châtaignes",
+       "Les faînes",
+       "Les pommes de pin"
+      ]
+     },
+     "j19xu86Lhg5n": {
+      "prompt": "Combien de pattes a une araignée ?",
+      "answer": "8",
+      "wrong": [
+       "6",
+       "4",
+       "10"
+      ]
+     },
+     "T9orgxCl1KNF": {
+      "prompt": "Dans quel ordre se développe un papillon ?",
+      "answer": "Œuf → chenille → chrysalide → papillon",
+      "wrong": [
+       "Œuf → chrysalide → chenille → papillon",
+       "Chenille → œuf → chrysalide → papillon",
+       "Chrysalide → œuf → chenille → papillon"
+      ]
+     },
+     "HcArAKX1X030": {
+      "prompt": "Quel feuillu est le plus répandu dans les forêts suisses ?",
+      "answer": "Le hêtre",
+      "wrong": [
+       "Le chêne",
+       "L'érable",
+       "Le tilleul"
+      ]
+     },
+     "JQh2THE6pPGG": {
+      "prompt": "Qu'est-ce que l'écureuil préfère manger ?",
+      "answer": "Des noix et des graines",
+      "wrong": [
+       "Des poissons",
+       "De l'herbe",
+       "Des escargots"
+      ]
+     },
+     "T58sm6GqbQ5D": {
+      "prompt": "Que fait-on des champignons cueillis avant de les manger ?",
+      "answer": "On les fait contrôler par le contrôle des champignons",
+      "wrong": [
+       "On les goûte crus",
+       "On garde seulement les rouges",
+       "On les lave au savon"
+      ]
+     },
+     "eYwpBHDyiYXh": {
+      "prompt": "Combien d'os a environ un adulte ?",
+      "answer": "206",
+      "wrong": [
+       "26",
+       "50",
+       "1000"
+      ]
+     },
+     "wq1Xcu_X2ODW": {
+      "prompt": "Où la nourriture est-elle broyée en premier ?",
+      "answer": "Dans la bouche",
+      "wrong": [
+       "Dans l'estomac",
+       "Dans l'intestin",
+       "Dans le foie"
+      ]
+     },
+     "0_gFI2KhkaxL": {
+      "prompt": "Quels organes nettoient le sang et produisent l'urine ?",
+      "answer": "Les reins",
+      "wrong": [
+       "Les poumons",
+       "Le cœur",
+       "L'estomac"
+      ]
+     },
+     "P7BqRJxVwJhQ": {
+      "prompt": "Quelle est une collation saine pour la récré ?",
+      "answer": "Une pomme",
+      "wrong": [
+       "Des oursons gélifiés",
+       "Des chips",
+       "Une barre chocolatée"
+      ]
+     },
+     "0i9GBZtuS-xN": {
+      "prompt": "Combien d'heures de sommeil faut-il environ à un enfant de 10 ans ?",
+      "answer": "Environ 10 heures",
+      "wrong": [
+       "Environ 4 heures",
+       "Environ 6 heures",
+       "Environ 16 heures"
+      ]
+     },
+     "5cTowhl7KIyd": {
+      "prompt": "Qu'est-ce qui aide le plus à éviter que les rhumes se propagent ?",
+      "answer": "Se laver les mains au savon",
+      "wrong": [
+       "Boire de l'eau froide",
+       "Chanter fort",
+       "Ne jamais ouvrir les fenêtres"
+      ]
+     },
+     "FMqGwLEi_3W5": {
+      "prompt": "Quel organe des sens nous aide à garder l'équilibre ?",
+      "answer": "L'oreille",
+      "wrong": [
+       "Le nez",
+       "La langue",
+       "Les cheveux"
+      ]
+     },
+     "Dh_eoLDSxQSu": {
+      "prompt": "Comment s'appellent les dents de devant, avec lesquelles on croque ?",
+      "answer": "Les incisives",
+      "wrong": [
+       "Les molaires",
+       "Les canines",
+       "Les dents de sagesse"
+      ]
+     },
+     "8X_0xcW_ccg7": {
+      "prompt": "Que fait la pupille dans le noir ?",
+      "answer": "Elle s'agrandit",
+      "wrong": [
+       "Elle rétrécit",
+       "Elle devient verte",
+       "Elle disparaît"
+      ]
+     },
+     "4mpXGTXJRYX7": {
+      "prompt": "Combien de fois le cœur d'un enfant bat-il environ par minute au repos ?",
+      "answer": "Environ 80 fois",
+      "wrong": [
+       "Environ 8 fois",
+       "Environ 300 fois",
+       "Environ 1000 fois"
+      ]
+     },
+     "Qt3M2ypWeB62": {
+      "prompt": "Qu'est-ce qui flotte sur l'eau ?",
+      "answer": "Un morceau de bois",
+      "wrong": [
+       "Une pierre",
+       "Un clou en fer",
+       "Une bille en verre"
+      ]
+     },
+     "h9Vezqm65OVi": {
+      "prompt": "Pourquoi la glace flotte-t-elle sur l'eau ?",
+      "answer": "La glace est plus légère que la même quantité d'eau",
+      "wrong": [
+       "La glace est plus chaude que l'eau",
+       "Il y a de petits poissons dans la glace",
+       "La glace est magnétique"
+      ]
+     },
+     "1604NpXhbUee": {
+      "prompt": "Quelle source d'énergie ne s'épuise jamais (est renouvelable) ?",
+      "answer": "Le soleil",
+      "wrong": [
+       "Le pétrole",
+       "Le charbon",
+       "Le gaz naturel"
+      ]
+     },
+     "61MSWxo_iDig": {
+      "prompt": "Avec quoi produit-on la plus grande partie de l'électricité en Suisse ?",
+      "answer": "L'énergie hydraulique",
+      "wrong": [
+       "Le charbon",
+       "Le vent",
+       "Le pétrole"
+      ]
+     },
+     "tNDWfZ732mbk": {
+      "prompt": "Quel jeu de la place de jeux est un levier ?",
+      "answer": "La bascule",
+      "wrong": [
+       "Le toboggan",
+       "Le bac à sable",
+       "La cage à grimper"
+      ]
+     },
+     "TOij8kNPFk9m": {
+      "prompt": "À quel point le courant d'une prise est-il dangereux ?",
+      "answer": "Il peut tuer",
+      "wrong": [
+       "Il est inoffensif",
+       "Il chatouille seulement",
+       "Il n'est dangereux que pour les animaux"
+      ]
+     },
+     "f2VOWLfY7htq": {
+      "prompt": "Pourquoi n'entend-on pas de bruit dans l'espace ?",
+      "answer": "Il n'y a pas d'air",
+      "wrong": [
+       "Il y fait trop froid",
+       "Il y fait trop sombre",
+       "Les étoiles font trop de bruit"
+      ]
+     },
+     "nNav8NF1vBFI": {
+      "prompt": "Pourquoi voit-on l'éclair avant d'entendre le tonnerre ?",
+      "answer": "La lumière va plus vite que le son",
+      "wrong": [
+       "Le tonnerre attend",
+       "Les yeux sont plus près du ciel",
+       "Le tonnerre est plus lourd"
+      ]
+     },
+     "f4TeqwopdAcT": {
+      "prompt": "Que faut-il pour un arc-en-ciel ?",
+      "answer": "Du soleil et des gouttes de pluie",
+      "wrong": [
+       "La lune et de la neige",
+       "Seulement des nuages",
+       "Du vent et l'obscurité"
+      ]
+     },
+     "FoLMIvTJI3v7": {
+      "prompt": "Quelle lampe consomme le moins d'électricité ?",
+      "answer": "La lampe LED",
+      "wrong": [
+       "L'ampoule à incandescence",
+       "La lampe halogène",
+       "Le tube fluorescent"
+      ]
+     },
+     "Y49H-CWV-D7a": {
+      "prompt": "Que fait une loupe ?",
+      "answer": "Elle montre les choses en plus grand",
+      "wrong": [
+       "Elle montre les choses en plus petit",
+       "Elle colore les choses",
+       "Elle rend les choses plus silencieuses"
+      ]
+     },
+     "JofZWn0KQ0GI": {
+      "prompt": "Avec quoi fabrique-t-on le verre ?",
+      "answer": "Avec du sable",
+      "wrong": [
+       "Avec du bois",
+       "Avec de la laine",
+       "Avec du pétrole"
+      ]
+     },
+     "Jl56rGPM8KvL": {
+      "prompt": "Combien de jours compte une année bissextile ?",
+      "answer": "366",
+      "wrong": [
+       "365",
+       "360",
+       "400"
+      ]
+     },
+     "RxhipE8SE9oF": {
+      "prompt": "Combien de temps la Terre met-elle pour tourner une fois sur elle-même ?",
+      "answer": "1 jour",
+      "wrong": [
+       "1 heure",
+       "1 semaine",
+       "1 an"
+      ]
+     },
+     "fKBxcde-qrcM": {
+      "prompt": "Combien de temps s'écoule environ d'une pleine lune à la suivante ?",
+      "answer": "Environ 1 mois",
+      "wrong": [
+       "Environ 1 jour",
+       "Environ 1 semaine",
+       "Environ 1 an"
+      ]
+     },
+     "umNJt5u2u4ap": {
+      "prompt": "En partant du soleil, la Terre est la combientième planète ?",
+      "answer": "La troisième",
+      "wrong": [
+       "La première",
+       "La cinquième",
+       "La huitième"
+      ]
+     },
+     "kbUwbNkk29bO": {
+      "prompt": "Quelle planète appelle-t-on « la planète rouge » ?",
+      "answer": "Mars",
+      "wrong": [
+       "Vénus",
+       "Saturne",
+       "Neptune"
+      ]
+     },
+     "pL1ZtI-EEYAd": {
+      "prompt": "Quelle planète a les anneaux les plus connus ?",
+      "answer": "Saturne",
+      "wrong": [
+       "Mars",
+       "Mercure",
+       "Vénus"
+      ]
+     },
+     "NIX8kXA9T8kE": {
+      "prompt": "Quelle époque est venue en premier ?",
+      "answer": "La préhistoire (l'âge de pierre)",
+      "wrong": [
+       "L'époque romaine",
+       "Le Moyen Âge",
+       "Les Temps modernes"
+      ]
+     },
+     "8XPVGNpDPWdJ": {
+      "prompt": "Selon le Pacte fédéral, en quelle année la Confédération a-t-elle été fondée ?",
+      "answer": "1291",
+      "wrong": [
+       "1515",
+       "1848",
+       "1991"
+      ]
+     },
+     "4HH5Uzg16BvA": {
+      "prompt": "Quels trois lieux ont conclu cette alliance ?",
+      "answer": "Uri, Schwytz et Unterwald",
+      "wrong": [
+       "Zurich, Berne et Bâle",
+       "Genève, Vaud et Valais",
+       "Tessin, Grisons et Glaris"
+      ]
+     },
+     "NOMBrV6MoyD-": {
+      "prompt": "Qui habitait dans les châteaux forts au Moyen Âge ?",
+      "answer": "Les chevaliers et les nobles",
+      "wrong": [
+       "Les habitants des palafittes",
+       "Les chasseurs de l'âge de pierre",
+       "Les astronautes"
+      ]
+     },
+     "2-_c3rQ_xzw3": {
+      "prompt": "Quelle église de Zurich a deux tours identiques ?",
+      "answer": "Le Grossmünster",
+      "wrong": [
+       "Le Fraumünster",
+       "Saint-Pierre",
+       "La Predigerkirche"
+      ]
+     },
+     "_UxGEnMATFgG": {
+      "prompt": "Combien de membres compte le Conseil fédéral ?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "9",
+       "26"
+      ]
+     },
+     "4mTe7H3eWSHs": {
+      "prompt": "Dès quel âge peut-on voter au niveau fédéral en Suisse ?",
+      "answer": "18",
+      "wrong": [
+       "12",
+       "14",
+       "25"
+      ]
+     },
+     "iNZOdPmwuAlO": {
+      "prompt": "De quelle couleur est le bord d'un panneau d'interdiction ?",
+      "answer": "Rouge",
+      "wrong": [
+       "Bleu",
+       "Vert",
+       "Jaune"
+      ]
+     },
+     "2kjkQ1OUjG6H": {
+      "prompt": "De quoi un vélo a-t-il besoin pour rouler en sécurité ?",
+      "answer": "De freins, de lumières et d'une sonnette",
+      "wrong": [
+       "D'un panier",
+       "D'un fanion",
+       "De petites roues"
+      ]
+     },
+     "VLcnBEU22mho": {
+      "prompt": "D'où vient la plus grande partie de l'eau potable de la ville de Zurich ?",
+      "answer": "Du lac de Zurich",
+      "wrong": [
+       "De la mer",
+       "Du lac de Constance",
+       "Des bouteilles du magasin"
+      ]
+     },
+     "CEk5oPy-HyxT": {
+      "prompt": "Qu'est-ce qui va dans les déchets verts ?",
+      "answer": "Les épluchures de légumes",
+      "wrong": [
+       "Les piles",
+       "Les sacs en plastique",
+       "Les bouteilles en verre"
+      ]
+     },
+     "LQFgeJA9giAv": {
+      "prompt": "Où rapporte-t-on les piles usagées ?",
+      "answer": "Au magasin",
+      "wrong": [
+       "Aux ordures",
+       "Au compost",
+       "Dans le lac"
+      ]
+     },
+     "IcM4SSMuT9kD": {
+      "prompt": "Comment s'appelle le sac poubelle qu'on doit acheter en ville de Zurich ?",
+      "answer": "Le Züri-Sack",
+      "wrong": [
+       "Le Limmat-Sack",
+       "Le See-Sack",
+       "Le Berg-Sack"
+      ]
+     },
+     "QO08c6F54gTX": {
+      "prompt": "Quelles sont les couleurs des armoiries du canton de Zurich ?",
+      "answer": "Bleu et blanc",
+      "wrong": [
+       "Rouge et blanc",
+       "Noir et jaune",
+       "Vert et rouge"
+      ]
+     },
+     "xnEVlrtwRe4m": {
+      "prompt": "Combien de personnes vivent environ en ville de Zurich ?",
+      "answer": "Environ 450 000",
+      "wrong": [
+       "Environ 45 000",
+       "Environ 1,5 million",
+       "Environ 9 millions"
+      ]
+     },
+     "02AGnI_qW0xx": {
+      "prompt": "Combien de personnes vivent environ en Suisse ?",
+      "answer": "Environ 9 millions",
+      "wrong": [
+       "Environ 1 million",
+       "Environ 50 millions",
+       "Environ 90 millions"
+      ]
+     },
+     "T_x0HiCM1hNS": {
+      "prompt": "Quel est le plus haut sommet de Suisse ?",
+      "answer": "La pointe Dufour",
+      "wrong": [
+       "Le Cervin",
+       "L'Eiger",
+       "La Jungfrau"
+      ]
+     },
+     "LOghCN-ilYUK": {
+      "prompt": "Quelle est la plus longue rivière qui coule seulement en Suisse ?",
+      "answer": "L'Aar",
+      "wrong": [
+       "La Limmat",
+       "Le Rhin",
+       "La Reuss"
+      ]
+     },
+     "qK_VJglZ_dKb": {
+      "prompt": "Quel canton n'est pas voisin du canton de Zurich ?",
+      "answer": "Berne",
+      "wrong": [
+       "Argovie",
+       "Thurgovie",
+       "Schwytz"
+      ]
+     },
+     "834pkC_CACYW": {
+      "prompt": "Avec quel pays le canton de Zurich a-t-il une frontière ?",
+      "answer": "L'Allemagne",
+      "wrong": [
+       "L'Italie",
+       "La France",
+       "L'Autriche"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

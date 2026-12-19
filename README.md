@@ -65,6 +65,7 @@ The content is organized in **decks** (a subject, e.g. "Capitals of Europe"), ea
 A card has a **prompt**, its right **answer**, and optionally **wrong answers** of its own (the look-alikes and the typical mistakes); the game shows those first and fills the other punches with the answers of the other cards of the level.
 
 The library comes with a few decks: hiragana and katakana (row by row, then the dakuten, the combinations and whole words), the times tables (2, then 4, then 6 answers), the capitals of Europe, and the flags of the world (the flag is shown, the country is the answer; the flags are small SVG pictures inside the deck, drawn for it, so it works offline).
+And quizzes of "Mensch und Umwelt" (NMG, Lehrplan 21) for the primary school in the canton of Zurich, three of 60 questions per grade, in English, German and French: each is one level, open from the start, made for sparring; the questions are in `scripts/mu-source/` (no famous people as answers).
 They are loaded on the first start; load them again from the library to reset them.
 
 ### Flashcards
@@ -132,7 +133,7 @@ npm run dev        # http://localhost:5173
 
 * `npm test` runs the tests: the sanitizer against the known XSS tricks, the import and export, the storage, the questions, and the parity tests of the vision.
 * `npm run typecheck` checks the types.
-* `npm run decks` makes the decks of the library (`public/decks/`) anew, from `scripts/make-decks.ts` (the kana come from `scripts/kana-source/`).
+* `npm run decks` makes the decks of the library (`public/decks/`) anew, from `scripts/make-decks.ts` (the kana come from `scripts/kana-source/`, the quizzes of "Mensch und Umwelt" from `scripts/mu-source/`).
 * Pushing a tag `v*` tests and builds the game, attaches it as a zip to the GitHub Release and deploys it to GitHub Pages.
 * `dev/moves/`: the tools to record the punches and to train the move classifier, in Python (see [dev/moves/README.md](dev/moves/README.md)).
 * `dev/recording/`: to record yourself playing on GNOME (Wayland), e.g., for the GIF of the README, with the browser maximized (not in full screen): `python3 dev/recording/record_screen.py ~/Videos/learn-by-boxing.mkv 240` (Mutter's ScreenCast API and GStreamer: `apt install python3-gi gstreamer1.0-pipewire gstreamer1.0-plugins-ugly`; Ctrl+C stops earlier), then `dev/recording/make_gif.sh` cuts the GIF out of it, the face blurred (see the script for the bits of `docs/gameplay.gif`).

@@ -1,0 +1,1723 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "mu-grade-4-3",
+  "title": "People and the environment · Grade 4 · Quiz 3",
+  "description": "60 questions for grade 4 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+  "lang": "en",
+  "levels": [
+   {
+    "id": "mu-grade-4-3-quiz",
+    "title": "Quiz 3",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "Ns_IHPGutO5S",
+      "prompt": "Which bird lays its eggs in other birds' nests?",
+      "answer": "Cuckoo",
+      "wrong": [
+       "Blackbird",
+       "Sparrow",
+       "Pigeon"
+      ]
+     },
+     {
+      "id": "DrjK_kmJ2ENC",
+      "prompt": "What is a baby roe deer called?",
+      "answer": "Fawn",
+      "wrong": [
+       "Foal",
+       "Calf",
+       "Piglet"
+      ]
+     },
+     {
+      "id": "GB50KTphre_7",
+      "prompt": "What does the beaver build?",
+      "answer": "Dams of branches",
+      "wrong": [
+       "Nests in treetops",
+       "Caves of snow",
+       "Webs of threads"
+      ]
+     },
+     {
+      "id": "dlRfOVCSOoEK",
+      "prompt": "What is the winter state of frogs and lizards, when they go completely stiff, called?",
+      "answer": "Winter torpor",
+      "wrong": [
+       "Hibernation",
+       "Winter rest",
+       "Summer sleep"
+      ]
+     },
+     {
+      "id": "_Ge1-oVf8EYg",
+      "prompt": "Which animal has a winter rest and wakes up now and then to eat?",
+      "answer": "Squirrel",
+      "wrong": [
+       "Hedgehog",
+       "Frog",
+       "Swallow"
+      ]
+     },
+     {
+      "id": "l0Ai3vpGvgOV",
+      "prompt": "Why do leaves turn yellow and red in autumn?",
+      "answer": "The tree takes the green back out of the leaves",
+      "wrong": [
+       "The rain colours them",
+       "The birds paint them",
+       "The sun burns them"
+      ]
+     },
+     {
+      "id": "Szuut5W8NVFP",
+      "prompt": "Which plant is poisonous?",
+      "answer": "Foxglove",
+      "wrong": [
+       "Dandelion",
+       "Daisy",
+       "Stinging nettle"
+      ]
+     },
+     {
+      "id": "lk5BoLFzbP31",
+      "prompt": "How does the dandelion spread its seeds?",
+      "answer": "With the wind",
+      "wrong": [
+       "With the rain",
+       "With a bang",
+       "Not at all"
+      ]
+     },
+     {
+      "id": "T0v0W3Mwqx0d",
+      "prompt": "How many wings does a bee have?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     {
+      "id": "JWqTS1TqnN9S",
+      "prompt": "What do bees make?",
+      "answer": "Honey and wax",
+      "wrong": [
+       "Milk",
+       "Silk",
+       "Sugar"
+      ]
+     },
+     {
+      "id": "-tYvtPrCZt0I",
+      "prompt": "What are animals without a backbone, like the snail, called?",
+      "answer": "Invertebrates",
+      "wrong": [
+       "Vertebrates",
+       "Mammals",
+       "Birds"
+      ]
+     },
+     {
+      "id": "YnPKkBRoW7YV",
+      "prompt": "Which animal eats aphids and is therefore useful in the garden?",
+      "answer": "Ladybird",
+      "wrong": [
+       "Slug",
+       "Mouse",
+       "Colorado beetle"
+      ]
+     },
+     {
+      "id": "cW_jyq0tyrhD",
+      "prompt": "What is the row of bones in our back called?",
+      "answer": "Spine",
+      "wrong": [
+       "Rib cage",
+       "Pelvis",
+       "Collarbone"
+      ]
+     },
+     {
+      "id": "6WRu51hJQIzV",
+      "prompt": "What do the ribs protect?",
+      "answer": "The heart and lungs",
+      "wrong": [
+       "The brain",
+       "The knees",
+       "The eyes"
+      ]
+     },
+     {
+      "id": "FuxfOUDapmrV",
+      "prompt": "What moves our bones?",
+      "answer": "Muscles",
+      "wrong": [
+       "Skin",
+       "Hair",
+       "Fingernails"
+      ]
+     },
+     {
+      "id": "V7pxaRFC2hpd",
+      "prompt": "What is the coloured part of the eye called?",
+      "answer": "Iris",
+      "wrong": [
+       "Pupil",
+       "Lens",
+       "Eyelash"
+      ]
+     },
+     {
+      "id": "EEnbzHHf7rmG",
+      "prompt": "Where can you feel your pulse well?",
+      "answer": "At the wrist",
+      "wrong": [
+       "In the hair",
+       "On the fingernails",
+       "On the tip of the nose"
+      ]
+     },
+     {
+      "id": "OoPlZEcf5Xc0",
+      "prompt": "Which food contains a lot of protein?",
+      "answer": "Eggs",
+      "wrong": [
+       "Apples",
+       "Cucumbers",
+       "Sugar"
+      ]
+     },
+     {
+      "id": "YRdGxt7Nmvm2",
+      "prompt": "What contains a lot of vitamin C?",
+      "answer": "An orange",
+      "wrong": [
+       "Bread",
+       "Butter",
+       "Sugar"
+      ]
+     },
+     {
+      "id": "kEeGHh6mUhXK",
+      "prompt": "What protects you best from sunburn in summer?",
+      "answer": "Sun cream, a hat and shade",
+      "wrong": [
+       "Eating lots of ice cream",
+       "Taking off your T-shirt",
+       "Sleeping in the midday sun"
+      ]
+     },
+     {
+      "id": "Ov6NKKW4-7xw",
+      "prompt": "Which number do you call in Switzerland for an ambulance?",
+      "answer": "144",
+      "wrong": [
+       "117",
+       "118",
+       "911"
+      ]
+     },
+     {
+      "id": "4TRcc3SOW8C0",
+      "prompt": "Which number do you call in Switzerland when there is a fire?",
+      "answer": "118",
+      "wrong": [
+       "117",
+       "144",
+       "911"
+      ]
+     },
+     {
+      "id": "vVsd3zHzFt9v",
+      "prompt": "What dissolves in water?",
+      "answer": "Sugar",
+      "wrong": [
+       "Sand",
+       "Oil",
+       "Pebbles"
+      ]
+     },
+     {
+      "id": "oUAJzeDVr9ZL",
+      "prompt": "What happens when you pour oil into water?",
+      "answer": "The oil floats on top",
+      "wrong": [
+       "The oil sinks to the bottom",
+       "The oil turns into water",
+       "The oil turns solid"
+      ]
+     },
+     {
+      "id": "GQvWm6F6OSE5",
+      "prompt": "What is a gas at room temperature?",
+      "answer": "Air",
+      "wrong": [
+       "Milk",
+       "Wood",
+       "Butter"
+      ]
+     },
+     {
+      "id": "JEvOEDlZfZUA",
+      "prompt": "Which object is elastic?",
+      "answer": "A rubber band",
+      "wrong": [
+       "A pane of glass",
+       "A stone",
+       "A piece of chalk"
+      ]
+     },
+     {
+      "id": "t0n-B2OXw4HR",
+      "prompt": "Which pole attracts the north pole of another magnet?",
+      "answer": "The south pole",
+      "wrong": [
+       "The north pole",
+       "The middle",
+       "None at all"
+      ]
+     },
+     {
+      "id": "cfibgPSiUJf5",
+      "prompt": "Which device turns electricity into movement?",
+      "answer": "An electric motor",
+      "wrong": [
+       "A battery",
+       "A lamp",
+       "A solar cell"
+      ]
+     },
+     {
+      "id": "ignfvKLvIixj",
+      "prompt": "What does a solar cell do?",
+      "answer": "It turns sunlight into electricity",
+      "wrong": [
+       "It turns water into ice",
+       "It stores rainwater",
+       "It makes wind"
+      ]
+     },
+     {
+      "id": "a_7bUIu3HVf9",
+      "prompt": "What is a simple machine with wheels and a rope that makes heavy things easier to lift called?",
+      "answer": "Pulley",
+      "wrong": [
+       "Lever",
+       "Screw",
+       "Wedge"
+      ]
+     },
+     {
+      "id": "GXrV4aThy8V-",
+      "prompt": "Why does tea stay warm in a vacuum flask for a long time?",
+      "answer": "It hardly lets the heat out",
+      "wrong": [
+       "It heats the tea",
+       "It is made of wood inside",
+       "It is magnetic"
+      ]
+     },
+     {
+      "id": "9Y0lEZA5xHn1",
+      "prompt": "Why do several layers of clothes keep you warm in winter?",
+      "answer": "The air between the layers holds the heat",
+      "wrong": [
+       "They are heavy",
+       "They are colourful",
+       "They conduct electricity"
+      ]
+     },
+     {
+      "id": "AKWRqu9l1pbW",
+      "prompt": "What is paper made from?",
+      "answer": "Wood",
+      "wrong": [
+       "Sand",
+       "Oil",
+       "Stone"
+      ]
+     },
+     {
+      "id": "3ukwE_Rij3sn",
+      "prompt": "What is plastic mostly made from?",
+      "answer": "Oil",
+      "wrong": [
+       "Wood",
+       "Sand",
+       "Wool"
+      ]
+     },
+     {
+      "id": "HZ7HtMiDNmsF",
+      "prompt": "What does a barometer measure?",
+      "answer": "Air pressure",
+      "wrong": [
+       "Temperature",
+       "Wind strength",
+       "Amount of rain"
+      ]
+     },
+     {
+      "id": "bR_5IPGjIhiK",
+      "prompt": "What do you measure how much it has rained with?",
+      "answer": "A rain gauge",
+      "wrong": [
+       "A thermometer",
+       "A weather vane",
+       "A compass"
+      ]
+     },
+     {
+      "id": "9sXhM7a-A07_",
+      "prompt": "What does a weather vane show?",
+      "answer": "Where the wind comes from",
+      "wrong": [
+       "How warm it is",
+       "What time it is",
+       "Whether it will rain soon"
+      ]
+     },
+     {
+      "id": "Camidn27NhRx",
+      "prompt": "What is the Föhn in Switzerland?",
+      "answer": "A warm, dry wind from the Alps",
+      "wrong": [
+       "A cold rain",
+       "Thick fog",
+       "A snowstorm"
+      ]
+     },
+     {
+      "id": "EOe7pQz4awUV",
+      "prompt": "When is the shortest day of the year here?",
+      "answer": "Around 21 December",
+      "wrong": [
+       "Around 21 June",
+       "On 1 January",
+       "Around 21 March"
+      ]
+     },
+     {
+      "id": "zplcJnU9FQ2v",
+      "prompt": "Why is it warmer here in summer than in winter?",
+      "answer": "The sun is higher and shines for longer",
+      "wrong": [
+       "The Earth is closer to the sun",
+       "The sun is bigger in summer",
+       "There is no wind in summer"
+      ]
+     },
+     {
+      "id": "iuw0p-F6mXX9",
+      "prompt": "What is fog?",
+      "answer": "A cloud on the ground",
+      "wrong": [
+       "Smoke",
+       "Dust",
+       "Fine snow"
+      ]
+     },
+     {
+      "id": "3n997kKU7VAm",
+      "prompt": "What is it called when you cannot see the moon at all?",
+      "answer": "New moon",
+      "wrong": [
+       "Full moon",
+       "Half moon",
+       "Crescent moon"
+      ]
+     },
+     {
+      "id": "MufIkoFMcr7Z",
+      "prompt": "What does the scale of a map show?",
+      "answer": "How much everything is shrunk",
+      "wrong": [
+       "How old the map is",
+       "How warm it is there",
+       "How many people live there"
+      ]
+     },
+     {
+      "id": "GJPo3RF4kwTM",
+      "prompt": "What colour are lakes and rivers on a map?",
+      "answer": "Blue",
+      "wrong": [
+       "Green",
+       "Brown",
+       "Red"
+      ]
+     },
+     {
+      "id": "mr2qwZEcmZhp",
+      "prompt": "What do contour lines on a map show?",
+      "answer": "How high the land is",
+      "wrong": [
+       "Where the roads are",
+       "Where the borders are",
+       "Where the train runs"
+      ]
+     },
+     {
+      "id": "tamJMzYH-WCl",
+      "prompt": "Where is north usually on a map?",
+      "answer": "At the top",
+      "wrong": [
+       "At the bottom",
+       "On the left",
+       "On the right"
+      ]
+     },
+     {
+      "id": "4PRaEgc5rLd-",
+      "prompt": "What colour are the hiking signposts in Switzerland?",
+      "answer": "Yellow",
+      "wrong": [
+       "Red",
+       "Green",
+       "Purple"
+      ]
+     },
+     {
+      "id": "HOFvqaH2es6q",
+      "prompt": "Which is the largest lake that lies entirely in Switzerland?",
+      "answer": "Lake Neuchâtel",
+      "wrong": [
+       "Lake Zurich",
+       "Lake Geneva",
+       "Lake Lucerne"
+      ]
+     },
+     {
+      "id": "aQdsRB3nJYvl",
+      "prompt": "What is happening to the glaciers in the Alps as it gets warmer?",
+      "answer": "They melt and shrink",
+      "wrong": [
+       "They grow",
+       "They stay the same",
+       "They turn green"
+      ]
+     },
+     {
+      "id": "PbYWjo12DRYc",
+      "prompt": "What are the big boulders that Ice Age glaciers carried onto the Swiss Plateau called?",
+      "answer": "Erratic boulders",
+      "wrong": [
+       "Pebbles",
+       "Meteorites",
+       "Volcanic rocks"
+      ]
+     },
+     {
+      "id": "-fTmvCou6wn0",
+      "prompt": "What was a guild in old Zurich?",
+      "answer": "An association of craftsmen",
+      "wrong": [
+       "A church song",
+       "A castle",
+       "A ship"
+      ]
+     },
+     {
+      "id": "Qyx6qHSxEn8U",
+      "prompt": "What did the Romans bring to Switzerland?",
+      "answer": "Stone roads and baths",
+      "wrong": [
+       "The railway",
+       "Electricity",
+       "The telephone"
+      ]
+     },
+     {
+      "id": "6H1gQAKcf72-",
+      "prompt": "What did children write with at school long ago?",
+      "answer": "A slate pencil on a slate",
+      "wrong": [
+       "A tablet",
+       "A laptop",
+       "A mobile phone"
+      ]
+     },
+     {
+      "id": "ledQZm8b-bcQ",
+      "prompt": "What path does milk take before you buy it?",
+      "answer": "Cow → dairy → shop",
+      "wrong": [
+       "Shop → cow → dairy",
+       "Dairy → shop → cow",
+       "Cow → shop → dairy"
+      ]
+     },
+     {
+      "id": "x1YsBLOdOt5D",
+      "prompt": "From which grain is most of our bread baked?",
+      "answer": "Wheat",
+      "wrong": [
+       "Rice",
+       "Maize",
+       "Oats"
+      ]
+     },
+     {
+      "id": "-HIW-a7SHNx-",
+      "prompt": "Which vegetable grows under the ground?",
+      "answer": "Carrot",
+      "wrong": [
+       "Tomato",
+       "Cucumber",
+       "Lettuce"
+      ]
+     },
+     {
+      "id": "BOCA26tgv3mJ",
+      "prompt": "Which fruit can you pick fresh from Swiss trees in summer?",
+      "answer": "Cherries",
+      "wrong": [
+       "Bananas",
+       "Pineapples",
+       "Mangoes"
+      ]
+     },
+     {
+      "id": "WftRAwtcnlpi",
+      "prompt": "Who decides at the municipal assembly in many municipalities?",
+      "answer": "The voters of the municipality",
+      "wrong": [
+       "A king",
+       "The schoolchildren",
+       "The police"
+      ]
+     },
+     {
+      "id": "pC1V3EfnnA6b",
+      "prompt": "In which city do the Federal Council and Parliament work?",
+      "answer": "Bern",
+      "wrong": [
+       "Zurich",
+       "Geneva",
+       "Basel"
+      ]
+     },
+     {
+      "id": "Xo4loFtREXyE",
+      "prompt": "What shape is the Swiss flag?",
+      "answer": "Square",
+      "wrong": [
+       "Rectangular",
+       "Triangular",
+       "Round"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000,
+  "translations": {
+   "de": {
+    "title": "Mensch und Umwelt · 4. Klasse · Quiz 3",
+    "description": "60 Fragen für die 4. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.",
+    "levels": {
+     "mu-grade-4-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "Ns_IHPGutO5S": {
+      "prompt": "Welcher Vogel legt seine Eier in fremde Nester?",
+      "answer": "Kuckuck",
+      "wrong": [
+       "Amsel",
+       "Spatz",
+       "Taube"
+      ]
+     },
+     "DrjK_kmJ2ENC": {
+      "prompt": "Wie heisst das Junge vom Reh?",
+      "answer": "Kitz",
+      "wrong": [
+       "Fohlen",
+       "Kalb",
+       "Ferkel"
+      ]
+     },
+     "GB50KTphre_7": {
+      "prompt": "Was baut der Biber?",
+      "answer": "Dämme aus Ästen",
+      "wrong": [
+       "Nester in Baumkronen",
+       "Höhlen aus Schnee",
+       "Netze aus Fäden"
+      ]
+     },
+     "dlRfOVCSOoEK": {
+      "prompt": "Wie nennt man den Winterzustand von Fröschen und Eidechsen, die ganz steif werden?",
+      "answer": "Winterstarre",
+      "wrong": [
+       "Winterschlaf",
+       "Winterruhe",
+       "Sommerschlaf"
+      ]
+     },
+     "_Ge1-oVf8EYg": {
+      "prompt": "Welches Tier hält Winterruhe und wacht ab und zu auf, um zu fressen?",
+      "answer": "Eichhörnchen",
+      "wrong": [
+       "Igel",
+       "Frosch",
+       "Schwalbe"
+      ]
+     },
+     "l0Ai3vpGvgOV": {
+      "prompt": "Warum werden die Blätter im Herbst gelb und rot?",
+      "answer": "Der Baum holt das Grün aus den Blättern zurück",
+      "wrong": [
+       "Der Regen färbt sie",
+       "Die Vögel malen sie an",
+       "Die Sonne verbrennt sie"
+      ]
+     },
+     "Szuut5W8NVFP": {
+      "prompt": "Welche Pflanze ist giftig?",
+      "answer": "Fingerhut",
+      "wrong": [
+       "Löwenzahn",
+       "Gänseblümchen",
+       "Brennnessel"
+      ]
+     },
+     "lk5BoLFzbP31": {
+      "prompt": "Wie verbreitet der Löwenzahn seine Samen?",
+      "answer": "mit dem Wind",
+      "wrong": [
+       "mit dem Regen",
+       "mit einem Knall",
+       "gar nicht"
+      ]
+     },
+     "T0v0W3Mwqx0d": {
+      "prompt": "Wie viele Flügel hat eine Biene?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     "JWqTS1TqnN9S": {
+      "prompt": "Was stellen Bienen her?",
+      "answer": "Honig und Wachs",
+      "wrong": [
+       "Milch",
+       "Seide",
+       "Zucker"
+      ]
+     },
+     "-tYvtPrCZt0I": {
+      "prompt": "Wie nennt man Tiere ohne Wirbelsäule, wie die Schnecke?",
+      "answer": "Wirbellose",
+      "wrong": [
+       "Wirbeltiere",
+       "Säugetiere",
+       "Vögel"
+      ]
+     },
+     "YnPKkBRoW7YV": {
+      "prompt": "Welches Tier frisst Blattläuse und ist darum im Garten nützlich?",
+      "answer": "Marienkäfer",
+      "wrong": [
+       "Nacktschnecke",
+       "Maus",
+       "Kartoffelkäfer"
+      ]
+     },
+     "cW_jyq0tyrhD": {
+      "prompt": "Wie heisst die Knochenreihe in unserem Rücken?",
+      "answer": "Wirbelsäule",
+      "wrong": [
+       "Brustkorb",
+       "Becken",
+       "Schlüsselbein"
+      ]
+     },
+     "6WRu51hJQIzV": {
+      "prompt": "Was schützen die Rippen?",
+      "answer": "Herz und Lunge",
+      "wrong": [
+       "das Gehirn",
+       "die Knie",
+       "die Augen"
+      ]
+     },
+     "FuxfOUDapmrV": {
+      "prompt": "Was bewegt unsere Knochen?",
+      "answer": "Muskeln",
+      "wrong": [
+       "Haut",
+       "Haare",
+       "Fingernägel"
+      ]
+     },
+     "V7pxaRFC2hpd": {
+      "prompt": "Wie heisst der farbige Teil des Auges?",
+      "answer": "Iris (Regenbogenhaut)",
+      "wrong": [
+       "Pupille",
+       "Linse",
+       "Wimper"
+      ]
+     },
+     "EEnbzHHf7rmG": {
+      "prompt": "Wo spürt man den Puls gut?",
+      "answer": "am Handgelenk",
+      "wrong": [
+       "an den Haaren",
+       "an den Fingernägeln",
+       "an der Nasenspitze"
+      ]
+     },
+     "OoPlZEcf5Xc0": {
+      "prompt": "Welches Lebensmittel enthält viel Eiweiss (Protein)?",
+      "answer": "Eier",
+      "wrong": [
+       "Äpfel",
+       "Gurken",
+       "Zucker"
+      ]
+     },
+     "YRdGxt7Nmvm2": {
+      "prompt": "Worin steckt viel Vitamin C?",
+      "answer": "in einer Orange",
+      "wrong": [
+       "in Brot",
+       "in Butter",
+       "in Zucker"
+      ]
+     },
+     "kEeGHh6mUhXK": {
+      "prompt": "Was schützt dich im Sommer am besten vor einem Sonnenbrand?",
+      "answer": "Sonnencreme, Hut und Schatten",
+      "wrong": [
+       "viel Glacé essen",
+       "ein dunkles T-Shirt ausziehen",
+       "in der Mittagssonne schlafen"
+      ]
+     },
+     "Ov6NKKW4-7xw": {
+      "prompt": "Welche Nummer wählt man in der Schweiz für die Sanität (Ambulanz)?",
+      "answer": "144",
+      "wrong": [
+       "117",
+       "118",
+       "911"
+      ]
+     },
+     "4TRcc3SOW8C0": {
+      "prompt": "Welche Nummer wählt man in der Schweiz, wenn es brennt?",
+      "answer": "118",
+      "wrong": [
+       "117",
+       "144",
+       "911"
+      ]
+     },
+     "vVsd3zHzFt9v": {
+      "prompt": "Was löst sich in Wasser auf?",
+      "answer": "Zucker",
+      "wrong": [
+       "Sand",
+       "Öl",
+       "Kieselsteine"
+      ]
+     },
+     "oUAJzeDVr9ZL": {
+      "prompt": "Was passiert, wenn man Öl in Wasser giesst?",
+      "answer": "Das Öl schwimmt oben",
+      "wrong": [
+       "Das Öl sinkt nach unten",
+       "Das Öl wird zu Wasser",
+       "Das Öl wird fest"
+      ]
+     },
+     "GQvWm6F6OSE5": {
+      "prompt": "Was ist bei Zimmertemperatur ein Gas?",
+      "answer": "Luft",
+      "wrong": [
+       "Milch",
+       "Holz",
+       "Butter"
+      ]
+     },
+     "JEvOEDlZfZUA": {
+      "prompt": "Welcher Gegenstand ist elastisch?",
+      "answer": "ein Gummiband",
+      "wrong": [
+       "eine Glasscheibe",
+       "ein Stein",
+       "eine Kreide"
+      ]
+     },
+     "t0n-B2OXw4HR": {
+      "prompt": "Welcher Pol zieht den Nordpol eines anderen Magneten an?",
+      "answer": "der Südpol",
+      "wrong": [
+       "der Nordpol",
+       "die Mitte",
+       "gar keiner"
+      ]
+     },
+     "cfibgPSiUJf5": {
+      "prompt": "Welches Gerät macht aus Strom Bewegung?",
+      "answer": "ein Elektromotor",
+      "wrong": [
+       "eine Batterie",
+       "eine Lampe",
+       "eine Solarzelle"
+      ]
+     },
+     "ignfvKLvIixj": {
+      "prompt": "Was macht eine Solarzelle?",
+      "answer": "Sie macht aus Sonnenlicht Strom",
+      "wrong": [
+       "Sie macht aus Wasser Eis",
+       "Sie speichert Regenwasser",
+       "Sie macht Wind"
+      ]
+     },
+     "a_7bUIu3HVf9": {
+      "prompt": "Wie heisst eine einfache Maschine mit Rollen und einem Seil, mit der man Schweres leichter hebt?",
+      "answer": "Flaschenzug",
+      "wrong": [
+       "Hebel",
+       "Schraube",
+       "Keil"
+      ]
+     },
+     "GXrV4aThy8V-": {
+      "prompt": "Warum bleibt Tee in einer Thermosflasche lange warm?",
+      "answer": "Sie lässt die Wärme kaum hinaus",
+      "wrong": [
+       "Sie heizt den Tee",
+       "Sie ist innen aus Holz",
+       "Sie ist magnetisch"
+      ]
+     },
+     "9Y0lEZA5xHn1": {
+      "prompt": "Warum halten mehrere Kleiderschichten im Winter warm?",
+      "answer": "Zwischen den Schichten ist Luft, die die Wärme hält",
+      "wrong": [
+       "Sie sind schwer",
+       "Sie sind bunt",
+       "Sie leiten Strom"
+      ]
+     },
+     "AKWRqu9l1pbW": {
+      "prompt": "Woraus wird Papier hergestellt?",
+      "answer": "aus Holz",
+      "wrong": [
+       "aus Sand",
+       "aus Erdöl",
+       "aus Stein"
+      ]
+     },
+     "3ukwE_Rij3sn": {
+      "prompt": "Woraus wird Plastik meistens hergestellt?",
+      "answer": "aus Erdöl",
+      "wrong": [
+       "aus Holz",
+       "aus Sand",
+       "aus Wolle"
+      ]
+     },
+     "HZ7HtMiDNmsF": {
+      "prompt": "Was misst ein Barometer?",
+      "answer": "den Luftdruck",
+      "wrong": [
+       "die Temperatur",
+       "die Windstärke",
+       "die Regenmenge"
+      ]
+     },
+     "bR_5IPGjIhiK": {
+      "prompt": "Womit misst man, wie viel es geregnet hat?",
+      "answer": "mit einem Regenmesser",
+      "wrong": [
+       "mit einem Thermometer",
+       "mit einer Windfahne",
+       "mit einem Kompass"
+      ]
+     },
+     "9sXhM7a-A07_": {
+      "prompt": "Was zeigt eine Windfahne (ein Wetterhahn)?",
+      "answer": "woher der Wind kommt",
+      "wrong": [
+       "wie warm es ist",
+       "wie spät es ist",
+       "ob es bald regnet"
+      ]
+     },
+     "Camidn27NhRx": {
+      "prompt": "Was ist der Föhn in der Schweiz?",
+      "answer": "ein warmer, trockener Wind aus den Alpen",
+      "wrong": [
+       "ein kalter Regen",
+       "dichter Nebel",
+       "ein Schneesturm"
+      ]
+     },
+     "EOe7pQz4awUV": {
+      "prompt": "Wann ist bei uns der kürzeste Tag des Jahres?",
+      "answer": "um den 21. Dezember",
+      "wrong": [
+       "um den 21. Juni",
+       "am 1. Januar",
+       "um den 21. März"
+      ]
+     },
+     "zplcJnU9FQ2v": {
+      "prompt": "Warum ist es bei uns im Sommer wärmer als im Winter?",
+      "answer": "Die Sonne steht höher und scheint länger",
+      "wrong": [
+       "Die Erde ist näher bei der Sonne",
+       "Die Sonne ist im Sommer grösser",
+       "Es gibt im Sommer keinen Wind"
+      ]
+     },
+     "iuw0p-F6mXX9": {
+      "prompt": "Was ist Nebel?",
+      "answer": "eine Wolke am Boden",
+      "wrong": [
+       "Rauch",
+       "Staub",
+       "feiner Schnee"
+      ]
+     },
+     "3n997kKU7VAm": {
+      "prompt": "Wie heisst es, wenn man den Mond gar nicht sieht?",
+      "answer": "Neumond",
+      "wrong": [
+       "Vollmond",
+       "Halbmond",
+       "Sichelmond"
+      ]
+     },
+     "MufIkoFMcr7Z": {
+      "prompt": "Was zeigt der Massstab einer Karte?",
+      "answer": "wie stark alles verkleinert ist",
+      "wrong": [
+       "wie alt die Karte ist",
+       "wie warm es dort ist",
+       "wie viele Menschen dort wohnen"
+      ]
+     },
+     "GJPo3RF4kwTM": {
+      "prompt": "Welche Farbe haben Seen und Flüsse auf der Landkarte?",
+      "answer": "blau",
+      "wrong": [
+       "grün",
+       "braun",
+       "rot"
+      ]
+     },
+     "mr2qwZEcmZhp": {
+      "prompt": "Was zeigen die Höhenkurven auf einer Karte?",
+      "answer": "wie hoch das Gelände ist",
+      "wrong": [
+       "wo die Strassen sind",
+       "wo die Grenzen sind",
+       "wo die Bahn fährt"
+      ]
+     },
+     "tamJMzYH-WCl": {
+      "prompt": "Wo ist auf einer Landkarte normalerweise Norden?",
+      "answer": "oben",
+      "wrong": [
+       "unten",
+       "links",
+       "rechts"
+      ]
+     },
+     "4PRaEgc5rLd-": {
+      "prompt": "Welche Farbe haben die Wanderwegweiser in der Schweiz?",
+      "answer": "gelb",
+      "wrong": [
+       "rot",
+       "grün",
+       "violett"
+      ]
+     },
+     "HOFvqaH2es6q": {
+      "prompt": "Welcher ist der grösste See, der ganz in der Schweiz liegt?",
+      "answer": "Neuenburgersee",
+      "wrong": [
+       "Zürichsee",
+       "Genfersee",
+       "Vierwaldstättersee"
+      ]
+     },
+     "aQdsRB3nJYvl": {
+      "prompt": "Was passiert mit den Gletschern in den Alpen, weil es wärmer wird?",
+      "answer": "Sie schmelzen und werden kleiner",
+      "wrong": [
+       "Sie werden grösser",
+       "Sie bleiben gleich",
+       "Sie werden grün"
+      ]
+     },
+     "PbYWjo12DRYc": {
+      "prompt": "Wie heissen die grossen Steine, die die Gletscher der Eiszeit ins Mittelland gebracht haben?",
+      "answer": "Findlinge",
+      "wrong": [
+       "Kiesel",
+       "Meteoriten",
+       "Vulkansteine"
+      ]
+     },
+     "-fTmvCou6wn0": {
+      "prompt": "Was war im alten Zürich eine Zunft?",
+      "answer": "eine Vereinigung von Handwerkern",
+      "wrong": [
+       "ein Kirchenlied",
+       "eine Burg",
+       "ein Schiff"
+      ]
+     },
+     "Qyx6qHSxEn8U": {
+      "prompt": "Was haben die Römer in die Schweiz gebracht?",
+      "answer": "Steinstrassen und Bäder",
+      "wrong": [
+       "die Eisenbahn",
+       "den Strom",
+       "das Telefon"
+      ]
+     },
+     "6H1gQAKcf72-": {
+      "prompt": "Womit schrieben Kinder früher in der Schule?",
+      "answer": "mit einem Griffel auf einer Schiefertafel",
+      "wrong": [
+       "mit einem Tablet",
+       "mit einem Laptop",
+       "mit einem Handy"
+      ]
+     },
+     "ledQZm8b-bcQ": {
+      "prompt": "Welchen Weg macht die Milch, bevor du sie kaufst?",
+      "answer": "Kuh → Molkerei → Laden",
+      "wrong": [
+       "Laden → Kuh → Molkerei",
+       "Molkerei → Laden → Kuh",
+       "Kuh → Laden → Molkerei"
+      ]
+     },
+     "x1YsBLOdOt5D": {
+      "prompt": "Aus welchem Getreide wird bei uns das meiste Brot gebacken?",
+      "answer": "Weizen",
+      "wrong": [
+       "Reis",
+       "Mais",
+       "Hafer"
+      ]
+     },
+     "-HIW-a7SHNx-": {
+      "prompt": "Welches Gemüse wächst unter der Erde?",
+      "answer": "Karotte",
+      "wrong": [
+       "Tomate",
+       "Gurke",
+       "Salat"
+      ]
+     },
+     "BOCA26tgv3mJ": {
+      "prompt": "Welche Früchte kann man im Sommer frisch von Schweizer Bäumen pflücken?",
+      "answer": "Kirschen",
+      "wrong": [
+       "Bananen",
+       "Ananas",
+       "Mangos"
+      ]
+     },
+     "WftRAwtcnlpi": {
+      "prompt": "Wer entscheidet in vielen Gemeinden an der Gemeindeversammlung?",
+      "answer": "die Stimmberechtigten der Gemeinde",
+      "wrong": [
+       "ein König",
+       "die Schulkinder",
+       "die Polizei"
+      ]
+     },
+     "pC1V3EfnnA6b": {
+      "prompt": "In welcher Stadt arbeiten der Bundesrat und das Parlament?",
+      "answer": "Bern",
+      "wrong": [
+       "Zürich",
+       "Genf",
+       "Basel"
+      ]
+     },
+     "Xo4loFtREXyE": {
+      "prompt": "Welche Form hat die Schweizer Fahne?",
+      "answer": "quadratisch",
+      "wrong": [
+       "rechteckig",
+       "dreieckig",
+       "rund"
+      ]
+     }
+    }
+   },
+   "fr": {
+    "title": "L'homme et l'environnement · 4e classe (6H) · Quiz 3",
+    "description": "60 questions pour la 4e classe (6H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring.",
+    "levels": {
+     "mu-grade-4-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "Ns_IHPGutO5S": {
+      "prompt": "Quel oiseau pond ses œufs dans le nid des autres ?",
+      "answer": "Le coucou",
+      "wrong": [
+       "Le merle",
+       "Le moineau",
+       "Le pigeon"
+      ]
+     },
+     "DrjK_kmJ2ENC": {
+      "prompt": "Comment s'appelle le petit du chevreuil ?",
+      "answer": "Le faon",
+      "wrong": [
+       "Le poulain",
+       "Le veau",
+       "Le porcelet"
+      ]
+     },
+     "GB50KTphre_7": {
+      "prompt": "Que construit le castor ?",
+      "answer": "Des barrages en branches",
+      "wrong": [
+       "Des nids au sommet des arbres",
+       "Des grottes de neige",
+       "Des toiles en fils"
+      ]
+     },
+     "dlRfOVCSOoEK": {
+      "prompt": "Comment appelle-t-on l'état d'hiver des grenouilles et des lézards, qui deviennent tout raides ?",
+      "answer": "L'engourdissement hivernal",
+      "wrong": [
+       "L'hibernation",
+       "Le repos hivernal",
+       "Le sommeil d'été"
+      ]
+     },
+     "_Ge1-oVf8EYg": {
+      "prompt": "Quel animal fait un repos hivernal et se réveille de temps en temps pour manger ?",
+      "answer": "L'écureuil",
+      "wrong": [
+       "Le hérisson",
+       "La grenouille",
+       "L'hirondelle"
+      ]
+     },
+     "l0Ai3vpGvgOV": {
+      "prompt": "Pourquoi les feuilles deviennent-elles jaunes et rouges en automne ?",
+      "answer": "L'arbre reprend le vert des feuilles",
+      "wrong": [
+       "La pluie les colore",
+       "Les oiseaux les peignent",
+       "Le soleil les brûle"
+      ]
+     },
+     "Szuut5W8NVFP": {
+      "prompt": "Quelle plante est toxique ?",
+      "answer": "La digitale",
+      "wrong": [
+       "Le pissenlit",
+       "La pâquerette",
+       "L'ortie"
+      ]
+     },
+     "lk5BoLFzbP31": {
+      "prompt": "Comment le pissenlit disperse-t-il ses graines ?",
+      "answer": "Avec le vent",
+      "wrong": [
+       "Avec la pluie",
+       "Avec un bruit d'explosion",
+       "Pas du tout"
+      ]
+     },
+     "T0v0W3Mwqx0d": {
+      "prompt": "Combien d'ailes a une abeille ?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     "JWqTS1TqnN9S": {
+      "prompt": "Que produisent les abeilles ?",
+      "answer": "Du miel et de la cire",
+      "wrong": [
+       "Du lait",
+       "De la soie",
+       "Du sucre"
+      ]
+     },
+     "-tYvtPrCZt0I": {
+      "prompt": "Comment appelle-t-on les animaux sans colonne vertébrale, comme l'escargot ?",
+      "answer": "Les invertébrés",
+      "wrong": [
+       "Les vertébrés",
+       "Les mammifères",
+       "Les oiseaux"
+      ]
+     },
+     "YnPKkBRoW7YV": {
+      "prompt": "Quel animal mange les pucerons et est donc utile au jardin ?",
+      "answer": "La coccinelle",
+      "wrong": [
+       "La limace",
+       "La souris",
+       "Le doryphore"
+      ]
+     },
+     "cW_jyq0tyrhD": {
+      "prompt": "Comment s'appelle la rangée d'os dans notre dos ?",
+      "answer": "La colonne vertébrale",
+      "wrong": [
+       "La cage thoracique",
+       "Le bassin",
+       "La clavicule"
+      ]
+     },
+     "6WRu51hJQIzV": {
+      "prompt": "Que protègent les côtes ?",
+      "answer": "Le cœur et les poumons",
+      "wrong": [
+       "Le cerveau",
+       "Les genoux",
+       "Les yeux"
+      ]
+     },
+     "FuxfOUDapmrV": {
+      "prompt": "Qu'est-ce qui fait bouger nos os ?",
+      "answer": "Les muscles",
+      "wrong": [
+       "La peau",
+       "Les cheveux",
+       "Les ongles"
+      ]
+     },
+     "V7pxaRFC2hpd": {
+      "prompt": "Comment s'appelle la partie colorée de l'œil ?",
+      "answer": "L'iris",
+      "wrong": [
+       "La pupille",
+       "Le cristallin",
+       "Le cil"
+      ]
+     },
+     "EEnbzHHf7rmG": {
+      "prompt": "Où sent-on bien son pouls ?",
+      "answer": "Au poignet",
+      "wrong": [
+       "Dans les cheveux",
+       "Sur les ongles",
+       "Au bout du nez"
+      ]
+     },
+     "OoPlZEcf5Xc0": {
+      "prompt": "Quel aliment contient beaucoup de protéines ?",
+      "answer": "Les œufs",
+      "wrong": [
+       "Les pommes",
+       "Les concombres",
+       "Le sucre"
+      ]
+     },
+     "YRdGxt7Nmvm2": {
+      "prompt": "Qu'est-ce qui contient beaucoup de vitamine C ?",
+      "answer": "Une orange",
+      "wrong": [
+       "Le pain",
+       "Le beurre",
+       "Le sucre"
+      ]
+     },
+     "kEeGHh6mUhXK": {
+      "prompt": "Qu'est-ce qui te protège le mieux des coups de soleil en été ?",
+      "answer": "La crème solaire, un chapeau et l'ombre",
+      "wrong": [
+       "Manger beaucoup de glaces",
+       "Enlever son t-shirt",
+       "Dormir au soleil de midi"
+      ]
+     },
+     "Ov6NKKW4-7xw": {
+      "prompt": "Quel numéro compose-t-on en Suisse pour une ambulance ?",
+      "answer": "144",
+      "wrong": [
+       "117",
+       "118",
+       "911"
+      ]
+     },
+     "4TRcc3SOW8C0": {
+      "prompt": "Quel numéro compose-t-on en Suisse en cas d'incendie ?",
+      "answer": "118",
+      "wrong": [
+       "117",
+       "144",
+       "911"
+      ]
+     },
+     "vVsd3zHzFt9v": {
+      "prompt": "Qu'est-ce qui se dissout dans l'eau ?",
+      "answer": "Le sucre",
+      "wrong": [
+       "Le sable",
+       "L'huile",
+       "Les cailloux"
+      ]
+     },
+     "oUAJzeDVr9ZL": {
+      "prompt": "Que se passe-t-il quand on verse de l'huile dans de l'eau ?",
+      "answer": "L'huile flotte au-dessus",
+      "wrong": [
+       "L'huile coule au fond",
+       "L'huile devient de l'eau",
+       "L'huile devient solide"
+      ]
+     },
+     "GQvWm6F6OSE5": {
+      "prompt": "Qu'est-ce qui est un gaz à température ambiante ?",
+      "answer": "L'air",
+      "wrong": [
+       "Le lait",
+       "Le bois",
+       "Le beurre"
+      ]
+     },
+     "JEvOEDlZfZUA": {
+      "prompt": "Quel objet est élastique ?",
+      "answer": "Un élastique",
+      "wrong": [
+       "Une vitre",
+       "Une pierre",
+       "Une craie"
+      ]
+     },
+     "t0n-B2OXw4HR": {
+      "prompt": "Quel pôle attire le pôle nord d'un autre aimant ?",
+      "answer": "Le pôle sud",
+      "wrong": [
+       "Le pôle nord",
+       "Le milieu",
+       "Aucun"
+      ]
+     },
+     "cfibgPSiUJf5": {
+      "prompt": "Quel appareil transforme l'électricité en mouvement ?",
+      "answer": "Un moteur électrique",
+      "wrong": [
+       "Une pile",
+       "Une lampe",
+       "Une cellule solaire"
+      ]
+     },
+     "ignfvKLvIixj": {
+      "prompt": "Que fait une cellule solaire ?",
+      "answer": "Elle transforme la lumière du soleil en électricité",
+      "wrong": [
+       "Elle transforme l'eau en glace",
+       "Elle stocke l'eau de pluie",
+       "Elle fait du vent"
+      ]
+     },
+     "a_7bUIu3HVf9": {
+      "prompt": "Comment s'appelle une machine simple avec des roues et une corde qui aide à soulever des charges lourdes ?",
+      "answer": "Le palan (la poulie)",
+      "wrong": [
+       "Le levier",
+       "La vis",
+       "Le coin"
+      ]
+     },
+     "GXrV4aThy8V-": {
+      "prompt": "Pourquoi le thé reste-t-il chaud longtemps dans une bouteille thermos ?",
+      "answer": "Elle laisse à peine sortir la chaleur",
+      "wrong": [
+       "Elle chauffe le thé",
+       "Elle est en bois à l'intérieur",
+       "Elle est magnétique"
+      ]
+     },
+     "9Y0lEZA5xHn1": {
+      "prompt": "Pourquoi plusieurs couches de vêtements tiennent-elles chaud en hiver ?",
+      "answer": "L'air entre les couches garde la chaleur",
+      "wrong": [
+       "Elles sont lourdes",
+       "Elles sont colorées",
+       "Elles conduisent l'électricité"
+      ]
+     },
+     "AKWRqu9l1pbW": {
+      "prompt": "Avec quoi fabrique-t-on le papier ?",
+      "answer": "Avec du bois",
+      "wrong": [
+       "Avec du sable",
+       "Avec du pétrole",
+       "Avec de la pierre"
+      ]
+     },
+     "3ukwE_Rij3sn": {
+      "prompt": "Avec quoi fabrique-t-on le plus souvent le plastique ?",
+      "answer": "Avec du pétrole",
+      "wrong": [
+       "Avec du bois",
+       "Avec du sable",
+       "Avec de la laine"
+      ]
+     },
+     "HZ7HtMiDNmsF": {
+      "prompt": "Que mesure un baromètre ?",
+      "answer": "La pression de l'air",
+      "wrong": [
+       "La température",
+       "La force du vent",
+       "La quantité de pluie"
+      ]
+     },
+     "bR_5IPGjIhiK": {
+      "prompt": "Avec quoi mesure-t-on la quantité de pluie tombée ?",
+      "answer": "Un pluviomètre",
+      "wrong": [
+       "Un thermomètre",
+       "Une girouette",
+       "Une boussole"
+      ]
+     },
+     "9sXhM7a-A07_": {
+      "prompt": "Que montre une girouette ?",
+      "answer": "D'où vient le vent",
+      "wrong": [
+       "La température",
+       "L'heure",
+       "S'il va bientôt pleuvoir"
+      ]
+     },
+     "Camidn27NhRx": {
+      "prompt": "Qu'est-ce que le foehn en Suisse ?",
+      "answer": "Un vent chaud et sec venant des Alpes",
+      "wrong": [
+       "Une pluie froide",
+       "Un épais brouillard",
+       "Une tempête de neige"
+      ]
+     },
+     "EOe7pQz4awUV": {
+      "prompt": "Quand est le jour le plus court de l'année chez nous ?",
+      "answer": "Vers le 21 décembre",
+      "wrong": [
+       "Vers le 21 juin",
+       "Le 1er janvier",
+       "Vers le 21 mars"
+      ]
+     },
+     "zplcJnU9FQ2v": {
+      "prompt": "Pourquoi fait-il plus chaud chez nous en été qu'en hiver ?",
+      "answer": "Le soleil est plus haut et brille plus longtemps",
+      "wrong": [
+       "La Terre est plus près du soleil",
+       "Le soleil est plus grand en été",
+       "Il n'y a pas de vent en été"
+      ]
+     },
+     "iuw0p-F6mXX9": {
+      "prompt": "Qu'est-ce que le brouillard ?",
+      "answer": "Un nuage au niveau du sol",
+      "wrong": [
+       "De la fumée",
+       "De la poussière",
+       "De la neige fine"
+      ]
+     },
+     "3n997kKU7VAm": {
+      "prompt": "Comment appelle-t-on la lune quand on ne la voit pas du tout ?",
+      "answer": "La nouvelle lune",
+      "wrong": [
+       "La pleine lune",
+       "La demi-lune",
+       "Le croissant de lune"
+      ]
+     },
+     "MufIkoFMcr7Z": {
+      "prompt": "Que montre l'échelle d'une carte ?",
+      "answer": "De combien tout est réduit",
+      "wrong": [
+       "L'âge de la carte",
+       "La température",
+       "Le nombre d'habitants"
+      ]
+     },
+     "GJPo3RF4kwTM": {
+      "prompt": "De quelle couleur sont les lacs et les rivières sur une carte ?",
+      "answer": "Bleu",
+      "wrong": [
+       "Vert",
+       "Brun",
+       "Rouge"
+      ]
+     },
+     "mr2qwZEcmZhp": {
+      "prompt": "Que montrent les courbes de niveau sur une carte ?",
+      "answer": "L'altitude du terrain",
+      "wrong": [
+       "Les routes",
+       "Les frontières",
+       "Le trajet du train"
+      ]
+     },
+     "tamJMzYH-WCl": {
+      "prompt": "Où se trouve normalement le nord sur une carte ?",
+      "answer": "En haut",
+      "wrong": [
+       "En bas",
+       "À gauche",
+       "À droite"
+      ]
+     },
+     "4PRaEgc5rLd-": {
+      "prompt": "De quelle couleur sont les panneaux des chemins de randonnée en Suisse ?",
+      "answer": "Jaunes",
+      "wrong": [
+       "Rouges",
+       "Verts",
+       "Violets"
+      ]
+     },
+     "HOFvqaH2es6q": {
+      "prompt": "Quel est le plus grand lac entièrement en Suisse ?",
+      "answer": "Le lac de Neuchâtel",
+      "wrong": [
+       "Le lac de Zurich",
+       "Le Léman",
+       "Le lac des Quatre-Cantons"
+      ]
+     },
+     "aQdsRB3nJYvl": {
+      "prompt": "Qu'arrive-t-il aux glaciers des Alpes parce qu'il fait plus chaud ?",
+      "answer": "Ils fondent et rétrécissent",
+      "wrong": [
+       "Ils grandissent",
+       "Ils restent pareils",
+       "Ils deviennent verts"
+      ]
+     },
+     "PbYWjo12DRYc": {
+      "prompt": "Comment s'appellent les gros rochers que les glaciers de l'ère glaciaire ont apportés sur le Plateau ?",
+      "answer": "Les blocs erratiques",
+      "wrong": [
+       "Les galets",
+       "Les météorites",
+       "Les roches volcaniques"
+      ]
+     },
+     "-fTmvCou6wn0": {
+      "prompt": "Qu'était une corporation dans le Zurich d'autrefois ?",
+      "answer": "Une association d'artisans",
+      "wrong": [
+       "Un chant d'église",
+       "Un château fort",
+       "Un bateau"
+      ]
+     },
+     "Qyx6qHSxEn8U": {
+      "prompt": "Qu'ont apporté les Romains en Suisse ?",
+      "answer": "Des routes pavées et des thermes",
+      "wrong": [
+       "Le chemin de fer",
+       "L'électricité",
+       "Le téléphone"
+      ]
+     },
+     "6H1gQAKcf72-": {
+      "prompt": "Avec quoi les enfants écrivaient-ils autrefois à l'école ?",
+      "answer": "Avec un crayon d'ardoise sur une ardoise",
+      "wrong": [
+       "Avec une tablette",
+       "Avec un ordinateur portable",
+       "Avec un téléphone portable"
+      ]
+     },
+     "ledQZm8b-bcQ": {
+      "prompt": "Quel chemin fait le lait avant que tu l'achètes ?",
+      "answer": "Vache → laiterie → magasin",
+      "wrong": [
+       "Magasin → vache → laiterie",
+       "Laiterie → magasin → vache",
+       "Vache → magasin → laiterie"
+      ]
+     },
+     "x1YsBLOdOt5D": {
+      "prompt": "Avec quelle céréale fait-on la plupart de notre pain ?",
+      "answer": "Le blé",
+      "wrong": [
+       "Le riz",
+       "Le maïs",
+       "L'avoine"
+      ]
+     },
+     "-HIW-a7SHNx-": {
+      "prompt": "Quel légume pousse sous la terre ?",
+      "answer": "La carotte",
+      "wrong": [
+       "La tomate",
+       "Le concombre",
+       "La salade"
+      ]
+     },
+     "BOCA26tgv3mJ": {
+      "prompt": "Quels fruits peut-on cueillir en été sur les arbres en Suisse ?",
+      "answer": "Des cerises",
+      "wrong": [
+       "Des bananes",
+       "Des ananas",
+       "Des mangues"
+      ]
+     },
+     "WftRAwtcnlpi": {
+      "prompt": "Qui décide à l'assemblée communale dans beaucoup de communes ?",
+      "answer": "Les citoyens qui ont le droit de vote",
+      "wrong": [
+       "Un roi",
+       "Les écoliers",
+       "La police"
+      ]
+     },
+     "pC1V3EfnnA6b": {
+      "prompt": "Dans quelle ville travaillent le Conseil fédéral et le Parlement ?",
+      "answer": "Berne",
+      "wrong": [
+       "Zurich",
+       "Genève",
+       "Bâle"
+      ]
+     },
+     "Xo4loFtREXyE": {
+      "prompt": "Quelle forme a le drapeau suisse ?",
+      "answer": "Carré",
+      "wrong": [
+       "Rectangulaire",
+       "Triangulaire",
+       "Rond"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

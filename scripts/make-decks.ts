@@ -1,7 +1,9 @@
 // Make the decks of the library (public/decks/): hiragana and katakana (from
 // the kana, their look-alikes and a list of words), the times tables,
-// the capitals of Europe and the flags of the world. The ids are stable, so that
-// the progress of the players survives a new run of this script.
+// the capitals of Europe, the flags of the world, and the quizzes of "Mensch und
+// Umwelt" for the primary school in Zurich (from scripts/mu-source/, in
+// English, German and French). The ids are stable, so that the progress of the
+// players survives a new run of this script.
 //
 // Run: npm run decks
 
@@ -11,6 +13,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { levelsOf, lookalikeReadings, soundalikeReadings, type Script } from "./kana-source/data.ts";
 import { pickMisreadings } from "./kana-source/words.ts";
+import { readMuDecks, type Language, type MuDeck } from "./mu-source/read.ts";
 
 interface Card {
   id: string;
@@ -33,6 +36,8 @@ interface Deck {
   description: string;
   lang: string;
   levels: Level[];
+  /** By language: the title, the description, the titles of the levels and the texts of the cards, by their ids. */
+  translations?: Record<string, { title: string; description: string; levels: Record<string, string>; cards: Record<string, Omit<Card, "id">> }>;
   created: number;
   updated: number;
 }
@@ -350,6 +355,53 @@ function flagsDeck(): Deck {
   ]);
 }
 
+// ---------------------------------------------------------------- Mensch und Umwelt (NMG), grades 1 to 6 in Zurich
+
+const escapeHtml = (text: string) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+/** The title and the description of a quiz, in each of its languages. */
+function muTexts(grade: number, index: number): Record<Language, { title: string; description: string }> {
+  const french = grade === 1 ? "1re classe" : `${grade}e classe`;
+  return {
+    en: {
+      title: `People and the environment · Grade ${grade} · Quiz ${index}`,
+      description: `60 questions for grade ${grade} in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.`,
+    },
+    de: {
+      title: `Mensch und Umwelt · ${grade}. Klasse · Quiz ${index}`,
+      description: `60 Fragen für die ${grade}. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.`,
+    },
+    fr: {
+      title: `L'homme et l'environnement · ${french} (${grade + 2}H) · Quiz ${index}`,
+      description: `60 questions pour la ${french} (${grade + 2}H) du canton de Zurich (Lehrplan 21, NMG)\u00a0: un seul niveau, ouvert dès le début, fait pour le sparring.`,
+    },
+  };
+}
+
+function muDeck(source: MuDeck): Deck {
+  const id = `mu-grade-${source.grade}-${source.index}`;
+  const levelId = `${id}-quiz`;
+  const texts = muTexts(source.grade, source.index);
+  const ids = source.questions.map((q) => hash(`${id}/${q.number}`));
+  const cardTexts = (language: Language, q: MuDeck["questions"][number]) => {
+    const t = q.texts[language];
+    return { prompt: escapeHtml(t.prompt), answer: escapeHtml(t.answer), wrong: t.wrong.map(escapeHtml) };
+  };
+  const translation = (language: Language) => ({
+    ...texts[language],
+    levels: { [levelId]: `Quiz ${source.index}` },
+    cards: Object.fromEntries(source.questions.map((q, i) => [ids[i], cardTexts(language, q)])),
+  });
+  const level: Level = {
+    id: levelId,
+    title: `Quiz ${source.index}`,
+    choices: 4,
+    review: false,
+    cards: source.questions.map((q, i) => ({ id: ids[i], ...cardTexts("en", q) })),
+  };
+  return { ...deck(id, texts.en.title, texts.en.description, "en", [level]), translations: { de: translation("de"), fr: translation("fr") } };
+}
+
 // ---------------------------------------------------------------- writing
 
 mkdirSync(target, { recursive: true });
@@ -359,6 +411,7 @@ const decks: [string, Deck][] = [
   ["times-tables.json", timesTables()],
   ["capitals-europe.json", capitals()],
   ["flags.json", flagsDeck()],
+  ...readMuDecks().map((source): [string, Deck] => [`mu-grade-${source.grade}-${source.index}.json`, muDeck(source)]),
 ];
 for (const [file, d] of decks) {
   writeFileSync(join(target, file), JSON.stringify({ app: "learn-by-boxing", kind: "deck", version: 1, deck: d }, null, 1) + "\n");
@@ -366,7 +419,18 @@ for (const [file, d] of decks) {
 writeFileSync(
   join(target, "index.json"),
   JSON.stringify(
-    decks.map(([file, d]) => ({ file, id: d.id, title: d.title, description: d.description })),
+    decks.map(([file, d]) => ({
+      file,
+      id: d.id,
+      title: d.title,
+      description: d.description,
+      ...(d.translations === undefined
+        ? {}
+        : {
+            lang: d.lang,
+            translations: Object.fromEntries(Object.entries(d.translations).map(([code, t]) => [code, { title: t.title, description: t.description }])),
+          }),
+    })),
     null,
     2,
   ) + "\n",
