@@ -1,0 +1,1723 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "mu-grade-6-1",
+  "title": "People and the environment · Grade 6 · Quiz 1",
+  "description": "60 questions for grade 6 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+  "lang": "en",
+  "levels": [
+   {
+    "id": "mu-grade-6-1-quiz",
+    "title": "Quiz 1",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "wvhl4Wgnpjk2",
+      "prompt": "Which is the largest island on Earth?",
+      "answer": "Greenland",
+      "wrong": [
+       "Madagascar",
+       "Iceland",
+       "Sicily"
+      ]
+     },
+     {
+      "id": "Z6Sqbtfjhduk",
+      "prompt": "Which European country is shaped like a boot on the map?",
+      "answer": "Italy",
+      "wrong": [
+       "Spain",
+       "Greece",
+       "Portugal"
+      ]
+     },
+     {
+      "id": "R6R9_dEVbiKj",
+      "prompt": "Which country does not border Switzerland?",
+      "answer": "Belgium",
+      "wrong": [
+       "Austria",
+       "Liechtenstein",
+       "Italy"
+      ]
+     },
+     {
+      "id": "aX8BJSpEibAZ",
+      "prompt": "Which city is the capital of Austria?",
+      "answer": "Vienna",
+      "wrong": [
+       "Salzburg",
+       "Innsbruck",
+       "Graz"
+      ]
+     },
+     {
+      "id": "ZfzKa47h_xGI",
+      "prompt": "Which is the longest river in Europe?",
+      "answer": "Volga",
+      "wrong": [
+       "Rhine",
+       "Danube",
+       "Rhône"
+      ]
+     },
+     {
+      "id": "RNu3lBGasJQw",
+      "prompt": "Which river flows through Paris?",
+      "answer": "Seine",
+      "wrong": [
+       "Thames",
+       "Rhone",
+       "Danube"
+      ]
+     },
+     {
+      "id": "mnDbuJJFykiP",
+      "prompt": "The Inn flows from the Engadine via the Danube into which sea?",
+      "answer": "Black Sea",
+      "wrong": [
+       "North Sea",
+       "Mediterranean Sea",
+       "Baltic Sea"
+      ]
+     },
+     {
+      "id": "0klYCG5A4qI8",
+      "prompt": "Which is the highest mountain in the Alps?",
+      "answer": "Mont Blanc",
+      "wrong": [
+       "Matterhorn",
+       "Zugspitze",
+       "Eiger"
+      ]
+     },
+     {
+      "id": "_LGUll4EfWNG",
+      "prompt": "Which sea lies between Europe and Africa?",
+      "answer": "Mediterranean Sea",
+      "wrong": [
+       "North Sea",
+       "Baltic Sea",
+       "Red Sea"
+      ]
+     },
+     {
+      "id": "fni5PoRXukf6",
+      "prompt": "Which is the largest desert in Africa?",
+      "answer": "Sahara",
+      "wrong": [
+       "Gobi",
+       "Kalahari",
+       "Atacama"
+      ]
+     },
+     {
+      "id": "2cj4wZCpBAP9",
+      "prompt": "Which country is not a member of the European Union?",
+      "answer": "Switzerland",
+      "wrong": [
+       "Austria",
+       "Germany",
+       "Italy"
+      ]
+     },
+     {
+      "id": "zoFeppYKSree",
+      "prompt": "Which currency do people pay with in Germany?",
+      "answer": "Euro",
+      "wrong": [
+       "Franc",
+       "Pound",
+       "Krone"
+      ]
+     },
+     {
+      "id": "KBBO-ipbxJ0b",
+      "prompt": "What kind of joint is the shoulder, which can move in almost every direction?",
+      "answer": "Ball-and-socket joint",
+      "wrong": [
+       "Hinge joint",
+       "Saddle joint",
+       "Pivot joint"
+      ]
+     },
+     {
+      "id": "SgzO9hyM3ori",
+      "prompt": "How many neck vertebrae does a human have – the same number as a giraffe?",
+      "answer": "7",
+      "wrong": [
+       "3",
+       "12",
+       "33"
+      ]
+     },
+     {
+      "id": "PKTMEmq-WrWx",
+      "prompt": "Which muscle bends the arm at the elbow?",
+      "answer": "Biceps",
+      "wrong": [
+       "Triceps",
+       "Calf muscle",
+       "Stomach muscle"
+      ]
+     },
+     {
+      "id": "Aw7B7rTpAC9Z",
+      "prompt": "About how heavy is an adult's brain?",
+      "answer": "About 1.4 kg",
+      "wrong": [
+       "About 100 g",
+       "About 5 kg",
+       "About 10 kg"
+      ]
+     },
+     {
+      "id": "H45mgTFG3G1c",
+      "prompt": "What holds the two bones together in a joint?",
+      "answer": "Ligaments",
+      "wrong": [
+       "Nerves",
+       "Blood vessels",
+       "Tendons"
+      ]
+     },
+     {
+      "id": "GSorbFM0q0Le",
+      "prompt": "What is the thick bundle of nerves protected inside the spine called?",
+      "answer": "Spinal cord",
+      "wrong": [
+       "Bone marrow",
+       "Diaphragm",
+       "Appendix"
+      ]
+     },
+     {
+      "id": "inqz5yaLXtzD",
+      "prompt": "You pull your hand away from the hot stove before you even think. What is this called?",
+      "answer": "A reflex",
+      "wrong": [
+       "Sore muscles",
+       "A cramp",
+       "A yawn"
+      ]
+     },
+     {
+      "id": "MYHOGdynyqxO",
+      "prompt": "About how many muscles does a human have?",
+      "answer": "Over 600",
+      "wrong": [
+       "About 20",
+       "About 60",
+       "Over 10,000"
+      ]
+     },
+     {
+      "id": "XjsYjAE-MJUM",
+      "prompt": "What does a muscle do when it works?",
+      "answer": "It contracts",
+      "wrong": [
+       "It gets longer",
+       "It pushes the bone away",
+       "It goes soft"
+      ]
+     },
+     {
+      "id": "2CPkHFCHtJ2R",
+      "prompt": "Why do we shiver when we are cold?",
+      "answer": "The muscles make heat that way",
+      "wrong": [
+       "The bones are frozen",
+       "The nerves fall asleep",
+       "The blood gets thicker"
+      ]
+     },
+     {
+      "id": "xgB65j3C4Zni",
+      "prompt": "What does cartilage do in the joints?",
+      "answer": "It cushions the ends of the bones",
+      "wrong": [
+       "It passes on commands",
+       "It pumps blood",
+       "It colours the skin"
+      ]
+     },
+     {
+      "id": "2oKjYHEH1yN4",
+      "prompt": "What happens to the bones of astronauts who stay in space for a long time?",
+      "answer": "They get weaker",
+      "wrong": [
+       "They get stronger",
+       "They get heavier",
+       "They get thicker"
+      ]
+     },
+     {
+      "id": "S7WWpshf9Cpl",
+      "prompt": "What form of energy is stored in a drawn bow?",
+      "answer": "Elastic energy",
+      "wrong": [
+       "Heat energy",
+       "Light energy",
+       "Electrical energy"
+      ]
+     },
+     {
+      "id": "DuglwiqvcVUJ",
+      "prompt": "What form of energy does the water in a high reservoir have?",
+      "answer": "Potential energy",
+      "wrong": [
+       "Sound energy",
+       "Chemical energy",
+       "Light energy"
+      ]
+     },
+     {
+      "id": "O0YhpAPIodN2",
+      "prompt": "What is the energy called that comes from the heat deep inside the Earth?",
+      "answer": "Geothermal energy",
+      "wrong": [
+       "Wind energy",
+       "Solar energy",
+       "Nuclear energy"
+      ]
+     },
+     {
+      "id": "40VpAWl7AaH7",
+      "prompt": "In which unit is the power of an electrical appliance measured?",
+      "answer": "Watt",
+      "wrong": [
+       "Volt",
+       "Metre",
+       "Degree Celsius"
+      ]
+     },
+     {
+      "id": "1nUYxnCRttuA",
+      "prompt": "What is a power station called that pumps water up into a higher lake and later uses it to make electricity again?",
+      "answer": "Pumped-storage power station",
+      "wrong": [
+       "Run-of-river power station",
+       "Nuclear power station",
+       "Solar power station"
+      ]
+     },
+     {
+      "id": "s7AQPDe_vRYt",
+      "prompt": "What cuts the power in a house when a circuit is overloaded?",
+      "answer": "The fuse",
+      "wrong": [
+       "The socket",
+       "The lamp",
+       "The light switch"
+      ]
+     },
+     {
+      "id": "EZg3pYjXC9Q5",
+      "prompt": "Why are electric cables covered in plastic?",
+      "answer": "Plastic does not conduct electricity",
+      "wrong": [
+       "So that they look nicer",
+       "So that the current flows faster",
+       "So that they are heavier"
+      ]
+     },
+     {
+      "id": "Tll8Hmhmwaas",
+      "prompt": "In which unit is the electricity used shown on the electricity bill?",
+      "answer": "Kilowatt-hours (kWh)",
+      "wrong": [
+       "Volts",
+       "Kilograms",
+       "Litres"
+      ]
+     },
+     {
+      "id": "he3UCRinDroa",
+      "prompt": "Which fuel is used in a nuclear power station?",
+      "answer": "Uranium",
+      "wrong": [
+       "Coal",
+       "Wood",
+       "Natural gas"
+      ]
+     },
+     {
+      "id": "Voi4tKh3yRjo",
+      "prompt": "What did oil, coal and natural gas form from?",
+      "answer": "Plants and animals from millions of years ago",
+      "wrong": [
+       "Volcanic ash",
+       "Meteorites",
+       "Melted ice"
+      ]
+     },
+     {
+      "id": "Lzqt_6K--oxw",
+      "prompt": "Besides light, what does an old incandescent bulb mainly give off?",
+      "answer": "Heat",
+      "wrong": [
+       "Sound",
+       "Magnetism",
+       "Water"
+      ]
+     },
+     {
+      "id": "7o6P9mWb_y-y",
+      "prompt": "What form of energy is stored in our food?",
+      "answer": "Chemical energy",
+      "wrong": [
+       "Potential energy",
+       "Sound energy",
+       "Light energy"
+      ]
+     },
+     {
+      "id": "XDtM8rrhX3cs",
+      "prompt": "Roughly when were the Middle Ages?",
+      "answer": "From about 500 to 1500",
+      "wrong": [
+       "From about 0 to 500",
+       "From about 1500 to 1800",
+       "From about 1800 to 2000"
+      ]
+     },
+     {
+      "id": "sY9yYx3Kojn2",
+      "prompt": "What was a craftsman called who had finished his apprenticeship and travelled from town to town?",
+      "answer": "Journeyman",
+      "wrong": [
+       "Apprentice",
+       "Master",
+       "Knight"
+      ]
+     },
+     {
+      "id": "dfqd3meD3vY-",
+      "prompt": "Where did most people in a medieval town get their water?",
+      "answer": "From the fountain or well",
+      "wrong": [
+       "From the tap",
+       "From PET bottles",
+       "From the fridge"
+      ]
+     },
+     {
+      "id": "KUF-qjQqNuJ_",
+      "prompt": "Where were goods sold in a medieval town?",
+      "answer": "In the market square",
+      "wrong": [
+       "In the shopping centre",
+       "On the internet",
+       "At the airport"
+      ]
+     },
+     {
+      "id": "GFD1J1GGZ3Uz",
+      "prompt": "What did peasants in the Middle Ages have to give their lord?",
+      "answer": "Part of their harvest",
+      "wrong": [
+       "Their books",
+       "Their bicycles",
+       "Nothing at all"
+      ]
+     },
+     {
+      "id": "-lqjs1wwJT99",
+      "prompt": "What did monks in the early Middle Ages write their books on?",
+      "answer": "Parchment made from animal skin",
+      "wrong": [
+       "Plastic film",
+       "Tin foil",
+       "Glass plates"
+      ]
+     },
+     {
+      "id": "l21-WRyI-VfV",
+      "prompt": "Which plant did people in Europe not yet know in the Middle Ages, because it only came later from America?",
+      "answer": "Potato",
+      "wrong": [
+       "Wheat",
+       "Turnip",
+       "Cabbage"
+      ]
+     },
+     {
+      "id": "S2fX33gZrpgl",
+      "prompt": "What was grain usually ground with in the Middle Ages?",
+      "answer": "A water-powered mill",
+      "wrong": [
+       "An electric motor",
+       "A steam factory",
+       "The oven"
+      ]
+     },
+     {
+      "id": "SfnVh3B2ZUTD",
+      "prompt": "What were the town dwellers with rights in their town called in the Middle Ages?",
+      "answer": "Burghers",
+      "wrong": [
+       "Serfs",
+       "Knights",
+       "Monks"
+      ]
+     },
+     {
+      "id": "DyikiIWkhchm",
+      "prompt": "What did the three-field system of medieval farmers mean?",
+      "answer": "Each field was left to rest every third year",
+      "wrong": [
+       "They harvested three times a year",
+       "Each farmer had only three fields",
+       "They ploughed with three horses"
+      ]
+     },
+     {
+      "id": "u_Gew65qttXN",
+      "prompt": "Which pass carried an important medieval trade route from Uri to Ticino?",
+      "answer": "Gotthard",
+      "wrong": [
+       "Great St Bernard",
+       "Simplon",
+       "Julier"
+      ]
+     },
+     {
+      "id": "tyPysYggNmBk",
+      "prompt": "What were most ordinary people's houses built from in the Middle Ages?",
+      "answer": "Wood",
+      "wrong": [
+       "Concrete",
+       "Glass",
+       "Steel"
+      ]
+     },
+     {
+      "id": "8_SEk-eAH7Wl",
+      "prompt": "What is symbiosis?",
+      "answer": "Two living things live together and both benefit",
+      "wrong": [
+       "One animal eats another",
+       "A plant grows in the shade",
+       "An animal hibernates"
+      ]
+     },
+     {
+      "id": "bwftcMQVghxG",
+      "prompt": "Which gas do plants take from the air for photosynthesis?",
+      "answer": "Carbon dioxide",
+      "wrong": [
+       "Oxygen",
+       "Nitrogen",
+       "Helium"
+      ]
+     },
+     {
+      "id": "3zVSLJLCCdD_",
+      "prompt": "Besides oxygen, what does a plant make during photosynthesis?",
+      "answer": "Sugar",
+      "wrong": [
+       "Table salt",
+       "Limestone",
+       "Carbon dioxide"
+      ]
+     },
+     {
+      "id": "l5nlX3dFiDHP",
+      "prompt": "A pond with all its living things, its water and its soil is …?",
+      "answer": "an ecosystem",
+      "wrong": [
+       "an organ",
+       "a continent",
+       "a climate zone"
+      ]
+     },
+     {
+      "id": "OaxS2knDLnjh",
+      "prompt": "Which plant spreads in Switzerland as an invasive species from abroad?",
+      "answer": "Canadian goldenrod",
+      "wrong": [
+       "Dandelion",
+       "Daisy",
+       "Stinging nettle"
+      ]
+     },
+     {
+      "id": "6tZi1i7MjshQ",
+      "prompt": "The Earth is between the sun and the moon, and its shadow falls on the moon. What is this called?",
+      "answer": "Lunar eclipse",
+      "wrong": [
+       "Solar eclipse",
+       "New moon",
+       "Northern lights"
+      ]
+     },
+     {
+      "id": "9u_T-RN4hc8y",
+      "prompt": "What is the zone between Mars and Jupiter with a great many chunks of rock called?",
+      "answer": "Asteroid belt",
+      "wrong": [
+       "Milky Way",
+       "Ozone layer",
+       "Arctic Circle"
+      ]
+     },
+     {
+      "id": "W-Q6glAHhqp9",
+      "prompt": "Which planet is farthest from the sun?",
+      "answer": "Neptune",
+      "wrong": [
+       "Uranus",
+       "Saturn",
+       "Jupiter"
+      ]
+     },
+     {
+      "id": "4yhVybxRSiuy",
+      "prompt": "What is a light year?",
+      "answer": "The distance light travels in one year",
+      "wrong": [
+       "A year with lots of sunshine",
+       "The brightness of a star",
+       "A year on Mars"
+      ]
+     },
+     {
+      "id": "DvQf0LzPZJAK",
+      "prompt": "Which celestial body has not counted as a planet since 2006, but as a dwarf planet?",
+      "answer": "Pluto",
+      "wrong": [
+       "Mercury",
+       "Neptune",
+       "Mars"
+      ]
+     },
+     {
+      "id": "snPqNvf_DcPk",
+      "prompt": "What is a group of living things called that can breed together and have healthy young?",
+      "answer": "A species",
+      "wrong": [
+       "A herd",
+       "A climate zone",
+       "An ecosystem"
+      ]
+     },
+     {
+      "id": "b0Jj02InJ8mI",
+      "prompt": "What helps the polar bear stay warm in the cold?",
+      "answer": "A thick layer of fat",
+      "wrong": [
+       "Big ears",
+       "Thin, bare skin",
+       "Sweating a lot"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000,
+  "translations": {
+   "de": {
+    "title": "Mensch und Umwelt · 6. Klasse · Quiz 1",
+    "description": "60 Fragen für die 6. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.",
+    "levels": {
+     "mu-grade-6-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "wvhl4Wgnpjk2": {
+      "prompt": "Welches ist die grösste Insel der Erde?",
+      "answer": "Grönland",
+      "wrong": [
+       "Madagaskar",
+       "Island",
+       "Sizilien"
+      ]
+     },
+     "Z6Sqbtfjhduk": {
+      "prompt": "Welches Land in Europa hat auf der Karte die Form eines Stiefels?",
+      "answer": "Italien",
+      "wrong": [
+       "Spanien",
+       "Griechenland",
+       "Portugal"
+      ]
+     },
+     "R6R9_dEVbiKj": {
+      "prompt": "Welches Land grenzt nicht an die Schweiz?",
+      "answer": "Belgien",
+      "wrong": [
+       "Österreich",
+       "Liechtenstein",
+       "Italien"
+      ]
+     },
+     "aX8BJSpEibAZ": {
+      "prompt": "Welche Stadt ist die Hauptstadt von Österreich?",
+      "answer": "Wien",
+      "wrong": [
+       "Salzburg",
+       "Innsbruck",
+       "Graz"
+      ]
+     },
+     "ZfzKa47h_xGI": {
+      "prompt": "Welcher ist der längste Fluss Europas?",
+      "answer": "Wolga",
+      "wrong": [
+       "Rhein",
+       "Donau",
+       "Rhone"
+      ]
+     },
+     "RNu3lBGasJQw": {
+      "prompt": "Welcher Fluss fliesst durch Paris?",
+      "answer": "Seine",
+      "wrong": [
+       "Themse",
+       "Rhone",
+       "Donau"
+      ]
+     },
+     "mnDbuJJFykiP": {
+      "prompt": "Der Inn fliesst aus dem Engadin über die Donau in welches Meer?",
+      "answer": "Schwarzes Meer",
+      "wrong": [
+       "Nordsee",
+       "Mittelmeer",
+       "Ostsee"
+      ]
+     },
+     "0klYCG5A4qI8": {
+      "prompt": "Welcher ist der höchste Berg der Alpen?",
+      "answer": "Mont Blanc",
+      "wrong": [
+       "Matterhorn",
+       "Zugspitze",
+       "Eiger"
+      ]
+     },
+     "_LGUll4EfWNG": {
+      "prompt": "Welches Meer liegt zwischen Europa und Afrika?",
+      "answer": "Mittelmeer",
+      "wrong": [
+       "Nordsee",
+       "Ostsee",
+       "Rotes Meer"
+      ]
+     },
+     "fni5PoRXukf6": {
+      "prompt": "Welche ist die grösste Wüste Afrikas?",
+      "answer": "Sahara",
+      "wrong": [
+       "Gobi",
+       "Kalahari",
+       "Atacama"
+      ]
+     },
+     "2cj4wZCpBAP9": {
+      "prompt": "Welches Land ist nicht Mitglied der Europäischen Union?",
+      "answer": "Schweiz",
+      "wrong": [
+       "Österreich",
+       "Deutschland",
+       "Italien"
+      ]
+     },
+     "zoFeppYKSree": {
+      "prompt": "Mit welcher Währung bezahlt man in Deutschland?",
+      "answer": "Euro",
+      "wrong": [
+       "Franken",
+       "Pfund",
+       "Krone"
+      ]
+     },
+     "KBBO-ipbxJ0b": {
+      "prompt": "Welche Art Gelenk ist das Schultergelenk, das sich in fast alle Richtungen bewegen lässt?",
+      "answer": "Kugelgelenk",
+      "wrong": [
+       "Scharniergelenk",
+       "Sattelgelenk",
+       "Zapfengelenk"
+      ]
+     },
+     "SgzO9hyM3ori": {
+      "prompt": "Wie viele Halswirbel hat der Mensch – gleich viele wie eine Giraffe?",
+      "answer": "7",
+      "wrong": [
+       "3",
+       "12",
+       "33"
+      ]
+     },
+     "PKTMEmq-WrWx": {
+      "prompt": "Welcher Muskel beugt den Arm im Ellbogen?",
+      "answer": "Bizeps",
+      "wrong": [
+       "Trizeps",
+       "Wadenmuskel",
+       "Bauchmuskel"
+      ]
+     },
+     "Aw7B7rTpAC9Z": {
+      "prompt": "Wie schwer ist das Gehirn eines Erwachsenen ungefähr?",
+      "answer": "Etwa 1,4 kg",
+      "wrong": [
+       "Etwa 100 g",
+       "Etwa 5 kg",
+       "Etwa 10 kg"
+      ]
+     },
+     "H45mgTFG3G1c": {
+      "prompt": "Was hält in einem Gelenk die beiden Knochen zusammen?",
+      "answer": "Bänder",
+      "wrong": [
+       "Nerven",
+       "Blutgefässe",
+       "Sehnen"
+      ]
+     },
+     "GSorbFM0q0Le": {
+      "prompt": "Wie heisst der dicke Nervenstrang, der geschützt in der Wirbelsäule liegt?",
+      "answer": "Rückenmark",
+      "wrong": [
+       "Knochenmark",
+       "Zwerchfell",
+       "Blinddarm"
+      ]
+     },
+     "inqz5yaLXtzD": {
+      "prompt": "Du ziehst die Hand von der heissen Herdplatte weg, noch bevor du nachdenkst. Wie heisst das?",
+      "answer": "Reflex",
+      "wrong": [
+       "Muskelkater",
+       "Krampf",
+       "Gähnen"
+      ]
+     },
+     "MYHOGdynyqxO": {
+      "prompt": "Wie viele Muskeln hat der Mensch ungefähr?",
+      "answer": "Über 600",
+      "wrong": [
+       "Etwa 20",
+       "Etwa 60",
+       "Über 10'000"
+      ]
+     },
+     "XjsYjAE-MJUM": {
+      "prompt": "Was macht ein Muskel, wenn er arbeitet?",
+      "answer": "Er zieht sich zusammen",
+      "wrong": [
+       "Er wird länger",
+       "Er stösst den Knochen weg",
+       "Er wird weich"
+      ]
+     },
+     "2CPkHFCHtJ2R": {
+      "prompt": "Warum zittern wir, wenn wir frieren?",
+      "answer": "Die Muskeln erzeugen so Wärme",
+      "wrong": [
+       "Die Knochen sind gefroren",
+       "Die Nerven schlafen ein",
+       "Das Blut wird dicker"
+      ]
+     },
+     "xgB65j3C4Zni": {
+      "prompt": "Welche Aufgabe hat der Knorpel in den Gelenken?",
+      "answer": "Er polstert die Knochenenden",
+      "wrong": [
+       "Er leitet Befehle weiter",
+       "Er pumpt Blut",
+       "Er färbt die Haut"
+      ]
+     },
+     "2oKjYHEH1yN4": {
+      "prompt": "Was passiert mit den Knochen von Astronautinnen und Astronauten, die lange im Weltall sind?",
+      "answer": "Sie werden schwächer",
+      "wrong": [
+       "Sie werden stärker",
+       "Sie werden schwerer",
+       "Sie werden dicker"
+      ]
+     },
+     "S7WWpshf9Cpl": {
+      "prompt": "Welche Energieform steckt in einem gespannten Pfeilbogen?",
+      "answer": "Spannenergie",
+      "wrong": [
+       "Wärmeenergie",
+       "Lichtenergie",
+       "elektrische Energie"
+      ]
+     },
+     "DuglwiqvcVUJ": {
+      "prompt": "Welche Energieform hat das Wasser in einem hoch gelegenen Stausee?",
+      "answer": "Lageenergie",
+      "wrong": [
+       "Schallenergie",
+       "chemische Energie",
+       "Lichtenergie"
+      ]
+     },
+     "O0YhpAPIodN2": {
+      "prompt": "Wie heisst die Energie, die man aus der Wärme tief im Erdinneren gewinnt?",
+      "answer": "Erdwärme (Geothermie)",
+      "wrong": [
+       "Windenergie",
+       "Sonnenenergie",
+       "Kernenergie"
+      ]
+     },
+     "40VpAWl7AaH7": {
+      "prompt": "In welcher Einheit misst man die Leistung eines Elektrogeräts?",
+      "answer": "Watt",
+      "wrong": [
+       "Volt",
+       "Meter",
+       "Grad Celsius"
+      ]
+     },
+     "1nUYxnCRttuA": {
+      "prompt": "Wie heisst ein Kraftwerk, das Wasser in einen höher gelegenen See pumpt und später damit wieder Strom macht?",
+      "answer": "Pumpspeicherkraftwerk",
+      "wrong": [
+       "Laufwasserkraftwerk",
+       "Kernkraftwerk",
+       "Solarkraftwerk"
+      ]
+     },
+     "s7AQPDe_vRYt": {
+      "prompt": "Was schaltet im Haus den Strom ab, wenn ein Stromkreis überlastet ist?",
+      "answer": "Die Sicherung",
+      "wrong": [
+       "Die Steckdose",
+       "Die Lampe",
+       "Der Lichtschalter"
+      ]
+     },
+     "EZg3pYjXC9Q5": {
+      "prompt": "Warum sind Stromkabel mit Kunststoff umhüllt?",
+      "answer": "Kunststoff leitet keinen Strom",
+      "wrong": [
+       "Damit sie schöner aussehen",
+       "Damit der Strom schneller fliesst",
+       "Damit sie schwerer sind"
+      ]
+     },
+     "Tll8Hmhmwaas": {
+      "prompt": "In welcher Einheit steht der Stromverbrauch auf der Stromrechnung?",
+      "answer": "Kilowattstunden (kWh)",
+      "wrong": [
+       "Volt",
+       "Kilogramm",
+       "Liter"
+      ]
+     },
+     "he3UCRinDroa": {
+      "prompt": "Welcher Brennstoff wird in einem Kernkraftwerk genutzt?",
+      "answer": "Uran",
+      "wrong": [
+       "Kohle",
+       "Holz",
+       "Erdgas"
+      ]
+     },
+     "Voi4tKh3yRjo": {
+      "prompt": "Woraus sind Erdöl, Kohle und Erdgas entstanden?",
+      "answer": "Aus Pflanzen und Tieren vor Millionen Jahren",
+      "wrong": [
+       "Aus Vulkanasche",
+       "Aus Meteoriten",
+       "Aus geschmolzenem Eis"
+      ]
+     },
+     "Lzqt_6K--oxw": {
+      "prompt": "Was gibt eine alte Glühbirne neben Licht vor allem ab?",
+      "answer": "Wärme",
+      "wrong": [
+       "Schall",
+       "Magnetismus",
+       "Wasser"
+      ]
+     },
+     "7o6P9mWb_y-y": {
+      "prompt": "Welche Energieform steckt in unserer Nahrung?",
+      "answer": "chemische Energie",
+      "wrong": [
+       "Lageenergie",
+       "Schallenergie",
+       "Lichtenergie"
+      ]
+     },
+     "XDtM8rrhX3cs": {
+      "prompt": "Ungefähr von wann bis wann dauerte das Mittelalter?",
+      "answer": "Von etwa 500 bis 1500",
+      "wrong": [
+       "Von etwa 0 bis 500",
+       "Von etwa 1500 bis 1800",
+       "Von etwa 1800 bis 2000"
+      ]
+     },
+     "sY9yYx3Kojn2": {
+      "prompt": "Wie hiess ein Handwerker, der seine Lehre beendet hatte und von Stadt zu Stadt wanderte?",
+      "answer": "Geselle",
+      "wrong": [
+       "Lehrling",
+       "Meister",
+       "Ritter"
+      ]
+     },
+     "dfqd3meD3vY-": {
+      "prompt": "Woher holten die meisten Leute in einer mittelalterlichen Stadt ihr Wasser?",
+      "answer": "Vom Brunnen",
+      "wrong": [
+       "Aus dem Wasserhahn",
+       "Aus PET-Flaschen",
+       "Aus dem Kühlschrank"
+      ]
+     },
+     "KUF-qjQqNuJ_": {
+      "prompt": "Wo wurden im Mittelalter in der Stadt Waren verkauft?",
+      "answer": "Auf dem Marktplatz",
+      "wrong": [
+       "Im Einkaufszentrum",
+       "Im Internet",
+       "Am Flughafen"
+      ]
+     },
+     "GFD1J1GGZ3Uz": {
+      "prompt": "Was mussten die Bauern im Mittelalter ihrem Grundherrn abgeben?",
+      "answer": "Einen Teil ihrer Ernte",
+      "wrong": [
+       "Ihre Bücher",
+       "Ihre Fahrräder",
+       "Gar nichts"
+      ]
+     },
+     "-lqjs1wwJT99": {
+      "prompt": "Worauf schrieben die Mönche im frühen Mittelalter ihre Bücher?",
+      "answer": "Auf Pergament aus Tierhaut",
+      "wrong": [
+       "Auf Plastikfolie",
+       "Auf Alufolie",
+       "Auf Glasplatten"
+      ]
+     },
+     "l21-WRyI-VfV": {
+      "prompt": "Welche Pflanze kannten die Menschen in Europa im Mittelalter noch nicht, weil sie erst später aus Amerika kam?",
+      "answer": "Kartoffel",
+      "wrong": [
+       "Weizen",
+       "Rübe",
+       "Kohl"
+      ]
+     },
+     "S2fX33gZrpgl": {
+      "prompt": "Womit wurde im Mittelalter das Getreide meistens gemahlen?",
+      "answer": "In einer Mühle mit Wasserkraft",
+      "wrong": [
+       "Mit einem Elektromotor",
+       "In einer Fabrik mit Dampf",
+       "Im Backofen"
+      ]
+     },
+     "SfnVh3B2ZUTD": {
+      "prompt": "Wie nannte man im Mittelalter die Stadtbewohner mit Rechten in ihrer Stadt?",
+      "answer": "Bürger",
+      "wrong": [
+       "Leibeigene",
+       "Ritter",
+       "Mönche"
+      ]
+     },
+     "DyikiIWkhchm": {
+      "prompt": "Was bedeutete die Dreifelderwirtschaft der mittelalterlichen Bauern?",
+      "answer": "Jedes Feld ruhte jedes dritte Jahr",
+      "wrong": [
+       "Man erntete dreimal pro Jahr",
+       "Jeder Bauer hatte nur drei Felder",
+       "Man pflügte mit drei Pferden"
+      ]
+     },
+     "u_Gew65qttXN": {
+      "prompt": "Über welchen Pass führte im Mittelalter ein wichtiger Handelsweg von Uri ins Tessin?",
+      "answer": "Gotthard",
+      "wrong": [
+       "Grosser St. Bernhard",
+       "Simplon",
+       "Julier"
+      ]
+     },
+     "tyPysYggNmBk": {
+      "prompt": "Woraus waren die meisten Häuser einfacher Leute im Mittelalter gebaut?",
+      "answer": "Aus Holz",
+      "wrong": [
+       "Aus Beton",
+       "Aus Glas",
+       "Aus Stahl"
+      ]
+     },
+     "8_SEk-eAH7Wl": {
+      "prompt": "Was ist eine Symbiose?",
+      "answer": "Zwei Lebewesen leben zum Nutzen beider zusammen",
+      "wrong": [
+       "Ein Tier frisst ein anderes",
+       "Eine Pflanze wächst im Schatten",
+       "Ein Tier hält Winterschlaf"
+      ]
+     },
+     "bwftcMQVghxG": {
+      "prompt": "Welches Gas nehmen Pflanzen für die Fotosynthese aus der Luft auf?",
+      "answer": "Kohlendioxid",
+      "wrong": [
+       "Sauerstoff",
+       "Stickstoff",
+       "Helium"
+      ]
+     },
+     "3zVSLJLCCdD_": {
+      "prompt": "Was stellt eine Pflanze bei der Fotosynthese ausser Sauerstoff her?",
+      "answer": "Zucker",
+      "wrong": [
+       "Kochsalz",
+       "Kalk",
+       "Kohlendioxid"
+      ]
+     },
+     "l5nlX3dFiDHP": {
+      "prompt": "Ein Teich mit allen seinen Lebewesen, dem Wasser und dem Boden ist ein …?",
+      "answer": "Ökosystem",
+      "wrong": [
+       "Organ",
+       "Kontinent",
+       "Klimazone"
+      ]
+     },
+     "OaxS2knDLnjh": {
+      "prompt": "Welche Pflanze breitet sich in der Schweiz als invasiver Neophyt aus?",
+      "answer": "Kanadische Goldrute",
+      "wrong": [
+       "Löwenzahn",
+       "Gänseblümchen",
+       "Brennnessel"
+      ]
+     },
+     "6tZi1i7MjshQ": {
+      "prompt": "Die Erde steht zwischen Sonne und Mond, und ihr Schatten fällt auf den Mond. Wie heisst das?",
+      "answer": "Mondfinsternis",
+      "wrong": [
+       "Sonnenfinsternis",
+       "Neumond",
+       "Polarlicht"
+      ]
+     },
+     "9u_T-RN4hc8y": {
+      "prompt": "Wie heisst der Bereich zwischen Mars und Jupiter mit sehr vielen Gesteinsbrocken?",
+      "answer": "Asteroidengürtel",
+      "wrong": [
+       "Milchstrasse",
+       "Ozonschicht",
+       "Polarkreis"
+      ]
+     },
+     "W-Q6glAHhqp9": {
+      "prompt": "Welcher Planet ist am weitesten von der Sonne entfernt?",
+      "answer": "Neptun",
+      "wrong": [
+       "Uranus",
+       "Saturn",
+       "Jupiter"
+      ]
+     },
+     "4yhVybxRSiuy": {
+      "prompt": "Was ist ein Lichtjahr?",
+      "answer": "Die Strecke, die das Licht in einem Jahr zurücklegt",
+      "wrong": [
+       "Ein Jahr mit viel Sonnenschein",
+       "Die Helligkeit eines Sterns",
+       "Ein Jahr auf dem Mars"
+      ]
+     },
+     "DvQf0LzPZJAK": {
+      "prompt": "Welcher Himmelskörper gilt seit 2006 nicht mehr als Planet, sondern als Zwergplanet?",
+      "answer": "Pluto",
+      "wrong": [
+       "Merkur",
+       "Neptun",
+       "Mars"
+      ]
+     },
+     "snPqNvf_DcPk": {
+      "prompt": "Wie heisst eine Gruppe von Lebewesen, die sich miteinander fortpflanzen und gesunde Junge haben können?",
+      "answer": "Eine Art",
+      "wrong": [
+       "Eine Herde",
+       "Eine Klimazone",
+       "Ein Ökosystem"
+      ]
+     },
+     "b0Jj02InJ8mI": {
+      "prompt": "Was hilft dem Eisbären, in der Kälte warm zu bleiben?",
+      "answer": "Eine dicke Fettschicht",
+      "wrong": [
+       "Grosse Ohren",
+       "Eine dünne, nackte Haut",
+       "Viel Schwitzen"
+      ]
+     }
+    }
+   },
+   "fr": {
+    "title": "L'homme et l'environnement · 6e classe (8H) · Quiz 1",
+    "description": "60 questions pour la 6e classe (8H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring.",
+    "levels": {
+     "mu-grade-6-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "wvhl4Wgnpjk2": {
+      "prompt": "Quelle est la plus grande île de la Terre ?",
+      "answer": "Le Groenland",
+      "wrong": [
+       "Madagascar",
+       "L'Islande",
+       "La Sicile"
+      ]
+     },
+     "Z6Sqbtfjhduk": {
+      "prompt": "Quel pays d'Europe a la forme d'une botte sur la carte ?",
+      "answer": "L'Italie",
+      "wrong": [
+       "L'Espagne",
+       "La Grèce",
+       "Le Portugal"
+      ]
+     },
+     "R6R9_dEVbiKj": {
+      "prompt": "Quel pays n'a pas de frontière avec la Suisse ?",
+      "answer": "La Belgique",
+      "wrong": [
+       "L'Autriche",
+       "Le Liechtenstein",
+       "L'Italie"
+      ]
+     },
+     "aX8BJSpEibAZ": {
+      "prompt": "Quelle ville est la capitale de l'Autriche ?",
+      "answer": "Vienne",
+      "wrong": [
+       "Salzbourg",
+       "Innsbruck",
+       "Graz"
+      ]
+     },
+     "ZfzKa47h_xGI": {
+      "prompt": "Quel est le plus long fleuve d'Europe ?",
+      "answer": "La Volga",
+      "wrong": [
+       "Le Rhin",
+       "Le Danube",
+       "Le Rhône"
+      ]
+     },
+     "RNu3lBGasJQw": {
+      "prompt": "Quel fleuve traverse Paris ?",
+      "answer": "La Seine",
+      "wrong": [
+       "La Tamise",
+       "Le Rhône",
+       "Le Danube"
+      ]
+     },
+     "mnDbuJJFykiP": {
+      "prompt": "L'Inn quitte l'Engadine et rejoint par le Danube quelle mer ?",
+      "answer": "La mer Noire",
+      "wrong": [
+       "La mer du Nord",
+       "La Méditerranée",
+       "La mer Baltique"
+      ]
+     },
+     "0klYCG5A4qI8": {
+      "prompt": "Quel est le plus haut sommet des Alpes ?",
+      "answer": "Le Mont Blanc",
+      "wrong": [
+       "Le Cervin",
+       "La Zugspitze",
+       "L'Eiger"
+      ]
+     },
+     "_LGUll4EfWNG": {
+      "prompt": "Quelle mer se trouve entre l'Europe et l'Afrique ?",
+      "answer": "La Méditerranée",
+      "wrong": [
+       "La mer du Nord",
+       "La mer Baltique",
+       "La mer Rouge"
+      ]
+     },
+     "fni5PoRXukf6": {
+      "prompt": "Quel est le plus grand désert d'Afrique ?",
+      "answer": "Le Sahara",
+      "wrong": [
+       "Le désert de Gobi",
+       "Le Kalahari",
+       "L'Atacama"
+      ]
+     },
+     "2cj4wZCpBAP9": {
+      "prompt": "Quel pays n'est pas membre de l'Union européenne ?",
+      "answer": "La Suisse",
+      "wrong": [
+       "L'Autriche",
+       "L'Allemagne",
+       "L'Italie"
+      ]
+     },
+     "zoFeppYKSree": {
+      "prompt": "Avec quelle monnaie paie-t-on en Allemagne ?",
+      "answer": "L'euro",
+      "wrong": [
+       "Le franc",
+       "La livre",
+       "La couronne"
+      ]
+     },
+     "KBBO-ipbxJ0b": {
+      "prompt": "Quel type d'articulation est l'épaule, qui bouge dans presque toutes les directions ?",
+      "answer": "Une articulation sphérique",
+      "wrong": [
+       "Une charnière",
+       "Une articulation en selle",
+       "Un pivot"
+      ]
+     },
+     "SgzO9hyM3ori": {
+      "prompt": "Combien de vertèbres cervicales a l'être humain – autant qu'une girafe ?",
+      "answer": "7",
+      "wrong": [
+       "3",
+       "12",
+       "33"
+      ]
+     },
+     "PKTMEmq-WrWx": {
+      "prompt": "Quel muscle plie le bras au coude ?",
+      "answer": "Le biceps",
+      "wrong": [
+       "Le triceps",
+       "Le mollet",
+       "Les abdominaux"
+      ]
+     },
+     "Aw7B7rTpAC9Z": {
+      "prompt": "Combien pèse environ le cerveau d'un adulte ?",
+      "answer": "Environ 1,4 kg",
+      "wrong": [
+       "Environ 100 g",
+       "Environ 5 kg",
+       "Environ 10 kg"
+      ]
+     },
+     "H45mgTFG3G1c": {
+      "prompt": "Qu'est-ce qui tient ensemble les deux os d'une articulation ?",
+      "answer": "Les ligaments",
+      "wrong": [
+       "Les nerfs",
+       "Les vaisseaux sanguins",
+       "Les tendons"
+      ]
+     },
+     "GSorbFM0q0Le": {
+      "prompt": "Comment s'appelle le gros cordon de nerfs protégé dans la colonne vertébrale ?",
+      "answer": "La moelle épinière",
+      "wrong": [
+       "La moelle osseuse",
+       "Le diaphragme",
+       "L'appendice"
+      ]
+     },
+     "inqz5yaLXtzD": {
+      "prompt": "Tu retires ta main de la plaque chaude avant même d'y penser. Comment appelle-t-on cela ?",
+      "answer": "Un réflexe",
+      "wrong": [
+       "Des courbatures",
+       "Une crampe",
+       "Un bâillement"
+      ]
+     },
+     "MYHOGdynyqxO": {
+      "prompt": "Combien de muscles a environ l'être humain ?",
+      "answer": "Plus de 600",
+      "wrong": [
+       "Environ 20",
+       "Environ 60",
+       "Plus de 10 000"
+      ]
+     },
+     "XjsYjAE-MJUM": {
+      "prompt": "Que fait un muscle quand il travaille ?",
+      "answer": "Il se contracte",
+      "wrong": [
+       "Il s'allonge",
+       "Il repousse l'os",
+       "Il devient mou"
+      ]
+     },
+     "2CPkHFCHtJ2R": {
+      "prompt": "Pourquoi grelottons-nous quand nous avons froid ?",
+      "answer": "Les muscles produisent ainsi de la chaleur",
+      "wrong": [
+       "Les os sont gelés",
+       "Les nerfs s'endorment",
+       "Le sang devient plus épais"
+      ]
+     },
+     "xgB65j3C4Zni": {
+      "prompt": "Quel est le rôle du cartilage dans les articulations ?",
+      "answer": "Il amortit le bout des os",
+      "wrong": [
+       "Il transmet les ordres",
+       "Il pompe le sang",
+       "Il colore la peau"
+      ]
+     },
+     "2oKjYHEH1yN4": {
+      "prompt": "Qu'arrive-t-il aux os des astronautes qui restent longtemps dans l'espace ?",
+      "answer": "Ils s'affaiblissent",
+      "wrong": [
+       "Ils deviennent plus solides",
+       "Ils deviennent plus lourds",
+       "Ils s'épaississent"
+      ]
+     },
+     "S7WWpshf9Cpl": {
+      "prompt": "Quelle forme d'énergie se trouve dans un arc tendu ?",
+      "answer": "L'énergie élastique",
+      "wrong": [
+       "L'énergie thermique",
+       "L'énergie lumineuse",
+       "L'énergie électrique"
+      ]
+     },
+     "DuglwiqvcVUJ": {
+      "prompt": "Quelle forme d'énergie possède l'eau d'un barrage situé en altitude ?",
+      "answer": "L'énergie potentielle",
+      "wrong": [
+       "L'énergie sonore",
+       "L'énergie chimique",
+       "L'énergie lumineuse"
+      ]
+     },
+     "O0YhpAPIodN2": {
+      "prompt": "Comment appelle-t-on l'énergie tirée de la chaleur des profondeurs de la Terre ?",
+      "answer": "La géothermie",
+      "wrong": [
+       "L'énergie éolienne",
+       "L'énergie solaire",
+       "L'énergie nucléaire"
+      ]
+     },
+     "40VpAWl7AaH7": {
+      "prompt": "Dans quelle unité mesure-t-on la puissance d'un appareil électrique ?",
+      "answer": "Le watt",
+      "wrong": [
+       "Le volt",
+       "Le mètre",
+       "Le degré Celsius"
+      ]
+     },
+     "1nUYxnCRttuA": {
+      "prompt": "Comment appelle-t-on une centrale qui pompe l'eau dans un lac plus haut pour refaire de l'électricité plus tard ?",
+      "answer": "Une centrale de pompage-turbinage",
+      "wrong": [
+       "Une centrale au fil de l'eau",
+       "Une centrale nucléaire",
+       "Une centrale solaire"
+      ]
+     },
+     "s7AQPDe_vRYt": {
+      "prompt": "Qu'est-ce qui coupe le courant dans la maison quand un circuit est surchargé ?",
+      "answer": "Le fusible",
+      "wrong": [
+       "La prise",
+       "La lampe",
+       "L'interrupteur"
+      ]
+     },
+     "EZg3pYjXC9Q5": {
+      "prompt": "Pourquoi les câbles électriques sont-ils entourés de plastique ?",
+      "answer": "Le plastique ne conduit pas le courant",
+      "wrong": [
+       "Pour qu'ils soient plus beaux",
+       "Pour que le courant passe plus vite",
+       "Pour qu'ils soient plus lourds"
+      ]
+     },
+     "Tll8Hmhmwaas": {
+      "prompt": "Dans quelle unité la consommation d'électricité figure-t-elle sur la facture ?",
+      "answer": "Kilowattheures (kWh)",
+      "wrong": [
+       "Volts",
+       "Kilogrammes",
+       "Litres"
+      ]
+     },
+     "he3UCRinDroa": {
+      "prompt": "Quel combustible utilise une centrale nucléaire ?",
+      "answer": "L'uranium",
+      "wrong": [
+       "Le charbon",
+       "Le bois",
+       "Le gaz naturel"
+      ]
+     },
+     "Voi4tKh3yRjo": {
+      "prompt": "À partir de quoi le pétrole, le charbon et le gaz naturel se sont-ils formés ?",
+      "answer": "De plantes et d'animaux d'il y a des millions d'années",
+      "wrong": [
+       "De cendres volcaniques",
+       "De météorites",
+       "De glace fondue"
+      ]
+     },
+     "Lzqt_6K--oxw": {
+      "prompt": "En plus de la lumière, que dégage surtout une vieille ampoule à incandescence ?",
+      "answer": "De la chaleur",
+      "wrong": [
+       "Du son",
+       "Du magnétisme",
+       "De l'eau"
+      ]
+     },
+     "7o6P9mWb_y-y": {
+      "prompt": "Quelle forme d'énergie contient notre nourriture ?",
+      "answer": "L'énergie chimique",
+      "wrong": [
+       "L'énergie potentielle",
+       "L'énergie sonore",
+       "L'énergie lumineuse"
+      ]
+     },
+     "XDtM8rrhX3cs": {
+      "prompt": "Le Moyen Âge a duré à peu près de quand à quand ?",
+      "answer": "D'environ 500 à 1500",
+      "wrong": [
+       "D'environ 0 à 500",
+       "D'environ 1500 à 1800",
+       "D'environ 1800 à 2000"
+      ]
+     },
+     "sY9yYx3Kojn2": {
+      "prompt": "Comment appelait-on l'artisan qui avait fini son apprentissage et allait de ville en ville ?",
+      "answer": "Le compagnon",
+      "wrong": [
+       "L'apprenti",
+       "Le maître",
+       "Le chevalier"
+      ]
+     },
+     "dfqd3meD3vY-": {
+      "prompt": "Où la plupart des gens d'une ville médiévale prenaient-ils leur eau ?",
+      "answer": "À la fontaine ou au puits",
+      "wrong": [
+       "Au robinet",
+       "Dans des bouteilles en PET",
+       "Au frigo"
+      ]
+     },
+     "KUF-qjQqNuJ_": {
+      "prompt": "Où vendait-on les marchandises dans une ville du Moyen Âge ?",
+      "answer": "Sur la place du marché",
+      "wrong": [
+       "Au centre commercial",
+       "Sur Internet",
+       "À l'aéroport"
+      ]
+     },
+     "GFD1J1GGZ3Uz": {
+      "prompt": "Que devaient donner les paysans du Moyen Âge à leur seigneur ?",
+      "answer": "Une partie de leur récolte",
+      "wrong": [
+       "Leurs livres",
+       "Leurs vélos",
+       "Rien du tout"
+      ]
+     },
+     "-lqjs1wwJT99": {
+      "prompt": "Sur quoi les moines du haut Moyen Âge écrivaient-ils leurs livres ?",
+      "answer": "Sur du parchemin en peau de bête",
+      "wrong": [
+       "Sur du film plastique",
+       "Sur du papier alu",
+       "Sur des plaques de verre"
+      ]
+     },
+     "l21-WRyI-VfV": {
+      "prompt": "Quelle plante les Européens ne connaissaient-ils pas encore au Moyen Âge, car elle est arrivée plus tard d'Amérique ?",
+      "answer": "La pomme de terre",
+      "wrong": [
+       "Le blé",
+       "La rave",
+       "Le chou"
+      ]
+     },
+     "S2fX33gZrpgl": {
+      "prompt": "Avec quoi moulait-on le plus souvent le grain au Moyen Âge ?",
+      "answer": "Un moulin à eau",
+      "wrong": [
+       "Un moteur électrique",
+       "Une usine à vapeur",
+       "Le four"
+      ]
+     },
+     "SfnVh3B2ZUTD": {
+      "prompt": "Comment appelait-on au Moyen Âge les habitants qui avaient des droits dans leur ville ?",
+      "answer": "Les bourgeois",
+      "wrong": [
+       "Les serfs",
+       "Les chevaliers",
+       "Les moines"
+      ]
+     },
+     "DyikiIWkhchm": {
+      "prompt": "Que signifiait l'assolement triennal des paysans du Moyen Âge ?",
+      "answer": "Chaque champ se reposait une année sur trois",
+      "wrong": [
+       "On récoltait trois fois par an",
+       "Chaque paysan n'avait que trois champs",
+       "On labourait avec trois chevaux"
+      ]
+     },
+     "u_Gew65qttXN": {
+      "prompt": "Quel col était au Moyen Âge une route commerciale importante entre Uri et le Tessin ?",
+      "answer": "Le Gothard",
+      "wrong": [
+       "Le Grand-Saint-Bernard",
+       "Le Simplon",
+       "Le Julier"
+      ]
+     },
+     "tyPysYggNmBk": {
+      "prompt": "En quoi étaient construites la plupart des maisons des gens simples au Moyen Âge ?",
+      "answer": "En bois",
+      "wrong": [
+       "En béton",
+       "En verre",
+       "En acier"
+      ]
+     },
+     "8_SEk-eAH7Wl": {
+      "prompt": "Qu'est-ce qu'une symbiose ?",
+      "answer": "Deux êtres vivants vivent ensemble et en profitent tous les deux",
+      "wrong": [
+       "Un animal en mange un autre",
+       "Une plante pousse à l'ombre",
+       "Un animal hiberne"
+      ]
+     },
+     "bwftcMQVghxG": {
+      "prompt": "Quel gaz les plantes prennent-elles dans l'air pour la photosynthèse ?",
+      "answer": "Le gaz carbonique",
+      "wrong": [
+       "L'oxygène",
+       "L'azote",
+       "L'hélium"
+      ]
+     },
+     "3zVSLJLCCdD_": {
+      "prompt": "À part l'oxygène, que produit une plante lors de la photosynthèse ?",
+      "answer": "Du sucre",
+      "wrong": [
+       "Du sel de cuisine",
+       "Du calcaire",
+       "Du gaz carbonique"
+      ]
+     },
+     "l5nlX3dFiDHP": {
+      "prompt": "Un étang avec tous ses êtres vivants, son eau et son sol forme … ?",
+      "answer": "un écosystème",
+      "wrong": [
+       "un organe",
+       "un continent",
+       "une zone climatique"
+      ]
+     },
+     "OaxS2knDLnjh": {
+      "prompt": "Quelle plante se répand en Suisse comme espèce envahissante venue d'ailleurs ?",
+      "answer": "Le solidage du Canada",
+      "wrong": [
+       "Le pissenlit",
+       "La pâquerette",
+       "L'ortie"
+      ]
+     },
+     "6tZi1i7MjshQ": {
+      "prompt": "La Terre est entre le Soleil et la Lune, et son ombre tombe sur la Lune. Comment cela s'appelle-t-il ?",
+      "answer": "Une éclipse de Lune",
+      "wrong": [
+       "Une éclipse de Soleil",
+       "La nouvelle lune",
+       "Une aurore polaire"
+      ]
+     },
+     "9u_T-RN4hc8y": {
+      "prompt": "Comment s'appelle la zone entre Mars et Jupiter remplie de blocs de roche ?",
+      "answer": "La ceinture d'astéroïdes",
+      "wrong": [
+       "La Voie lactée",
+       "La couche d'ozone",
+       "Le cercle polaire"
+      ]
+     },
+     "W-Q6glAHhqp9": {
+      "prompt": "Quelle planète est la plus éloignée du Soleil ?",
+      "answer": "Neptune",
+      "wrong": [
+       "Uranus",
+       "Saturne",
+       "Jupiter"
+      ]
+     },
+     "4yhVybxRSiuy": {
+      "prompt": "Qu'est-ce qu'une année-lumière ?",
+      "answer": "La distance parcourue par la lumière en un an",
+      "wrong": [
+       "Une année très ensoleillée",
+       "La luminosité d'une étoile",
+       "Une année sur Mars"
+      ]
+     },
+     "DvQf0LzPZJAK": {
+      "prompt": "Quel astre n'est plus considéré comme une planète depuis 2006, mais comme une planète naine ?",
+      "answer": "Pluton",
+      "wrong": [
+       "Mercure",
+       "Neptune",
+       "Mars"
+      ]
+     },
+     "snPqNvf_DcPk": {
+      "prompt": "Comment appelle-t-on un groupe d'êtres vivants qui peuvent se reproduire ensemble et avoir des petits en bonne santé ?",
+      "answer": "Une espèce",
+      "wrong": [
+       "Un troupeau",
+       "Une zone climatique",
+       "Un écosystème"
+      ]
+     },
+     "b0Jj02InJ8mI": {
+      "prompt": "Qu'est-ce qui aide l'ours polaire à rester au chaud dans le froid ?",
+      "answer": "Une épaisse couche de graisse",
+      "wrong": [
+       "De grandes oreilles",
+       "Une peau fine et nue",
+       "Beaucoup transpirer"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

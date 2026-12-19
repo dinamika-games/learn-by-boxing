@@ -1,0 +1,1723 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "mu-grade-6-2",
+  "title": "People and the environment · Grade 6 · Quiz 2",
+  "description": "60 questions for grade 6 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+  "lang": "en",
+  "levels": [
+   {
+    "id": "mu-grade-6-2-quiz",
+    "title": "Quiz 2",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "Eu0YYGHK-aLs",
+      "prompt": "On which continent is Egypt?",
+      "answer": "Africa",
+      "wrong": [
+       "Asia",
+       "Europe",
+       "South America"
+      ]
+     },
+     {
+      "id": "MCb_t8BZrg0U",
+      "prompt": "Which continent is almost completely covered in ice?",
+      "answer": "Antarctica",
+      "wrong": [
+       "Australia",
+       "Asia",
+       "South America"
+      ]
+     },
+     {
+      "id": "qqSVgrxgkJuz",
+      "prompt": "Which climate zone lies around the equator?",
+      "answer": "The tropics",
+      "wrong": [
+       "The polar zone",
+       "The temperate zone",
+       "The subtropics"
+      ]
+     },
+     {
+      "id": "7NEJg8nHM2UH",
+      "prompt": "In which climate zone is Switzerland?",
+      "answer": "The temperate zone",
+      "wrong": [
+       "The tropics",
+       "The polar zone",
+       "The subtropics"
+      ]
+     },
+     {
+      "id": "bF-WY2fsavCX",
+      "prompt": "Where is the largest rainforest on Earth?",
+      "answer": "Along the Amazon",
+      "wrong": [
+       "Along the Nile",
+       "In the Sahara",
+       "In Greenland"
+      ]
+     },
+     {
+      "id": "NF8itlRb_cLj",
+      "prompt": "Which is the longest river in Africa?",
+      "answer": "Nile",
+      "wrong": [
+       "Congo",
+       "Niger",
+       "Zambezi"
+      ]
+     },
+     {
+      "id": "SJZbQ7UkgsSS",
+      "prompt": "Which is the highest mountain on Earth?",
+      "answer": "Mount Everest",
+      "wrong": [
+       "Kilimanjaro",
+       "Mont Blanc",
+       "Aconcagua"
+      ]
+     },
+     {
+      "id": "kczqADgCYnJ7",
+      "prompt": "Which continent is also a single country?",
+      "answer": "Australia",
+      "wrong": [
+       "Africa",
+       "Europe",
+       "Asia"
+      ]
+     },
+     {
+      "id": "TRrUMf5JmkyH",
+      "prompt": "Which mountain range forms part of the border between Europe and Asia?",
+      "answer": "Urals",
+      "wrong": [
+       "Alps",
+       "Pyrenees",
+       "Andes"
+      ]
+     },
+     {
+      "id": "5HI8ZfHT0NZg",
+      "prompt": "Which ocean lies between Europe and America?",
+      "answer": "Atlantic",
+      "wrong": [
+       "Pacific",
+       "Indian Ocean",
+       "Southern Ocean"
+      ]
+     },
+     {
+      "id": "PHUce2GymB4o",
+      "prompt": "At what latitude is the North Pole?",
+      "answer": "90° North",
+      "wrong": [
+       "0°",
+       "45° North",
+       "180° North"
+      ]
+     },
+     {
+      "id": "xU9KuL-VJqFT",
+      "prompt": "What is the wide grassland in Africa called where elephants, giraffes and zebras live?",
+      "answer": "Savanna",
+      "wrong": [
+       "Taiga",
+       "Tundra",
+       "Rainforest"
+      ]
+     },
+     {
+      "id": "fryf2fcGUvhv",
+      "prompt": "What is the Swiss parliament called?",
+      "answer": "Federal Assembly",
+      "wrong": [
+       "Federal Council",
+       "Federal Supreme Court",
+       "Landsgemeinde"
+      ]
+     },
+     {
+      "id": "T-ptfmrbnlU-",
+      "prompt": "How many members does the Council of States have?",
+      "answer": "46",
+      "wrong": [
+       "200",
+       "26",
+       "7"
+      ]
+     },
+     {
+      "id": "mYYUqgryHL1g",
+      "prompt": "How many members does the parliament of the canton of Zurich (Kantonsrat) have?",
+      "answer": "180",
+      "wrong": [
+       "7",
+       "46",
+       "26"
+      ]
+     },
+     {
+      "id": "sLDXCgG--NIt",
+      "prompt": "About how often are there federal voting days in Switzerland?",
+      "answer": "About four times a year",
+      "wrong": [
+       "Twice every month",
+       "Every 10 years",
+       "Only every 4 years with the elections"
+      ]
+     },
+     {
+      "id": "oFVn9eomteST",
+      "prompt": "Who makes the laws in Switzerland?",
+      "answer": "Parliament",
+      "wrong": [
+       "The courts",
+       "The police",
+       "The schools"
+      ]
+     },
+     {
+      "id": "S99YGVPTsT1t",
+      "prompt": "Who decides when people disagree and someone has broken a law?",
+      "answer": "The courts",
+      "wrong": [
+       "Parliament",
+       "The newspapers",
+       "The banks"
+      ]
+     },
+     {
+      "id": "GLnfikxAz3KJ",
+      "prompt": "How many signatures does a referendum against a new federal law need?",
+      "answer": "50,000",
+      "wrong": [
+       "500",
+       "5,000",
+       "1 million"
+      ]
+     },
+     {
+      "id": "eF85h3vpnpMr",
+      "prompt": "What do people ask for with a referendum?",
+      "answer": "A popular vote on a law",
+      "wrong": [
+       "A new Federal Council",
+       "A new canton",
+       "Longer school holidays"
+      ]
+     },
+     {
+      "id": "JF9_gm49NfkA",
+      "prompt": "In which city is the Federal Supreme Court based?",
+      "answer": "Lausanne",
+      "wrong": [
+       "Bern",
+       "Zurich",
+       "Basel"
+      ]
+     },
+     {
+      "id": "W_VbJv9d_b9h",
+      "prompt": "How long does the President of the Swiss Confederation stay in office?",
+      "answer": "1 year",
+      "wrong": [
+       "4 years",
+       "7 years",
+       "For life"
+      ]
+     },
+     {
+      "id": "tazqflCEYBGI",
+      "prompt": "What does a change to the Federal Constitution need to be accepted?",
+      "answer": "A yes from the people and the cantons",
+      "wrong": [
+       "Only a yes from the Federal Council",
+       "Only a yes from Parliament",
+       "Only a yes from the city of Bern"
+      ]
+     },
+     {
+      "id": "-zn-NZCUAXT_",
+      "prompt": "How many members does the government of the canton of Zurich have?",
+      "answer": "7",
+      "wrong": [
+       "2",
+       "26",
+       "180"
+      ]
+     },
+     {
+      "id": "QAGdpUhtqZ4S",
+      "prompt": "Since which year have women in Switzerland been able to vote in federal votes and elections?",
+      "answer": "1971",
+      "wrong": [
+       "1848",
+       "1918",
+       "2001"
+      ]
+     },
+     {
+      "id": "cy4OjUD6XbN7",
+      "prompt": "In which year was today's Swiss federal state founded with the Federal Constitution?",
+      "answer": "1848",
+      "wrong": [
+       "1291",
+       "1648",
+       "1971"
+      ]
+     },
+     {
+      "id": "I3EhIlDObegc",
+      "prompt": "Which nutrient gives the most energy per gram?",
+      "answer": "Fat",
+      "wrong": [
+       "Sugar",
+       "Protein",
+       "Water"
+      ]
+     },
+     {
+      "id": "6OtpCopdVKhl",
+      "prompt": "Which organ releases digestive juice into the small intestine and also makes insulin?",
+      "answer": "Pancreas",
+      "wrong": [
+       "Spleen",
+       "Lung",
+       "Bladder"
+      ]
+     },
+     {
+      "id": "EUGdQADcDTzV",
+      "prompt": "What is the flap called that closes the windpipe when we swallow?",
+      "answer": "Epiglottis",
+      "wrong": [
+       "Uvula",
+       "Tonsil",
+       "Eardrum"
+      ]
+     },
+     {
+      "id": "CClG7nv4DvZb",
+      "prompt": "Which small pouch of the gut can get inflamed and then often has to be removed by surgery?",
+      "answer": "The appendix",
+      "wrong": [
+       "The spleen",
+       "The tonsils",
+       "The bladder"
+      ]
+     },
+     {
+      "id": "zVrIpUJsYt4S",
+      "prompt": "Which mineral does blood need to be able to carry oxygen?",
+      "answer": "Iron",
+      "wrong": [
+       "Calcium",
+       "Fluoride",
+       "Iodine"
+      ]
+     },
+     {
+      "id": "ym54aXUiJ7Yk",
+      "prompt": "Which vitamin does our skin make with the help of sunlight?",
+      "answer": "Vitamin D",
+      "wrong": [
+       "Vitamin C",
+       "Vitamin A",
+       "Vitamin B12"
+      ]
+     },
+     {
+      "id": "NGmckjY51VXQ",
+      "prompt": "What does the body mainly need protein for?",
+      "answer": "To build muscles",
+      "wrong": [
+       "To see in the dark",
+       "For hair colour",
+       "For yawning"
+      ]
+     },
+     {
+      "id": "ZScA6_EYNVvm",
+      "prompt": "What is dietary fibre good for?",
+      "answer": "For good digestion",
+      "wrong": [
+       "For strong teeth",
+       "For good eyesight",
+       "For quick energy"
+      ]
+     },
+     {
+      "id": "7VgBVuSuQZm5",
+      "prompt": "What do the kilocalories (kcal) on a package tell you?",
+      "answer": "How much energy the food gives",
+      "wrong": [
+       "How heavy the package is",
+       "How long it keeps",
+       "How much it costs"
+      ]
+     },
+     {
+      "id": "Pxxqnx5eKKVU",
+      "prompt": "About how much should a child drink per day?",
+      "answer": "About 1 to 1.5 litres",
+      "wrong": [
+       "About 1 decilitre",
+       "About 10 litres",
+       "About 20 litres"
+      ]
+     },
+     {
+      "id": "xumM6nPf97CC",
+      "prompt": "About how long does a meal stay in the stomach?",
+      "answer": "A few hours",
+      "wrong": [
+       "A few seconds",
+       "A few weeks",
+       "A whole year"
+      ]
+     },
+     {
+      "id": "5pOnPuFwtEYK",
+      "prompt": "Where is urine collected before we go to the toilet?",
+      "answer": "In the bladder",
+      "wrong": [
+       "In the gall bladder",
+       "In the stomach",
+       "In the lungs"
+      ]
+     },
+     {
+      "id": "3LIyGLJOjouZ",
+      "prompt": "What is salt water?",
+      "answer": "A solution",
+      "wrong": [
+       "A pure substance",
+       "A gas",
+       "A metal"
+      ]
+     },
+     {
+      "id": "uEu96tqeUsC9",
+      "prompt": "What is it called when you separate by waiting until the heavy particles in a liquid settle at the bottom?",
+      "answer": "Sedimentation",
+      "wrong": [
+       "Distillation",
+       "Evaporation",
+       "Melting"
+      ]
+     },
+     {
+      "id": "OsDkXO7Ri6Zl",
+      "prompt": "What is air?",
+      "answer": "A mixture of different gases",
+      "wrong": [
+       "One single pure gas",
+       "A liquid",
+       "A metal"
+      ]
+     },
+     {
+      "id": "6itzq1L9UW2L",
+      "prompt": "Which three things does a fire need?",
+      "answer": "Fuel, oxygen and heat",
+      "wrong": [
+       "Water, sand and air",
+       "Wood, water and ice",
+       "Light, wind and rain"
+      ]
+     },
+     {
+      "id": "lwBrmRIKi_XW",
+      "prompt": "How does a fire blanket put out a small fire?",
+      "answer": "It cuts off the oxygen",
+      "wrong": [
+       "It releases water",
+       "It blows the fire out",
+       "It makes the fire magnetic"
+      ]
+     },
+     {
+      "id": "VERPgVBQC9hV",
+      "prompt": "Why must you never put out burning oil in a pan with water?",
+      "answer": "It causes a dangerous burst of flame",
+      "wrong": [
+       "The water turns into ice",
+       "The oil turns into water",
+       "Nothing at all happens"
+      ]
+     },
+     {
+      "id": "yWxZQpG7cgRh",
+      "prompt": "Which metal is liquid at room temperature?",
+      "answer": "Mercury",
+      "wrong": [
+       "Iron",
+       "Copper",
+       "Aluminium"
+      ]
+     },
+     {
+      "id": "Ix1kjONPVv1Q",
+      "prompt": "You keep adding sugar to a glass of water. At some point it stays at the bottom. Why?",
+      "answer": "The solution is saturated",
+      "wrong": [
+       "The water has evaporated",
+       "The sugar has turned into sand",
+       "The water has frozen"
+      ]
+     },
+     {
+      "id": "4NQUMtuXYXJP",
+      "prompt": "In which does a sugar cube dissolve fastest?",
+      "answer": "Hot tea",
+      "wrong": [
+       "Cold water",
+       "Ice water",
+       "Cooking oil"
+      ]
+     },
+     {
+      "id": "dG8za6EP8uvU",
+      "prompt": "Which two substances is water made of?",
+      "answer": "Hydrogen and oxygen",
+      "wrong": [
+       "Nitrogen and carbon",
+       "Salt and sugar",
+       "Helium and iron"
+      ]
+     },
+     {
+      "id": "3-sq1KIkgmfI",
+      "prompt": "Which method separates the dyes of a black felt-tip pen on filter paper?",
+      "answer": "Chromatography",
+      "wrong": [
+       "Distilling",
+       "Sieving",
+       "With a magnet"
+      ]
+     },
+     {
+      "id": "m6XeeFV7AOQ9",
+      "prompt": "What is separating by boiling and cooling again, to get drinking water from salt water, called?",
+      "answer": "Distilling",
+      "wrong": [
+       "Filtering",
+       "Sieving",
+       "Sorting"
+      ]
+     },
+     {
+      "id": "JknZW5mbODER",
+      "prompt": "Which machine powered factories and locomotives at the start of industrialisation?",
+      "answer": "The steam engine",
+      "wrong": [
+       "The electric motor",
+       "The petrol engine",
+       "The solar cell"
+      ]
+     },
+     {
+      "id": "maea91wjUk_f",
+      "prompt": "Where did the first railway entirely within Switzerland run in 1847?",
+      "answer": "From Zurich to Baden",
+      "wrong": [
+       "From Bern to Thun",
+       "From Geneva to Lausanne",
+       "From Basel to Lucerne"
+      ]
+     },
+     {
+      "id": "wHmq2xcJwzHM",
+      "prompt": "What was the nickname of that first railway?",
+      "answer": "Spanisch-Brötli-Bahn",
+      "wrong": [
+       "Glacier Express",
+       "Rigi Railway",
+       "Gotthard Railway"
+      ]
+     },
+     {
+      "id": "S75NBJzpgLP1",
+      "prompt": "Which industry was especially important in the Zurich Oberland in the 19th century?",
+      "answer": "The textile industry",
+      "wrong": [
+       "The car industry",
+       "The computer industry",
+       "The oil industry"
+      ]
+     },
+     {
+      "id": "CvDyIeuzEJwO",
+      "prompt": "Why were the first spinning mills often built on rivers?",
+      "answer": "Water power drove the machines",
+      "wrong": [
+       "The workers liked to swim",
+       "They needed fish",
+       "Boats brought the customers"
+      ]
+     },
+     {
+      "id": "yL0p3JxSOYuS",
+      "prompt": "What was common in many factories at the start of industrialisation that is forbidden today?",
+      "answer": "Child labour",
+      "wrong": [
+       "Lunch breaks",
+       "Windows",
+       "Stairs"
+      ]
+     },
+     {
+      "id": "91w_vjZsm1x0",
+      "prompt": "When was the first Gotthard railway tunnel opened?",
+      "answer": "1882",
+      "wrong": [
+       "1782",
+       "1950",
+       "1991"
+      ]
+     },
+     {
+      "id": "dOr4wvHlhK-K",
+      "prompt": "About how long is the Gotthard Base Tunnel?",
+      "answer": "57 km",
+      "wrong": [
+       "5 km",
+       "15 km",
+       "150 km"
+      ]
+     },
+     {
+      "id": "rchSgrqGgOxx",
+      "prompt": "What did the railway change most in the 19th century?",
+      "answer": "Travel and transport became faster and cheaper",
+      "wrong": [
+       "People stopped travelling",
+       "Horses got bigger",
+       "The towns became empty"
+      ]
+     },
+     {
+      "id": "25WbTIAUHjgJ",
+      "prompt": "Why did many people move from the countryside to the towns in the 19th century?",
+      "answer": "To find work in factories",
+      "wrong": [
+       "Because there was more forest there",
+       "To become farmers",
+       "Because the towns were quieter"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000,
+  "translations": {
+   "de": {
+    "title": "Mensch und Umwelt · 6. Klasse · Quiz 2",
+    "description": "60 Fragen für die 6. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.",
+    "levels": {
+     "mu-grade-6-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "Eu0YYGHK-aLs": {
+      "prompt": "Auf welchem Kontinent liegt Ägypten?",
+      "answer": "Afrika",
+      "wrong": [
+       "Asien",
+       "Europa",
+       "Südamerika"
+      ]
+     },
+     "MCb_t8BZrg0U": {
+      "prompt": "Welcher Kontinent ist fast ganz von Eis bedeckt?",
+      "answer": "Antarktis",
+      "wrong": [
+       "Australien",
+       "Asien",
+       "Südamerika"
+      ]
+     },
+     "qqSVgrxgkJuz": {
+      "prompt": "Welche Klimazone liegt rund um den Äquator?",
+      "answer": "Tropen",
+      "wrong": [
+       "Polarzone",
+       "gemässigte Zone",
+       "Subtropen"
+      ]
+     },
+     "7NEJg8nHM2UH": {
+      "prompt": "In welcher Klimazone liegt die Schweiz?",
+      "answer": "gemässigte Zone",
+      "wrong": [
+       "Tropen",
+       "Polarzone",
+       "Subtropen"
+      ]
+     },
+     "bF-WY2fsavCX": {
+      "prompt": "Wo liegt der grösste Regenwald der Erde?",
+      "answer": "Am Amazonas",
+      "wrong": [
+       "Am Nil",
+       "In der Sahara",
+       "In Grönland"
+      ]
+     },
+     "NF8itlRb_cLj": {
+      "prompt": "Welcher ist der längste Fluss Afrikas?",
+      "answer": "Nil",
+      "wrong": [
+       "Kongo",
+       "Niger",
+       "Sambesi"
+      ]
+     },
+     "SJZbQ7UkgsSS": {
+      "prompt": "Welcher ist der höchste Berg der Erde?",
+      "answer": "Mount Everest",
+      "wrong": [
+       "Kilimandscharo",
+       "Mont Blanc",
+       "Aconcagua"
+      ]
+     },
+     "kczqADgCYnJ7": {
+      "prompt": "Welcher Kontinent ist zugleich ein einziger Staat?",
+      "answer": "Australien",
+      "wrong": [
+       "Afrika",
+       "Europa",
+       "Asien"
+      ]
+     },
+     "TRrUMf5JmkyH": {
+      "prompt": "Welches Gebirge bildet einen Teil der Grenze zwischen Europa und Asien?",
+      "answer": "Ural",
+      "wrong": [
+       "Alpen",
+       "Pyrenäen",
+       "Anden"
+      ]
+     },
+     "5HI8ZfHT0NZg": {
+      "prompt": "Welcher Ozean liegt zwischen Europa und Amerika?",
+      "answer": "Atlantik",
+      "wrong": [
+       "Pazifik",
+       "Indischer Ozean",
+       "Südpolarmeer"
+      ]
+     },
+     "PHUce2GymB4o": {
+      "prompt": "Auf welchem Breitengrad liegt der Nordpol?",
+      "answer": "90° Nord",
+      "wrong": [
+       "0°",
+       "45° Nord",
+       "180° Nord"
+      ]
+     },
+     "xU9KuL-VJqFT": {
+      "prompt": "Wie heisst die weite Graslandschaft in Afrika, in der Elefanten, Giraffen und Zebras leben?",
+      "answer": "Savanne",
+      "wrong": [
+       "Taiga",
+       "Tundra",
+       "Regenwald"
+      ]
+     },
+     "fryf2fcGUvhv": {
+      "prompt": "Wie heisst das Parlament der Schweiz?",
+      "answer": "Bundesversammlung",
+      "wrong": [
+       "Bundesrat",
+       "Bundesgericht",
+       "Landsgemeinde"
+      ]
+     },
+     "T-ptfmrbnlU-": {
+      "prompt": "Wie viele Mitglieder hat der Ständerat?",
+      "answer": "46",
+      "wrong": [
+       "200",
+       "26",
+       "7"
+      ]
+     },
+     "mYYUqgryHL1g": {
+      "prompt": "Wie viele Mitglieder hat das Parlament des Kantons Zürich (Kantonsrat)?",
+      "answer": "180",
+      "wrong": [
+       "7",
+       "46",
+       "26"
+      ]
+     },
+     "sLDXCgG--NIt": {
+      "prompt": "Wie oft gibt es in der Schweiz ungefähr eidgenössische Abstimmungstermine?",
+      "answer": "Etwa viermal pro Jahr",
+      "wrong": [
+       "Jeden Monat zweimal",
+       "Alle 10 Jahre",
+       "Nur alle 4 Jahre mit den Wahlen"
+      ]
+     },
+     "oFVn9eomteST": {
+      "prompt": "Wer macht in der Schweiz die Gesetze?",
+      "answer": "Das Parlament",
+      "wrong": [
+       "Die Gerichte",
+       "Die Polizei",
+       "Die Schulen"
+      ]
+     },
+     "S99YGVPTsT1t": {
+      "prompt": "Wer entscheidet, wenn Menschen sich streiten und jemand ein Gesetz gebrochen hat?",
+      "answer": "Die Gerichte",
+      "wrong": [
+       "Das Parlament",
+       "Die Zeitungen",
+       "Die Banken"
+      ]
+     },
+     "GLnfikxAz3KJ": {
+      "prompt": "Wie viele Unterschriften braucht ein Referendum gegen ein neues Bundesgesetz?",
+      "answer": "50'000",
+      "wrong": [
+       "500",
+       "5000",
+       "1 Million"
+      ]
+     },
+     "eF85h3vpnpMr": {
+      "prompt": "Was verlangt man mit einem Referendum?",
+      "answer": "Eine Volksabstimmung über ein Gesetz",
+      "wrong": [
+       "Einen neuen Bundesrat",
+       "Einen neuen Kanton",
+       "Längere Schulferien"
+      ]
+     },
+     "JF9_gm49NfkA": {
+      "prompt": "In welcher Stadt hat das Bundesgericht seinen Hauptsitz?",
+      "answer": "Lausanne",
+      "wrong": [
+       "Bern",
+       "Zürich",
+       "Basel"
+      ]
+     },
+     "W_VbJv9d_b9h": {
+      "prompt": "Wie lange dauert das Amt der Bundespräsidentin oder des Bundespräsidenten?",
+      "answer": "1 Jahr",
+      "wrong": [
+       "4 Jahre",
+       "7 Jahre",
+       "Ein Leben lang"
+      ]
+     },
+     "tazqflCEYBGI": {
+      "prompt": "Was braucht eine Änderung der Bundesverfassung, um angenommen zu werden?",
+      "answer": "Ein Ja von Volk und Kantonen",
+      "wrong": [
+       "Nur ein Ja des Bundesrats",
+       "Nur ein Ja des Parlaments",
+       "Nur ein Ja der Stadt Bern"
+      ]
+     },
+     "-zn-NZCUAXT_": {
+      "prompt": "Wie viele Mitglieder hat die Regierung des Kantons Zürich (Regierungsrat)?",
+      "answer": "7",
+      "wrong": [
+       "2",
+       "26",
+       "180"
+      ]
+     },
+     "QAGdpUhtqZ4S": {
+      "prompt": "Seit welchem Jahr dürfen Frauen in der Schweiz eidgenössisch abstimmen und wählen?",
+      "answer": "1971",
+      "wrong": [
+       "1848",
+       "1918",
+       "2001"
+      ]
+     },
+     "cy4OjUD6XbN7": {
+      "prompt": "In welchem Jahr wurde der heutige Schweizer Bundesstaat mit der Bundesverfassung gegründet?",
+      "answer": "1848",
+      "wrong": [
+       "1291",
+       "1648",
+       "1971"
+      ]
+     },
+     "I3EhIlDObegc": {
+      "prompt": "Welcher Nährstoff liefert pro Gramm am meisten Energie?",
+      "answer": "Fett",
+      "wrong": [
+       "Zucker",
+       "Eiweiss",
+       "Wasser"
+      ]
+     },
+     "6OtpCopdVKhl": {
+      "prompt": "Welches Organ gibt Verdauungssaft in den Dünndarm und stellt auch Insulin her?",
+      "answer": "Bauchspeicheldrüse",
+      "wrong": [
+       "Milz",
+       "Lunge",
+       "Harnblase"
+      ]
+     },
+     "EUGdQADcDTzV": {
+      "prompt": "Wie heisst der Deckel, der beim Schlucken die Luftröhre verschliesst?",
+      "answer": "Kehldeckel",
+      "wrong": [
+       "Zäpfchen",
+       "Mandel",
+       "Trommelfell"
+      ]
+     },
+     "CClG7nv4DvZb": {
+      "prompt": "Welches kleine Anhängsel des Darms kann sich entzünden und muss dann oft operiert werden?",
+      "answer": "Der Blinddarm (Wurmfortsatz)",
+      "wrong": [
+       "Die Milz",
+       "Die Mandeln",
+       "Die Harnblase"
+      ]
+     },
+     "zVrIpUJsYt4S": {
+      "prompt": "Welchen Mineralstoff braucht das Blut, damit es Sauerstoff transportieren kann?",
+      "answer": "Eisen",
+      "wrong": [
+       "Kalzium",
+       "Fluor",
+       "Jod"
+      ]
+     },
+     "ym54aXUiJ7Yk": {
+      "prompt": "Welches Vitamin bildet unsere Haut mit Hilfe von Sonnenlicht?",
+      "answer": "Vitamin D",
+      "wrong": [
+       "Vitamin C",
+       "Vitamin A",
+       "Vitamin B12"
+      ]
+     },
+     "NGmckjY51VXQ": {
+      "prompt": "Wofür braucht der Körper vor allem Eiweiss?",
+      "answer": "Zum Aufbau von Muskeln",
+      "wrong": [
+       "Zum Sehen im Dunkeln",
+       "Für die Haarfarbe",
+       "Zum Gähnen"
+      ]
+     },
+     "ZScA6_EYNVvm": {
+      "prompt": "Wofür sind Ballaststoffe gut?",
+      "answer": "Für eine gute Verdauung",
+      "wrong": [
+       "Für starke Zähne",
+       "Für gute Augen",
+       "Für schnelle Energie"
+      ]
+     },
+     "7VgBVuSuQZm5": {
+      "prompt": "Was gibt die Angabe in Kilokalorien (kcal) auf einer Verpackung an?",
+      "answer": "Wie viel Energie das Lebensmittel liefert",
+      "wrong": [
+       "Wie schwer die Packung ist",
+       "Wie lange es haltbar ist",
+       "Wie viel es kostet"
+      ]
+     },
+     "Pxxqnx5eKKVU": {
+      "prompt": "Wie viel sollte ein Kind ungefähr pro Tag trinken?",
+      "answer": "Etwa 1 bis 1,5 Liter",
+      "wrong": [
+       "Etwa 1 Deziliter",
+       "Etwa 10 Liter",
+       "Etwa 20 Liter"
+      ]
+     },
+     "xumM6nPf97CC": {
+      "prompt": "Wie lange bleibt eine Mahlzeit ungefähr im Magen?",
+      "answer": "Einige Stunden",
+      "wrong": [
+       "Einige Sekunden",
+       "Einige Wochen",
+       "Ein ganzes Jahr"
+      ]
+     },
+     "5pOnPuFwtEYK": {
+      "prompt": "Wo wird der Urin gesammelt, bevor wir aufs WC gehen?",
+      "answer": "In der Harnblase",
+      "wrong": [
+       "In der Gallenblase",
+       "Im Magen",
+       "In der Lunge"
+      ]
+     },
+     "3LIyGLJOjouZ": {
+      "prompt": "Was ist Salzwasser?",
+      "answer": "Eine Lösung",
+      "wrong": [
+       "Ein reiner Stoff",
+       "Ein Gas",
+       "Ein Metall"
+      ]
+     },
+     "uEu96tqeUsC9": {
+      "prompt": "Wie heisst das Trennen, bei dem man wartet, bis sich die schweren Teilchen in einer Flüssigkeit am Boden absetzen?",
+      "answer": "Sedimentieren",
+      "wrong": [
+       "Destillieren",
+       "Verdunsten",
+       "Schmelzen"
+      ]
+     },
+     "OsDkXO7Ri6Zl": {
+      "prompt": "Was ist Luft?",
+      "answer": "Ein Gemisch aus verschiedenen Gasen",
+      "wrong": [
+       "Ein einziges reines Gas",
+       "Eine Flüssigkeit",
+       "Ein Metall"
+      ]
+     },
+     "6itzq1L9UW2L": {
+      "prompt": "Welche drei Dinge braucht ein Feuer?",
+      "answer": "Brennstoff, Sauerstoff und Wärme",
+      "wrong": [
+       "Wasser, Sand und Luft",
+       "Holz, Wasser und Eis",
+       "Licht, Wind und Regen"
+      ]
+     },
+     "lwBrmRIKi_XW": {
+      "prompt": "Wie löscht eine Löschdecke ein kleines Feuer?",
+      "answer": "Sie nimmt ihm den Sauerstoff weg",
+      "wrong": [
+       "Sie gibt Wasser ab",
+       "Sie bläst das Feuer aus",
+       "Sie macht das Feuer magnetisch"
+      ]
+     },
+     "VERPgVBQC9hV": {
+      "prompt": "Warum darf man brennendes Öl in der Pfanne nie mit Wasser löschen?",
+      "answer": "Es gibt eine gefährliche Stichflamme",
+      "wrong": [
+       "Das Wasser wird zu Eis",
+       "Das Öl wird zu Wasser",
+       "Es passiert gar nichts"
+      ]
+     },
+     "yWxZQpG7cgRh": {
+      "prompt": "Welches Metall ist bei Zimmertemperatur flüssig?",
+      "answer": "Quecksilber",
+      "wrong": [
+       "Eisen",
+       "Kupfer",
+       "Aluminium"
+      ]
+     },
+     "Ix1kjONPVv1Q": {
+      "prompt": "Du gibst immer mehr Zucker in ein Glas Wasser. Irgendwann bleibt er am Boden liegen. Warum?",
+      "answer": "Die Lösung ist gesättigt",
+      "wrong": [
+       "Das Wasser ist verdunstet",
+       "Der Zucker ist zu Sand geworden",
+       "Das Wasser ist gefroren"
+      ]
+     },
+     "4NQUMtuXYXJP": {
+      "prompt": "Worin löst sich ein Würfelzucker am schnellsten auf?",
+      "answer": "In heissem Tee",
+      "wrong": [
+       "In kaltem Wasser",
+       "In Eiswasser",
+       "In Speiseöl"
+      ]
+     },
+     "dG8za6EP8uvU": {
+      "prompt": "Aus welchen zwei Stoffen besteht Wasser?",
+      "answer": "Wasserstoff und Sauerstoff",
+      "wrong": [
+       "Stickstoff und Kohlenstoff",
+       "Salz und Zucker",
+       "Helium und Eisen"
+      ]
+     },
+     "3-sq1KIkgmfI": {
+      "prompt": "Mit welchem Verfahren trennt man die Farbstoffe eines schwarzen Filzstifts auf Filterpapier?",
+      "answer": "Chromatografie",
+      "wrong": [
+       "Destillieren",
+       "Sieben",
+       "Mit einem Magneten"
+      ]
+     },
+     "m6XeeFV7AOQ9": {
+      "prompt": "Wie heisst das Trennen durch Verdampfen und Wiederabkühlen, mit dem man aus Salzwasser Trinkwasser gewinnt?",
+      "answer": "Destillieren",
+      "wrong": [
+       "Filtrieren",
+       "Sieben",
+       "Sortieren"
+      ]
+     },
+     "JknZW5mbODER": {
+      "prompt": "Welche Maschine trieb zu Beginn der Industrialisierung Fabriken und Lokomotiven an?",
+      "answer": "Die Dampfmaschine",
+      "wrong": [
+       "Der Elektromotor",
+       "Der Benzinmotor",
+       "Die Solarzelle"
+      ]
+     },
+     "maea91wjUk_f": {
+      "prompt": "Wohin fuhr 1847 die erste Eisenbahn, die ganz in der Schweiz verkehrte?",
+      "answer": "Von Zürich nach Baden",
+      "wrong": [
+       "Von Bern nach Thun",
+       "Von Genf nach Lausanne",
+       "Von Basel nach Luzern"
+      ]
+     },
+     "wHmq2xcJwzHM": {
+      "prompt": "Welchen Übernamen hatte diese erste Bahn?",
+      "answer": "Spanisch-Brötli-Bahn",
+      "wrong": [
+       "Glacier Express",
+       "Rigibahn",
+       "Gotthardbahn"
+      ]
+     },
+     "S75NBJzpgLP1": {
+      "prompt": "Welche Industrie war im 19. Jahrhundert im Zürcher Oberland besonders wichtig?",
+      "answer": "Die Textilindustrie",
+      "wrong": [
+       "Die Autoindustrie",
+       "Die Computerindustrie",
+       "Die Erdölindustrie"
+      ]
+     },
+     "CvDyIeuzEJwO": {
+      "prompt": "Warum standen die ersten Spinnereien oft an Flüssen?",
+      "answer": "Wasserkraft trieb die Maschinen an",
+      "wrong": [
+       "Die Arbeiter badeten gern",
+       "Man brauchte Fische",
+       "Schiffe brachten die Kunden"
+      ]
+     },
+     "yL0p3JxSOYuS": {
+      "prompt": "Was gab es zu Beginn der Industrialisierung in vielen Fabriken, was heute verboten ist?",
+      "answer": "Kinderarbeit",
+      "wrong": [
+       "Mittagspausen",
+       "Fenster",
+       "Treppen"
+      ]
+     },
+     "91w_vjZsm1x0": {
+      "prompt": "Wann wurde der erste Gotthard-Eisenbahntunnel eröffnet?",
+      "answer": "1882",
+      "wrong": [
+       "1782",
+       "1950",
+       "1991"
+      ]
+     },
+     "dOr4wvHlhK-K": {
+      "prompt": "Wie lang ist der Gotthard-Basistunnel ungefähr?",
+      "answer": "57 km",
+      "wrong": [
+       "5 km",
+       "15 km",
+       "150 km"
+      ]
+     },
+     "rchSgrqGgOxx": {
+      "prompt": "Was veränderte die Eisenbahn im 19. Jahrhundert am meisten?",
+      "answer": "Reisen und Transport wurden schneller und billiger",
+      "wrong": [
+       "Die Leute reisten gar nicht mehr",
+       "Pferde wurden grösser",
+       "Die Städte wurden leer"
+      ]
+     },
+     "25WbTIAUHjgJ": {
+      "prompt": "Warum zogen im 19. Jahrhundert viele Menschen vom Land in die Städte?",
+      "answer": "Um in Fabriken Arbeit zu finden",
+      "wrong": [
+       "Weil es dort mehr Wald gab",
+       "Um Bauern zu werden",
+       "Weil die Städte ruhiger waren"
+      ]
+     }
+    }
+   },
+   "fr": {
+    "title": "L'homme et l'environnement · 6e classe (8H) · Quiz 2",
+    "description": "60 questions pour la 6e classe (8H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring.",
+    "levels": {
+     "mu-grade-6-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "Eu0YYGHK-aLs": {
+      "prompt": "Sur quel continent se trouve l'Égypte ?",
+      "answer": "L'Afrique",
+      "wrong": [
+       "L'Asie",
+       "L'Europe",
+       "L'Amérique du Sud"
+      ]
+     },
+     "MCb_t8BZrg0U": {
+      "prompt": "Quel continent est presque entièrement couvert de glace ?",
+      "answer": "L'Antarctique",
+      "wrong": [
+       "L'Australie",
+       "L'Asie",
+       "L'Amérique du Sud"
+      ]
+     },
+     "qqSVgrxgkJuz": {
+      "prompt": "Quelle zone climatique se trouve autour de l'équateur ?",
+      "answer": "La zone tropicale",
+      "wrong": [
+       "La zone polaire",
+       "La zone tempérée",
+       "La zone subtropicale"
+      ]
+     },
+     "7NEJg8nHM2UH": {
+      "prompt": "Dans quelle zone climatique se trouve la Suisse ?",
+      "answer": "La zone tempérée",
+      "wrong": [
+       "La zone tropicale",
+       "La zone polaire",
+       "La zone subtropicale"
+      ]
+     },
+     "bF-WY2fsavCX": {
+      "prompt": "Où se trouve la plus grande forêt tropicale de la Terre ?",
+      "answer": "En Amazonie",
+      "wrong": [
+       "Le long du Nil",
+       "Dans le Sahara",
+       "Au Groenland"
+      ]
+     },
+     "NF8itlRb_cLj": {
+      "prompt": "Quel est le plus long fleuve d'Afrique ?",
+      "answer": "Le Nil",
+      "wrong": [
+       "Le Congo",
+       "Le Niger",
+       "Le Zambèze"
+      ]
+     },
+     "SJZbQ7UkgsSS": {
+      "prompt": "Quelle est la plus haute montagne de la Terre ?",
+      "answer": "L'Everest",
+      "wrong": [
+       "Le Kilimandjaro",
+       "Le Mont Blanc",
+       "L'Aconcagua"
+      ]
+     },
+     "kczqADgCYnJ7": {
+      "prompt": "Quel continent est aussi un seul pays ?",
+      "answer": "L'Australie",
+      "wrong": [
+       "L'Afrique",
+       "L'Europe",
+       "L'Asie"
+      ]
+     },
+     "TRrUMf5JmkyH": {
+      "prompt": "Quelle chaîne de montagnes forme une partie de la limite entre l'Europe et l'Asie ?",
+      "answer": "L'Oural",
+      "wrong": [
+       "Les Alpes",
+       "Les Pyrénées",
+       "Les Andes"
+      ]
+     },
+     "5HI8ZfHT0NZg": {
+      "prompt": "Quel océan se trouve entre l'Europe et l'Amérique ?",
+      "answer": "L'Atlantique",
+      "wrong": [
+       "Le Pacifique",
+       "L'océan Indien",
+       "L'océan Austral"
+      ]
+     },
+     "PHUce2GymB4o": {
+      "prompt": "À quelle latitude se trouve le pôle Nord ?",
+      "answer": "90° nord",
+      "wrong": [
+       "0°",
+       "45° nord",
+       "180° nord"
+      ]
+     },
+     "xU9KuL-VJqFT": {
+      "prompt": "Comment s'appelle la vaste région d'herbes en Afrique où vivent éléphants, girafes et zèbres ?",
+      "answer": "La savane",
+      "wrong": [
+       "La taïga",
+       "La toundra",
+       "La forêt tropicale"
+      ]
+     },
+     "fryf2fcGUvhv": {
+      "prompt": "Comment s'appelle le parlement suisse ?",
+      "answer": "L'Assemblée fédérale",
+      "wrong": [
+       "Le Conseil fédéral",
+       "Le Tribunal fédéral",
+       "La Landsgemeinde"
+      ]
+     },
+     "T-ptfmrbnlU-": {
+      "prompt": "Combien de membres compte le Conseil des États ?",
+      "answer": "46",
+      "wrong": [
+       "200",
+       "26",
+       "7"
+      ]
+     },
+     "mYYUqgryHL1g": {
+      "prompt": "Combien de membres compte le parlement du canton de Zurich (Kantonsrat) ?",
+      "answer": "180",
+      "wrong": [
+       "7",
+       "46",
+       "26"
+      ]
+     },
+     "sLDXCgG--NIt": {
+      "prompt": "Combien de fois environ y a-t-il des votations fédérales en Suisse ?",
+      "answer": "Environ quatre fois par an",
+      "wrong": [
+       "Deux fois par mois",
+       "Tous les 10 ans",
+       "Seulement tous les 4 ans avec les élections"
+      ]
+     },
+     "oFVn9eomteST": {
+      "prompt": "Qui fait les lois en Suisse ?",
+      "answer": "Le parlement",
+      "wrong": [
+       "Les tribunaux",
+       "La police",
+       "Les écoles"
+      ]
+     },
+     "S99YGVPTsT1t": {
+      "prompt": "Qui décide quand des gens sont en litige et que quelqu'un a enfreint une loi ?",
+      "answer": "Les tribunaux",
+      "wrong": [
+       "Le parlement",
+       "Les journaux",
+       "Les banques"
+      ]
+     },
+     "GLnfikxAz3KJ": {
+      "prompt": "Combien de signatures faut-il pour un référendum contre une nouvelle loi fédérale ?",
+      "answer": "50 000",
+      "wrong": [
+       "500",
+       "5000",
+       "1 million"
+      ]
+     },
+     "eF85h3vpnpMr": {
+      "prompt": "Que demande-t-on avec un référendum ?",
+      "answer": "Une votation populaire sur une loi",
+      "wrong": [
+       "Un nouveau Conseil fédéral",
+       "Un nouveau canton",
+       "Des vacances scolaires plus longues"
+      ]
+     },
+     "JF9_gm49NfkA": {
+      "prompt": "Dans quelle ville le Tribunal fédéral a-t-il son siège principal ?",
+      "answer": "Lausanne",
+      "wrong": [
+       "Berne",
+       "Zurich",
+       "Bâle"
+      ]
+     },
+     "W_VbJv9d_b9h": {
+      "prompt": "Combien de temps dure la fonction de président ou présidente de la Confédération ?",
+      "answer": "1 an",
+      "wrong": [
+       "4 ans",
+       "7 ans",
+       "Toute la vie"
+      ]
+     },
+     "tazqflCEYBGI": {
+      "prompt": "De quoi a besoin une modification de la Constitution fédérale pour être acceptée ?",
+      "answer": "D'un oui du peuple et des cantons",
+      "wrong": [
+       "D'un oui du Conseil fédéral seulement",
+       "D'un oui du parlement seulement",
+       "D'un oui de la ville de Berne seulement"
+      ]
+     },
+     "-zn-NZCUAXT_": {
+      "prompt": "Combien de membres compte le gouvernement du canton de Zurich ?",
+      "answer": "7",
+      "wrong": [
+       "2",
+       "26",
+       "180"
+      ]
+     },
+     "QAGdpUhtqZ4S": {
+      "prompt": "Depuis quelle année les femmes peuvent-elles voter et élire au niveau fédéral en Suisse ?",
+      "answer": "1971",
+      "wrong": [
+       "1848",
+       "1918",
+       "2001"
+      ]
+     },
+     "cy4OjUD6XbN7": {
+      "prompt": "En quelle année l'État fédéral suisse actuel a-t-il été fondé avec la Constitution fédérale ?",
+      "answer": "1848",
+      "wrong": [
+       "1291",
+       "1648",
+       "1971"
+      ]
+     },
+     "I3EhIlDObegc": {
+      "prompt": "Quel nutriment fournit le plus d'énergie par gramme ?",
+      "answer": "Les graisses",
+      "wrong": [
+       "Le sucre",
+       "Les protéines",
+       "L'eau"
+      ]
+     },
+     "6OtpCopdVKhl": {
+      "prompt": "Quel organe verse un suc digestif dans l'intestin grêle et produit aussi l'insuline ?",
+      "answer": "Le pancréas",
+      "wrong": [
+       "La rate",
+       "Le poumon",
+       "La vessie"
+      ]
+     },
+     "EUGdQADcDTzV": {
+      "prompt": "Comment s'appelle le clapet qui ferme la trachée quand on avale ?",
+      "answer": "L'épiglotte",
+      "wrong": [
+       "La luette",
+       "L'amygdale",
+       "Le tympan"
+      ]
+     },
+     "CClG7nv4DvZb": {
+      "prompt": "Quel petit prolongement de l'intestin peut s'enflammer et doit alors souvent être opéré ?",
+      "answer": "L'appendice",
+      "wrong": [
+       "La rate",
+       "Les amygdales",
+       "La vessie"
+      ]
+     },
+     "zVrIpUJsYt4S": {
+      "prompt": "De quel sel minéral le sang a-t-il besoin pour transporter l'oxygène ?",
+      "answer": "Le fer",
+      "wrong": [
+       "Le calcium",
+       "Le fluor",
+       "L'iode"
+      ]
+     },
+     "ym54aXUiJ7Yk": {
+      "prompt": "Quelle vitamine notre peau fabrique-t-elle grâce au soleil ?",
+      "answer": "La vitamine D",
+      "wrong": [
+       "La vitamine C",
+       "La vitamine A",
+       "La vitamine B12"
+      ]
+     },
+     "NGmckjY51VXQ": {
+      "prompt": "À quoi servent surtout les protéines dans le corps ?",
+      "answer": "À construire les muscles",
+      "wrong": [
+       "À voir dans le noir",
+       "À la couleur des cheveux",
+       "À bâiller"
+      ]
+     },
+     "ZScA6_EYNVvm": {
+      "prompt": "À quoi servent les fibres alimentaires ?",
+      "answer": "À bien digérer",
+      "wrong": [
+       "À avoir des dents solides",
+       "À bien voir",
+       "À avoir de l'énergie rapide"
+      ]
+     },
+     "7VgBVuSuQZm5": {
+      "prompt": "Qu'indiquent les kilocalories (kcal) sur un emballage ?",
+      "answer": "Combien d'énergie l'aliment fournit",
+      "wrong": [
+       "Combien pèse l'emballage",
+       "Combien de temps il se conserve",
+       "Combien il coûte"
+      ]
+     },
+     "Pxxqnx5eKKVU": {
+      "prompt": "Combien un enfant devrait-il boire environ par jour ?",
+      "answer": "Environ 1 à 1,5 litre",
+      "wrong": [
+       "Environ 1 décilitre",
+       "Environ 10 litres",
+       "Environ 20 litres"
+      ]
+     },
+     "xumM6nPf97CC": {
+      "prompt": "Combien de temps un repas reste-t-il environ dans l'estomac ?",
+      "answer": "Quelques heures",
+      "wrong": [
+       "Quelques secondes",
+       "Quelques semaines",
+       "Une année entière"
+      ]
+     },
+     "5pOnPuFwtEYK": {
+      "prompt": "Où l'urine est-elle stockée avant qu'on aille aux toilettes ?",
+      "answer": "Dans la vessie",
+      "wrong": [
+       "Dans la vésicule biliaire",
+       "Dans l'estomac",
+       "Dans les poumons"
+      ]
+     },
+     "3LIyGLJOjouZ": {
+      "prompt": "Qu'est-ce que l'eau salée ?",
+      "answer": "Une solution",
+      "wrong": [
+       "Une substance pure",
+       "Un gaz",
+       "Un métal"
+      ]
+     },
+     "uEu96tqeUsC9": {
+      "prompt": "Comment appelle-t-on la séparation où l'on attend que les particules lourdes d'un liquide se déposent au fond ?",
+      "answer": "La décantation",
+      "wrong": [
+       "La distillation",
+       "L'évaporation",
+       "La fusion"
+      ]
+     },
+     "OsDkXO7Ri6Zl": {
+      "prompt": "Qu'est-ce que l'air ?",
+      "answer": "Un mélange de différents gaz",
+      "wrong": [
+       "Un seul gaz pur",
+       "Un liquide",
+       "Un métal"
+      ]
+     },
+     "6itzq1L9UW2L": {
+      "prompt": "De quelles trois choses un feu a-t-il besoin ?",
+      "answer": "Combustible, oxygène et chaleur",
+      "wrong": [
+       "Eau, sable et air",
+       "Bois, eau et glace",
+       "Lumière, vent et pluie"
+      ]
+     },
+     "lwBrmRIKi_XW": {
+      "prompt": "Comment une couverture anti-feu éteint-elle un petit feu ?",
+      "answer": "Elle le prive d'oxygène",
+      "wrong": [
+       "Elle libère de l'eau",
+       "Elle souffle le feu",
+       "Elle rend le feu magnétique"
+      ]
+     },
+     "VERPgVBQC9hV": {
+      "prompt": "Pourquoi ne faut-il jamais éteindre de l'huile en feu dans une poêle avec de l'eau ?",
+      "answer": "Cela provoque une flamme dangereuse",
+      "wrong": [
+       "L'eau se change en glace",
+       "L'huile se change en eau",
+       "Il ne se passe rien"
+      ]
+     },
+     "yWxZQpG7cgRh": {
+      "prompt": "Quel métal est liquide à température ambiante ?",
+      "answer": "Le mercure",
+      "wrong": [
+       "Le fer",
+       "Le cuivre",
+       "L'aluminium"
+      ]
+     },
+     "Ix1kjONPVv1Q": {
+      "prompt": "Tu ajoutes toujours plus de sucre dans un verre d'eau. À un moment, il reste au fond. Pourquoi ?",
+      "answer": "La solution est saturée",
+      "wrong": [
+       "L'eau s'est évaporée",
+       "Le sucre est devenu du sable",
+       "L'eau a gelé"
+      ]
+     },
+     "4NQUMtuXYXJP": {
+      "prompt": "Où un morceau de sucre se dissout-il le plus vite ?",
+      "answer": "Dans du thé chaud",
+      "wrong": [
+       "Dans de l'eau froide",
+       "Dans de l'eau glacée",
+       "Dans de l'huile"
+      ]
+     },
+     "dG8za6EP8uvU": {
+      "prompt": "De quels deux éléments l'eau est-elle composée ?",
+      "answer": "L'hydrogène et l'oxygène",
+      "wrong": [
+       "L'azote et le carbone",
+       "Le sel et le sucre",
+       "L'hélium et le fer"
+      ]
+     },
+     "3-sq1KIkgmfI": {
+      "prompt": "Quelle méthode sépare les colorants d'un feutre noir sur du papier filtre ?",
+      "answer": "La chromatographie",
+      "wrong": [
+       "La distillation",
+       "Le tamisage",
+       "Avec un aimant"
+      ]
+     },
+     "m6XeeFV7AOQ9": {
+      "prompt": "Comment s'appelle la séparation par évaporation puis refroidissement, qui donne de l'eau potable à partir d'eau salée ?",
+      "answer": "La distillation",
+      "wrong": [
+       "La filtration",
+       "Le tamisage",
+       "Le tri"
+      ]
+     },
+     "JknZW5mbODER": {
+      "prompt": "Quelle machine faisait marcher les usines et les locomotives au début de l'industrialisation ?",
+      "answer": "La machine à vapeur",
+      "wrong": [
+       "Le moteur électrique",
+       "Le moteur à essence",
+       "La cellule solaire"
+      ]
+     },
+     "maea91wjUk_f": {
+      "prompt": "Où circulait en 1847 le premier train entièrement en Suisse ?",
+      "answer": "De Zurich à Baden",
+      "wrong": [
+       "De Berne à Thoune",
+       "De Genève à Lausanne",
+       "De Bâle à Lucerne"
+      ]
+     },
+     "wHmq2xcJwzHM": {
+      "prompt": "Quel était le surnom de ce premier train ?",
+      "answer": "Le Spanisch-Brötli-Bahn",
+      "wrong": [
+       "Le Glacier Express",
+       "Le train du Rigi",
+       "Le train du Gothard"
+      ]
+     },
+     "S75NBJzpgLP1": {
+      "prompt": "Quelle industrie était particulièrement importante dans l'Oberland zurichois au 19e siècle ?",
+      "answer": "L'industrie textile",
+      "wrong": [
+       "L'industrie automobile",
+       "L'industrie informatique",
+       "L'industrie pétrolière"
+      ]
+     },
+     "CvDyIeuzEJwO": {
+      "prompt": "Pourquoi les premières filatures étaient-elles souvent au bord des rivières ?",
+      "answer": "La force de l'eau faisait tourner les machines",
+      "wrong": [
+       "Les ouvriers aimaient se baigner",
+       "On avait besoin de poissons",
+       "Les bateaux amenaient les clients"
+      ]
+     },
+     "yL0p3JxSOYuS": {
+      "prompt": "Qu'y avait-il dans beaucoup d'usines au début de l'industrialisation, qui est interdit aujourd'hui ?",
+      "answer": "Le travail des enfants",
+      "wrong": [
+       "Les pauses de midi",
+       "Les fenêtres",
+       "Les escaliers"
+      ]
+     },
+     "91w_vjZsm1x0": {
+      "prompt": "Quand le premier tunnel ferroviaire du Gothard a-t-il été ouvert ?",
+      "answer": "1882",
+      "wrong": [
+       "1782",
+       "1950",
+       "1991"
+      ]
+     },
+     "dOr4wvHlhK-K": {
+      "prompt": "Quelle est la longueur approximative du tunnel de base du Gothard ?",
+      "answer": "57 km",
+      "wrong": [
+       "5 km",
+       "15 km",
+       "150 km"
+      ]
+     },
+     "rchSgrqGgOxx": {
+      "prompt": "Qu'est-ce que le chemin de fer a le plus changé au 19e siècle ?",
+      "answer": "Voyager et transporter devint plus rapide et moins cher",
+      "wrong": [
+       "Les gens ne voyageaient plus",
+       "Les chevaux devinrent plus grands",
+       "Les villes se vidèrent"
+      ]
+     },
+     "25WbTIAUHjgJ": {
+      "prompt": "Pourquoi beaucoup de gens ont-ils quitté la campagne pour la ville au 19e siècle ?",
+      "answer": "Pour trouver du travail dans les usines",
+      "wrong": [
+       "Parce qu'il y avait plus de forêts",
+       "Pour devenir paysans",
+       "Parce que les villes étaient plus calmes"
+      ]
+     }
+    }
+   }
+  }
+ }
+}
