@@ -1,0 +1,1723 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "mu-grade-1-3",
+  "title": "People and the environment · Grade 1 · Quiz 3",
+  "description": "60 questions for grade 1 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+  "lang": "en",
+  "levels": [
+   {
+    "id": "mu-grade-1-3-quiz",
+    "title": "Quiz 3",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "O4dV93Bxd3sV",
+      "prompt": "What is a baby cow called?",
+      "answer": "Calf",
+      "wrong": [
+       "Foal",
+       "Lamb",
+       "Piglet"
+      ]
+     },
+     {
+      "id": "5UH0FYfqDKZV",
+      "prompt": "What is a baby horse called?",
+      "answer": "Foal",
+      "wrong": [
+       "Calf",
+       "Chick",
+       "Puppy"
+      ]
+     },
+     {
+      "id": "FUPdA4hWzcBD",
+      "prompt": "What is a baby hen called?",
+      "answer": "Chick",
+      "wrong": [
+       "Lamb",
+       "Foal",
+       "Piglet"
+      ]
+     },
+     {
+      "id": "x_ATPuwoF4ZJ",
+      "prompt": "What is a baby dog called?",
+      "answer": "Puppy",
+      "wrong": [
+       "Lamb",
+       "Piglet",
+       "Chick"
+      ]
+     },
+     {
+      "id": "pQjhYelJEpZ2",
+      "prompt": "Where does a blackbird lay its eggs?",
+      "answer": "In a nest",
+      "wrong": [
+       "In a hole in the ground",
+       "In the water",
+       "In a beehive"
+      ]
+     },
+     {
+      "id": "XYfGP5B0Bytd",
+      "prompt": "Where does a fox live?",
+      "answer": "In a den under the ground",
+      "wrong": [
+       "In a nest in a tree",
+       "In a pond",
+       "In a beehive"
+      ]
+     },
+     {
+      "id": "o1xGyPxOLuEv",
+      "prompt": "Where does a horse sleep on the farm?",
+      "answer": "In the stable",
+      "wrong": [
+       "In a nest",
+       "In the pond",
+       "In the hen house"
+      ]
+     },
+     {
+      "id": "jxWg_kvA_YPu",
+      "prompt": "What does a spider build?",
+      "answer": "A web",
+      "wrong": [
+       "A nest of twigs",
+       "A dam",
+       "A snow cave"
+      ]
+     },
+     {
+      "id": "8zm2RWY1kFHR",
+      "prompt": "Which animal digs tunnels under the meadow and makes molehills?",
+      "answer": "Mole",
+      "wrong": [
+       "Hare",
+       "Squirrel",
+       "Hedgehog"
+      ]
+     },
+     {
+      "id": "o_a2XKR2fdCT",
+      "prompt": "Which animal climbs very well and builds its nest high in a tree?",
+      "answer": "Squirrel",
+      "wrong": [
+       "Mole",
+       "Snail",
+       "Hare"
+      ]
+     },
+     {
+      "id": "EBamVIii67rI",
+      "prompt": "Which pet has long ears and likes to eat carrots?",
+      "answer": "Rabbit",
+      "wrong": [
+       "Dog",
+       "Cat",
+       "Goldfish"
+      ]
+     },
+     {
+      "id": "079SzBA0DIHw",
+      "prompt": "Which small animals live in their thousands in a mound in the forest?",
+      "answer": "Ants",
+      "wrong": [
+       "Hedgehogs",
+       "Frogs",
+       "Snails"
+      ]
+     },
+     {
+      "id": "Eu3hiIxSrlfx",
+      "prompt": "What does water turn into in the freezer?",
+      "answer": "Ice",
+      "wrong": [
+       "Steam",
+       "Milk",
+       "Sand"
+      ]
+     },
+     {
+      "id": "qewYHwBvfGk3",
+      "prompt": "The sun shines on a puddle. Where does the water go?",
+      "answer": "Into the air",
+      "wrong": [
+       "Into the sun",
+       "To the moon",
+       "Into the stones"
+      ]
+     },
+     {
+      "id": "O8ETJ7rbLdXH",
+      "prompt": "Where does wet washing dry fastest?",
+      "answer": "Outside in the sun and wind",
+      "wrong": [
+       "In a dark cellar",
+       "In a plastic bag",
+       "In the fridge"
+      ]
+     },
+     {
+      "id": "yKRjtTiQzUco",
+      "prompt": "What does a paper windmill need to spin?",
+      "answer": "Wind",
+      "wrong": [
+       "Snow",
+       "Darkness",
+       "Sand"
+      ]
+     },
+     {
+      "id": "2MhJ8ZCT2VU4",
+      "prompt": "How can you see that it is windy?",
+      "answer": "The leaves are moving",
+      "wrong": [
+       "The lamps are on",
+       "It is dark",
+       "The clock is ticking"
+      ]
+     },
+     {
+      "id": "gyEeC9v2ml9Z",
+      "prompt": "What is inside a blown-up balloon?",
+      "answer": "Air",
+      "wrong": [
+       "Water",
+       "Sand",
+       "Milk"
+      ]
+     },
+     {
+      "id": "scdk_6-n9XlB",
+      "prompt": "When is your shadow shortest?",
+      "answer": "At midday",
+      "wrong": [
+       "Early in the morning",
+       "Late in the afternoon",
+       "In the evening"
+      ]
+     },
+     {
+      "id": "1kdF7Rj8j96J",
+      "prompt": "What melts in your warm hand?",
+      "answer": "Chocolate",
+      "wrong": [
+       "A stone",
+       "A spoon",
+       "A pencil"
+      ]
+     },
+     {
+      "id": "zddQYlxwcZi7",
+      "prompt": "What rises from a pot of boiling water?",
+      "answer": "Steam",
+      "wrong": [
+       "Smoke",
+       "Sand",
+       "Snow"
+      ]
+     },
+     {
+      "id": "QsW5b2Lwpvgr",
+      "prompt": "Which of these was made by people?",
+      "answer": "A table",
+      "wrong": [
+       "A tree",
+       "A stone",
+       "A mountain"
+      ]
+     },
+     {
+      "id": "6jEQgkQrtzMU",
+      "prompt": "What is the heaviest?",
+      "answer": "A brick",
+      "wrong": [
+       "A feather",
+       "A sheet of paper",
+       "A balloon"
+      ]
+     },
+     {
+      "id": "G2ceOtZ_7c6P",
+      "prompt": "What do scales show you?",
+      "answer": "How heavy something is",
+      "wrong": [
+       "How warm it is",
+       "What time it is",
+       "What colour it is"
+      ]
+     },
+     {
+      "id": "DEgrubQZQrXX",
+      "prompt": "Which lake is the city of Zurich on?",
+      "answer": "Lake Zurich",
+      "wrong": [
+       "Lake Geneva",
+       "Lake Constance",
+       "Lake Lucerne"
+      ]
+     },
+     {
+      "id": "tG_l7wNlttAe",
+      "prompt": "What colours are the trams in Zurich?",
+      "answer": "Blue and white",
+      "wrong": [
+       "Red and yellow",
+       "Green and black",
+       "Pink and purple"
+      ]
+     },
+     {
+      "id": "T4cyvfD-tqLK",
+      "prompt": "What runs on rails through the streets of Zurich?",
+      "answer": "The tram",
+      "wrong": [
+       "The postbus",
+       "The boat",
+       "The taxi"
+      ]
+     },
+     {
+      "id": "TqSnJPqqIxsD",
+      "prompt": "Which birds often swim on Lake Zurich?",
+      "answer": "Swans",
+      "wrong": [
+       "Penguins",
+       "Parrots",
+       "Ostriches"
+      ]
+     },
+     {
+      "id": "HV90MTZeVd8e",
+      "prompt": "Where can you borrow books?",
+      "answer": "At the library",
+      "wrong": [
+       "At the chemist's",
+       "At the bakery",
+       "At the butcher's"
+      ]
+     },
+     {
+      "id": "QzPcocgEmIPy",
+      "prompt": "Where do you buy medicine?",
+      "answer": "At the chemist's",
+      "wrong": [
+       "At the bakery",
+       "At the butcher's",
+       "At the library"
+      ]
+     },
+     {
+      "id": "wfO12cfVyOWg",
+      "prompt": "Where can you send a parcel?",
+      "answer": "At the post office",
+      "wrong": [
+       "At the chemist's",
+       "At the bakery",
+       "At the cinema"
+      ]
+     },
+     {
+      "id": "pL22_ytiRKP0",
+      "prompt": "Which building often has a tower with bells?",
+      "answer": "The church",
+      "wrong": [
+       "The swimming pool",
+       "The kiosk",
+       "The garage"
+      ]
+     },
+     {
+      "id": "i0BFVSDnLB5H",
+      "prompt": "Where do you wait for the tram?",
+      "answer": "At the tram stop",
+      "wrong": [
+       "On the zebra crossing",
+       "On the rails",
+       "On the playground"
+      ]
+     },
+     {
+      "id": "PpVGMb-ortD7",
+      "prompt": "What is the biggest railway station in Zurich called?",
+      "answer": "Main station (Hauptbahnhof)",
+      "wrong": [
+       "Stadelhofen",
+       "Oerlikon",
+       "Hardbrücke"
+      ]
+     },
+     {
+      "id": "zKKKWoYtJT6G",
+      "prompt": "Where do you go swimming in summer?",
+      "answer": "To the outdoor pool",
+      "wrong": [
+       "To the library",
+       "To the chemist's",
+       "To the post office"
+      ]
+     },
+     {
+      "id": "V5ptMaNDlQIF",
+      "prompt": "What is there NOT in Zurich?",
+      "answer": "The sea",
+      "wrong": [
+       "A lake",
+       "A river",
+       "A forest"
+      ]
+     },
+     {
+      "id": "sJ2aVv-n1GjW",
+      "prompt": "What do people celebrate on New Year's Eve?",
+      "answer": "The end of the year",
+      "wrong": [
+       "The start of spring",
+       "The first day of school",
+       "The harvest"
+      ]
+     },
+     {
+      "id": "LauFvE235jAl",
+      "prompt": "On which day does the new year begin?",
+      "answer": "1 January",
+      "wrong": [
+       "1 August",
+       "24 December",
+       "1 March"
+      ]
+     },
+     {
+      "id": "SoljxKU1gvD_",
+      "prompt": "Which celebration is held every year just for you?",
+      "answer": "Your birthday",
+      "wrong": [
+       "Christmas",
+       "Easter",
+       "New Year's Eve"
+      ]
+     },
+     {
+      "id": "H2Iy_6RK--dx",
+      "prompt": "What do you often get on your birthday?",
+      "answer": "A cake with candles",
+      "wrong": [
+       "An Advent wreath",
+       "Easter eggs",
+       "A snowman"
+      ]
+     },
+     {
+      "id": "Bt3JpGB07wWt",
+      "prompt": "You are turning 7. How many candles are on the cake?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "8",
+       "10"
+      ]
+     },
+     {
+      "id": "n33_2gg640v6",
+      "prompt": "What do children carve in November for the lantern parade?",
+      "answer": "A turnip (Räbe)",
+      "wrong": [
+       "A banana",
+       "An apple",
+       "A tomato"
+      ]
+     },
+     {
+      "id": "apGpVNM9kDf_",
+      "prompt": "What is the bread shaped like a little man that people eat in December?",
+      "answer": "Grittibänz",
+      "wrong": [
+       "Croissant",
+       "Bread roll",
+       "Plaited loaf"
+      ]
+     },
+     {
+      "id": "0nDThnQcla3G",
+      "prompt": "On a Sunday in May people thank their mother. What is this day called?",
+      "answer": "Mother's Day",
+      "wrong": [
+       "Father's Day",
+       "Easter",
+       "New Year's Day"
+      ]
+     },
+     {
+      "id": "DpJZrWnirbTu",
+      "prompt": "In which season is Easter?",
+      "answer": "Spring",
+      "wrong": [
+       "Autumn",
+       "Winter",
+       "Summer"
+      ]
+     },
+     {
+      "id": "uFyhYQ3PRyeJ",
+      "prompt": "In which season is Christmas?",
+      "answer": "Winter",
+      "wrong": [
+       "Summer",
+       "Spring",
+       "Autumn"
+      ]
+     },
+     {
+      "id": "o3_oid5qIjdZ",
+      "prompt": "What do people hang on the Christmas tree?",
+      "answer": "Baubles",
+      "wrong": [
+       "Easter eggs",
+       "Confetti",
+       "Chestnuts"
+      ]
+     },
+     {
+      "id": "p2b_0OgIvC6Q",
+      "prompt": "What colour is the cross on the Swiss flag?",
+      "answer": "White",
+      "wrong": [
+       "Red",
+       "Yellow",
+       "Blue"
+      ]
+     },
+     {
+      "id": "P7is-TZLogkQ",
+      "prompt": "Who puts out a fire?",
+      "answer": "The fire brigade",
+      "wrong": [
+       "The post office",
+       "The baker",
+       "The hairdresser"
+      ]
+     },
+     {
+      "id": "dYoqrXFcWwIy",
+      "prompt": "Who cuts your hair?",
+      "answer": "The hairdresser",
+      "wrong": [
+       "The baker",
+       "The postman",
+       "The vet"
+      ]
+     },
+     {
+      "id": "E3HKeklWubv-",
+      "prompt": "Who brings the letters?",
+      "answer": "The postwoman",
+      "wrong": [
+       "The chimney sweep",
+       "The farmer",
+       "The cook"
+      ]
+     },
+     {
+      "id": "x9OsVl7cBTJq",
+      "prompt": "Who helps sick animals?",
+      "answer": "The vet",
+      "wrong": [
+       "The baker",
+       "The pilot",
+       "The hairdresser"
+      ]
+     },
+     {
+      "id": "Q46XqEn-7q92",
+      "prompt": "Who keeps cows and plants potatoes?",
+      "answer": "The farmer",
+      "wrong": [
+       "The pilot",
+       "The hairdresser",
+       "The chimney sweep"
+      ]
+     },
+     {
+      "id": "tceHR6WD4xC9",
+      "prompt": "Who drives a bus?",
+      "answer": "The bus driver",
+      "wrong": [
+       "The pilot",
+       "The ship's captain",
+       "The train driver"
+      ]
+     },
+     {
+      "id": "7NhW5qiLpN7C",
+      "prompt": "A stranger wants to take you along. What do you do?",
+      "answer": "Say no and walk away",
+      "wrong": [
+       "Go along",
+       "Get into the car",
+       "Take the sweets"
+      ]
+     },
+     {
+      "id": "mVUpOYFupj0V",
+      "prompt": "You smell smoke and there is a fire. What do you do?",
+      "answer": "Get out fast and get help",
+      "wrong": [
+       "Hide under the bed",
+       "Keep playing",
+       "Clean the window"
+      ]
+     },
+     {
+      "id": "cL2zHC1KDCHY",
+      "prompt": "What must children not play with?",
+      "answer": "Matches",
+      "wrong": [
+       "Building blocks",
+       "Balls",
+       "Puzzles"
+      ]
+     },
+     {
+      "id": "2o2jS499000-",
+      "prompt": "What is fair when playing?",
+      "answer": "Taking turns",
+      "wrong": [
+       "Always wanting to go first",
+       "Cheating",
+       "Laughing at others"
+      ]
+     },
+     {
+      "id": "FvZTDoqnHMv-",
+      "prompt": "You are quarrelling with another child. What helps?",
+      "answer": "Talking to each other",
+      "wrong": [
+       "Shouting loudly",
+       "Breaking things",
+       "Never talking again"
+      ]
+     },
+     {
+      "id": "KmKwd64Qph5j",
+      "prompt": "You broke something by accident. What do you do?",
+      "answer": "Say so and apologise",
+      "wrong": [
+       "Hide it",
+       "Run away",
+       "Blame someone else"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000,
+  "translations": {
+   "de": {
+    "title": "Mensch und Umwelt · 1. Klasse · Quiz 3",
+    "description": "60 Fragen für die 1. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.",
+    "levels": {
+     "mu-grade-1-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "O4dV93Bxd3sV": {
+      "prompt": "Wie heisst das Junge der Kuh?",
+      "answer": "Kalb",
+      "wrong": [
+       "Fohlen",
+       "Lamm",
+       "Ferkel"
+      ]
+     },
+     "5UH0FYfqDKZV": {
+      "prompt": "Wie heisst das Junge des Pferdes?",
+      "answer": "Fohlen",
+      "wrong": [
+       "Kalb",
+       "Küken",
+       "Welpe"
+      ]
+     },
+     "FUPdA4hWzcBD": {
+      "prompt": "Wie heisst das Junge des Huhns?",
+      "answer": "Küken",
+      "wrong": [
+       "Lamm",
+       "Fohlen",
+       "Ferkel"
+      ]
+     },
+     "x_ATPuwoF4ZJ": {
+      "prompt": "Wie heisst das Junge des Hundes?",
+      "answer": "Welpe",
+      "wrong": [
+       "Lamm",
+       "Ferkel",
+       "Küken"
+      ]
+     },
+     "pQjhYelJEpZ2": {
+      "prompt": "Wohin legt die Amsel ihre Eier?",
+      "answer": "in ein Nest",
+      "wrong": [
+       "in ein Loch im Boden",
+       "ins Wasser",
+       "in einen Bienenstock"
+      ]
+     },
+     "XYfGP5B0Bytd": {
+      "prompt": "Wo wohnt der Fuchs?",
+      "answer": "in einem Bau unter der Erde",
+      "wrong": [
+       "in einem Nest im Baum",
+       "in einem Teich",
+       "in einem Bienenstock"
+      ]
+     },
+     "o1xGyPxOLuEv": {
+      "prompt": "Wo schläft das Pferd auf dem Bauernhof?",
+      "answer": "im Stall",
+      "wrong": [
+       "im Nest",
+       "im Teich",
+       "im Hühnerhaus"
+      ]
+     },
+     "jxWg_kvA_YPu": {
+      "prompt": "Was baut eine Spinne?",
+      "answer": "ein Netz",
+      "wrong": [
+       "ein Nest aus Ästen",
+       "einen Damm",
+       "eine Höhle aus Schnee"
+      ]
+     },
+     "8zm2RWY1kFHR": {
+      "prompt": "Welches Tier gräbt Gänge unter der Wiese und macht Erdhügel?",
+      "answer": "Maulwurf",
+      "wrong": [
+       "Hase",
+       "Eichhörnchen",
+       "Igel"
+      ]
+     },
+     "o_a2XKR2fdCT": {
+      "prompt": "Welches Tier klettert sehr gut und baut sein Nest hoch im Baum?",
+      "answer": "Eichhörnchen",
+      "wrong": [
+       "Maulwurf",
+       "Schnecke",
+       "Hase"
+      ]
+     },
+     "EBamVIii67rI": {
+      "prompt": "Welches Haustier hat lange Ohren und frisst gern Rüebli?",
+      "answer": "Kaninchen",
+      "wrong": [
+       "Hund",
+       "Katze",
+       "Goldfisch"
+      ]
+     },
+     "079SzBA0DIHw": {
+      "prompt": "Welche kleinen Tiere wohnen zu Tausenden in einem Haufen im Wald?",
+      "answer": "Ameisen",
+      "wrong": [
+       "Igel",
+       "Frösche",
+       "Schnecken"
+      ]
+     },
+     "Eu3hiIxSrlfx": {
+      "prompt": "Was wird aus Wasser im Tiefkühler?",
+      "answer": "Eis",
+      "wrong": [
+       "Dampf",
+       "Milch",
+       "Sand"
+      ]
+     },
+     "qewYHwBvfGk3": {
+      "prompt": "Die Sonne scheint auf eine Pfütze. Wohin geht das Wasser?",
+      "answer": "in die Luft",
+      "wrong": [
+       "in die Sonne",
+       "zum Mond",
+       "in die Steine"
+      ]
+     },
+     "O8ETJ7rbLdXH": {
+      "prompt": "Wo trocknet nasse Wäsche am schnellsten?",
+      "answer": "draussen an Sonne und Wind",
+      "wrong": [
+       "im dunklen Keller",
+       "in einem Plastiksack",
+       "im Kühlschrank"
+      ]
+     },
+     "yKRjtTiQzUco": {
+      "prompt": "Was braucht ein Windrädchen, damit es sich dreht?",
+      "answer": "Wind",
+      "wrong": [
+       "Schnee",
+       "Dunkelheit",
+       "Sand"
+      ]
+     },
+     "2MhJ8ZCT2VU4": {
+      "prompt": "Woran siehst du, dass es windet?",
+      "answer": "Die Blätter bewegen sich",
+      "wrong": [
+       "Die Lampen brennen",
+       "Es ist dunkel",
+       "Die Uhr tickt"
+      ]
+     },
+     "gyEeC9v2ml9Z": {
+      "prompt": "Was ist in einem aufgeblasenen Ballon?",
+      "answer": "Luft",
+      "wrong": [
+       "Wasser",
+       "Sand",
+       "Milch"
+      ]
+     },
+     "scdk_6-n9XlB": {
+      "prompt": "Wann ist dein Schatten am kürzesten?",
+      "answer": "am Mittag",
+      "wrong": [
+       "früh am Morgen",
+       "am späten Nachmittag",
+       "am Abend"
+      ]
+     },
+     "1kdF7Rj8j96J": {
+      "prompt": "Was schmilzt in deiner warmen Hand?",
+      "answer": "Schokolade",
+      "wrong": [
+       "ein Stein",
+       "ein Löffel",
+       "ein Bleistift"
+      ]
+     },
+     "zddQYlxwcZi7": {
+      "prompt": "Was steigt aus einem Topf mit kochendem Wasser?",
+      "answer": "Dampf",
+      "wrong": [
+       "Rauch",
+       "Sand",
+       "Schnee"
+      ]
+     },
+     "QsW5b2Lwpvgr": {
+      "prompt": "Was haben Menschen gemacht?",
+      "answer": "einen Tisch",
+      "wrong": [
+       "einen Baum",
+       "einen Stein",
+       "einen Berg"
+      ]
+     },
+     "6jEQgkQrtzMU": {
+      "prompt": "Was ist am schwersten?",
+      "answer": "ein Backstein",
+      "wrong": [
+       "eine Feder",
+       "ein Blatt Papier",
+       "ein Luftballon"
+      ]
+     },
+     "G2ceOtZ_7c6P": {
+      "prompt": "Was zeigt dir eine Waage?",
+      "answer": "wie schwer etwas ist",
+      "wrong": [
+       "wie warm es ist",
+       "wie spät es ist",
+       "welche Farbe es hat"
+      ]
+     },
+     "DEgrubQZQrXX": {
+      "prompt": "An welchem See liegt die Stadt Zürich?",
+      "answer": "am Zürichsee",
+      "wrong": [
+       "am Genfersee",
+       "am Bodensee",
+       "am Vierwaldstättersee"
+      ]
+     },
+     "tG_l7wNlttAe": {
+      "prompt": "Welche Farben haben die Trams in Zürich?",
+      "answer": "blau und weiss",
+      "wrong": [
+       "rot und gelb",
+       "grün und schwarz",
+       "rosa und violett"
+      ]
+     },
+     "T4cyvfD-tqLK": {
+      "prompt": "Was fährt in der Stadt Zürich auf Schienen durch die Strassen?",
+      "answer": "das Tram",
+      "wrong": [
+       "das Postauto",
+       "das Schiff",
+       "das Taxi"
+      ]
+     },
+     "TqSnJPqqIxsD": {
+      "prompt": "Welche Vögel schwimmen oft auf dem Zürichsee?",
+      "answer": "Schwäne",
+      "wrong": [
+       "Pinguine",
+       "Papageien",
+       "Strausse"
+      ]
+     },
+     "HV90MTZeVd8e": {
+      "prompt": "Wo kann man Bücher ausleihen?",
+      "answer": "in der Bibliothek",
+      "wrong": [
+       "in der Apotheke",
+       "in der Bäckerei",
+       "in der Metzgerei"
+      ]
+     },
+     "QzPcocgEmIPy": {
+      "prompt": "Wo kauft man Medikamente?",
+      "answer": "in der Apotheke",
+      "wrong": [
+       "in der Bäckerei",
+       "in der Metzgerei",
+       "in der Bibliothek"
+      ]
+     },
+     "wfO12cfVyOWg": {
+      "prompt": "Wo kann man ein Paket aufgeben?",
+      "answer": "auf der Post",
+      "wrong": [
+       "in der Apotheke",
+       "in der Bäckerei",
+       "im Kino"
+      ]
+     },
+     "pL22_ytiRKP0": {
+      "prompt": "Welches Gebäude hat oft einen Turm mit Glocken?",
+      "answer": "die Kirche",
+      "wrong": [
+       "das Schwimmbad",
+       "der Kiosk",
+       "die Garage"
+      ]
+     },
+     "i0BFVSDnLB5H": {
+      "prompt": "Wo wartest du auf das Tram?",
+      "answer": "an der Haltestelle",
+      "wrong": [
+       "auf dem Fussgängerstreifen",
+       "auf den Schienen",
+       "auf dem Spielplatz"
+      ]
+     },
+     "PpVGMb-ortD7": {
+      "prompt": "Wie heisst der grösste Bahnhof in Zürich?",
+      "answer": "Hauptbahnhof",
+      "wrong": [
+       "Stadelhofen",
+       "Oerlikon",
+       "Hardbrücke"
+      ]
+     },
+     "zKKKWoYtJT6G": {
+      "prompt": "Wohin gehst du im Sommer zum Schwimmen?",
+      "answer": "in die Badi",
+      "wrong": [
+       "in die Bibliothek",
+       "in die Apotheke",
+       "auf die Post"
+      ]
+     },
+     "V5ptMaNDlQIF": {
+      "prompt": "Was gibt es in Zürich nicht?",
+      "answer": "das Meer",
+      "wrong": [
+       "einen See",
+       "einen Fluss",
+       "einen Wald"
+      ]
+     },
+     "sJ2aVv-n1GjW": {
+      "prompt": "Was feiert man an Silvester?",
+      "answer": "das Ende des Jahres",
+      "wrong": [
+       "den Frühlingsanfang",
+       "den Schulanfang",
+       "die Ernte"
+      ]
+     },
+     "LauFvE235jAl": {
+      "prompt": "An welchem Tag beginnt das neue Jahr?",
+      "answer": "am 1. Januar",
+      "wrong": [
+       "am 1. August",
+       "am 24. Dezember",
+       "am 1. März"
+      ]
+     },
+     "SoljxKU1gvD_": {
+      "prompt": "Welches Fest feiert man jedes Jahr nur für dich?",
+      "answer": "den Geburtstag",
+      "wrong": [
+       "Weihnachten",
+       "Ostern",
+       "Silvester"
+      ]
+     },
+     "H2Iy_6RK--dx": {
+      "prompt": "Was gibt es am Geburtstag oft?",
+      "answer": "einen Kuchen mit Kerzen",
+      "wrong": [
+       "einen Adventskranz",
+       "Ostereier",
+       "einen Schneemann"
+      ]
+     },
+     "Bt3JpGB07wWt": {
+      "prompt": "Du wirst 7. Wie viele Kerzen sind auf dem Kuchen?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "8",
+       "10"
+      ]
+     },
+     "n33_2gg640v6": {
+      "prompt": "Was schnitzen die Kinder im November für den Laternenumzug?",
+      "answer": "eine Räbe",
+      "wrong": [
+       "eine Banane",
+       "einen Apfel",
+       "eine Tomate"
+      ]
+     },
+     "apGpVNM9kDf_": {
+      "prompt": "Wie heisst das Brot in Form eines Männchens, das man im Dezember isst?",
+      "answer": "Grittibänz",
+      "wrong": [
+       "Gipfeli",
+       "Weggli",
+       "Zopf"
+      ]
+     },
+     "0nDThnQcla3G": {
+      "prompt": "Im Mai dankt man an einem Sonntag der Mutter. Wie heisst dieser Tag?",
+      "answer": "Muttertag",
+      "wrong": [
+       "Vatertag",
+       "Ostern",
+       "Neujahr"
+      ]
+     },
+     "DpJZrWnirbTu": {
+      "prompt": "In welcher Jahreszeit ist Ostern?",
+      "answer": "im Frühling",
+      "wrong": [
+       "im Herbst",
+       "im Winter",
+       "im Sommer"
+      ]
+     },
+     "uFyhYQ3PRyeJ": {
+      "prompt": "In welcher Jahreszeit ist Weihnachten?",
+      "answer": "im Winter",
+      "wrong": [
+       "im Sommer",
+       "im Frühling",
+       "im Herbst"
+      ]
+     },
+     "o3_oid5qIjdZ": {
+      "prompt": "Was hängt man an den Weihnachtsbaum?",
+      "answer": "Kugeln",
+      "wrong": [
+       "Ostereier",
+       "Konfetti",
+       "Kastanien"
+      ]
+     },
+     "p2b_0OgIvC6Q": {
+      "prompt": "Welche Farbe hat das Kreuz auf der Schweizer Fahne?",
+      "answer": "weiss",
+      "wrong": [
+       "rot",
+       "gelb",
+       "blau"
+      ]
+     },
+     "P7is-TZLogkQ": {
+      "prompt": "Wer löscht ein Feuer?",
+      "answer": "die Feuerwehr",
+      "wrong": [
+       "die Post",
+       "der Bäcker",
+       "der Coiffeur"
+      ]
+     },
+     "dYoqrXFcWwIy": {
+      "prompt": "Wer schneidet die Haare?",
+      "answer": "der Coiffeur",
+      "wrong": [
+       "die Bäckerin",
+       "der Pöstler",
+       "die Tierärztin"
+      ]
+     },
+     "E3HKeklWubv-": {
+      "prompt": "Wer bringt die Briefe?",
+      "answer": "die Pöstlerin",
+      "wrong": [
+       "die Kaminfegerin",
+       "die Bäuerin",
+       "die Köchin"
+      ]
+     },
+     "x9OsVl7cBTJq": {
+      "prompt": "Wer hilft kranken Tieren?",
+      "answer": "die Tierärztin",
+      "wrong": [
+       "die Bäckerin",
+       "der Pilot",
+       "der Coiffeur"
+      ]
+     },
+     "Q46XqEn-7q92": {
+      "prompt": "Wer hält Kühe und pflanzt Kartoffeln an?",
+      "answer": "die Bäuerin",
+      "wrong": [
+       "der Pilot",
+       "die Coiffeuse",
+       "der Kaminfeger"
+      ]
+     },
+     "tceHR6WD4xC9": {
+      "prompt": "Wer fährt einen Bus?",
+      "answer": "der Buschauffeur",
+      "wrong": [
+       "der Pilot",
+       "die Kapitänin",
+       "der Lokführer"
+      ]
+     },
+     "7NhW5qiLpN7C": {
+      "prompt": "Ein fremder Mensch will dich mitnehmen. Was machst du?",
+      "answer": "Nein sagen und weggehen",
+      "wrong": [
+       "mitgehen",
+       "ins Auto steigen",
+       "Süssigkeiten annehmen"
+      ]
+     },
+     "mVUpOYFupj0V": {
+      "prompt": "Du riechst Rauch, es brennt. Was machst du?",
+      "answer": "schnell hinaus und Hilfe holen",
+      "wrong": [
+       "dich unter dem Bett verstecken",
+       "weiterspielen",
+       "das Fenster putzen"
+      ]
+     },
+     "cL2zHC1KDCHY": {
+      "prompt": "Womit dürfen Kinder nicht spielen?",
+      "answer": "mit Streichhölzern",
+      "wrong": [
+       "mit Bauklötzen",
+       "mit Bällen",
+       "mit Puzzles"
+      ]
+     },
+     "2o2jS499000-": {
+      "prompt": "Was ist fair beim Spielen?",
+      "answer": "abwechseln",
+      "wrong": [
+       "immer zuerst sein wollen",
+       "schummeln",
+       "andere auslachen"
+      ]
+     },
+     "FvZTDoqnHMv-": {
+      "prompt": "Du hast Streit mit einem Kind. Was hilft?",
+      "answer": "miteinander reden",
+      "wrong": [
+       "laut schreien",
+       "Sachen kaputt machen",
+       "nie mehr reden"
+      ]
+     },
+     "KmKwd64Qph5j": {
+      "prompt": "Du hast aus Versehen etwas kaputt gemacht. Was tust du?",
+      "answer": "es sagen und dich entschuldigen",
+      "wrong": [
+       "es verstecken",
+       "weglaufen",
+       "einem anderen die Schuld geben"
+      ]
+     }
+    }
+   },
+   "fr": {
+    "title": "L'homme et l'environnement · 1re classe (3H) · Quiz 3",
+    "description": "60 questions pour la 1re classe (3H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring.",
+    "levels": {
+     "mu-grade-1-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "O4dV93Bxd3sV": {
+      "prompt": "Comment s'appelle le petit de la vache ?",
+      "answer": "Le veau",
+      "wrong": [
+       "Le poulain",
+       "L'agneau",
+       "Le porcelet"
+      ]
+     },
+     "5UH0FYfqDKZV": {
+      "prompt": "Comment s'appelle le petit du cheval ?",
+      "answer": "Le poulain",
+      "wrong": [
+       "Le veau",
+       "Le poussin",
+       "Le chiot"
+      ]
+     },
+     "FUPdA4hWzcBD": {
+      "prompt": "Comment s'appelle le petit de la poule ?",
+      "answer": "Le poussin",
+      "wrong": [
+       "L'agneau",
+       "Le poulain",
+       "Le porcelet"
+      ]
+     },
+     "x_ATPuwoF4ZJ": {
+      "prompt": "Comment s'appelle le petit du chien ?",
+      "answer": "Le chiot",
+      "wrong": [
+       "L'agneau",
+       "Le porcelet",
+       "Le poussin"
+      ]
+     },
+     "pQjhYelJEpZ2": {
+      "prompt": "Où le merle pond-il ses œufs ?",
+      "answer": "Dans un nid",
+      "wrong": [
+       "Dans un trou dans le sol",
+       "Dans l'eau",
+       "Dans une ruche"
+      ]
+     },
+     "XYfGP5B0Bytd": {
+      "prompt": "Où vit le renard ?",
+      "answer": "Dans un terrier sous la terre",
+      "wrong": [
+       "Dans un nid dans un arbre",
+       "Dans un étang",
+       "Dans une ruche"
+      ]
+     },
+     "o1xGyPxOLuEv": {
+      "prompt": "Où dort le cheval à la ferme ?",
+      "answer": "À l'écurie",
+      "wrong": [
+       "Dans un nid",
+       "Dans l'étang",
+       "Dans le poulailler"
+      ]
+     },
+     "jxWg_kvA_YPu": {
+      "prompt": "Que construit une araignée ?",
+      "answer": "Une toile",
+      "wrong": [
+       "Un nid de branches",
+       "Un barrage",
+       "Une grotte de neige"
+      ]
+     },
+     "8zm2RWY1kFHR": {
+      "prompt": "Quel animal creuse des galeries sous le pré et fait des taupinières ?",
+      "answer": "La taupe",
+      "wrong": [
+       "Le lièvre",
+       "L'écureuil",
+       "Le hérisson"
+      ]
+     },
+     "o_a2XKR2fdCT": {
+      "prompt": "Quel animal grimpe très bien et fait son nid en haut d'un arbre ?",
+      "answer": "L'écureuil",
+      "wrong": [
+       "La taupe",
+       "L'escargot",
+       "Le lièvre"
+      ]
+     },
+     "EBamVIii67rI": {
+      "prompt": "Quel animal de compagnie a de longues oreilles et aime les carottes ?",
+      "answer": "Le lapin",
+      "wrong": [
+       "Le chien",
+       "Le chat",
+       "Le poisson rouge"
+      ]
+     },
+     "079SzBA0DIHw": {
+      "prompt": "Quels petits animaux vivent par milliers dans une fourmilière en forêt ?",
+      "answer": "Les fourmis",
+      "wrong": [
+       "Les hérissons",
+       "Les grenouilles",
+       "Les escargots"
+      ]
+     },
+     "Eu3hiIxSrlfx": {
+      "prompt": "Que devient l'eau au congélateur ?",
+      "answer": "De la glace",
+      "wrong": [
+       "De la vapeur",
+       "Du lait",
+       "Du sable"
+      ]
+     },
+     "qewYHwBvfGk3": {
+      "prompt": "Le soleil brille sur une flaque. Où va l'eau ?",
+      "answer": "Dans l'air",
+      "wrong": [
+       "Dans le soleil",
+       "Sur la lune",
+       "Dans les pierres"
+      ]
+     },
+     "O8ETJ7rbLdXH": {
+      "prompt": "Où le linge mouillé sèche-t-il le plus vite ?",
+      "answer": "Dehors au soleil et au vent",
+      "wrong": [
+       "À la cave sombre",
+       "Dans un sac en plastique",
+       "Au frigo"
+      ]
+     },
+     "yKRjtTiQzUco": {
+      "prompt": "De quoi un moulin à vent en papier a-t-il besoin pour tourner ?",
+      "answer": "Du vent",
+      "wrong": [
+       "De la neige",
+       "De l'obscurité",
+       "Du sable"
+      ]
+     },
+     "2MhJ8ZCT2VU4": {
+      "prompt": "Comment vois-tu qu'il y a du vent ?",
+      "answer": "Les feuilles bougent",
+      "wrong": [
+       "Les lampes sont allumées",
+       "Il fait nuit",
+       "L'horloge fait tic-tac"
+      ]
+     },
+     "gyEeC9v2ml9Z": {
+      "prompt": "Qu'y a-t-il dans un ballon gonflé ?",
+      "answer": "De l'air",
+      "wrong": [
+       "De l'eau",
+       "Du sable",
+       "Du lait"
+      ]
+     },
+     "scdk_6-n9XlB": {
+      "prompt": "Quand ton ombre est-elle la plus courte ?",
+      "answer": "À midi",
+      "wrong": [
+       "Tôt le matin",
+       "Tard l'après-midi",
+       "Le soir"
+      ]
+     },
+     "1kdF7Rj8j96J": {
+      "prompt": "Qu'est-ce qui fond dans ta main chaude ?",
+      "answer": "Le chocolat",
+      "wrong": [
+       "Une pierre",
+       "Une cuillère",
+       "Un crayon"
+      ]
+     },
+     "zddQYlxwcZi7": {
+      "prompt": "Qu'est-ce qui monte d'une casserole d'eau bouillante ?",
+      "answer": "De la vapeur",
+      "wrong": [
+       "De la fumée",
+       "Du sable",
+       "De la neige"
+      ]
+     },
+     "QsW5b2Lwpvgr": {
+      "prompt": "Qu'est-ce qui a été fabriqué par les humains ?",
+      "answer": "Une table",
+      "wrong": [
+       "Un arbre",
+       "Une pierre",
+       "Une montagne"
+      ]
+     },
+     "6jEQgkQrtzMU": {
+      "prompt": "Qu'est-ce qui est le plus lourd ?",
+      "answer": "Une brique",
+      "wrong": [
+       "Une plume",
+       "Une feuille de papier",
+       "Un ballon de baudruche"
+      ]
+     },
+     "G2ceOtZ_7c6P": {
+      "prompt": "Que t'indique une balance ?",
+      "answer": "Le poids d'une chose",
+      "wrong": [
+       "Sa température",
+       "L'heure",
+       "Sa couleur"
+      ]
+     },
+     "DEgrubQZQrXX": {
+      "prompt": "Au bord de quel lac se trouve la ville de Zurich ?",
+      "answer": "Le lac de Zurich",
+      "wrong": [
+       "Le Léman",
+       "Le lac de Constance",
+       "Le lac des Quatre-Cantons"
+      ]
+     },
+     "tG_l7wNlttAe": {
+      "prompt": "De quelles couleurs sont les trams à Zurich ?",
+      "answer": "Bleu et blanc",
+      "wrong": [
+       "Rouge et jaune",
+       "Vert et noir",
+       "Rose et violet"
+      ]
+     },
+     "T4cyvfD-tqLK": {
+      "prompt": "Qu'est-ce qui roule sur des rails dans les rues de Zurich ?",
+      "answer": "Le tram",
+      "wrong": [
+       "Le car postal",
+       "Le bateau",
+       "Le taxi"
+      ]
+     },
+     "TqSnJPqqIxsD": {
+      "prompt": "Quels oiseaux nagent souvent sur le lac de Zurich ?",
+      "answer": "Les cygnes",
+      "wrong": [
+       "Les manchots",
+       "Les perroquets",
+       "Les autruches"
+      ]
+     },
+     "HV90MTZeVd8e": {
+      "prompt": "Où peut-on emprunter des livres ?",
+      "answer": "À la bibliothèque",
+      "wrong": [
+       "À la pharmacie",
+       "À la boulangerie",
+       "À la boucherie"
+      ]
+     },
+     "QzPcocgEmIPy": {
+      "prompt": "Où achète-t-on des médicaments ?",
+      "answer": "À la pharmacie",
+      "wrong": [
+       "À la boulangerie",
+       "À la boucherie",
+       "À la bibliothèque"
+      ]
+     },
+     "wfO12cfVyOWg": {
+      "prompt": "Où peut-on envoyer un colis ?",
+      "answer": "À la poste",
+      "wrong": [
+       "À la pharmacie",
+       "À la boulangerie",
+       "Au cinéma"
+      ]
+     },
+     "pL22_ytiRKP0": {
+      "prompt": "Quel bâtiment a souvent une tour avec des cloches ?",
+      "answer": "L'église",
+      "wrong": [
+       "La piscine",
+       "Le kiosque",
+       "Le garage"
+      ]
+     },
+     "i0BFVSDnLB5H": {
+      "prompt": "Où attends-tu le tram ?",
+      "answer": "À l'arrêt",
+      "wrong": [
+       "Sur le passage pour piétons",
+       "Sur les rails",
+       "Sur la place de jeux"
+      ]
+     },
+     "PpVGMb-ortD7": {
+      "prompt": "Comment s'appelle la plus grande gare de Zurich ?",
+      "answer": "La gare centrale (Hauptbahnhof)",
+      "wrong": [
+       "Stadelhofen",
+       "Oerlikon",
+       "Hardbrücke"
+      ]
+     },
+     "zKKKWoYtJT6G": {
+      "prompt": "Où vas-tu nager en été ?",
+      "answer": "À la piscine",
+      "wrong": [
+       "À la bibliothèque",
+       "À la pharmacie",
+       "À la poste"
+      ]
+     },
+     "V5ptMaNDlQIF": {
+      "prompt": "Qu'est-ce qu'il n'y a PAS à Zurich ?",
+      "answer": "La mer",
+      "wrong": [
+       "Un lac",
+       "Une rivière",
+       "Une forêt"
+      ]
+     },
+     "sJ2aVv-n1GjW": {
+      "prompt": "Que fête-t-on à la Saint-Sylvestre ?",
+      "answer": "La fin de l'année",
+      "wrong": [
+       "Le début du printemps",
+       "La rentrée scolaire",
+       "La récolte"
+      ]
+     },
+     "LauFvE235jAl": {
+      "prompt": "Quel jour commence la nouvelle année ?",
+      "answer": "Le 1er janvier",
+      "wrong": [
+       "Le 1er août",
+       "Le 24 décembre",
+       "Le 1er mars"
+      ]
+     },
+     "SoljxKU1gvD_": {
+      "prompt": "Quelle fête célèbre-t-on chaque année rien que pour toi ?",
+      "answer": "Ton anniversaire",
+      "wrong": [
+       "Noël",
+       "Pâques",
+       "La Saint-Sylvestre"
+      ]
+     },
+     "H2Iy_6RK--dx": {
+      "prompt": "Qu'y a-t-il souvent à un anniversaire ?",
+      "answer": "Un gâteau avec des bougies",
+      "wrong": [
+       "Une couronne de l'Avent",
+       "Des œufs de Pâques",
+       "Un bonhomme de neige"
+      ]
+     },
+     "Bt3JpGB07wWt": {
+      "prompt": "Tu as 7 ans aujourd'hui. Combien de bougies y a-t-il sur le gâteau ?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "8",
+       "10"
+      ]
+     },
+     "n33_2gg640v6": {
+      "prompt": "Que sculptent les enfants en novembre pour le cortège des lanternes ?",
+      "answer": "Une rave",
+      "wrong": [
+       "Une banane",
+       "Une pomme",
+       "Une tomate"
+      ]
+     },
+     "apGpVNM9kDf_": {
+      "prompt": "Comment s'appelle le pain en forme de bonhomme qu'on mange en décembre ?",
+      "answer": "Le bonhomme en pâte",
+      "wrong": [
+       "Le croissant",
+       "Le petit pain",
+       "La tresse"
+      ]
+     },
+     "0nDThnQcla3G": {
+      "prompt": "Un dimanche de mai, on remercie sa maman. Comment s'appelle ce jour ?",
+      "answer": "La fête des mères",
+      "wrong": [
+       "La fête des pères",
+       "Pâques",
+       "Le Nouvel An"
+      ]
+     },
+     "DpJZrWnirbTu": {
+      "prompt": "En quelle saison est Pâques ?",
+      "answer": "Au printemps",
+      "wrong": [
+       "En automne",
+       "En hiver",
+       "En été"
+      ]
+     },
+     "uFyhYQ3PRyeJ": {
+      "prompt": "En quelle saison est Noël ?",
+      "answer": "En hiver",
+      "wrong": [
+       "En été",
+       "Au printemps",
+       "En automne"
+      ]
+     },
+     "o3_oid5qIjdZ": {
+      "prompt": "Qu'accroche-t-on au sapin de Noël ?",
+      "answer": "Des boules",
+      "wrong": [
+       "Des œufs de Pâques",
+       "Des confettis",
+       "Des châtaignes"
+      ]
+     },
+     "p2b_0OgIvC6Q": {
+      "prompt": "De quelle couleur est la croix du drapeau suisse ?",
+      "answer": "Blanche",
+      "wrong": [
+       "Rouge",
+       "Jaune",
+       "Bleue"
+      ]
+     },
+     "P7is-TZLogkQ": {
+      "prompt": "Qui éteint un incendie ?",
+      "answer": "Les pompiers",
+      "wrong": [
+       "La poste",
+       "Le boulanger",
+       "Le coiffeur"
+      ]
+     },
+     "dYoqrXFcWwIy": {
+      "prompt": "Qui coupe les cheveux ?",
+      "answer": "Le coiffeur",
+      "wrong": [
+       "La boulangère",
+       "Le facteur",
+       "La vétérinaire"
+      ]
+     },
+     "E3HKeklWubv-": {
+      "prompt": "Qui apporte les lettres ?",
+      "answer": "La factrice",
+      "wrong": [
+       "La ramoneuse",
+       "L'agricultrice",
+       "La cuisinière"
+      ]
+     },
+     "x9OsVl7cBTJq": {
+      "prompt": "Qui soigne les animaux malades ?",
+      "answer": "La vétérinaire",
+      "wrong": [
+       "La boulangère",
+       "Le pilote",
+       "Le coiffeur"
+      ]
+     },
+     "Q46XqEn-7q92": {
+      "prompt": "Qui élève des vaches et plante des pommes de terre ?",
+      "answer": "L'agricultrice",
+      "wrong": [
+       "Le pilote",
+       "La coiffeuse",
+       "Le ramoneur"
+      ]
+     },
+     "tceHR6WD4xC9": {
+      "prompt": "Qui conduit un bus ?",
+      "answer": "Le chauffeur de bus",
+      "wrong": [
+       "Le pilote",
+       "La capitaine",
+       "Le conducteur de train"
+      ]
+     },
+     "7NhW5qiLpN7C": {
+      "prompt": "Un inconnu veut t'emmener. Que fais-tu ?",
+      "answer": "Je dis non et je m'en vais",
+      "wrong": [
+       "Je le suis",
+       "Je monte dans la voiture",
+       "J'accepte les bonbons"
+      ]
+     },
+     "mVUpOYFupj0V": {
+      "prompt": "Tu sens de la fumée, il y a le feu. Que fais-tu ?",
+      "answer": "Je sors vite et je vais chercher de l'aide",
+      "wrong": [
+       "Je me cache sous le lit",
+       "Je continue à jouer",
+       "Je nettoie la fenêtre"
+      ]
+     },
+     "cL2zHC1KDCHY": {
+      "prompt": "Avec quoi les enfants ne doivent-ils pas jouer ?",
+      "answer": "Avec des allumettes",
+      "wrong": [
+       "Avec des cubes",
+       "Avec des ballons",
+       "Avec des puzzles"
+      ]
+     },
+     "2o2jS499000-": {
+      "prompt": "Qu'est-ce qui est juste quand on joue ?",
+      "answer": "Chacun son tour",
+      "wrong": [
+       "Toujours vouloir être le premier",
+       "Tricher",
+       "Se moquer des autres"
+      ]
+     },
+     "FvZTDoqnHMv-": {
+      "prompt": "Tu te disputes avec un enfant. Qu'est-ce qui aide ?",
+      "answer": "Se parler",
+      "wrong": [
+       "Crier fort",
+       "Casser des choses",
+       "Ne plus jamais se parler"
+      ]
+     },
+     "KmKwd64Qph5j": {
+      "prompt": "Tu as cassé quelque chose sans le faire exprès. Que fais-tu ?",
+      "answer": "Je le dis et je m'excuse",
+      "wrong": [
+       "Je le cache",
+       "Je m'enfuis",
+       "J'accuse quelqu'un d'autre"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

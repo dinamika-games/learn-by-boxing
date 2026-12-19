@@ -1,0 +1,1723 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "mu-grade-1-1",
+  "title": "People and the environment · Grade 1 · Quiz 1",
+  "description": "60 questions for grade 1 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+  "lang": "en",
+  "levels": [
+   {
+    "id": "mu-grade-1-1-quiz",
+    "title": "Quiz 1",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "HaxD4ZyxNUZE",
+      "prompt": "What do we smell with?",
+      "answer": "Our nose",
+      "wrong": [
+       "Our ears",
+       "Our tongue",
+       "Our hands"
+      ]
+     },
+     {
+      "id": "WQXg0IGJ6Yy5",
+      "prompt": "What do we hear with?",
+      "answer": "Our ears",
+      "wrong": [
+       "Our eyes",
+       "Our nose",
+       "Our knees"
+      ]
+     },
+     {
+      "id": "1HCEIbLGZuq1",
+      "prompt": "What do we use to taste if something is sweet?",
+      "answer": "Our tongue",
+      "wrong": [
+       "Our ears",
+       "Our eyes",
+       "Our hair"
+      ]
+     },
+     {
+      "id": "c64kJn2O5voB",
+      "prompt": "How many fingers do you have on both hands together?",
+      "answer": "10",
+      "wrong": [
+       "5",
+       "8",
+       "12"
+      ]
+     },
+     {
+      "id": "i77p3qsV4Mb6",
+      "prompt": "How many toes do you have on one foot?",
+      "answer": "5",
+      "wrong": [
+       "4",
+       "6",
+       "10"
+      ]
+     },
+     {
+      "id": "plscJfSR4GYM",
+      "prompt": "What is between your head and your shoulders?",
+      "answer": "The neck",
+      "wrong": [
+       "The knee",
+       "The tummy",
+       "The foot"
+      ]
+     },
+     {
+      "id": "2_1T8eLyAweY",
+      "prompt": "Where is your elbow?",
+      "answer": "On your arm",
+      "wrong": [
+       "On your leg",
+       "On your head",
+       "On your foot"
+      ]
+     },
+     {
+      "id": "uvq6YxXEQ722",
+      "prompt": "Where is your heel?",
+      "answer": "On your foot",
+      "wrong": [
+       "On your hand",
+       "On your head",
+       "On your back"
+      ]
+     },
+     {
+      "id": "XK-WTGzOAT7L",
+      "prompt": "What tells you if the water is warm or cold?",
+      "answer": "Your skin",
+      "wrong": [
+       "Your ears",
+       "Your nose",
+       "Your hair"
+      ]
+     },
+     {
+      "id": "MF-iX1z4A8R-",
+      "prompt": "What tastes sweet?",
+      "answer": "Honey",
+      "wrong": [
+       "Lemon",
+       "Salt",
+       "Pickled gherkin"
+      ]
+     },
+     {
+      "id": "WEQVf4J8xcto",
+      "prompt": "What tastes sour?",
+      "answer": "Lemon",
+      "wrong": [
+       "Honey",
+       "Sugar",
+       "Banana"
+      ]
+     },
+     {
+      "id": "0W9aCQ5AyE-9",
+      "prompt": "What helps if you cannot see well?",
+      "answer": "Glasses",
+      "wrong": [
+       "A plaster",
+       "A hat",
+       "Earplugs"
+      ]
+     },
+     {
+      "id": "azfHHI17mxG7",
+      "prompt": "Which animal gives us milk?",
+      "answer": "Cow",
+      "wrong": [
+       "Hen",
+       "Pig",
+       "Dog"
+      ]
+     },
+     {
+      "id": "VjAlPQT3Hi_s",
+      "prompt": "Which animal lays eggs?",
+      "answer": "Hen",
+      "wrong": [
+       "Cow",
+       "Sheep",
+       "Goat"
+      ]
+     },
+     {
+      "id": "ns--l24e1jJ2",
+      "prompt": "How many legs does a dog have?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     {
+      "id": "MWq3a2qoZ98r",
+      "prompt": "How many legs does a bird have?",
+      "answer": "2",
+      "wrong": [
+       "4",
+       "6",
+       "0"
+      ]
+     },
+     {
+      "id": "r65ayqTHBTGJ",
+      "prompt": "Which animal carries its house on its back?",
+      "answer": "Snail",
+      "wrong": [
+       "Worm",
+       "Ant",
+       "Mouse"
+      ]
+     },
+     {
+      "id": "OjrY4ZQrCbdo",
+      "prompt": "What does a cow eat?",
+      "answer": "Grass",
+      "wrong": [
+       "Meat",
+       "Fish",
+       "Mice"
+      ]
+     },
+     {
+      "id": "FZhRP5CD4IuQ",
+      "prompt": "Which animal can fly?",
+      "answer": "Blackbird",
+      "wrong": [
+       "Cat",
+       "Hare",
+       "Hedgehog"
+      ]
+     },
+     {
+      "id": "a6mJLH8-m19m",
+      "prompt": "Which animal is a wild animal?",
+      "answer": "Fox",
+      "wrong": [
+       "Cow",
+       "Dog",
+       "Hen"
+      ]
+     },
+     {
+      "id": "oMP9eGB2e8Gp",
+      "prompt": "What does a fish swim with?",
+      "answer": "Fins",
+      "wrong": [
+       "Wings",
+       "Hooves",
+       "Paws"
+      ]
+     },
+     {
+      "id": "K1RPvaKgt_lU",
+      "prompt": "Which animal has spines?",
+      "answer": "Hedgehog",
+      "wrong": [
+       "Cat",
+       "Cow",
+       "Duck"
+      ]
+     },
+     {
+      "id": "L6jweBYS8PN-",
+      "prompt": "Which animal gives us wool?",
+      "answer": "Sheep",
+      "wrong": [
+       "Pig",
+       "Hen",
+       "Cow"
+      ]
+     },
+     {
+      "id": "Mm0dipjJQzP9",
+      "prompt": "Where do the beekeeper's bees live?",
+      "answer": "In a beehive",
+      "wrong": [
+       "In a stable",
+       "In a pond",
+       "In a hen house"
+      ]
+     },
+     {
+      "id": "0tzuQM3vuZve",
+      "prompt": "How many seasons do we have?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "12"
+      ]
+     },
+     {
+      "id": "j6fQZRZiCete",
+      "prompt": "When do the leaves fall from the trees?",
+      "answer": "In autumn",
+      "wrong": [
+       "In spring",
+       "In summer",
+       "At Easter"
+      ]
+     },
+     {
+      "id": "uTf3fIdxMDGi",
+      "prompt": "Which season is the warmest?",
+      "answer": "Summer",
+      "wrong": [
+       "Winter",
+       "Autumn",
+       "Spring"
+      ]
+     },
+     {
+      "id": "EAX2LcDM5-nn",
+      "prompt": "Which flower is one of the first to bloom, sometimes still in the snow?",
+      "answer": "Snowdrop",
+      "wrong": [
+       "Sunflower",
+       "Rose",
+       "Poinsettia"
+      ]
+     },
+     {
+      "id": "8-aBjUWQGb1W",
+      "prompt": "What falls from the sky when it is very cold?",
+      "answer": "Snow",
+      "wrong": [
+       "Leaves",
+       "Sand",
+       "Blossoms"
+      ]
+     },
+     {
+      "id": "GF6Xw7EtXqhJ",
+      "prompt": "What do you need when it rains?",
+      "answer": "An umbrella",
+      "wrong": [
+       "Sunglasses",
+       "Swimming trunks",
+       "A sledge"
+      ]
+     },
+     {
+      "id": "F_YjbNquSo7I",
+      "prompt": "What do you build a snowman from?",
+      "answer": "Snow",
+      "wrong": [
+       "Sand",
+       "Soil",
+       "Cotton wool"
+      ]
+     },
+     {
+      "id": "yDTonbOIiGMg",
+      "prompt": "What is the loud bang in a thunderstorm called?",
+      "answer": "Thunder",
+      "wrong": [
+       "Lightning",
+       "Hail",
+       "Fog"
+      ]
+     },
+     {
+      "id": "vLrEsm53dPje",
+      "prompt": "What is hail?",
+      "answer": "Balls of ice from the clouds",
+      "wrong": [
+       "Warm rain",
+       "Strong wind",
+       "Thick fog"
+      ]
+     },
+     {
+      "id": "ZSwVc7nyuxPo",
+      "prompt": "What keeps your hands warm in winter?",
+      "answer": "Gloves",
+      "wrong": [
+       "Sandals",
+       "Swimming trunks",
+       "A sun hat"
+      ]
+     },
+     {
+      "id": "woo_C-uIe9Re",
+      "prompt": "When does a puddle freeze to ice?",
+      "answer": "When it is very cold",
+      "wrong": [
+       "When it is very hot",
+       "When it rains",
+       "When the flowers bloom"
+      ]
+     },
+     {
+      "id": "_udKDAsAQnoo",
+      "prompt": "In which season do you go sledging?",
+      "answer": "Winter",
+      "wrong": [
+       "Summer",
+       "Autumn",
+       "Spring"
+      ]
+     },
+     {
+      "id": "jNdbWghPuaIz",
+      "prompt": "At which colour of the pedestrian light may you walk?",
+      "answer": "Green",
+      "wrong": [
+       "Red",
+       "Yellow",
+       "Blue"
+      ]
+     },
+     {
+      "id": "o74gbwYkLPut",
+      "prompt": "What do you do before you cross the road?",
+      "answer": "Stop and look",
+      "wrong": [
+       "Run fast",
+       "Walk backwards",
+       "Close your eyes"
+      ]
+     },
+     {
+      "id": "2hSPiJ4ldmmq",
+      "prompt": "Where is it safest to cross the road?",
+      "answer": "On the zebra crossing",
+      "wrong": [
+       "Between parked cars",
+       "On a bend",
+       "Behind a bus"
+      ]
+     },
+     {
+      "id": "zAfMO1sjzU0w",
+      "prompt": "What colour is a zebra crossing in Switzerland?",
+      "answer": "Yellow",
+      "wrong": [
+       "White",
+       "Red",
+       "Blue"
+      ]
+     },
+     {
+      "id": "QHDDCxawt7qs",
+      "prompt": "Where do you walk next to the road?",
+      "answer": "On the pavement",
+      "wrong": [
+       "On the roadway",
+       "On the tram rails",
+       "In the cycle lane"
+      ]
+     },
+     {
+      "id": "-kLflCd3eAqw",
+      "prompt": "What protects your head when you ride a bike?",
+      "answer": "A bike helmet",
+      "wrong": [
+       "A woolly hat",
+       "Sunglasses",
+       "A scarf"
+      ]
+     },
+     {
+      "id": "_7OKJeVZgCTf",
+      "prompt": "What helps drivers see you in the dark?",
+      "answer": "Reflective strips",
+      "wrong": [
+       "Dark clothes",
+       "An umbrella",
+       "A big hat"
+      ]
+     },
+     {
+      "id": "_FrhFToMwXDs",
+      "prompt": "Who helps children cross the road in some places?",
+      "answer": "The school crossing patrol",
+      "wrong": [
+       "The postal workers",
+       "The bakers",
+       "The chimney sweeps"
+      ]
+     },
+     {
+      "id": "LL1DU7KstVrQ",
+      "prompt": "How many corners does a stop sign have?",
+      "answer": "8",
+      "wrong": [
+       "3",
+       "4",
+       "6"
+      ]
+     },
+     {
+      "id": "9bbZyPSioi2F",
+      "prompt": "Where is it safe to play ball?",
+      "answer": "On the playground",
+      "wrong": [
+       "On the road",
+       "In the car park",
+       "On the pavement"
+      ]
+     },
+     {
+      "id": "kq_Ka9M8yrGr",
+      "prompt": "How does a child ride in a car?",
+      "answer": "In a child seat, buckled up",
+      "wrong": [
+       "On someone's lap",
+       "In the boot",
+       "Standing between the seats"
+      ]
+     },
+     {
+      "id": "JoNmoDGQRYnp",
+      "prompt": "What does a blue flashing light with a siren mean?",
+      "answer": "An emergency vehicle is coming",
+      "wrong": [
+       "A party is starting",
+       "School is over",
+       "An ice cream van is coming"
+      ]
+     },
+     {
+      "id": "45_acIAgaduo",
+      "prompt": "Which fruit is yellow and curved?",
+      "answer": "Banana",
+      "wrong": [
+       "Apple",
+       "Cherry",
+       "Grape"
+      ]
+     },
+     {
+      "id": "PyQvFNY0tMcU",
+      "prompt": "What are chips (French fries) made from?",
+      "answer": "Potatoes",
+      "wrong": [
+       "Apples",
+       "Rice",
+       "Carrots"
+      ]
+     },
+     {
+      "id": "ai5-waizPz12",
+      "prompt": "What is cheese made from?",
+      "answer": "Milk",
+      "wrong": [
+       "Flour",
+       "Sugar",
+       "Apples"
+      ]
+     },
+     {
+      "id": "I9ENJsu0Rv32",
+      "prompt": "What is bread baked from?",
+      "answer": "Flour",
+      "wrong": [
+       "Cheese",
+       "Meat",
+       "Lettuce"
+      ]
+     },
+     {
+      "id": "aw3jQLhEbZOV",
+      "prompt": "Which of these is a vegetable?",
+      "answer": "Leek",
+      "wrong": [
+       "Apple",
+       "Pear",
+       "Cherry"
+      ]
+     },
+     {
+      "id": "6PIIGfmMsXW3",
+      "prompt": "What do people celebrate on 24 and 25 December?",
+      "answer": "Christmas",
+      "wrong": [
+       "Easter",
+       "Carnival",
+       "1 August"
+      ]
+     },
+     {
+      "id": "VyfdAAgSe5dg",
+      "prompt": "What do children look for at Easter?",
+      "answer": "Easter eggs",
+      "wrong": [
+       "Fir cones",
+       "Chestnuts",
+       "Snowballs"
+      ]
+     },
+     {
+      "id": "uhM2unw9jmP7",
+      "prompt": "When do many children dress up and wear masks?",
+      "answer": "At carnival",
+      "wrong": [
+       "At Christmas",
+       "At Easter",
+       "At New Year"
+      ]
+     },
+     {
+      "id": "gRk3OrNjhsNi",
+      "prompt": "Who visits the children on 6 December?",
+      "answer": "Saint Nicholas (Samichlaus)",
+      "wrong": [
+       "The Easter Bunny",
+       "The Tooth Fairy",
+       "The snowman"
+      ]
+     },
+     {
+      "id": "_-ZXXtN64k0b",
+      "prompt": "What does Saint Nicholas often bring?",
+      "answer": "Nuts, tangerines and gingerbread",
+      "wrong": [
+       "Easter eggs",
+       "Pumpkins",
+       "Ice cream"
+      ]
+     },
+     {
+      "id": "C9wQDUNaGr8U",
+      "prompt": "How many candles does an Advent wreath have?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "10",
+       "24"
+      ]
+     },
+     {
+      "id": "b8NBVxjxx462",
+      "prompt": "What do children do on the evening of 1 August?",
+      "answer": "Light paper lanterns",
+      "wrong": [
+       "Look for Easter eggs",
+       "Go sledging",
+       "Carve turnips"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000,
+  "translations": {
+   "de": {
+    "title": "Mensch und Umwelt · 1. Klasse · Quiz 1",
+    "description": "60 Fragen für die 1. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.",
+    "levels": {
+     "mu-grade-1-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "HaxD4ZyxNUZE": {
+      "prompt": "Womit riechen wir?",
+      "answer": "mit der Nase",
+      "wrong": [
+       "mit den Ohren",
+       "mit der Zunge",
+       "mit den Händen"
+      ]
+     },
+     "WQXg0IGJ6Yy5": {
+      "prompt": "Womit hören wir?",
+      "answer": "mit den Ohren",
+      "wrong": [
+       "mit den Augen",
+       "mit der Nase",
+       "mit den Knien"
+      ]
+     },
+     "1HCEIbLGZuq1": {
+      "prompt": "Womit schmecken wir, ob etwas süss ist?",
+      "answer": "mit der Zunge",
+      "wrong": [
+       "mit den Ohren",
+       "mit den Augen",
+       "mit den Haaren"
+      ]
+     },
+     "c64kJn2O5voB": {
+      "prompt": "Wie viele Finger hast du an beiden Händen zusammen?",
+      "answer": "10",
+      "wrong": [
+       "5",
+       "8",
+       "12"
+      ]
+     },
+     "i77p3qsV4Mb6": {
+      "prompt": "Wie viele Zehen hast du an einem Fuss?",
+      "answer": "5",
+      "wrong": [
+       "4",
+       "6",
+       "10"
+      ]
+     },
+     "plscJfSR4GYM": {
+      "prompt": "Was ist zwischen dem Kopf und den Schultern?",
+      "answer": "der Hals",
+      "wrong": [
+       "das Knie",
+       "der Bauch",
+       "der Fuss"
+      ]
+     },
+     "2_1T8eLyAweY": {
+      "prompt": "Wo ist dein Ellbogen?",
+      "answer": "am Arm",
+      "wrong": [
+       "am Bein",
+       "am Kopf",
+       "am Fuss"
+      ]
+     },
+     "uvq6YxXEQ722": {
+      "prompt": "Wo ist deine Ferse?",
+      "answer": "am Fuss",
+      "wrong": [
+       "an der Hand",
+       "am Kopf",
+       "am Rücken"
+      ]
+     },
+     "XK-WTGzOAT7L": {
+      "prompt": "Womit spürst du, ob das Wasser warm oder kalt ist?",
+      "answer": "mit der Haut",
+      "wrong": [
+       "mit den Ohren",
+       "mit der Nase",
+       "mit den Haaren"
+      ]
+     },
+     "MF-iX1z4A8R-": {
+      "prompt": "Was schmeckt süss?",
+      "answer": "Honig",
+      "wrong": [
+       "Zitrone",
+       "Salz",
+       "Essiggurke"
+      ]
+     },
+     "WEQVf4J8xcto": {
+      "prompt": "Was schmeckt sauer?",
+      "answer": "Zitrone",
+      "wrong": [
+       "Honig",
+       "Zucker",
+       "Banane"
+      ]
+     },
+     "0W9aCQ5AyE-9": {
+      "prompt": "Was hilft, wenn man schlecht sieht?",
+      "answer": "eine Brille",
+      "wrong": [
+       "ein Pflaster",
+       "ein Hut",
+       "Ohrstöpsel"
+      ]
+     },
+     "azfHHI17mxG7": {
+      "prompt": "Welches Tier gibt uns Milch?",
+      "answer": "Kuh",
+      "wrong": [
+       "Huhn",
+       "Schwein",
+       "Hund"
+      ]
+     },
+     "VjAlPQT3Hi_s": {
+      "prompt": "Welches Tier legt Eier?",
+      "answer": "Huhn",
+      "wrong": [
+       "Kuh",
+       "Schaf",
+       "Ziege"
+      ]
+     },
+     "ns--l24e1jJ2": {
+      "prompt": "Wie viele Beine hat ein Hund?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     "MWq3a2qoZ98r": {
+      "prompt": "Wie viele Beine hat ein Vogel?",
+      "answer": "2",
+      "wrong": [
+       "4",
+       "6",
+       "0"
+      ]
+     },
+     "r65ayqTHBTGJ": {
+      "prompt": "Welches Tier trägt sein Haus auf dem Rücken?",
+      "answer": "Schnecke",
+      "wrong": [
+       "Wurm",
+       "Ameise",
+       "Maus"
+      ]
+     },
+     "OjrY4ZQrCbdo": {
+      "prompt": "Was frisst eine Kuh?",
+      "answer": "Gras",
+      "wrong": [
+       "Fleisch",
+       "Fische",
+       "Mäuse"
+      ]
+     },
+     "FZhRP5CD4IuQ": {
+      "prompt": "Welches Tier kann fliegen?",
+      "answer": "Amsel",
+      "wrong": [
+       "Katze",
+       "Hase",
+       "Igel"
+      ]
+     },
+     "a6mJLH8-m19m": {
+      "prompt": "Welches Tier ist ein Wildtier?",
+      "answer": "Fuchs",
+      "wrong": [
+       "Kuh",
+       "Hund",
+       "Huhn"
+      ]
+     },
+     "oMP9eGB2e8Gp": {
+      "prompt": "Womit schwimmt ein Fisch?",
+      "answer": "mit Flossen",
+      "wrong": [
+       "mit Flügeln",
+       "mit Hufen",
+       "mit Pfoten"
+      ]
+     },
+     "K1RPvaKgt_lU": {
+      "prompt": "Welches Tier hat Stacheln?",
+      "answer": "Igel",
+      "wrong": [
+       "Katze",
+       "Kuh",
+       "Ente"
+      ]
+     },
+     "L6jweBYS8PN-": {
+      "prompt": "Welches Tier gibt uns Wolle?",
+      "answer": "Schaf",
+      "wrong": [
+       "Schwein",
+       "Huhn",
+       "Kuh"
+      ]
+     },
+     "Mm0dipjJQzP9": {
+      "prompt": "Wo wohnen die Bienen der Imkerin?",
+      "answer": "im Bienenstock",
+      "wrong": [
+       "im Stall",
+       "im Teich",
+       "im Hühnerhaus"
+      ]
+     },
+     "0tzuQM3vuZve": {
+      "prompt": "Wie viele Jahreszeiten gibt es bei uns?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "12"
+      ]
+     },
+     "j6fQZRZiCete": {
+      "prompt": "Wann fallen die Blätter von den Bäumen?",
+      "answer": "im Herbst",
+      "wrong": [
+       "im Frühling",
+       "im Sommer",
+       "an Ostern"
+      ]
+     },
+     "uTf3fIdxMDGi": {
+      "prompt": "In welcher Jahreszeit ist es am wärmsten?",
+      "answer": "Sommer",
+      "wrong": [
+       "Winter",
+       "Herbst",
+       "Frühling"
+      ]
+     },
+     "EAX2LcDM5-nn": {
+      "prompt": "Welche Blume blüht als eine der ersten, manchmal noch im Schnee?",
+      "answer": "Schneeglöckchen",
+      "wrong": [
+       "Sonnenblume",
+       "Rose",
+       "Weihnachtsstern"
+      ]
+     },
+     "8-aBjUWQGb1W": {
+      "prompt": "Was fällt vom Himmel, wenn es sehr kalt ist?",
+      "answer": "Schnee",
+      "wrong": [
+       "Blätter",
+       "Sand",
+       "Blüten"
+      ]
+     },
+     "GF6Xw7EtXqhJ": {
+      "prompt": "Was brauchst du, wenn es regnet?",
+      "answer": "einen Regenschirm",
+      "wrong": [
+       "eine Sonnenbrille",
+       "eine Badehose",
+       "einen Schlitten"
+      ]
+     },
+     "F_YjbNquSo7I": {
+      "prompt": "Woraus baut man einen Schneemann?",
+      "answer": "aus Schnee",
+      "wrong": [
+       "aus Sand",
+       "aus Erde",
+       "aus Watte"
+      ]
+     },
+     "yDTonbOIiGMg": {
+      "prompt": "Wie heisst das laute Krachen bei einem Gewitter?",
+      "answer": "Donner",
+      "wrong": [
+       "Blitz",
+       "Hagel",
+       "Nebel"
+      ]
+     },
+     "vLrEsm53dPje": {
+      "prompt": "Was ist Hagel?",
+      "answer": "Eiskörner aus den Wolken",
+      "wrong": [
+       "warmer Regen",
+       "starker Wind",
+       "dichter Nebel"
+      ]
+     },
+     "ZSwVc7nyuxPo": {
+      "prompt": "Was hält im Winter deine Hände warm?",
+      "answer": "Handschuhe",
+      "wrong": [
+       "Sandalen",
+       "eine Badehose",
+       "ein Sonnenhut"
+      ]
+     },
+     "woo_C-uIe9Re": {
+      "prompt": "Wann friert eine Pfütze zu Eis?",
+      "answer": "wenn es sehr kalt ist",
+      "wrong": [
+       "wenn es sehr heiss ist",
+       "wenn es regnet",
+       "wenn die Blumen blühen"
+      ]
+     },
+     "_udKDAsAQnoo": {
+      "prompt": "In welcher Jahreszeit fährt man Schlitten?",
+      "answer": "Winter",
+      "wrong": [
+       "Sommer",
+       "Herbst",
+       "Frühling"
+      ]
+     },
+     "jNdbWghPuaIz": {
+      "prompt": "Bei welcher Farbe der Fussgängerampel darfst du gehen?",
+      "answer": "grün",
+      "wrong": [
+       "rot",
+       "gelb",
+       "blau"
+      ]
+     },
+     "o74gbwYkLPut": {
+      "prompt": "Was machst du, bevor du über die Strasse gehst?",
+      "answer": "anhalten und schauen",
+      "wrong": [
+       "schnell rennen",
+       "rückwärts gehen",
+       "die Augen zumachen"
+      ]
+     },
+     "2hSPiJ4ldmmq": {
+      "prompt": "Wo gehst du am sichersten über die Strasse?",
+      "answer": "auf dem Fussgängerstreifen",
+      "wrong": [
+       "zwischen parkierten Autos",
+       "in einer Kurve",
+       "hinter einem Bus"
+      ]
+     },
+     "zAfMO1sjzU0w": {
+      "prompt": "Welche Farbe hat der Fussgängerstreifen in der Schweiz?",
+      "answer": "gelb",
+      "wrong": [
+       "weiss",
+       "rot",
+       "blau"
+      ]
+     },
+     "QHDDCxawt7qs": {
+      "prompt": "Wo gehst du zu Fuss neben der Strasse?",
+      "answer": "auf dem Trottoir",
+      "wrong": [
+       "auf der Fahrbahn",
+       "auf den Tramschienen",
+       "auf dem Velostreifen"
+      ]
+     },
+     "-kLflCd3eAqw": {
+      "prompt": "Was schützt deinen Kopf beim Velofahren?",
+      "answer": "ein Velohelm",
+      "wrong": [
+       "eine Mütze",
+       "eine Sonnenbrille",
+       "ein Schal"
+      ]
+     },
+     "_7OKJeVZgCTf": {
+      "prompt": "Was hilft, damit dich Autofahrer im Dunkeln sehen?",
+      "answer": "Leuchtstreifen",
+      "wrong": [
+       "dunkle Kleider",
+       "ein Regenschirm",
+       "eine grosse Mütze"
+      ]
+     },
+     "_FrhFToMwXDs": {
+      "prompt": "Wer hilft an manchen Orten den Kindern über die Strasse?",
+      "answer": "die Verkehrslotsen",
+      "wrong": [
+       "die Pöstler",
+       "die Bäcker",
+       "die Kaminfeger"
+      ]
+     },
+     "LL1DU7KstVrQ": {
+      "prompt": "Wie viele Ecken hat ein Stoppschild?",
+      "answer": "8",
+      "wrong": [
+       "3",
+       "4",
+       "6"
+      ]
+     },
+     "9bbZyPSioi2F": {
+      "prompt": "Wo spielst du sicher Ball?",
+      "answer": "auf dem Spielplatz",
+      "wrong": [
+       "auf der Strasse",
+       "auf dem Parkplatz",
+       "auf dem Trottoir"
+      ]
+     },
+     "kq_Ka9M8yrGr": {
+      "prompt": "Wie fährt ein Kind im Auto mit?",
+      "answer": "im Kindersitz, angeschnallt",
+      "wrong": [
+       "auf dem Schoss",
+       "im Kofferraum",
+       "stehend zwischen den Sitzen"
+      ]
+     },
+     "JoNmoDGQRYnp": {
+      "prompt": "Was bedeutet ein Blaulicht mit Sirene?",
+      "answer": "Ein Notfallauto kommt",
+      "wrong": [
+       "Ein Fest beginnt",
+       "Die Schule ist aus",
+       "Ein Glacewagen kommt"
+      ]
+     },
+     "45_acIAgaduo": {
+      "prompt": "Welche Frucht ist gelb und krumm?",
+      "answer": "Banane",
+      "wrong": [
+       "Apfel",
+       "Kirsche",
+       "Traube"
+      ]
+     },
+     "PyQvFNY0tMcU": {
+      "prompt": "Woraus macht man Pommes frites?",
+      "answer": "aus Kartoffeln",
+      "wrong": [
+       "aus Äpfeln",
+       "aus Reis",
+       "aus Karotten"
+      ]
+     },
+     "ai5-waizPz12": {
+      "prompt": "Woraus wird Käse gemacht?",
+      "answer": "aus Milch",
+      "wrong": [
+       "aus Mehl",
+       "aus Zucker",
+       "aus Äpfeln"
+      ]
+     },
+     "I9ENJsu0Rv32": {
+      "prompt": "Woraus wird Brot gebacken?",
+      "answer": "aus Mehl",
+      "wrong": [
+       "aus Käse",
+       "aus Fleisch",
+       "aus Salat"
+      ]
+     },
+     "aw3jQLhEbZOV": {
+      "prompt": "Was davon ist ein Gemüse?",
+      "answer": "Lauch",
+      "wrong": [
+       "Apfel",
+       "Birne",
+       "Kirsche"
+      ]
+     },
+     "6PIIGfmMsXW3": {
+      "prompt": "Was feiert man am 24. und 25. Dezember?",
+      "answer": "Weihnachten",
+      "wrong": [
+       "Ostern",
+       "Fasnacht",
+       "den 1. August"
+      ]
+     },
+     "VyfdAAgSe5dg": {
+      "prompt": "Was suchen Kinder an Ostern?",
+      "answer": "Ostereier",
+      "wrong": [
+       "Tannzapfen",
+       "Kastanien",
+       "Schneebälle"
+      ]
+     },
+     "uhM2unw9jmP7": {
+      "prompt": "Wann verkleiden sich viele Kinder und tragen Masken?",
+      "answer": "an der Fasnacht",
+      "wrong": [
+       "an Weihnachten",
+       "an Ostern",
+       "an Neujahr"
+      ]
+     },
+     "gRk3OrNjhsNi": {
+      "prompt": "Wer besucht die Kinder am 6. Dezember?",
+      "answer": "der Samichlaus",
+      "wrong": [
+       "der Osterhase",
+       "die Zahnfee",
+       "der Schneemann"
+      ]
+     },
+     "_-ZXXtN64k0b": {
+      "prompt": "Was bringt der Samichlaus oft mit?",
+      "answer": "Nüsse, Mandarinen und Lebkuchen",
+      "wrong": [
+       "Ostereier",
+       "Kürbisse",
+       "Glace"
+      ]
+     },
+     "C9wQDUNaGr8U": {
+      "prompt": "Wie viele Kerzen hat ein Adventskranz?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "10",
+       "24"
+      ]
+     },
+     "b8NBVxjxx462": {
+      "prompt": "Was machen Kinder am Abend des 1. August?",
+      "answer": "Lampions anzünden",
+      "wrong": [
+       "Ostereier suchen",
+       "Schlitten fahren",
+       "Räben schnitzen"
+      ]
+     }
+    }
+   },
+   "fr": {
+    "title": "L'homme et l'environnement · 1re classe (3H) · Quiz 1",
+    "description": "60 questions pour la 1re classe (3H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring.",
+    "levels": {
+     "mu-grade-1-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "HaxD4ZyxNUZE": {
+      "prompt": "Avec quoi sentons-nous les odeurs ?",
+      "answer": "Avec le nez",
+      "wrong": [
+       "Avec les oreilles",
+       "Avec la langue",
+       "Avec les mains"
+      ]
+     },
+     "WQXg0IGJ6Yy5": {
+      "prompt": "Avec quoi entendons-nous ?",
+      "answer": "Avec les oreilles",
+      "wrong": [
+       "Avec les yeux",
+       "Avec le nez",
+       "Avec les genoux"
+      ]
+     },
+     "1HCEIbLGZuq1": {
+      "prompt": "Avec quoi goûtons-nous si une chose est sucrée ?",
+      "answer": "Avec la langue",
+      "wrong": [
+       "Avec les oreilles",
+       "Avec les yeux",
+       "Avec les cheveux"
+      ]
+     },
+     "c64kJn2O5voB": {
+      "prompt": "Combien de doigts as-tu sur tes deux mains ensemble ?",
+      "answer": "10",
+      "wrong": [
+       "5",
+       "8",
+       "12"
+      ]
+     },
+     "i77p3qsV4Mb6": {
+      "prompt": "Combien d'orteils as-tu à un pied ?",
+      "answer": "5",
+      "wrong": [
+       "4",
+       "6",
+       "10"
+      ]
+     },
+     "plscJfSR4GYM": {
+      "prompt": "Qu'est-ce qui se trouve entre la tête et les épaules ?",
+      "answer": "Le cou",
+      "wrong": [
+       "Le genou",
+       "Le ventre",
+       "Le pied"
+      ]
+     },
+     "2_1T8eLyAweY": {
+      "prompt": "Où se trouve ton coude ?",
+      "answer": "Au bras",
+      "wrong": [
+       "À la jambe",
+       "À la tête",
+       "Au pied"
+      ]
+     },
+     "uvq6YxXEQ722": {
+      "prompt": "Où se trouve ton talon ?",
+      "answer": "Au pied",
+      "wrong": [
+       "À la main",
+       "À la tête",
+       "Au dos"
+      ]
+     },
+     "XK-WTGzOAT7L": {
+      "prompt": "Avec quoi sens-tu si l'eau est chaude ou froide ?",
+      "answer": "Avec la peau",
+      "wrong": [
+       "Avec les oreilles",
+       "Avec le nez",
+       "Avec les cheveux"
+      ]
+     },
+     "MF-iX1z4A8R-": {
+      "prompt": "Qu'est-ce qui a un goût sucré ?",
+      "answer": "Le miel",
+      "wrong": [
+       "Le citron",
+       "Le sel",
+       "Le cornichon"
+      ]
+     },
+     "WEQVf4J8xcto": {
+      "prompt": "Qu'est-ce qui a un goût acide ?",
+      "answer": "Le citron",
+      "wrong": [
+       "Le miel",
+       "Le sucre",
+       "La banane"
+      ]
+     },
+     "0W9aCQ5AyE-9": {
+      "prompt": "Qu'est-ce qui aide quand on voit mal ?",
+      "answer": "Des lunettes",
+      "wrong": [
+       "Un pansement",
+       "Un chapeau",
+       "Des bouchons d'oreilles"
+      ]
+     },
+     "azfHHI17mxG7": {
+      "prompt": "Quel animal nous donne du lait ?",
+      "answer": "La vache",
+      "wrong": [
+       "La poule",
+       "Le cochon",
+       "Le chien"
+      ]
+     },
+     "VjAlPQT3Hi_s": {
+      "prompt": "Quel animal pond des œufs ?",
+      "answer": "La poule",
+      "wrong": [
+       "La vache",
+       "Le mouton",
+       "La chèvre"
+      ]
+     },
+     "ns--l24e1jJ2": {
+      "prompt": "Combien de pattes a un chien ?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "6",
+       "8"
+      ]
+     },
+     "MWq3a2qoZ98r": {
+      "prompt": "Combien de pattes a un oiseau ?",
+      "answer": "2",
+      "wrong": [
+       "4",
+       "6",
+       "0"
+      ]
+     },
+     "r65ayqTHBTGJ": {
+      "prompt": "Quel animal porte sa maison sur son dos ?",
+      "answer": "L'escargot",
+      "wrong": [
+       "Le ver",
+       "La fourmi",
+       "La souris"
+      ]
+     },
+     "OjrY4ZQrCbdo": {
+      "prompt": "Que mange une vache ?",
+      "answer": "De l'herbe",
+      "wrong": [
+       "De la viande",
+       "Des poissons",
+       "Des souris"
+      ]
+     },
+     "FZhRP5CD4IuQ": {
+      "prompt": "Quel animal peut voler ?",
+      "answer": "Le merle",
+      "wrong": [
+       "Le chat",
+       "Le lièvre",
+       "Le hérisson"
+      ]
+     },
+     "a6mJLH8-m19m": {
+      "prompt": "Quel animal est un animal sauvage ?",
+      "answer": "Le renard",
+      "wrong": [
+       "La vache",
+       "Le chien",
+       "La poule"
+      ]
+     },
+     "oMP9eGB2e8Gp": {
+      "prompt": "Avec quoi nage un poisson ?",
+      "answer": "Avec des nageoires",
+      "wrong": [
+       "Avec des ailes",
+       "Avec des sabots",
+       "Avec des pattes"
+      ]
+     },
+     "K1RPvaKgt_lU": {
+      "prompt": "Quel animal a des piquants ?",
+      "answer": "Le hérisson",
+      "wrong": [
+       "Le chat",
+       "La vache",
+       "Le canard"
+      ]
+     },
+     "L6jweBYS8PN-": {
+      "prompt": "Quel animal nous donne de la laine ?",
+      "answer": "Le mouton",
+      "wrong": [
+       "Le cochon",
+       "La poule",
+       "La vache"
+      ]
+     },
+     "Mm0dipjJQzP9": {
+      "prompt": "Où vivent les abeilles de l'apicultrice ?",
+      "answer": "Dans une ruche",
+      "wrong": [
+       "Dans une écurie",
+       "Dans un étang",
+       "Dans un poulailler"
+      ]
+     },
+     "0tzuQM3vuZve": {
+      "prompt": "Combien de saisons avons-nous ?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "3",
+       "12"
+      ]
+     },
+     "j6fQZRZiCete": {
+      "prompt": "Quand les feuilles tombent-elles des arbres ?",
+      "answer": "En automne",
+      "wrong": [
+       "Au printemps",
+       "En été",
+       "À Pâques"
+      ]
+     },
+     "uTf3fIdxMDGi": {
+      "prompt": "Quelle saison est la plus chaude ?",
+      "answer": "L'été",
+      "wrong": [
+       "L'hiver",
+       "L'automne",
+       "Le printemps"
+      ]
+     },
+     "EAX2LcDM5-nn": {
+      "prompt": "Quelle fleur est l'une des premières à fleurir, parfois encore dans la neige ?",
+      "answer": "Le perce-neige",
+      "wrong": [
+       "Le tournesol",
+       "La rose",
+       "L'étoile de Noël"
+      ]
+     },
+     "8-aBjUWQGb1W": {
+      "prompt": "Qu'est-ce qui tombe du ciel quand il fait très froid ?",
+      "answer": "La neige",
+      "wrong": [
+       "Des feuilles",
+       "Du sable",
+       "Des fleurs"
+      ]
+     },
+     "GF6Xw7EtXqhJ": {
+      "prompt": "De quoi as-tu besoin quand il pleut ?",
+      "answer": "D'un parapluie",
+      "wrong": [
+       "De lunettes de soleil",
+       "D'un maillot de bain",
+       "D'une luge"
+      ]
+     },
+     "F_YjbNquSo7I": {
+      "prompt": "Avec quoi construit-on un bonhomme de neige ?",
+      "answer": "Avec de la neige",
+      "wrong": [
+       "Avec du sable",
+       "Avec de la terre",
+       "Avec du coton"
+      ]
+     },
+     "yDTonbOIiGMg": {
+      "prompt": "Comment s'appelle le grand bruit pendant un orage ?",
+      "answer": "Le tonnerre",
+      "wrong": [
+       "L'éclair",
+       "La grêle",
+       "Le brouillard"
+      ]
+     },
+     "vLrEsm53dPje": {
+      "prompt": "Qu'est-ce que la grêle ?",
+      "answer": "Des grains de glace qui tombent des nuages",
+      "wrong": [
+       "Une pluie chaude",
+       "Un vent fort",
+       "Un brouillard épais"
+      ]
+     },
+     "ZSwVc7nyuxPo": {
+      "prompt": "Qu'est-ce qui garde tes mains au chaud en hiver ?",
+      "answer": "Des gants",
+      "wrong": [
+       "Des sandales",
+       "Un maillot de bain",
+       "Un chapeau de soleil"
+      ]
+     },
+     "woo_C-uIe9Re": {
+      "prompt": "Quand une flaque gèle-t-elle ?",
+      "answer": "Quand il fait très froid",
+      "wrong": [
+       "Quand il fait très chaud",
+       "Quand il pleut",
+       "Quand les fleurs fleurissent"
+      ]
+     },
+     "_udKDAsAQnoo": {
+      "prompt": "En quelle saison fait-on de la luge ?",
+      "answer": "L'hiver",
+      "wrong": [
+       "L'été",
+       "L'automne",
+       "Le printemps"
+      ]
+     },
+     "jNdbWghPuaIz": {
+      "prompt": "À quelle couleur du feu pour piétons peux-tu traverser ?",
+      "answer": "Vert",
+      "wrong": [
+       "Rouge",
+       "Jaune",
+       "Bleu"
+      ]
+     },
+     "o74gbwYkLPut": {
+      "prompt": "Que fais-tu avant de traverser la route ?",
+      "answer": "Je m'arrête et je regarde",
+      "wrong": [
+       "Je cours vite",
+       "Je marche à reculons",
+       "Je ferme les yeux"
+      ]
+     },
+     "2hSPiJ4ldmmq": {
+      "prompt": "Où traverses-tu la route le plus sûrement ?",
+      "answer": "Sur le passage pour piétons",
+      "wrong": [
+       "Entre des voitures parquées",
+       "Dans un virage",
+       "Derrière un bus"
+      ]
+     },
+     "zAfMO1sjzU0w": {
+      "prompt": "De quelle couleur est le passage pour piétons en Suisse ?",
+      "answer": "Jaune",
+      "wrong": [
+       "Blanc",
+       "Rouge",
+       "Bleu"
+      ]
+     },
+     "QHDDCxawt7qs": {
+      "prompt": "Où marches-tu à côté de la route ?",
+      "answer": "Sur le trottoir",
+      "wrong": [
+       "Sur la chaussée",
+       "Sur les rails du tram",
+       "Sur la bande cyclable"
+      ]
+     },
+     "-kLflCd3eAqw": {
+      "prompt": "Qu'est-ce qui protège ta tête à vélo ?",
+      "answer": "Un casque de vélo",
+      "wrong": [
+       "Un bonnet",
+       "Des lunettes de soleil",
+       "Une écharpe"
+      ]
+     },
+     "_7OKJeVZgCTf": {
+      "prompt": "Qu'est-ce qui aide les automobilistes à te voir dans le noir ?",
+      "answer": "Des bandes réfléchissantes",
+      "wrong": [
+       "Des habits foncés",
+       "Un parapluie",
+       "Un grand bonnet"
+      ]
+     },
+     "_FrhFToMwXDs": {
+      "prompt": "Qui aide les enfants à traverser la route à certains endroits ?",
+      "answer": "Les patrouilleurs scolaires",
+      "wrong": [
+       "Les facteurs",
+       "Les boulangers",
+       "Les ramoneurs"
+      ]
+     },
+     "LL1DU7KstVrQ": {
+      "prompt": "Combien de coins a un panneau stop ?",
+      "answer": "8",
+      "wrong": [
+       "3",
+       "4",
+       "6"
+      ]
+     },
+     "9bbZyPSioi2F": {
+      "prompt": "Où joues-tu au ballon en sécurité ?",
+      "answer": "Sur la place de jeux",
+      "wrong": [
+       "Sur la route",
+       "Sur le parking",
+       "Sur le trottoir"
+      ]
+     },
+     "kq_Ka9M8yrGr": {
+      "prompt": "Comment un enfant voyage-t-il en voiture ?",
+      "answer": "Dans un siège enfant, attaché",
+      "wrong": [
+       "Sur les genoux",
+       "Dans le coffre",
+       "Debout entre les sièges"
+      ]
+     },
+     "JoNmoDGQRYnp": {
+      "prompt": "Que signifie un gyrophare bleu avec une sirène ?",
+      "answer": "Un véhicule d'urgence arrive",
+      "wrong": [
+       "Une fête commence",
+       "L'école est finie",
+       "Un marchand de glaces arrive"
+      ]
+     },
+     "45_acIAgaduo": {
+      "prompt": "Quel fruit est jaune et courbé ?",
+      "answer": "La banane",
+      "wrong": [
+       "La pomme",
+       "La cerise",
+       "Le raisin"
+      ]
+     },
+     "PyQvFNY0tMcU": {
+      "prompt": "Avec quoi fait-on les frites ?",
+      "answer": "Avec des pommes de terre",
+      "wrong": [
+       "Avec des pommes",
+       "Avec du riz",
+       "Avec des carottes"
+      ]
+     },
+     "ai5-waizPz12": {
+      "prompt": "Avec quoi fait-on le fromage ?",
+      "answer": "Avec du lait",
+      "wrong": [
+       "Avec de la farine",
+       "Avec du sucre",
+       "Avec des pommes"
+      ]
+     },
+     "I9ENJsu0Rv32": {
+      "prompt": "Avec quoi cuit-on le pain ?",
+      "answer": "Avec de la farine",
+      "wrong": [
+       "Avec du fromage",
+       "Avec de la viande",
+       "Avec de la salade"
+      ]
+     },
+     "aw3jQLhEbZOV": {
+      "prompt": "Lequel est un légume ?",
+      "answer": "Le poireau",
+      "wrong": [
+       "La pomme",
+       "La poire",
+       "La cerise"
+      ]
+     },
+     "6PIIGfmMsXW3": {
+      "prompt": "Que fête-t-on les 24 et 25 décembre ?",
+      "answer": "Noël",
+      "wrong": [
+       "Pâques",
+       "Carnaval",
+       "Le 1er Août"
+      ]
+     },
+     "VyfdAAgSe5dg": {
+      "prompt": "Que cherchent les enfants à Pâques ?",
+      "answer": "Des œufs de Pâques",
+      "wrong": [
+       "Des pommes de pin",
+       "Des châtaignes",
+       "Des boules de neige"
+      ]
+     },
+     "uhM2unw9jmP7": {
+      "prompt": "Quand beaucoup d'enfants se déguisent-ils et portent des masques ?",
+      "answer": "Au carnaval",
+      "wrong": [
+       "À Noël",
+       "À Pâques",
+       "Au Nouvel An"
+      ]
+     },
+     "gRk3OrNjhsNi": {
+      "prompt": "Qui rend visite aux enfants le 6 décembre ?",
+      "answer": "Saint Nicolas",
+      "wrong": [
+       "Le lapin de Pâques",
+       "La petite souris",
+       "Le bonhomme de neige"
+      ]
+     },
+     "_-ZXXtN64k0b": {
+      "prompt": "Qu'apporte souvent Saint Nicolas ?",
+      "answer": "Des noix, des mandarines et du pain d'épices",
+      "wrong": [
+       "Des œufs de Pâques",
+       "Des courges",
+       "Des glaces"
+      ]
+     },
+     "C9wQDUNaGr8U": {
+      "prompt": "Combien de bougies a une couronne de l'Avent ?",
+      "answer": "4",
+      "wrong": [
+       "2",
+       "10",
+       "24"
+      ]
+     },
+     "b8NBVxjxx462": {
+      "prompt": "Que font les enfants le soir du 1er Août ?",
+      "answer": "Ils allument des lampions",
+      "wrong": [
+       "Ils cherchent des œufs",
+       "Ils font de la luge",
+       "Ils sculptent des raves"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

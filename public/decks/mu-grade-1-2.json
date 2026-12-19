@@ -1,0 +1,1723 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "mu-grade-1-2",
+  "title": "People and the environment · Grade 1 · Quiz 2",
+  "description": "60 questions for grade 1 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+  "lang": "en",
+  "levels": [
+   {
+    "id": "mu-grade-1-2-quiz",
+    "title": "Quiz 2",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "4SYxnh1ZekjW",
+      "prompt": "What do you do before eating?",
+      "answer": "Wash your hands",
+      "wrong": [
+       "Polish your shoes",
+       "Cut your hair",
+       "Ride your bike"
+      ]
+     },
+     {
+      "id": "FgzbJx3CbW4k",
+      "prompt": "What is best for washing your hands?",
+      "answer": "Water and soap",
+      "wrong": [
+       "Only water",
+       "Sand",
+       "Milk"
+      ]
+     },
+     {
+      "id": "sQwy6DEqV9aX",
+      "prompt": "How often a day do you brush your teeth?",
+      "answer": "At least twice",
+      "wrong": [
+       "Once a week",
+       "Only on Sundays",
+       "Never"
+      ]
+     },
+     {
+      "id": "PWXnQx0YFYRO",
+      "prompt": "What protects your teeth?",
+      "answer": "Brushing them",
+      "wrong": [
+       "Sucking sweets",
+       "Drinking cordial",
+       "Biting your nails"
+      ]
+     },
+     {
+      "id": "kV6yKGY6kyll",
+      "prompt": "Where do you sneeze if you have no tissue?",
+      "answer": "Into your elbow",
+      "wrong": [
+       "Into your hand",
+       "On another child",
+       "On the table"
+      ]
+     },
+     {
+      "id": "g1Y79Ll0WH2Y",
+      "prompt": "What helps you stay healthy?",
+      "answer": "Playing outside a lot",
+      "wrong": [
+       "Watching TV all day",
+       "Eating only crisps",
+       "Never sleeping"
+      ]
+     },
+     {
+      "id": "SODvLF5ov9jN",
+      "prompt": "What do you stick on a small cut?",
+      "answer": "A plaster",
+      "wrong": [
+       "A leaf",
+       "Sticky tape",
+       "Chewing gum"
+      ]
+     },
+     {
+      "id": "HFdpZK4znDwk",
+      "prompt": "Who examines you when you are ill?",
+      "answer": "The doctor",
+      "wrong": [
+       "The postman",
+       "The hairdresser",
+       "The baker"
+      ]
+     },
+     {
+      "id": "GxeadCONoYCu",
+      "prompt": "Who checks if your teeth are healthy?",
+      "answer": "The dentist",
+      "wrong": [
+       "The vet",
+       "The chimney sweep",
+       "The baker"
+      ]
+     },
+     {
+      "id": "fHvIzO1fuW7t",
+      "prompt": "Where does a used tissue go?",
+      "answer": "In the bin",
+      "wrong": [
+       "In your trouser pocket",
+       "On the floor",
+       "Under the desk"
+      ]
+     },
+     {
+      "id": "QAyIK8G5fWxh",
+      "prompt": "What should you eat only now and then?",
+      "answer": "Sweets",
+      "wrong": [
+       "Apples",
+       "Vegetables",
+       "Bread"
+      ]
+     },
+     {
+      "id": "SzdkdpjkBSVN",
+      "prompt": "When is washing your hands especially important?",
+      "answer": "After using the toilet",
+      "wrong": [
+       "After singing",
+       "After reading",
+       "After drawing"
+      ]
+     },
+     {
+      "id": "ve3HjCn-7svE",
+      "prompt": "What does a plant need to grow?",
+      "answer": "Water and light",
+      "wrong": [
+       "Only darkness",
+       "Salt",
+       "Milk"
+      ]
+     },
+     {
+      "id": "FI2tgtzY1bLf",
+      "prompt": "What grows from a seed?",
+      "answer": "A plant",
+      "wrong": [
+       "A stone",
+       "A bird",
+       "A fish"
+      ]
+     },
+     {
+      "id": "bZodhZcZCTaV",
+      "prompt": "Which part of a plant is often colourful and smells nice?",
+      "answer": "The flower",
+      "wrong": [
+       "The root",
+       "The stem",
+       "The seed"
+      ]
+     },
+     {
+      "id": "vg8aGMTUWZ7v",
+      "prompt": "Which of these is alive?",
+      "answer": "A tree",
+      "wrong": [
+       "A stone",
+       "A spoon",
+       "A cloud"
+      ]
+     },
+     {
+      "id": "hx9wg1liDTiF",
+      "prompt": "Which small white flower with a yellow middle grows in the lawn?",
+      "answer": "Daisy",
+      "wrong": [
+       "Rose",
+       "Tulip",
+       "Sunflower"
+      ]
+     },
+     {
+      "id": "3U9Or4euzrK3",
+      "prompt": "Which flower grows very tall and turns towards the sun?",
+      "answer": "Sunflower",
+      "wrong": [
+       "Daisy",
+       "Violet",
+       "Snowdrop"
+      ]
+     },
+     {
+      "id": "c1-TtvN9HytO",
+      "prompt": "Which plant stings your skin when you touch it?",
+      "answer": "Stinging nettle",
+      "wrong": [
+       "Clover",
+       "Daisy",
+       "Moss"
+      ]
+     },
+     {
+      "id": "gwYdcEzUKQrH",
+      "prompt": "Which tree has needles?",
+      "answer": "Fir",
+      "wrong": [
+       "Apple tree",
+       "Beech",
+       "Lime tree"
+      ]
+     },
+     {
+      "id": "wk7fLLgiKSXL",
+      "prompt": "Which tree do walnuts grow on?",
+      "answer": "The walnut tree",
+      "wrong": [
+       "The fir",
+       "The birch",
+       "The willow"
+      ]
+     },
+     {
+      "id": "dZXbwdTCM9Bi",
+      "prompt": "What does a tulip grow from?",
+      "answer": "A bulb",
+      "wrong": [
+       "An egg",
+       "A nail",
+       "A nut"
+      ]
+     },
+     {
+      "id": "U6rDcEQw_n5Q",
+      "prompt": "What happens to a plant without water?",
+      "answer": "It wilts",
+      "wrong": [
+       "It grows faster",
+       "It turns blue",
+       "It flowers more"
+      ]
+     },
+     {
+      "id": "2mp3kGK7zvh2",
+      "prompt": "Which berries grow in our gardens in summer?",
+      "answer": "Strawberries",
+      "wrong": [
+       "Tangerines",
+       "Bananas",
+       "Coconuts"
+      ]
+     },
+     {
+      "id": "D1F0nU2whffg",
+      "prompt": "How many days are there in a week?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "10",
+       "12"
+      ]
+     },
+     {
+      "id": "SZ_oRXdj-z46",
+      "prompt": "Which day comes after Monday?",
+      "answer": "Tuesday",
+      "wrong": [
+       "Wednesday",
+       "Sunday",
+       "Friday"
+      ]
+     },
+     {
+      "id": "2FP7-kn1ABSx",
+      "prompt": "How many months are there in a year?",
+      "answer": "12",
+      "wrong": [
+       "7",
+       "10",
+       "24"
+      ]
+     },
+     {
+      "id": "b7xoQn6y_4ug",
+      "prompt": "Which month is the first of the year?",
+      "answer": "January",
+      "wrong": [
+       "December",
+       "March",
+       "June"
+      ]
+     },
+     {
+      "id": "JCBRuGfvJ6O6",
+      "prompt": "On which two days is there no school?",
+      "answer": "Saturday and Sunday",
+      "wrong": [
+       "Monday and Tuesday",
+       "Wednesday and Thursday",
+       "Friday and Monday"
+      ]
+     },
+     {
+      "id": "cimZHblTtd0Q",
+      "prompt": "When do the stars shine in the sky?",
+      "answer": "At night",
+      "wrong": [
+       "At midday",
+       "At 10 in the morning",
+       "In the afternoon"
+      ]
+     },
+     {
+      "id": "3t6FYvdif3Pa",
+      "prompt": "When does school start?",
+      "answer": "In the morning",
+      "wrong": [
+       "At night",
+       "At midnight",
+       "Late in the evening"
+      ]
+     },
+     {
+      "id": "QXcpalRF8L9x",
+      "prompt": "How many hours does a day have, night included?",
+      "answer": "24",
+      "wrong": [
+       "12",
+       "10",
+       "100"
+      ]
+     },
+     {
+      "id": "5ju_J1PBCRSQ",
+      "prompt": "Which month comes after January?",
+      "answer": "February",
+      "wrong": [
+       "March",
+       "December",
+       "June"
+      ]
+     },
+     {
+      "id": "7tiYTfh6o-LE",
+      "prompt": "What does a clock show?",
+      "answer": "The time",
+      "wrong": [
+       "The weather",
+       "The way",
+       "The temperature"
+      ]
+     },
+     {
+      "id": "1fvhTfoUPKkR",
+      "prompt": "Yesterday was Friday. What day is it today?",
+      "answer": "Saturday",
+      "wrong": [
+       "Thursday",
+       "Sunday",
+       "Monday"
+      ]
+     },
+     {
+      "id": "3jwdt09E4pWp",
+      "prompt": "In which month does the new school year start in the canton of Zurich?",
+      "answer": "August",
+      "wrong": [
+       "January",
+       "April",
+       "December"
+      ]
+     },
+     {
+      "id": "liNpGMQFX04o",
+      "prompt": "What do you call your mother's mother?",
+      "answer": "Grandmother",
+      "wrong": [
+       "Aunt",
+       "Sister",
+       "Cousin"
+      ]
+     },
+     {
+      "id": "InSCws6-5g-0",
+      "prompt": "What do you call your father's brother?",
+      "answer": "Uncle",
+      "wrong": [
+       "Grandfather",
+       "Cousin",
+       "Nephew"
+      ]
+     },
+     {
+      "id": "SZaz76uueoxe",
+      "prompt": "What do you call your aunt's child?",
+      "answer": "Cousin",
+      "wrong": [
+       "Brother",
+       "Uncle",
+       "Grandchild"
+      ]
+     },
+     {
+      "id": "hBEpbbcEoqz1",
+      "prompt": "In which room do you cook?",
+      "answer": "In the kitchen",
+      "wrong": [
+       "In the bedroom",
+       "In the bathroom",
+       "In the cellar"
+      ]
+     },
+     {
+      "id": "Fa_aBx2oNmoq",
+      "prompt": "In which room do you have a shower?",
+      "answer": "In the bathroom",
+      "wrong": [
+       "In the kitchen",
+       "In the living room",
+       "In the garage"
+      ]
+     },
+     {
+      "id": "fguBDlLWINw0",
+      "prompt": "What do you do in class when you want to say something?",
+      "answer": "Put up your hand",
+      "wrong": [
+       "Shout loudly",
+       "Climb onto the desk",
+       "Walk out"
+      ]
+     },
+     {
+      "id": "VgqDrG8CQKwa",
+      "prompt": "Where do the children play at break time?",
+      "answer": "In the playground",
+      "wrong": [
+       "On the motorway",
+       "In the staff room",
+       "On the roof"
+      ]
+     },
+     {
+      "id": "IKAvoJtIM9xM",
+      "prompt": "What belongs in your school bag?",
+      "answer": "Pencil case and exercise books",
+      "wrong": [
+       "A saucepan",
+       "A pillow",
+       "A bike"
+      ]
+     },
+     {
+      "id": "NEy7JAxlVn4U",
+      "prompt": "A child has hurt themself. What do you do?",
+      "answer": "Get help",
+      "wrong": [
+       "Run away",
+       "Laugh",
+       "Do nothing"
+      ]
+     },
+     {
+      "id": "fL-FwhNGeUsn",
+      "prompt": "What do you say when you are given a present?",
+      "answer": "Thank you",
+      "wrong": [
+       "Bye",
+       "Good night",
+       "Ouch"
+      ]
+     },
+     {
+      "id": "c9pGjbt_3Bhd",
+      "prompt": "Which number do you call for the police in Switzerland?",
+      "answer": "117",
+      "wrong": [
+       "118",
+       "144",
+       "1000"
+      ]
+     },
+     {
+      "id": "upwdXHx71lrV",
+      "prompt": "What should you know by heart in case you get lost?",
+      "answer": "Your address",
+      "wrong": [
+       "The colour of your bike",
+       "Your teddy's name",
+       "Yesterday's weather"
+      ]
+     },
+     {
+      "id": "4P_J1wbGSGzx",
+      "prompt": "What colour do you get when you mix blue and yellow?",
+      "answer": "Green",
+      "wrong": [
+       "Red",
+       "Purple",
+       "Orange"
+      ]
+     },
+     {
+      "id": "LqOMosVu-1lI",
+      "prompt": "What colour do you get when you mix red and yellow?",
+      "answer": "Orange",
+      "wrong": [
+       "Green",
+       "Blue",
+       "Grey"
+      ]
+     },
+     {
+      "id": "gp5QlBFCETBL",
+      "prompt": "What colour do you get when you mix black and white?",
+      "answer": "Grey",
+      "wrong": [
+       "Brown",
+       "Pink",
+       "Green"
+      ]
+     },
+     {
+      "id": "zU6CBUMQRyBd",
+      "prompt": "What is a window pane made of?",
+      "answer": "Glass",
+      "wrong": [
+       "Wood",
+       "Paper",
+       "Wool"
+      ]
+     },
+     {
+      "id": "fHv7zWURmYFF",
+      "prompt": "What is usually made of wood?",
+      "answer": "A pencil",
+      "wrong": [
+       "A pair of scissors",
+       "A window pane",
+       "A coin"
+      ]
+     },
+     {
+      "id": "e9GqNLOf-S_Y",
+      "prompt": "What breaks easily if you drop it?",
+      "answer": "A drinking glass",
+      "wrong": [
+       "A cushion",
+       "A woolly jumper",
+       "A rubber ball"
+      ]
+     },
+     {
+      "id": "9-HRtIu3M_qJ",
+      "prompt": "What is soft?",
+      "answer": "Cotton wool",
+      "wrong": [
+       "A stone",
+       "A nail",
+       "A wooden board"
+      ]
+     },
+     {
+      "id": "O8iz8zij_Fqa",
+      "prompt": "What can you see through?",
+      "answer": "Glass",
+      "wrong": [
+       "Wood",
+       "Stone",
+       "Cardboard"
+      ]
+     },
+     {
+      "id": "3AxRmSTKra9_",
+      "prompt": "Where do you take an empty glass bottle?",
+      "answer": "To the glass collection",
+      "wrong": [
+       "To the compost",
+       "To the forest",
+       "To the lake"
+      ]
+     },
+     {
+      "id": "Kujz1PMARCqW",
+      "prompt": "Where do old newspapers go?",
+      "answer": "To the paper collection",
+      "wrong": [
+       "To the compost",
+       "In the bottle bank",
+       "Into the lake"
+      ]
+     },
+     {
+      "id": "t6gd4NiwaGZg",
+      "prompt": "You have some rubbish in the forest. What do you do with it?",
+      "answer": "Take it home again",
+      "wrong": [
+       "Leave it there",
+       "Bury it",
+       "Throw it in the bushes"
+      ]
+     },
+     {
+      "id": "0oLum6R5ZFun",
+      "prompt": "What can you use again and again?",
+      "answer": "A cloth bag",
+      "wrong": [
+       "A used tissue",
+       "A banana skin",
+       "A chewing gum"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000,
+  "translations": {
+   "de": {
+    "title": "Mensch und Umwelt · 1. Klasse · Quiz 2",
+    "description": "60 Fragen für die 1. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.",
+    "levels": {
+     "mu-grade-1-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "4SYxnh1ZekjW": {
+      "prompt": "Was machst du vor dem Essen?",
+      "answer": "Hände waschen",
+      "wrong": [
+       "Schuhe putzen",
+       "Haare schneiden",
+       "Velo fahren"
+      ]
+     },
+     "FgzbJx3CbW4k": {
+      "prompt": "Womit wäschst du die Hände am besten?",
+      "answer": "mit Wasser und Seife",
+      "wrong": [
+       "nur mit Wasser",
+       "mit Sand",
+       "mit Milch"
+      ]
+     },
+     "sQwy6DEqV9aX": {
+      "prompt": "Wie oft am Tag putzt man die Zähne?",
+      "answer": "mindestens 2-mal",
+      "wrong": [
+       "1-mal pro Woche",
+       "nur am Sonntag",
+       "nie"
+      ]
+     },
+     "PWXnQx0YFYRO": {
+      "prompt": "Was schützt deine Zähne?",
+      "answer": "Zähne putzen",
+      "wrong": [
+       "Bonbons lutschen",
+       "Sirup trinken",
+       "Nägel kauen"
+      ]
+     },
+     "kV6yKGY6kyll": {
+      "prompt": "Wohin niest du, wenn kein Taschentuch da ist?",
+      "answer": "in den Ellbogen",
+      "wrong": [
+       "in die Hand",
+       "auf ein anderes Kind",
+       "auf den Tisch"
+      ]
+     },
+     "g1Y79Ll0WH2Y": {
+      "prompt": "Was hilft dir, gesund zu bleiben?",
+      "answer": "viel draussen spielen",
+      "wrong": [
+       "den ganzen Tag fernsehen",
+       "nur Chips essen",
+       "nie schlafen"
+      ]
+     },
+     "SODvLF5ov9jN": {
+      "prompt": "Was klebst du auf eine kleine Wunde?",
+      "answer": "ein Pflaster",
+      "wrong": [
+       "ein Blatt",
+       "Klebband",
+       "einen Kaugummi"
+      ]
+     },
+     "HFdpZK4znDwk": {
+      "prompt": "Wer untersucht dich, wenn du krank bist?",
+      "answer": "die Ärztin oder der Arzt",
+      "wrong": [
+       "der Pöstler",
+       "der Coiffeur",
+       "die Bäckerin"
+      ]
+     },
+     "GxeadCONoYCu": {
+      "prompt": "Wer schaut, ob deine Zähne gesund sind?",
+      "answer": "die Zahnärztin",
+      "wrong": [
+       "die Tierärztin",
+       "der Kaminfeger",
+       "der Bäcker"
+      ]
+     },
+     "fHvIzO1fuW7t": {
+      "prompt": "Wohin gehört ein gebrauchtes Taschentuch?",
+      "answer": "in den Abfalleimer",
+      "wrong": [
+       "in den Hosensack",
+       "auf den Boden",
+       "unter das Pult"
+      ]
+     },
+     "QAyIK8G5fWxh": {
+      "prompt": "Was isst du besser nur selten?",
+      "answer": "Süssigkeiten",
+      "wrong": [
+       "Äpfel",
+       "Gemüse",
+       "Brot"
+      ]
+     },
+     "SzdkdpjkBSVN": {
+      "prompt": "Wann ist Händewaschen besonders wichtig?",
+      "answer": "nach dem WC",
+      "wrong": [
+       "nach dem Singen",
+       "nach dem Lesen",
+       "nach dem Zeichnen"
+      ]
+     },
+     "ve3HjCn-7svE": {
+      "prompt": "Was braucht eine Pflanze zum Wachsen?",
+      "answer": "Wasser und Licht",
+      "wrong": [
+       "nur Dunkelheit",
+       "Salz",
+       "Milch"
+      ]
+     },
+     "FI2tgtzY1bLf": {
+      "prompt": "Was wächst aus einem Samen?",
+      "answer": "eine Pflanze",
+      "wrong": [
+       "ein Stein",
+       "ein Vogel",
+       "ein Fisch"
+      ]
+     },
+     "bZodhZcZCTaV": {
+      "prompt": "Welcher Teil der Pflanze ist oft bunt und duftet?",
+      "answer": "die Blüte",
+      "wrong": [
+       "die Wurzel",
+       "der Stängel",
+       "der Samen"
+      ]
+     },
+     "vg8aGMTUWZ7v": {
+      "prompt": "Was davon lebt?",
+      "answer": "ein Baum",
+      "wrong": [
+       "ein Stein",
+       "ein Löffel",
+       "eine Wolke"
+      ]
+     },
+     "hx9wg1liDTiF": {
+      "prompt": "Welche kleine weisse Blume mit gelber Mitte wächst im Rasen?",
+      "answer": "Gänseblümchen",
+      "wrong": [
+       "Rose",
+       "Tulpe",
+       "Sonnenblume"
+      ]
+     },
+     "3U9Or4euzrK3": {
+      "prompt": "Welche Blume wird sehr gross und dreht sich zur Sonne?",
+      "answer": "Sonnenblume",
+      "wrong": [
+       "Gänseblümchen",
+       "Veilchen",
+       "Schneeglöckchen"
+      ]
+     },
+     "c1-TtvN9HytO": {
+      "prompt": "Welche Pflanze brennt auf der Haut, wenn man sie berührt?",
+      "answer": "Brennnessel",
+      "wrong": [
+       "Klee",
+       "Gänseblümchen",
+       "Moos"
+      ]
+     },
+     "gwYdcEzUKQrH": {
+      "prompt": "Welcher Baum hat Nadeln?",
+      "answer": "Tanne",
+      "wrong": [
+       "Apfelbaum",
+       "Buche",
+       "Linde"
+      ]
+     },
+     "wk7fLLgiKSXL": {
+      "prompt": "An welchem Baum wachsen Baumnüsse?",
+      "answer": "am Nussbaum",
+      "wrong": [
+       "an der Tanne",
+       "an der Birke",
+       "an der Weide"
+      ]
+     },
+     "dZXbwdTCM9Bi": {
+      "prompt": "Woraus wächst eine Tulpe?",
+      "answer": "aus einer Blumenzwiebel",
+      "wrong": [
+       "aus einem Ei",
+       "aus einem Nagel",
+       "aus einer Nuss"
+      ]
+     },
+     "U6rDcEQw_n5Q": {
+      "prompt": "Was passiert mit einer Pflanze ohne Wasser?",
+      "answer": "Sie welkt",
+      "wrong": [
+       "Sie wächst schneller",
+       "Sie wird blau",
+       "Sie blüht mehr"
+      ]
+     },
+     "2mp3kGK7zvh2": {
+      "prompt": "Welche Beeren wachsen im Sommer bei uns im Garten?",
+      "answer": "Erdbeeren",
+      "wrong": [
+       "Mandarinen",
+       "Bananen",
+       "Kokosnüsse"
+      ]
+     },
+     "D1F0nU2whffg": {
+      "prompt": "Wie viele Tage hat eine Woche?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "10",
+       "12"
+      ]
+     },
+     "SZ_oRXdj-z46": {
+      "prompt": "Welcher Tag kommt nach Montag?",
+      "answer": "Dienstag",
+      "wrong": [
+       "Mittwoch",
+       "Sonntag",
+       "Freitag"
+      ]
+     },
+     "2FP7-kn1ABSx": {
+      "prompt": "Wie viele Monate hat ein Jahr?",
+      "answer": "12",
+      "wrong": [
+       "7",
+       "10",
+       "24"
+      ]
+     },
+     "b7xoQn6y_4ug": {
+      "prompt": "Welcher Monat ist der erste im Jahr?",
+      "answer": "Januar",
+      "wrong": [
+       "Dezember",
+       "März",
+       "Juni"
+      ]
+     },
+     "JCBRuGfvJ6O6": {
+      "prompt": "An welchen zwei Tagen ist keine Schule?",
+      "answer": "Samstag und Sonntag",
+      "wrong": [
+       "Montag und Dienstag",
+       "Mittwoch und Donnerstag",
+       "Freitag und Montag"
+      ]
+     },
+     "cimZHblTtd0Q": {
+      "prompt": "Wann leuchten die Sterne am Himmel?",
+      "answer": "in der Nacht",
+      "wrong": [
+       "am Mittag",
+       "am Morgen um 10 Uhr",
+       "am Nachmittag"
+      ]
+     },
+     "3t6FYvdif3Pa": {
+      "prompt": "Wann beginnt die Schule?",
+      "answer": "am Morgen",
+      "wrong": [
+       "in der Nacht",
+       "um Mitternacht",
+       "am späten Abend"
+      ]
+     },
+     "QXcpalRF8L9x": {
+      "prompt": "Wie viele Stunden hat ein Tag mit der Nacht zusammen?",
+      "answer": "24",
+      "wrong": [
+       "12",
+       "10",
+       "100"
+      ]
+     },
+     "5ju_J1PBCRSQ": {
+      "prompt": "Welcher Monat kommt nach Januar?",
+      "answer": "Februar",
+      "wrong": [
+       "März",
+       "Dezember",
+       "Juni"
+      ]
+     },
+     "7tiYTfh6o-LE": {
+      "prompt": "Was zeigt eine Uhr?",
+      "answer": "die Zeit",
+      "wrong": [
+       "das Wetter",
+       "den Weg",
+       "die Temperatur"
+      ]
+     },
+     "1fvhTfoUPKkR": {
+      "prompt": "Gestern war Freitag. Welcher Tag ist heute?",
+      "answer": "Samstag",
+      "wrong": [
+       "Donnerstag",
+       "Sonntag",
+       "Montag"
+      ]
+     },
+     "3jwdt09E4pWp": {
+      "prompt": "In welchem Monat beginnt im Kanton Zürich das neue Schuljahr?",
+      "answer": "August",
+      "wrong": [
+       "Januar",
+       "April",
+       "Dezember"
+      ]
+     },
+     "liNpGMQFX04o": {
+      "prompt": "Wie heisst die Mutter deiner Mutter?",
+      "answer": "Grossmutter",
+      "wrong": [
+       "Tante",
+       "Schwester",
+       "Cousine"
+      ]
+     },
+     "InSCws6-5g-0": {
+      "prompt": "Wie heisst der Bruder deines Vaters?",
+      "answer": "Onkel",
+      "wrong": [
+       "Grossvater",
+       "Cousin",
+       "Neffe"
+      ]
+     },
+     "SZaz76uueoxe": {
+      "prompt": "Wie heisst das Kind deiner Tante?",
+      "answer": "Cousin oder Cousine",
+      "wrong": [
+       "Bruder",
+       "Onkel",
+       "Grosskind"
+      ]
+     },
+     "hBEpbbcEoqz1": {
+      "prompt": "In welchem Raum kocht man?",
+      "answer": "in der Küche",
+      "wrong": [
+       "im Schlafzimmer",
+       "im Badezimmer",
+       "im Keller"
+      ]
+     },
+     "Fa_aBx2oNmoq": {
+      "prompt": "In welchem Raum duscht man?",
+      "answer": "im Badezimmer",
+      "wrong": [
+       "in der Küche",
+       "im Wohnzimmer",
+       "in der Garage"
+      ]
+     },
+     "fguBDlLWINw0": {
+      "prompt": "Was machst du in der Klasse, wenn du etwas sagen willst?",
+      "answer": "die Hand aufstrecken",
+      "wrong": [
+       "laut schreien",
+       "aufs Pult steigen",
+       "hinausgehen"
+      ]
+     },
+     "VgqDrG8CQKwa": {
+      "prompt": "Wo spielen die Kinder in der Pause?",
+      "answer": "auf dem Pausenplatz",
+      "wrong": [
+       "auf der Autobahn",
+       "im Lehrerzimmer",
+       "auf dem Dach"
+      ]
+     },
+     "IKAvoJtIM9xM": {
+      "prompt": "Was gehört in den Schulthek?",
+      "answer": "Etui und Hefte",
+      "wrong": [
+       "ein Kochtopf",
+       "ein Kissen",
+       "ein Velo"
+      ]
+     },
+     "NEy7JAxlVn4U": {
+      "prompt": "Ein Kind hat sich weh getan. Was machst du?",
+      "answer": "Hilfe holen",
+      "wrong": [
+       "weglaufen",
+       "lachen",
+       "nichts tun"
+      ]
+     },
+     "fL-FwhNGeUsn": {
+      "prompt": "Was sagt man, wenn man etwas geschenkt bekommt?",
+      "answer": "Danke",
+      "wrong": [
+       "Tschüss",
+       "Gute Nacht",
+       "Aua"
+      ]
+     },
+     "c9pGjbt_3Bhd": {
+      "prompt": "Welche Nummer wählst du in der Schweiz für die Polizei?",
+      "answer": "117",
+      "wrong": [
+       "118",
+       "144",
+       "1000"
+      ]
+     },
+     "upwdXHx71lrV": {
+      "prompt": "Was solltest du auswendig wissen, falls du dich verläufst?",
+      "answer": "deine Adresse",
+      "wrong": [
+       "die Farbe deines Velos",
+       "den Namen deines Teddys",
+       "das Wetter von gestern"
+      ]
+     },
+     "4P_J1wbGSGzx": {
+      "prompt": "Welche Farbe gibt es, wenn man Blau und Gelb mischt?",
+      "answer": "Grün",
+      "wrong": [
+       "Rot",
+       "Violett",
+       "Orange"
+      ]
+     },
+     "LqOMosVu-1lI": {
+      "prompt": "Welche Farbe gibt es, wenn man Rot und Gelb mischt?",
+      "answer": "Orange",
+      "wrong": [
+       "Grün",
+       "Blau",
+       "Grau"
+      ]
+     },
+     "gp5QlBFCETBL": {
+      "prompt": "Welche Farbe gibt es, wenn man Schwarz und Weiss mischt?",
+      "answer": "Grau",
+      "wrong": [
+       "Braun",
+       "Rosa",
+       "Grün"
+      ]
+     },
+     "zU6CBUMQRyBd": {
+      "prompt": "Woraus ist eine Fensterscheibe?",
+      "answer": "aus Glas",
+      "wrong": [
+       "aus Holz",
+       "aus Papier",
+       "aus Wolle"
+      ]
+     },
+     "fHv7zWURmYFF": {
+      "prompt": "Was ist meistens aus Holz?",
+      "answer": "ein Bleistift",
+      "wrong": [
+       "eine Schere",
+       "eine Fensterscheibe",
+       "eine Münze"
+      ]
+     },
+     "e9GqNLOf-S_Y": {
+      "prompt": "Was zerbricht leicht, wenn es herunterfällt?",
+      "answer": "ein Trinkglas",
+      "wrong": [
+       "ein Kissen",
+       "ein Wollpulli",
+       "ein Gummiball"
+      ]
+     },
+     "9-HRtIu3M_qJ": {
+      "prompt": "Was ist weich?",
+      "answer": "Watte",
+      "wrong": [
+       "ein Stein",
+       "ein Nagel",
+       "ein Holzbrett"
+      ]
+     },
+     "O8iz8zij_Fqa": {
+      "prompt": "Durch was kann man hindurchsehen?",
+      "answer": "durch Glas",
+      "wrong": [
+       "durch Holz",
+       "durch Stein",
+       "durch Karton"
+      ]
+     },
+     "3AxRmSTKra9_": {
+      "prompt": "Wohin bringt man eine leere Glasflasche?",
+      "answer": "in die Glassammlung",
+      "wrong": [
+       "in den Kompost",
+       "in den Wald",
+       "in den See"
+      ]
+     },
+     "Kujz1PMARCqW": {
+      "prompt": "Wohin kommt alte Zeitung?",
+      "answer": "in die Papiersammlung",
+      "wrong": [
+       "in den Kompost",
+       "in den Glascontainer",
+       "in den See"
+      ]
+     },
+     "t6gd4NiwaGZg": {
+      "prompt": "Du hast im Wald Abfall dabei. Was machst du damit?",
+      "answer": "wieder mitnehmen",
+      "wrong": [
+       "liegen lassen",
+       "vergraben",
+       "ins Gebüsch werfen"
+      ]
+     },
+     "0oLum6R5ZFun": {
+      "prompt": "Was kann man immer wieder brauchen?",
+      "answer": "eine Stofftasche",
+      "wrong": [
+       "ein gebrauchtes Taschentuch",
+       "eine Bananenschale",
+       "einen Kaugummi"
+      ]
+     }
+    }
+   },
+   "fr": {
+    "title": "L'homme et l'environnement · 1re classe (3H) · Quiz 2",
+    "description": "60 questions pour la 1re classe (3H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring.",
+    "levels": {
+     "mu-grade-1-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "4SYxnh1ZekjW": {
+      "prompt": "Que fais-tu avant de manger ?",
+      "answer": "Je me lave les mains",
+      "wrong": [
+       "Je cire mes chaussures",
+       "Je me coupe les cheveux",
+       "Je fais du vélo"
+      ]
+     },
+     "FgzbJx3CbW4k": {
+      "prompt": "Avec quoi te laves-tu le mieux les mains ?",
+      "answer": "Avec de l'eau et du savon",
+      "wrong": [
+       "Seulement avec de l'eau",
+       "Avec du sable",
+       "Avec du lait"
+      ]
+     },
+     "sQwy6DEqV9aX": {
+      "prompt": "Combien de fois par jour se brosse-t-on les dents ?",
+      "answer": "Au moins 2 fois",
+      "wrong": [
+       "1 fois par semaine",
+       "Seulement le dimanche",
+       "Jamais"
+      ]
+     },
+     "PWXnQx0YFYRO": {
+      "prompt": "Qu'est-ce qui protège tes dents ?",
+      "answer": "Les brosser",
+      "wrong": [
+       "Sucer des bonbons",
+       "Boire du sirop",
+       "Se ronger les ongles"
+      ]
+     },
+     "kV6yKGY6kyll": {
+      "prompt": "Où éternues-tu si tu n'as pas de mouchoir ?",
+      "answer": "Dans le coude",
+      "wrong": [
+       "Dans la main",
+       "Sur un autre enfant",
+       "Sur la table"
+      ]
+     },
+     "g1Y79Ll0WH2Y": {
+      "prompt": "Qu'est-ce qui t'aide à rester en bonne santé ?",
+      "answer": "Jouer beaucoup dehors",
+      "wrong": [
+       "Regarder la télé toute la journée",
+       "Ne manger que des chips",
+       "Ne jamais dormir"
+      ]
+     },
+     "SODvLF5ov9jN": {
+      "prompt": "Que colles-tu sur une petite blessure ?",
+      "answer": "Un pansement",
+      "wrong": [
+       "Une feuille",
+       "Du scotch",
+       "Un chewing-gum"
+      ]
+     },
+     "HFdpZK4znDwk": {
+      "prompt": "Qui t'examine quand tu es malade ?",
+      "answer": "Le médecin",
+      "wrong": [
+       "Le facteur",
+       "Le coiffeur",
+       "La boulangère"
+      ]
+     },
+     "GxeadCONoYCu": {
+      "prompt": "Qui vérifie si tes dents sont en bonne santé ?",
+      "answer": "La dentiste",
+      "wrong": [
+       "La vétérinaire",
+       "Le ramoneur",
+       "Le boulanger"
+      ]
+     },
+     "fHvIzO1fuW7t": {
+      "prompt": "Où va un mouchoir usagé ?",
+      "answer": "Dans la poubelle",
+      "wrong": [
+       "Dans la poche",
+       "Par terre",
+       "Sous le pupitre"
+      ]
+     },
+     "QAyIK8G5fWxh": {
+      "prompt": "Que vaut-il mieux manger seulement de temps en temps ?",
+      "answer": "Des sucreries",
+      "wrong": [
+       "Des pommes",
+       "Des légumes",
+       "Du pain"
+      ]
+     },
+     "SzdkdpjkBSVN": {
+      "prompt": "Quand est-il très important de se laver les mains ?",
+      "answer": "Après les toilettes",
+      "wrong": [
+       "Après avoir chanté",
+       "Après avoir lu",
+       "Après avoir dessiné"
+      ]
+     },
+     "ve3HjCn-7svE": {
+      "prompt": "De quoi une plante a-t-elle besoin pour pousser ?",
+      "answer": "D'eau et de lumière",
+      "wrong": [
+       "Seulement d'obscurité",
+       "De sel",
+       "De lait"
+      ]
+     },
+     "FI2tgtzY1bLf": {
+      "prompt": "Qu'est-ce qui pousse d'une graine ?",
+      "answer": "Une plante",
+      "wrong": [
+       "Une pierre",
+       "Un oiseau",
+       "Un poisson"
+      ]
+     },
+     "bZodhZcZCTaV": {
+      "prompt": "Quelle partie de la plante est souvent colorée et sent bon ?",
+      "answer": "La fleur",
+      "wrong": [
+       "La racine",
+       "La tige",
+       "La graine"
+      ]
+     },
+     "vg8aGMTUWZ7v": {
+      "prompt": "Lequel est vivant ?",
+      "answer": "Un arbre",
+      "wrong": [
+       "Une pierre",
+       "Une cuillère",
+       "Un nuage"
+      ]
+     },
+     "hx9wg1liDTiF": {
+      "prompt": "Quelle petite fleur blanche au cœur jaune pousse dans le gazon ?",
+      "answer": "La pâquerette",
+      "wrong": [
+       "La rose",
+       "La tulipe",
+       "Le tournesol"
+      ]
+     },
+     "3U9Or4euzrK3": {
+      "prompt": "Quelle fleur devient très grande et se tourne vers le soleil ?",
+      "answer": "Le tournesol",
+      "wrong": [
+       "La pâquerette",
+       "La violette",
+       "Le perce-neige"
+      ]
+     },
+     "c1-TtvN9HytO": {
+      "prompt": "Quelle plante pique la peau quand on la touche ?",
+      "answer": "L'ortie",
+      "wrong": [
+       "Le trèfle",
+       "La pâquerette",
+       "La mousse"
+      ]
+     },
+     "gwYdcEzUKQrH": {
+      "prompt": "Quel arbre a des aiguilles ?",
+      "answer": "Le sapin",
+      "wrong": [
+       "Le pommier",
+       "Le hêtre",
+       "Le tilleul"
+      ]
+     },
+     "wk7fLLgiKSXL": {
+      "prompt": "Sur quel arbre poussent les noix ?",
+      "answer": "Sur le noyer",
+      "wrong": [
+       "Sur le sapin",
+       "Sur le bouleau",
+       "Sur le saule"
+      ]
+     },
+     "dZXbwdTCM9Bi": {
+      "prompt": "D'où pousse une tulipe ?",
+      "answer": "D'un bulbe",
+      "wrong": [
+       "D'un œuf",
+       "D'un clou",
+       "D'une noix"
+      ]
+     },
+     "U6rDcEQw_n5Q": {
+      "prompt": "Que se passe-t-il pour une plante sans eau ?",
+      "answer": "Elle fane",
+      "wrong": [
+       "Elle pousse plus vite",
+       "Elle devient bleue",
+       "Elle fleurit plus"
+      ]
+     },
+     "2mp3kGK7zvh2": {
+      "prompt": "Quelles baies poussent chez nous au jardin en été ?",
+      "answer": "Les fraises",
+      "wrong": [
+       "Les mandarines",
+       "Les bananes",
+       "Les noix de coco"
+      ]
+     },
+     "D1F0nU2whffg": {
+      "prompt": "Combien de jours y a-t-il dans une semaine ?",
+      "answer": "7",
+      "wrong": [
+       "5",
+       "10",
+       "12"
+      ]
+     },
+     "SZ_oRXdj-z46": {
+      "prompt": "Quel jour vient après lundi ?",
+      "answer": "Mardi",
+      "wrong": [
+       "Mercredi",
+       "Dimanche",
+       "Vendredi"
+      ]
+     },
+     "2FP7-kn1ABSx": {
+      "prompt": "Combien de mois y a-t-il dans une année ?",
+      "answer": "12",
+      "wrong": [
+       "7",
+       "10",
+       "24"
+      ]
+     },
+     "b7xoQn6y_4ug": {
+      "prompt": "Quel est le premier mois de l'année ?",
+      "answer": "Janvier",
+      "wrong": [
+       "Décembre",
+       "Mars",
+       "Juin"
+      ]
+     },
+     "JCBRuGfvJ6O6": {
+      "prompt": "Quels deux jours n'y a-t-il pas d'école ?",
+      "answer": "Samedi et dimanche",
+      "wrong": [
+       "Lundi et mardi",
+       "Mercredi et jeudi",
+       "Vendredi et lundi"
+      ]
+     },
+     "cimZHblTtd0Q": {
+      "prompt": "Quand les étoiles brillent-elles dans le ciel ?",
+      "answer": "La nuit",
+      "wrong": [
+       "À midi",
+       "À 10 heures du matin",
+       "L'après-midi"
+      ]
+     },
+     "3t6FYvdif3Pa": {
+      "prompt": "Quand l'école commence-t-elle ?",
+      "answer": "Le matin",
+      "wrong": [
+       "La nuit",
+       "À minuit",
+       "Tard le soir"
+      ]
+     },
+     "QXcpalRF8L9x": {
+      "prompt": "Combien d'heures a une journée, nuit comprise ?",
+      "answer": "24",
+      "wrong": [
+       "12",
+       "10",
+       "100"
+      ]
+     },
+     "5ju_J1PBCRSQ": {
+      "prompt": "Quel mois vient après janvier ?",
+      "answer": "Février",
+      "wrong": [
+       "Mars",
+       "Décembre",
+       "Juin"
+      ]
+     },
+     "7tiYTfh6o-LE": {
+      "prompt": "Qu'est-ce qu'une horloge indique ?",
+      "answer": "L'heure",
+      "wrong": [
+       "La météo",
+       "Le chemin",
+       "La température"
+      ]
+     },
+     "1fvhTfoUPKkR": {
+      "prompt": "Hier, c'était vendredi. Quel jour sommes-nous ?",
+      "answer": "Samedi",
+      "wrong": [
+       "Jeudi",
+       "Dimanche",
+       "Lundi"
+      ]
+     },
+     "3jwdt09E4pWp": {
+      "prompt": "En quel mois commence la nouvelle année scolaire dans le canton de Zurich ?",
+      "answer": "Août",
+      "wrong": [
+       "Janvier",
+       "Avril",
+       "Décembre"
+      ]
+     },
+     "liNpGMQFX04o": {
+      "prompt": "Comment appelle-t-on la mère de ta mère ?",
+      "answer": "La grand-mère",
+      "wrong": [
+       "La tante",
+       "La sœur",
+       "La cousine"
+      ]
+     },
+     "InSCws6-5g-0": {
+      "prompt": "Comment appelle-t-on le frère de ton père ?",
+      "answer": "L'oncle",
+      "wrong": [
+       "Le grand-père",
+       "Le cousin",
+       "Le neveu"
+      ]
+     },
+     "SZaz76uueoxe": {
+      "prompt": "Comment appelle-t-on l'enfant de ta tante ?",
+      "answer": "Le cousin ou la cousine",
+      "wrong": [
+       "Le frère",
+       "L'oncle",
+       "Le petit-enfant"
+      ]
+     },
+     "hBEpbbcEoqz1": {
+      "prompt": "Dans quelle pièce cuisine-t-on ?",
+      "answer": "Dans la cuisine",
+      "wrong": [
+       "Dans la chambre",
+       "Dans la salle de bain",
+       "À la cave"
+      ]
+     },
+     "Fa_aBx2oNmoq": {
+      "prompt": "Dans quelle pièce prend-on une douche ?",
+      "answer": "Dans la salle de bain",
+      "wrong": [
+       "Dans la cuisine",
+       "Au salon",
+       "Au garage"
+      ]
+     },
+     "fguBDlLWINw0": {
+      "prompt": "Que fais-tu en classe quand tu veux dire quelque chose ?",
+      "answer": "Je lève la main",
+      "wrong": [
+       "Je crie fort",
+       "Je monte sur le pupitre",
+       "Je sors"
+      ]
+     },
+     "VgqDrG8CQKwa": {
+      "prompt": "Où jouent les enfants pendant la récréation ?",
+      "answer": "Dans la cour de récréation",
+      "wrong": [
+       "Sur l'autoroute",
+       "Dans la salle des maîtres",
+       "Sur le toit"
+      ]
+     },
+     "IKAvoJtIM9xM": {
+      "prompt": "Qu'est-ce qui va dans le cartable ?",
+      "answer": "La trousse et les cahiers",
+      "wrong": [
+       "Une casserole",
+       "Un oreiller",
+       "Un vélo"
+      ]
+     },
+     "NEy7JAxlVn4U": {
+      "prompt": "Un enfant s'est fait mal. Que fais-tu ?",
+      "answer": "Je vais chercher de l'aide",
+      "wrong": [
+       "Je m'enfuis",
+       "Je rigole",
+       "Je ne fais rien"
+      ]
+     },
+     "fL-FwhNGeUsn": {
+      "prompt": "Que dit-on quand on reçoit un cadeau ?",
+      "answer": "Merci",
+      "wrong": [
+       "Salut",
+       "Bonne nuit",
+       "Aïe"
+      ]
+     },
+     "c9pGjbt_3Bhd": {
+      "prompt": "Quel numéro appelles-tu en Suisse pour la police ?",
+      "answer": "117",
+      "wrong": [
+       "118",
+       "144",
+       "1000"
+      ]
+     },
+     "upwdXHx71lrV": {
+      "prompt": "Que dois-tu savoir par cœur au cas où tu te perds ?",
+      "answer": "Ton adresse",
+      "wrong": [
+       "La couleur de ton vélo",
+       "Le nom de ton nounours",
+       "La météo d'hier"
+      ]
+     },
+     "4P_J1wbGSGzx": {
+      "prompt": "Quelle couleur obtient-on en mélangeant le bleu et le jaune ?",
+      "answer": "Le vert",
+      "wrong": [
+       "Le rouge",
+       "Le violet",
+       "L'orange"
+      ]
+     },
+     "LqOMosVu-1lI": {
+      "prompt": "Quelle couleur obtient-on en mélangeant le rouge et le jaune ?",
+      "answer": "L'orange",
+      "wrong": [
+       "Le vert",
+       "Le bleu",
+       "Le gris"
+      ]
+     },
+     "gp5QlBFCETBL": {
+      "prompt": "Quelle couleur obtient-on en mélangeant le noir et le blanc ?",
+      "answer": "Le gris",
+      "wrong": [
+       "Le brun",
+       "Le rose",
+       "Le vert"
+      ]
+     },
+     "zU6CBUMQRyBd": {
+      "prompt": "En quoi est faite une vitre ?",
+      "answer": "En verre",
+      "wrong": [
+       "En bois",
+       "En papier",
+       "En laine"
+      ]
+     },
+     "fHv7zWURmYFF": {
+      "prompt": "Qu'est-ce qui est le plus souvent en bois ?",
+      "answer": "Un crayon",
+      "wrong": [
+       "Des ciseaux",
+       "Une vitre",
+       "Une pièce de monnaie"
+      ]
+     },
+     "e9GqNLOf-S_Y": {
+      "prompt": "Qu'est-ce qui se casse facilement quand il tombe ?",
+      "answer": "Un verre",
+      "wrong": [
+       "Un coussin",
+       "Un pull en laine",
+       "Une balle en caoutchouc"
+      ]
+     },
+     "9-HRtIu3M_qJ": {
+      "prompt": "Qu'est-ce qui est doux et mou ?",
+      "answer": "Le coton",
+      "wrong": [
+       "Une pierre",
+       "Un clou",
+       "Une planche en bois"
+      ]
+     },
+     "O8iz8zij_Fqa": {
+      "prompt": "À travers quoi peut-on voir ?",
+      "answer": "À travers le verre",
+      "wrong": [
+       "À travers le bois",
+       "À travers la pierre",
+       "À travers le carton"
+      ]
+     },
+     "3AxRmSTKra9_": {
+      "prompt": "Où apporte-t-on une bouteille en verre vide ?",
+      "answer": "Au conteneur à verre",
+      "wrong": [
+       "Au compost",
+       "À la forêt",
+       "Au lac"
+      ]
+     },
+     "Kujz1PMARCqW": {
+      "prompt": "Où vont les vieux journaux ?",
+      "answer": "Au ramassage du papier",
+      "wrong": [
+       "Au compost",
+       "Au conteneur à verre",
+       "Au lac"
+      ]
+     },
+     "t6gd4NiwaGZg": {
+      "prompt": "Tu as des déchets dans la forêt. Qu'en fais-tu ?",
+      "answer": "Je les remporte",
+      "wrong": [
+       "Je les laisse là",
+       "Je les enterre",
+       "Je les jette dans les buissons"
+      ]
+     },
+     "0oLum6R5ZFun": {
+      "prompt": "Qu'est-ce qu'on peut utiliser encore et encore ?",
+      "answer": "Un sac en tissu",
+      "wrong": [
+       "Un mouchoir usagé",
+       "Une peau de banane",
+       "Un chewing-gum"
+      ]
+     }
+    }
+   }
+  }
+ }
+}
