@@ -1,0 +1,1723 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "mu-grade-2-3",
+  "title": "People and the environment · Grade 2 · Quiz 3",
+  "description": "60 questions for grade 2 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+  "lang": "en",
+  "levels": [
+   {
+    "id": "mu-grade-2-3-quiz",
+    "title": "Quiz 3",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "9WisteiQ_cQM",
+      "prompt": "Which bird knocks holes into trees with its beak?",
+      "answer": "Woodpecker",
+      "wrong": [
+       "Blackbird",
+       "Duck",
+       "Sparrow"
+      ]
+     },
+     {
+      "id": "93RCGfTzusNQ",
+      "prompt": "Where does a frog lay its eggs?",
+      "answer": "In the water",
+      "wrong": [
+       "In a nest in a tree",
+       "In the soil",
+       "In the snow"
+      ]
+     },
+     {
+      "id": "LOuMJa4uL9yg",
+      "prompt": "Which insect glows on summer nights?",
+      "answer": "Glow-worm",
+      "wrong": [
+       "Bee",
+       "Ant",
+       "Fly"
+      ]
+     },
+     {
+      "id": "4qF73kxfwzjN",
+      "prompt": "Which bird is black and has a yellow beak?",
+      "answer": "Blackbird",
+      "wrong": [
+       "Sparrow",
+       "Tit",
+       "Pigeon"
+      ]
+     },
+     {
+      "id": "hZBw9TEgiRyd",
+      "prompt": "Which mushroom is red with white spots and poisonous?",
+      "answer": "Fly agaric",
+      "wrong": [
+       "Button mushroom",
+       "Chanterelle",
+       "Cep"
+      ]
+     },
+     {
+      "id": "tz6IPBQrFZZI",
+      "prompt": "What does a snail leave behind it?",
+      "answer": "A trail of slime",
+      "wrong": [
+       "Feathers",
+       "Footprints",
+       "Woollen threads"
+      ]
+     },
+     {
+      "id": "53ooY-ThbSt7",
+      "prompt": "Which animal lives in the soil and comes out after rain?",
+      "answer": "Earthworm",
+      "wrong": [
+       "Hedgehog",
+       "Blackbird",
+       "Lizard"
+      ]
+     },
+     {
+      "id": "ILLPStgYv11N",
+      "prompt": "You find a baby bird on the ground. What is usually right?",
+      "answer": "Leave it alone",
+      "wrong": [
+       "Take it home",
+       "Put it in the water",
+       "Shut it in a box"
+      ]
+     },
+     {
+      "id": "ZG0Mh55qT92b",
+      "prompt": "What is a dragonfly?",
+      "answer": "An insect",
+      "wrong": [
+       "A bird",
+       "A fish",
+       "A plant"
+      ]
+     },
+     {
+      "id": "IAg7oeEsmb6H",
+      "prompt": "Which bird swims on the pond?",
+      "answer": "Duck",
+      "wrong": [
+       "Woodpecker",
+       "Blackbird",
+       "Tit"
+      ]
+     },
+     {
+      "id": "aULZgFUcTY_2",
+      "prompt": "Which animal flies from flower to flower and has colourful wings?",
+      "answer": "Butterfly",
+      "wrong": [
+       "Spider",
+       "Snail",
+       "Earthworm"
+      ]
+     },
+     {
+      "id": "wgDzs87_rVJc",
+      "prompt": "What does a fox like to eat?",
+      "answer": "Mice",
+      "wrong": [
+       "Grass",
+       "Hay",
+       "Leaves"
+      ]
+     },
+     {
+      "id": "sM6VcgkEk9gx",
+      "prompt": "What protects your ears from very loud noise?",
+      "answer": "Ear defenders",
+      "wrong": [
+       "Sunglasses",
+       "Gloves",
+       "Socks"
+      ]
+     },
+     {
+      "id": "RAzCRh_dHaiL",
+      "prompt": "What helps a child who can't swim well yet to stay afloat?",
+      "answer": "A life jacket",
+      "wrong": [
+       "A bike helmet",
+       "Rubber boots",
+       "A backpack"
+      ]
+     },
+     {
+      "id": "r-UJ1p5mX9m8",
+      "prompt": "What is the joint between the hand and the arm called?",
+      "answer": "Wrist",
+      "wrong": [
+       "Knee",
+       "Elbow",
+       "Ankle"
+      ]
+     },
+     {
+      "id": "GOdDBG3gQEZ5",
+      "prompt": "What is the joint in the middle of the leg called?",
+      "answer": "Knee",
+      "wrong": [
+       "Elbow",
+       "Wrist",
+       "Shoulder"
+      ]
+     },
+     {
+      "id": "MPXxW1KndOYJ",
+      "prompt": "Where does a person have bones?",
+      "answer": "In the whole body",
+      "wrong": [
+       "Only in the legs",
+       "Only in the head",
+       "Only in the arms"
+      ]
+     },
+     {
+      "id": "Hy9-Z3EFpxK4",
+      "prompt": "Your nose is bleeding. What do you do?",
+      "answer": "Lean your head forward",
+      "wrong": [
+       "Tip your head far back",
+       "Run around",
+       "Lie down"
+      ]
+     },
+     {
+      "id": "OUniK2jUrvak",
+      "prompt": "Why do you not touch a hot cooker plate?",
+      "answer": "You can burn yourself",
+      "wrong": [
+       "It is sticky",
+       "It is too loud",
+       "It will break"
+      ]
+     },
+     {
+      "id": "tR0WCC5PRtZ7",
+      "prompt": "May you go onto a frozen pond on your own?",
+      "answer": "No, the ice can break",
+      "wrong": [
+       "Yes, always",
+       "Yes, if you run fast",
+       "Yes, at night"
+      ]
+     },
+     {
+      "id": "aFuPgFr51gq2",
+      "prompt": "Why should you not look straight at the sun?",
+      "answer": "It harms your eyes",
+      "wrong": [
+       "It makes you hungry",
+       "It hurts your ears",
+       "It makes you shrink"
+      ]
+     },
+     {
+      "id": "OYq_U6Q8JfK1",
+      "prompt": "What does a fever thermometer measure?",
+      "answer": "Whether you have a fever",
+      "wrong": [
+       "How tall you are",
+       "How heavy you are",
+       "How well you hear"
+      ]
+     },
+     {
+      "id": "xDlqKaM4822F",
+      "prompt": "How long should you wash your hands with soap?",
+      "answer": "About 20 to 30 seconds",
+      "wrong": [
+       "1 second",
+       "10 minutes",
+       "1 hour"
+      ]
+     },
+     {
+      "id": "Vc59JFL1yHzL",
+      "prompt": "A dog you don't know comes up to you. What do you do?",
+      "answer": "Stand still and stay calm",
+      "wrong": [
+       "Run away fast",
+       "Scream loudly",
+       "Hug it"
+      ]
+     },
+     {
+      "id": "YwEJkRwi2H6I",
+      "prompt": "Which day comes before Sunday?",
+      "answer": "Saturday",
+      "wrong": [
+       "Monday",
+       "Friday",
+       "Thursday"
+      ]
+     },
+     {
+      "id": "wZPZfqKmEC9Q",
+      "prompt": "Which month comes before April?",
+      "answer": "March",
+      "wrong": [
+       "May",
+       "February",
+       "June"
+      ]
+     },
+     {
+      "id": "o2la5JYJvivm",
+      "prompt": "Which month is the last one of the year?",
+      "answer": "December",
+      "wrong": [
+       "November",
+       "January",
+       "October"
+      ]
+     },
+     {
+      "id": "UWhsYavqdpMa",
+      "prompt": "Which month has only 28 or 29 days?",
+      "answer": "February",
+      "wrong": [
+       "January",
+       "March",
+       "April"
+      ]
+     },
+     {
+      "id": "xMQGwkBfdpPu",
+      "prompt": "What do we call the day after today?",
+      "answer": "Tomorrow",
+      "wrong": [
+       "Yesterday",
+       "The day before yesterday",
+       "Today"
+      ]
+     },
+     {
+      "id": "FnDorzE-dm7j",
+      "prompt": "How many seconds are there in a minute?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "10",
+       "24"
+      ]
+     },
+     {
+      "id": "FKTnwARSfJ4k",
+      "prompt": "The long hand points to 6, the short hand is between 4 and 5. What time is it?",
+      "answer": "Half past 4",
+      "wrong": [
+       "Half past 3",
+       "6 o'clock",
+       "Quarter past 4"
+      ]
+     },
+     {
+      "id": "CCb31p6DqH93",
+      "prompt": "What lasts the longest?",
+      "answer": "A school year",
+      "wrong": [
+       "A week",
+       "A day",
+       "An hour"
+      ]
+     },
+     {
+      "id": "Jvd5XZps_AtT",
+      "prompt": "Which month belongs to winter?",
+      "answer": "January",
+      "wrong": [
+       "July",
+       "May",
+       "September"
+      ]
+     },
+     {
+      "id": "IBtIsJWNUD4N",
+      "prompt": "About how many weeks are there in a year?",
+      "answer": "52",
+      "wrong": [
+       "12",
+       "30",
+       "100"
+      ]
+     },
+     {
+      "id": "lwHmoMTWtEy7",
+      "prompt": "Which meal do you eat at midday?",
+      "answer": "Lunch",
+      "wrong": [
+       "Breakfast",
+       "Supper",
+       "Afternoon snack"
+      ]
+     },
+     {
+      "id": "3jt896UAPk75",
+      "prompt": "Today is Friday. Which day was yesterday?",
+      "answer": "Thursday",
+      "wrong": [
+       "Saturday",
+       "Wednesday",
+       "Sunday"
+      ]
+     },
+     {
+      "id": "-TJeZGrEPYwX",
+      "prompt": "A magnet has two poles. What are they called?",
+      "answer": "North pole and south pole",
+      "wrong": [
+       "Plus and minus",
+       "Top and bottom",
+       "Left and right"
+      ]
+     },
+     {
+      "id": "vIHs523ZHCb6",
+      "prompt": "What colour do you get when you mix red and blue?",
+      "answer": "Purple",
+      "wrong": [
+       "Green",
+       "Orange",
+       "Yellow"
+      ]
+     },
+     {
+      "id": "ls0iltpfJV5m",
+      "prompt": "Which one is a liquid?",
+      "answer": "Milk",
+      "wrong": [
+       "Wood",
+       "Stone",
+       "Ice"
+      ]
+     },
+     {
+      "id": "koGLNEluTu98",
+      "prompt": "What does a rubber ball do when you drop it on the floor?",
+      "answer": "It bounces up",
+      "wrong": [
+       "It breaks",
+       "It melts",
+       "It sticks"
+      ]
+     },
+     {
+      "id": "nhNDFTe166Di",
+      "prompt": "What is made of metal?",
+      "answer": "A fork",
+      "wrong": [
+       "A rubber",
+       "A cushion",
+       "An exercise book"
+      ]
+     },
+     {
+      "id": "wn_r4BXJEybw",
+      "prompt": "What can you bend without it breaking?",
+      "answer": "A wire",
+      "wrong": [
+       "A glass",
+       "A piece of chalk",
+       "A plate"
+      ]
+     },
+     {
+      "id": "4oTrL4t9dRWs",
+      "prompt": "What are candles made of?",
+      "answer": "Wax",
+      "wrong": [
+       "Glass",
+       "Stone",
+       "Wool"
+      ]
+     },
+     {
+      "id": "v_cO8Wj4jmen",
+      "prompt": "Which material makes a warm winter hat?",
+      "answer": "Wool",
+      "wrong": [
+       "Glass",
+       "Paper",
+       "Tin foil"
+      ]
+     },
+     {
+      "id": "J41mlQsT0fjX",
+      "prompt": "What do you use to time a race?",
+      "answer": "A stopwatch",
+      "wrong": [
+       "Scales",
+       "A tape measure",
+       "A thermometer"
+      ]
+     },
+     {
+      "id": "Jgf9TPJTeCKy",
+      "prompt": "What do you use to measure how long a table is?",
+      "answer": "A tape measure",
+      "wrong": [
+       "Scales",
+       "A clock",
+       "A thermometer"
+      ]
+     },
+     {
+      "id": "je8tcIejAetA",
+      "prompt": "What happens to paper when it gets soaking wet?",
+      "answer": "It gets soft and tears easily",
+      "wrong": [
+       "It becomes hard as stone",
+       "It turns into metal",
+       "It starts to glow"
+      ]
+     },
+     {
+      "id": "tt7egJajJAb_",
+      "prompt": "What does a torch need to shine?",
+      "answer": "A battery",
+      "wrong": [
+       "Water",
+       "Sand",
+       "Salt"
+      ]
+     },
+     {
+      "id": "w9NkQwjyGr8U",
+      "prompt": "Up to what age may children ride their bike on the pavement if there is no bike lane?",
+      "answer": "Up to 12",
+      "wrong": [
+       "Up to 4",
+       "Up to 20",
+       "Never"
+      ]
+     },
+     {
+      "id": "imH-fpuOZqcN",
+      "prompt": "When do you get off the bus?",
+      "answer": "When it has stopped completely",
+      "wrong": [
+       "While it is moving",
+       "In a bend",
+       "When it honks"
+      ]
+     },
+     {
+      "id": "KWrbZ51g21dL",
+      "prompt": "What do many children do with boiled eggs before Easter?",
+      "answer": "They dye them",
+      "wrong": [
+       "They freeze them",
+       "They plant them",
+       "They throw them into the lake"
+      ]
+     },
+     {
+      "id": "m0xqy4EJEZLd",
+      "prompt": "On 6 January there is a cake with a hidden figure. Whoever finds it becomes …",
+      "answer": "King or queen",
+      "wrong": [
+       "A pirate",
+       "A police officer",
+       "A wizard"
+      ]
+     },
+     {
+      "id": "o0xWxnpaoM9S",
+      "prompt": "Which bread do people in Switzerland often eat on Sunday morning?",
+      "answer": "Zopf (plaited bread)",
+      "wrong": [
+       "Grittibänz",
+       "Crispbread",
+       "Flatbread"
+      ]
+     },
+     {
+      "id": "Gt_-wG2hYFPD",
+      "prompt": "What do people often hang on windows and balconies on 1 August?",
+      "answer": "Swiss flags",
+      "wrong": [
+       "Easter eggs",
+       "Christmas baubles",
+       "Carnival masks"
+      ]
+     },
+     {
+      "id": "bze50nHk82wA",
+      "prompt": "What do people in Switzerland wish each other before a meal?",
+      "answer": "Enjoy your meal",
+      "wrong": [
+       "Bless you",
+       "Good night",
+       "Hello"
+      ]
+     },
+     {
+      "id": "J831QHhIaZy7",
+      "prompt": "What is the daughter of your parents called?",
+      "answer": "Your sister",
+      "wrong": [
+       "Your aunt",
+       "Your cousin",
+       "Your grandmother"
+      ]
+     },
+     {
+      "id": "EwR4BjCNwRtL",
+      "prompt": "Who looks after sick people in hospital?",
+      "answer": "The nurse",
+      "wrong": [
+       "The pilot",
+       "The farmer",
+       "The cook"
+      ]
+     },
+     {
+      "id": "0LN8geACMz-c",
+      "prompt": "Who makes furniture out of wood?",
+      "answer": "The carpenter",
+      "wrong": [
+       "The butcher",
+       "The hairdresser",
+       "The painter"
+      ]
+     },
+     {
+      "id": "2efsBwrEp1Vs",
+      "prompt": "How can you make less waste?",
+      "answer": "Use a snack box instead of a plastic bag",
+      "wrong": [
+       "Wrap everything twice",
+       "Take new plastic bags every day",
+       "Buy drinks in small cans"
+      ]
+     },
+     {
+      "id": "2s74NlEEqXw5",
+      "prompt": "Which vehicle with a blue light and a siren takes sick people to hospital?",
+      "answer": "The ambulance",
+      "wrong": [
+       "The bin lorry",
+       "The postbus",
+       "The tractor"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000,
+  "translations": {
+   "de": {
+    "title": "Mensch und Umwelt · 2. Klasse · Quiz 3",
+    "description": "60 Fragen für die 2. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.",
+    "levels": {
+     "mu-grade-2-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "9WisteiQ_cQM": {
+      "prompt": "Welcher Vogel klopft mit dem Schnabel Löcher in Bäume?",
+      "answer": "Specht",
+      "wrong": [
+       "Amsel",
+       "Ente",
+       "Spatz"
+      ]
+     },
+     "93RCGfTzusNQ": {
+      "prompt": "Wohin legt ein Frosch seine Eier?",
+      "answer": "ins Wasser",
+      "wrong": [
+       "in ein Nest auf einem Baum",
+       "in die Erde",
+       "in den Schnee"
+      ]
+     },
+     "LOuMJa4uL9yg": {
+      "prompt": "Welches Insekt leuchtet in Sommernächten?",
+      "answer": "Glühwürmchen",
+      "wrong": [
+       "Biene",
+       "Ameise",
+       "Fliege"
+      ]
+     },
+     "4qF73kxfwzjN": {
+      "prompt": "Welcher Vogel ist schwarz und hat einen gelben Schnabel?",
+      "answer": "Amsel",
+      "wrong": [
+       "Spatz",
+       "Meise",
+       "Taube"
+      ]
+     },
+     "hZBw9TEgiRyd": {
+      "prompt": "Welcher Pilz ist rot mit weissen Punkten und giftig?",
+      "answer": "Fliegenpilz",
+      "wrong": [
+       "Champignon",
+       "Eierschwamm",
+       "Steinpilz"
+      ]
+     },
+     "tz6IPBQrFZZI": {
+      "prompt": "Was lässt eine Schnecke hinter sich zurück?",
+      "answer": "eine Schleimspur",
+      "wrong": [
+       "Federn",
+       "Fussabdrücke",
+       "Wollfäden"
+      ]
+     },
+     "53ooY-ThbSt7": {
+      "prompt": "Welches Tier lebt in der Erde und kommt nach dem Regen heraus?",
+      "answer": "Regenwurm",
+      "wrong": [
+       "Igel",
+       "Amsel",
+       "Eidechse"
+      ]
+     },
+     "ILLPStgYv11N": {
+      "prompt": "Du findest ein Vogeljunges am Boden. Was ist meistens richtig?",
+      "answer": "es in Ruhe lassen",
+      "wrong": [
+       "es mit nach Hause nehmen",
+       "es ins Wasser setzen",
+       "es in einen Karton sperren"
+      ]
+     },
+     "ZG0Mh55qT92b": {
+      "prompt": "Was ist eine Libelle?",
+      "answer": "ein Insekt",
+      "wrong": [
+       "ein Vogel",
+       "ein Fisch",
+       "eine Pflanze"
+      ]
+     },
+     "IAg7oeEsmb6H": {
+      "prompt": "Welcher Vogel schwimmt auf dem Teich?",
+      "answer": "Ente",
+      "wrong": [
+       "Specht",
+       "Amsel",
+       "Meise"
+      ]
+     },
+     "aULZgFUcTY_2": {
+      "prompt": "Welches Tier fliegt von Blüte zu Blüte und hat bunte Flügel?",
+      "answer": "Schmetterling",
+      "wrong": [
+       "Spinne",
+       "Schnecke",
+       "Regenwurm"
+      ]
+     },
+     "wgDzs87_rVJc": {
+      "prompt": "Was frisst ein Fuchs gern?",
+      "answer": "Mäuse",
+      "wrong": [
+       "Gras",
+       "Heu",
+       "Blätter"
+      ]
+     },
+     "sM6VcgkEk9gx": {
+      "prompt": "Was schützt deine Ohren bei sehr lautem Lärm?",
+      "answer": "ein Gehörschutz",
+      "wrong": [
+       "eine Sonnenbrille",
+       "Handschuhe",
+       "Socken"
+      ]
+     },
+     "RAzCRh_dHaiL": {
+      "prompt": "Was hilft einem Kind, das noch nicht gut schwimmen kann, im Wasser oben zu bleiben?",
+      "answer": "eine Schwimmweste",
+      "wrong": [
+       "ein Velohelm",
+       "Gummistiefel",
+       "ein Rucksack"
+      ]
+     },
+     "r-UJ1p5mX9m8": {
+      "prompt": "Wie heisst das Gelenk zwischen Hand und Arm?",
+      "answer": "Handgelenk",
+      "wrong": [
+       "Knie",
+       "Ellbogen",
+       "Knöchel"
+      ]
+     },
+     "GOdDBG3gQEZ5": {
+      "prompt": "Wie heisst das Gelenk in der Mitte des Beins?",
+      "answer": "Knie",
+      "wrong": [
+       "Ellbogen",
+       "Handgelenk",
+       "Schulter"
+      ]
+     },
+     "MPXxW1KndOYJ": {
+      "prompt": "Wo hat der Mensch Knochen?",
+      "answer": "im ganzen Körper",
+      "wrong": [
+       "nur in den Beinen",
+       "nur im Kopf",
+       "nur in den Armen"
+      ]
+     },
+     "Hy9-Z3EFpxK4": {
+      "prompt": "Deine Nase blutet. Was machst du?",
+      "answer": "den Kopf nach vorne beugen",
+      "wrong": [
+       "den Kopf weit nach hinten legen",
+       "herumrennen",
+       "dich hinlegen"
+      ]
+     },
+     "OUniK2jUrvak": {
+      "prompt": "Warum fasst du eine heisse Herdplatte nicht an?",
+      "answer": "Du kannst dich verbrennen",
+      "wrong": [
+       "Sie ist klebrig",
+       "Sie ist zu laut",
+       "Sie geht kaputt"
+      ]
+     },
+     "tR0WCC5PRtZ7": {
+      "prompt": "Darfst du allein auf einen zugefrorenen Weiher gehen?",
+      "answer": "Nein, das Eis kann brechen",
+      "wrong": [
+       "Ja, immer",
+       "Ja, wenn du schnell rennst",
+       "Ja, in der Nacht"
+      ]
+     },
+     "aFuPgFr51gq2": {
+      "prompt": "Warum sollst du nicht direkt in die Sonne schauen?",
+      "answer": "Das schadet den Augen",
+      "wrong": [
+       "Man bekommt Hunger",
+       "Die Ohren tun weh",
+       "Man wird kleiner"
+      ]
+     },
+     "OYq_U6Q8JfK1": {
+      "prompt": "Was misst man mit einem Fiebermesser?",
+      "answer": "ob du Fieber hast",
+      "wrong": [
+       "wie gross du bist",
+       "wie schwer du bist",
+       "wie gut du hörst"
+      ]
+     },
+     "xDlqKaM4822F": {
+      "prompt": "Wie lange soll man die Hände mit Seife waschen?",
+      "answer": "etwa 20 bis 30 Sekunden",
+      "wrong": [
+       "1 Sekunde",
+       "10 Minuten",
+       "1 Stunde"
+      ]
+     },
+     "Vc59JFL1yHzL": {
+      "prompt": "Ein fremder Hund kommt zu dir. Was machst du?",
+      "answer": "ruhig stehen bleiben",
+      "wrong": [
+       "schnell wegrennen",
+       "laut schreien",
+       "ihn umarmen"
+      ]
+     },
+     "YwEJkRwi2H6I": {
+      "prompt": "Welcher Tag kommt vor dem Sonntag?",
+      "answer": "Samstag",
+      "wrong": [
+       "Montag",
+       "Freitag",
+       "Donnerstag"
+      ]
+     },
+     "wZPZfqKmEC9Q": {
+      "prompt": "Welcher Monat kommt vor dem April?",
+      "answer": "März",
+      "wrong": [
+       "Mai",
+       "Februar",
+       "Juni"
+      ]
+     },
+     "o2la5JYJvivm": {
+      "prompt": "Welcher Monat ist der letzte im Jahr?",
+      "answer": "Dezember",
+      "wrong": [
+       "November",
+       "Januar",
+       "Oktober"
+      ]
+     },
+     "UWhsYavqdpMa": {
+      "prompt": "Welcher Monat hat nur 28 oder 29 Tage?",
+      "answer": "Februar",
+      "wrong": [
+       "Januar",
+       "März",
+       "April"
+      ]
+     },
+     "xMQGwkBfdpPu": {
+      "prompt": "Wie heisst der Tag nach heute?",
+      "answer": "morgen",
+      "wrong": [
+       "gestern",
+       "vorgestern",
+       "heute"
+      ]
+     },
+     "FnDorzE-dm7j": {
+      "prompt": "Wie viele Sekunden hat eine Minute?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "10",
+       "24"
+      ]
+     },
+     "FKTnwARSfJ4k": {
+      "prompt": "Der grosse Zeiger zeigt auf die 6, der kleine steht zwischen 4 und 5. Wie spät ist es?",
+      "answer": "halb 5",
+      "wrong": [
+       "halb 4",
+       "6 Uhr",
+       "Viertel nach 4"
+      ]
+     },
+     "CCb31p6DqH93": {
+      "prompt": "Was dauert am längsten?",
+      "answer": "ein Schuljahr",
+      "wrong": [
+       "eine Woche",
+       "ein Tag",
+       "eine Stunde"
+      ]
+     },
+     "Jvd5XZps_AtT": {
+      "prompt": "Welcher Monat gehört zum Winter?",
+      "answer": "Januar",
+      "wrong": [
+       "Juli",
+       "Mai",
+       "September"
+      ]
+     },
+     "IBtIsJWNUD4N": {
+      "prompt": "Wie viele Wochen hat ein Jahr ungefähr?",
+      "answer": "52",
+      "wrong": [
+       "12",
+       "30",
+       "100"
+      ]
+     },
+     "lwHmoMTWtEy7": {
+      "prompt": "Welche Mahlzeit isst man am Mittag?",
+      "answer": "das Zmittag",
+      "wrong": [
+       "das Zmorge",
+       "das Znacht",
+       "das Zvieri"
+      ]
+     },
+     "3jt896UAPk75": {
+      "prompt": "Heute ist Freitag. Welcher Tag war gestern?",
+      "answer": "Donnerstag",
+      "wrong": [
+       "Samstag",
+       "Mittwoch",
+       "Sonntag"
+      ]
+     },
+     "-TJeZGrEPYwX": {
+      "prompt": "Ein Magnet hat zwei Pole. Wie heissen sie?",
+      "answer": "Nordpol und Südpol",
+      "wrong": [
+       "Plus und Minus",
+       "Oben und Unten",
+       "Links und Rechts"
+      ]
+     },
+     "vIHs523ZHCb6": {
+      "prompt": "Welche Farbe gibt es, wenn man Rot und Blau mischt?",
+      "answer": "Violett",
+      "wrong": [
+       "Grün",
+       "Orange",
+       "Gelb"
+      ]
+     },
+     "ls0iltpfJV5m": {
+      "prompt": "Was ist flüssig?",
+      "answer": "Milch",
+      "wrong": [
+       "Holz",
+       "Stein",
+       "Eis"
+      ]
+     },
+     "koGLNEluTu98": {
+      "prompt": "Was macht ein Gummiball, wenn du ihn auf den Boden fallen lässt?",
+      "answer": "Er springt hoch",
+      "wrong": [
+       "Er zerbricht",
+       "Er schmilzt",
+       "Er bleibt kleben"
+      ]
+     },
+     "nhNDFTe166Di": {
+      "prompt": "Was ist aus Metall?",
+      "answer": "eine Gabel",
+      "wrong": [
+       "ein Radiergummi",
+       "ein Kissen",
+       "ein Heft"
+      ]
+     },
+     "wn_r4BXJEybw": {
+      "prompt": "Was kann man biegen, ohne dass es bricht?",
+      "answer": "einen Draht",
+      "wrong": [
+       "ein Glas",
+       "eine Kreide",
+       "einen Teller"
+      ]
+     },
+     "4oTrL4t9dRWs": {
+      "prompt": "Woraus macht man Kerzen?",
+      "answer": "aus Wachs",
+      "wrong": [
+       "aus Glas",
+       "aus Stein",
+       "aus Wolle"
+      ]
+     },
+     "v_cO8Wj4jmen": {
+      "prompt": "Welches Material gibt eine warme Wintermütze?",
+      "answer": "Wolle",
+      "wrong": [
+       "Glas",
+       "Papier",
+       "Alufolie"
+      ]
+     },
+     "J41mlQsT0fjX": {
+      "prompt": "Womit misst man die Zeit bei einem Wettrennen?",
+      "answer": "mit einer Stoppuhr",
+      "wrong": [
+       "mit einer Waage",
+       "mit einem Meter",
+       "mit einem Thermometer"
+      ]
+     },
+     "Jgf9TPJTeCKy": {
+      "prompt": "Womit misst man, wie lang ein Tisch ist?",
+      "answer": "mit einem Meter",
+      "wrong": [
+       "mit einer Waage",
+       "mit einer Uhr",
+       "mit einem Thermometer"
+      ]
+     },
+     "je8tcIejAetA": {
+      "prompt": "Was passiert mit Papier, wenn es ganz nass wird?",
+      "answer": "Es wird weich und reisst leicht",
+      "wrong": [
+       "Es wird hart wie Stein",
+       "Es wird zu Metall",
+       "Es fängt an zu leuchten"
+      ]
+     },
+     "tt7egJajJAb_": {
+      "prompt": "Was braucht eine Taschenlampe, damit sie leuchtet?",
+      "answer": "eine Batterie",
+      "wrong": [
+       "Wasser",
+       "Sand",
+       "Salz"
+      ]
+     },
+     "w9NkQwjyGr8U": {
+      "prompt": "Bis zu welchem Alter dürfen Kinder mit dem Velo auf dem Trottoir fahren, wenn es keinen Velostreifen hat?",
+      "answer": "bis 12 Jahre",
+      "wrong": [
+       "bis 4 Jahre",
+       "bis 20 Jahre",
+       "nie"
+      ]
+     },
+     "imH-fpuOZqcN": {
+      "prompt": "Wann steigst du aus dem Bus aus?",
+      "answer": "wenn er ganz angehalten hat",
+      "wrong": [
+       "während er fährt",
+       "in einer Kurve",
+       "wenn er hupt"
+      ]
+     },
+     "KWrbZ51g21dL": {
+      "prompt": "Was machen viele Kinder vor Ostern mit gekochten Eiern?",
+      "answer": "Sie färben sie",
+      "wrong": [
+       "Sie frieren sie ein",
+       "Sie pflanzen sie",
+       "Sie werfen sie in den See"
+      ]
+     },
+     "m0xqy4EJEZLd": {
+      "prompt": "Am 6. Januar gibt es einen Kuchen mit einer versteckten Figur. Wer sie findet, wird …",
+      "answer": "König oder Königin",
+      "wrong": [
+       "Pirat",
+       "Polizist",
+       "Zauberer"
+      ]
+     },
+     "o0xWxnpaoM9S": {
+      "prompt": "Welches Brot isst man in der Schweiz oft am Sonntagmorgen?",
+      "answer": "Zopf",
+      "wrong": [
+       "Grittibänz",
+       "Knäckebrot",
+       "Fladenbrot"
+      ]
+     },
+     "Gt_-wG2hYFPD": {
+      "prompt": "Was hängt man am 1. August oft an Fenster und Balkone?",
+      "answer": "Schweizer Fahnen",
+      "wrong": [
+       "Ostereier",
+       "Weihnachtskugeln",
+       "Fasnachtsmasken"
+      ]
+     },
+     "bze50nHk82wA": {
+      "prompt": "Was wünscht man sich in der Schweiz vor dem Essen?",
+      "answer": "En Guete",
+      "wrong": [
+       "Gesundheit",
+       "Gute Nacht",
+       "Grüezi"
+      ]
+     },
+     "J831QHhIaZy7": {
+      "prompt": "Wie heisst die Tochter deiner Eltern?",
+      "answer": "deine Schwester",
+      "wrong": [
+       "deine Tante",
+       "deine Cousine",
+       "deine Grossmutter"
+      ]
+     },
+     "EwR4BjCNwRtL": {
+      "prompt": "Wer pflegt im Spital kranke Menschen?",
+      "answer": "die Pflegefachfrau",
+      "wrong": [
+       "die Pilotin",
+       "die Bäuerin",
+       "die Köchin"
+      ]
+     },
+     "0LN8geACMz-c": {
+      "prompt": "Wer macht Möbel aus Holz?",
+      "answer": "der Schreiner",
+      "wrong": [
+       "der Metzger",
+       "der Coiffeur",
+       "der Maler"
+      ]
+     },
+     "2efsBwrEp1Vs": {
+      "prompt": "Wie machst du weniger Abfall?",
+      "answer": "eine Znünibox statt eines Plastiksacks nehmen",
+      "wrong": [
+       "alles doppelt einpacken",
+       "jeden Tag neue Plastiksäcke nehmen",
+       "Getränke in kleinen Dosen kaufen"
+      ]
+     },
+     "2s74NlEEqXw5": {
+      "prompt": "Welches Fahrzeug mit Blaulicht und Sirene bringt Kranke ins Spital?",
+      "answer": "der Krankenwagen",
+      "wrong": [
+       "der Kehrichtwagen",
+       "das Postauto",
+       "der Traktor"
+      ]
+     }
+    }
+   },
+   "fr": {
+    "title": "L'homme et l'environnement · 2e classe (4H) · Quiz 3",
+    "description": "60 questions pour la 2e classe (4H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring.",
+    "levels": {
+     "mu-grade-2-3-quiz": "Quiz 3"
+    },
+    "cards": {
+     "9WisteiQ_cQM": {
+      "prompt": "Quel oiseau fait des trous dans les arbres avec son bec ?",
+      "answer": "Le pic",
+      "wrong": [
+       "Le merle",
+       "Le canard",
+       "Le moineau"
+      ]
+     },
+     "93RCGfTzusNQ": {
+      "prompt": "Où la grenouille pond-elle ses œufs ?",
+      "answer": "Dans l'eau",
+      "wrong": [
+       "Dans un nid dans un arbre",
+       "Dans la terre",
+       "Dans la neige"
+      ]
+     },
+     "LOuMJa4uL9yg": {
+      "prompt": "Quel insecte brille pendant les nuits d'été ?",
+      "answer": "Le ver luisant",
+      "wrong": [
+       "L'abeille",
+       "La fourmi",
+       "La mouche"
+      ]
+     },
+     "4qF73kxfwzjN": {
+      "prompt": "Quel oiseau est noir avec un bec jaune ?",
+      "answer": "Le merle",
+      "wrong": [
+       "Le moineau",
+       "La mésange",
+       "Le pigeon"
+      ]
+     },
+     "hZBw9TEgiRyd": {
+      "prompt": "Quel champignon est rouge à points blancs et vénéneux ?",
+      "answer": "L'amanite tue-mouches",
+      "wrong": [
+       "Le champignon de Paris",
+       "La chanterelle",
+       "Le cèpe"
+      ]
+     },
+     "tz6IPBQrFZZI": {
+      "prompt": "Que laisse un escargot derrière lui ?",
+      "answer": "Une trace de bave",
+      "wrong": [
+       "Des plumes",
+       "Des empreintes de pattes",
+       "Des fils de laine"
+      ]
+     },
+     "53ooY-ThbSt7": {
+      "prompt": "Quel animal vit dans la terre et sort après la pluie ?",
+      "answer": "Le ver de terre",
+      "wrong": [
+       "Le hérisson",
+       "Le merle",
+       "Le lézard"
+      ]
+     },
+     "ILLPStgYv11N": {
+      "prompt": "Tu trouves un oisillon par terre. Que faut-il faire le plus souvent ?",
+      "answer": "Le laisser tranquille",
+      "wrong": [
+       "L'emmener à la maison",
+       "Le mettre dans l'eau",
+       "L'enfermer dans un carton"
+      ]
+     },
+     "ZG0Mh55qT92b": {
+      "prompt": "Qu'est-ce qu'une libellule ?",
+      "answer": "Un insecte",
+      "wrong": [
+       "Un oiseau",
+       "Un poisson",
+       "Une plante"
+      ]
+     },
+     "IAg7oeEsmb6H": {
+      "prompt": "Quel oiseau nage sur l'étang ?",
+      "answer": "Le canard",
+      "wrong": [
+       "Le pic",
+       "Le merle",
+       "La mésange"
+      ]
+     },
+     "aULZgFUcTY_2": {
+      "prompt": "Quel animal vole de fleur en fleur et a des ailes colorées ?",
+      "answer": "Le papillon",
+      "wrong": [
+       "L'araignée",
+       "L'escargot",
+       "Le ver de terre"
+      ]
+     },
+     "wgDzs87_rVJc": {
+      "prompt": "Que mange volontiers le renard ?",
+      "answer": "Des souris",
+      "wrong": [
+       "De l'herbe",
+       "Du foin",
+       "Des feuilles"
+      ]
+     },
+     "sM6VcgkEk9gx": {
+      "prompt": "Qu'est-ce qui protège tes oreilles d'un bruit très fort ?",
+      "answer": "Un casque antibruit",
+      "wrong": [
+       "Des lunettes de soleil",
+       "Des gants",
+       "Des chaussettes"
+      ]
+     },
+     "RAzCRh_dHaiL": {
+      "prompt": "Qu'est-ce qui aide un enfant qui ne sait pas encore bien nager à flotter ?",
+      "answer": "Un gilet de sauvetage",
+      "wrong": [
+       "Un casque de vélo",
+       "Des bottes en caoutchouc",
+       "Un sac à dos"
+      ]
+     },
+     "r-UJ1p5mX9m8": {
+      "prompt": "Comment s'appelle l'articulation entre la main et le bras ?",
+      "answer": "Le poignet",
+      "wrong": [
+       "Le genou",
+       "Le coude",
+       "La cheville"
+      ]
+     },
+     "GOdDBG3gQEZ5": {
+      "prompt": "Comment s'appelle l'articulation au milieu de la jambe ?",
+      "answer": "Le genou",
+      "wrong": [
+       "Le coude",
+       "Le poignet",
+       "L'épaule"
+      ]
+     },
+     "MPXxW1KndOYJ": {
+      "prompt": "Où l'être humain a-t-il des os ?",
+      "answer": "Dans tout le corps",
+      "wrong": [
+       "Seulement dans les jambes",
+       "Seulement dans la tête",
+       "Seulement dans les bras"
+      ]
+     },
+     "Hy9-Z3EFpxK4": {
+      "prompt": "Ton nez saigne. Que fais-tu ?",
+      "answer": "Je penche la tête en avant",
+      "wrong": [
+       "Je penche la tête très en arrière",
+       "Je cours partout",
+       "Je me couche"
+      ]
+     },
+     "OUniK2jUrvak": {
+      "prompt": "Pourquoi ne touches-tu pas une plaque de cuisson chaude ?",
+      "answer": "Tu peux te brûler",
+      "wrong": [
+       "Elle colle",
+       "Elle fait trop de bruit",
+       "Elle va se casser"
+      ]
+     },
+     "tR0WCC5PRtZ7": {
+      "prompt": "As-tu le droit d'aller seul sur un étang gelé ?",
+      "answer": "Non, la glace peut casser",
+      "wrong": [
+       "Oui, toujours",
+       "Oui, si tu cours vite",
+       "Oui, la nuit"
+      ]
+     },
+     "aFuPgFr51gq2": {
+      "prompt": "Pourquoi ne faut-il pas regarder le soleil en face ?",
+      "answer": "Ça abîme les yeux",
+      "wrong": [
+       "Ça donne faim",
+       "Ça fait mal aux oreilles",
+       "Ça fait rapetisser"
+      ]
+     },
+     "OYq_U6Q8JfK1": {
+      "prompt": "Que mesure un thermomètre médical ?",
+      "answer": "Si tu as de la fièvre",
+      "wrong": [
+       "Ta taille",
+       "Ton poids",
+       "Si tu entends bien"
+      ]
+     },
+     "xDlqKaM4822F": {
+      "prompt": "Combien de temps faut-il se laver les mains avec du savon ?",
+      "answer": "Environ 20 à 30 secondes",
+      "wrong": [
+       "1 seconde",
+       "10 minutes",
+       "1 heure"
+      ]
+     },
+     "Vc59JFL1yHzL": {
+      "prompt": "Un chien que tu ne connais pas vient vers toi. Que fais-tu ?",
+      "answer": "Je reste immobile et calme",
+      "wrong": [
+       "Je m'enfuis en courant",
+       "Je crie fort",
+       "Je le serre dans mes bras"
+      ]
+     },
+     "YwEJkRwi2H6I": {
+      "prompt": "Quel jour vient avant le dimanche ?",
+      "answer": "Samedi",
+      "wrong": [
+       "Lundi",
+       "Vendredi",
+       "Jeudi"
+      ]
+     },
+     "wZPZfqKmEC9Q": {
+      "prompt": "Quel mois vient avant avril ?",
+      "answer": "Mars",
+      "wrong": [
+       "Mai",
+       "Février",
+       "Juin"
+      ]
+     },
+     "o2la5JYJvivm": {
+      "prompt": "Quel est le dernier mois de l'année ?",
+      "answer": "Décembre",
+      "wrong": [
+       "Novembre",
+       "Janvier",
+       "Octobre"
+      ]
+     },
+     "UWhsYavqdpMa": {
+      "prompt": "Quel mois n'a que 28 ou 29 jours ?",
+      "answer": "Février",
+      "wrong": [
+       "Janvier",
+       "Mars",
+       "Avril"
+      ]
+     },
+     "xMQGwkBfdpPu": {
+      "prompt": "Comment appelle-t-on le jour après aujourd'hui ?",
+      "answer": "Demain",
+      "wrong": [
+       "Hier",
+       "Avant-hier",
+       "Aujourd'hui"
+      ]
+     },
+     "FnDorzE-dm7j": {
+      "prompt": "Combien de secondes y a-t-il dans une minute ?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "10",
+       "24"
+      ]
+     },
+     "FKTnwARSfJ4k": {
+      "prompt": "La grande aiguille montre le 6, la petite est entre le 4 et le 5. Quelle heure est-il ?",
+      "answer": "4 heures et demie",
+      "wrong": [
+       "3 heures et demie",
+       "6 heures",
+       "4 heures et quart"
+      ]
+     },
+     "CCb31p6DqH93": {
+      "prompt": "Qu'est-ce qui dure le plus longtemps ?",
+      "answer": "Une année scolaire",
+      "wrong": [
+       "Une semaine",
+       "Un jour",
+       "Une heure"
+      ]
+     },
+     "Jvd5XZps_AtT": {
+      "prompt": "Quel mois fait partie de l'hiver ?",
+      "answer": "Janvier",
+      "wrong": [
+       "Juillet",
+       "Mai",
+       "Septembre"
+      ]
+     },
+     "IBtIsJWNUD4N": {
+      "prompt": "Combien de semaines y a-t-il environ dans une année ?",
+      "answer": "52",
+      "wrong": [
+       "12",
+       "30",
+       "100"
+      ]
+     },
+     "lwHmoMTWtEy7": {
+      "prompt": "Quel repas mange-t-on à midi ?",
+      "answer": "Le dîner",
+      "wrong": [
+       "Le déjeuner",
+       "Le souper",
+       "Les quatre-heures"
+      ]
+     },
+     "3jt896UAPk75": {
+      "prompt": "Aujourd'hui, c'est vendredi. Quel jour était hier ?",
+      "answer": "Jeudi",
+      "wrong": [
+       "Samedi",
+       "Mercredi",
+       "Dimanche"
+      ]
+     },
+     "-TJeZGrEPYwX": {
+      "prompt": "Un aimant a deux pôles. Comment s'appellent-ils ?",
+      "answer": "Pôle nord et pôle sud",
+      "wrong": [
+       "Plus et moins",
+       "Haut et bas",
+       "Gauche et droite"
+      ]
+     },
+     "vIHs523ZHCb6": {
+      "prompt": "Quelle couleur obtient-on en mélangeant du rouge et du bleu ?",
+      "answer": "Le violet",
+      "wrong": [
+       "Le vert",
+       "L'orange",
+       "Le jaune"
+      ]
+     },
+     "ls0iltpfJV5m": {
+      "prompt": "Lequel est liquide ?",
+      "answer": "Le lait",
+      "wrong": [
+       "Le bois",
+       "La pierre",
+       "La glace"
+      ]
+     },
+     "koGLNEluTu98": {
+      "prompt": "Que fait une balle en caoutchouc quand tu la laisses tomber par terre ?",
+      "answer": "Elle rebondit",
+      "wrong": [
+       "Elle se casse",
+       "Elle fond",
+       "Elle reste collée"
+      ]
+     },
+     "nhNDFTe166Di": {
+      "prompt": "Qu'est-ce qui est en métal ?",
+      "answer": "Une fourchette",
+      "wrong": [
+       "Une gomme",
+       "Un coussin",
+       "Un cahier"
+      ]
+     },
+     "wn_r4BXJEybw": {
+      "prompt": "Qu'est-ce qu'on peut plier sans le casser ?",
+      "answer": "Un fil de fer",
+      "wrong": [
+       "Un verre",
+       "Une craie",
+       "Une assiette"
+      ]
+     },
+     "4oTrL4t9dRWs": {
+      "prompt": "En quoi fait-on les bougies ?",
+      "answer": "En cire",
+      "wrong": [
+       "En verre",
+       "En pierre",
+       "En laine"
+      ]
+     },
+     "v_cO8Wj4jmen": {
+      "prompt": "Quelle matière donne un bonnet chaud pour l'hiver ?",
+      "answer": "La laine",
+      "wrong": [
+       "Le verre",
+       "Le papier",
+       "Le papier d'aluminium"
+      ]
+     },
+     "J41mlQsT0fjX": {
+      "prompt": "Avec quoi mesure-t-on le temps d'une course ?",
+      "answer": "Avec un chronomètre",
+      "wrong": [
+       "Avec une balance",
+       "Avec un mètre",
+       "Avec un thermomètre"
+      ]
+     },
+     "Jgf9TPJTeCKy": {
+      "prompt": "Avec quoi mesure-t-on la longueur d'une table ?",
+      "answer": "Avec un mètre",
+      "wrong": [
+       "Avec une balance",
+       "Avec une montre",
+       "Avec un thermomètre"
+      ]
+     },
+     "je8tcIejAetA": {
+      "prompt": "Que se passe-t-il avec le papier quand il est tout mouillé ?",
+      "answer": "Il devient mou et se déchire facilement",
+      "wrong": [
+       "Il devient dur comme la pierre",
+       "Il se transforme en métal",
+       "Il se met à briller"
+      ]
+     },
+     "tt7egJajJAb_": {
+      "prompt": "De quoi une lampe de poche a-t-elle besoin pour éclairer ?",
+      "answer": "D'une pile",
+      "wrong": [
+       "D'eau",
+       "De sable",
+       "De sel"
+      ]
+     },
+     "w9NkQwjyGr8U": {
+      "prompt": "Jusqu'à quel âge les enfants peuvent-ils rouler à vélo sur le trottoir s'il n'y a pas de bande cyclable ?",
+      "answer": "Jusqu'à 12 ans",
+      "wrong": [
+       "Jusqu'à 4 ans",
+       "Jusqu'à 20 ans",
+       "Jamais"
+      ]
+     },
+     "imH-fpuOZqcN": {
+      "prompt": "Quand descends-tu du bus ?",
+      "answer": "Quand il est complètement arrêté",
+      "wrong": [
+       "Pendant qu'il roule",
+       "Dans un virage",
+       "Quand il klaxonne"
+      ]
+     },
+     "KWrbZ51g21dL": {
+      "prompt": "Que font beaucoup d'enfants avec des œufs durs avant Pâques ?",
+      "answer": "Ils les colorient",
+      "wrong": [
+       "Ils les congèlent",
+       "Ils les plantent",
+       "Ils les jettent dans le lac"
+      ]
+     },
+     "m0xqy4EJEZLd": {
+      "prompt": "Le 6 janvier, on mange un gâteau avec une figurine cachée. Qui la trouve devient …",
+      "answer": "Roi ou reine",
+      "wrong": [
+       "Pirate",
+       "Policier",
+       "Magicien"
+      ]
+     },
+     "o0xWxnpaoM9S": {
+      "prompt": "Quel pain mange-t-on souvent en Suisse le dimanche matin ?",
+      "answer": "La tresse",
+      "wrong": [
+       "Le bonhomme en pâte",
+       "Le pain croustillant",
+       "Le pain plat"
+      ]
+     },
+     "Gt_-wG2hYFPD": {
+      "prompt": "Qu'accroche-t-on souvent aux fenêtres et aux balcons le 1er août ?",
+      "answer": "Des drapeaux suisses",
+      "wrong": [
+       "Des œufs de Pâques",
+       "Des boules de Noël",
+       "Des masques de carnaval"
+      ]
+     },
+     "bze50nHk82wA": {
+      "prompt": "Que se souhaite-t-on en Suisse avant de manger ?",
+      "answer": "Bon appétit",
+      "wrong": [
+       "À tes souhaits",
+       "Bonne nuit",
+       "Bonjour"
+      ]
+     },
+     "J831QHhIaZy7": {
+      "prompt": "Comment s'appelle la fille de tes parents ?",
+      "answer": "Ta sœur",
+      "wrong": [
+       "Ta tante",
+       "Ta cousine",
+       "Ta grand-mère"
+      ]
+     },
+     "EwR4BjCNwRtL": {
+      "prompt": "Qui soigne les malades à l'hôpital ?",
+      "answer": "L'infirmière",
+      "wrong": [
+       "La pilote",
+       "L'agricultrice",
+       "La cuisinière"
+      ]
+     },
+     "0LN8geACMz-c": {
+      "prompt": "Qui fabrique des meubles en bois ?",
+      "answer": "Le menuisier",
+      "wrong": [
+       "Le boucher",
+       "Le coiffeur",
+       "Le peintre"
+      ]
+     },
+     "2efsBwrEp1Vs": {
+      "prompt": "Comment faire moins de déchets ?",
+      "answer": "Prendre une boîte à goûter au lieu d'un sac en plastique",
+      "wrong": [
+       "Tout emballer deux fois",
+       "Prendre de nouveaux sacs en plastique chaque jour",
+       "Acheter des boissons en petites canettes"
+      ]
+     },
+     "2s74NlEEqXw5": {
+      "prompt": "Quel véhicule avec gyrophare bleu et sirène emmène les malades à l'hôpital ?",
+      "answer": "L'ambulance",
+      "wrong": [
+       "Le camion-poubelle",
+       "Le car postal",
+       "Le tracteur"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

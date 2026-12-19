@@ -1,0 +1,1723 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "mu-grade-2-2",
+  "title": "People and the environment · Grade 2 · Quiz 2",
+  "description": "60 questions for grade 2 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+  "lang": "en",
+  "levels": [
+   {
+    "id": "mu-grade-2-2-quiz",
+    "title": "Quiz 2",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "srw75q_-DOIg",
+      "prompt": "Which fruit has a hard stone in the middle?",
+      "answer": "Cherry",
+      "wrong": [
+       "Banana",
+       "Strawberry",
+       "Raspberry"
+      ]
+     },
+     {
+      "id": "qsRncZM00vb5",
+      "prompt": "What is often sown on damp cotton wool at school because it sprouts quickly?",
+      "answer": "Cress",
+      "wrong": [
+       "Potatoes",
+       "Tulip bulbs",
+       "Chestnuts"
+      ]
+     },
+     {
+      "id": "GzNKjNYy0IFS",
+      "prompt": "What colour are leaves in summer most of the time?",
+      "answer": "Green",
+      "wrong": [
+       "Blue",
+       "Black",
+       "White"
+      ]
+     },
+     {
+      "id": "9mJEKX0j7zn5",
+      "prompt": "What do you see on the twigs in spring before the leaves come out?",
+      "answer": "Buds",
+      "wrong": [
+       "Fruit",
+       "Pine cones",
+       "Nuts"
+      ]
+     },
+     {
+      "id": "ClTq6ugTBuXM",
+      "prompt": "What grows from a blossom on an apple tree?",
+      "answer": "An apple",
+      "wrong": [
+       "A leaf",
+       "A root",
+       "A branch"
+      ]
+     },
+     {
+      "id": "1BI3lT9Yzp4d",
+      "prompt": "Which plant has many branches from the ground up and is smaller than a tree?",
+      "answer": "A bush",
+      "wrong": [
+       "A fir tree",
+       "Grass",
+       "Moss"
+      ]
+     },
+     {
+      "id": "RDtn7Gyb5Dog",
+      "prompt": "Which yellow spring flower looks like a little trumpet?",
+      "answer": "Daffodil",
+      "wrong": [
+       "Snowdrop",
+       "Daisy",
+       "Cornflower"
+      ]
+     },
+     {
+      "id": "Mfhxasf90E_k",
+      "prompt": "What are the parts of a flower from bottom to top?",
+      "answer": "Root, stem, leaf, flower",
+      "wrong": [
+       "Flower, root, leaf, stem",
+       "Leaf, flower, root, stem",
+       "Stem, flower, root, leaf"
+      ]
+     },
+     {
+      "id": "uVxwl4JrQplZ",
+      "prompt": "What protects a tree trunk like a skin?",
+      "answer": "The bark",
+      "wrong": [
+       "The leaves",
+       "The roots",
+       "The flowers"
+      ]
+     },
+     {
+      "id": "jtC1qWM-DNme",
+      "prompt": "Which red flower often grows at the edge of cornfields?",
+      "answer": "Poppy",
+      "wrong": [
+       "Snowdrop",
+       "Daisy",
+       "Daffodil"
+      ]
+     },
+     {
+      "id": "8M4Fe7lHRZ9_",
+      "prompt": "In which season do cherry trees blossom?",
+      "answer": "In spring",
+      "wrong": [
+       "In summer",
+       "In autumn",
+       "In winter"
+      ]
+     },
+     {
+      "id": "o9pVCHJgb_hF",
+      "prompt": "How many leaves does a lucky clover have?",
+      "answer": "4",
+      "wrong": [
+       "3",
+       "2",
+       "6"
+      ]
+     },
+     {
+      "id": "Aw2aCL5fLVeM",
+      "prompt": "Which one is a fruit?",
+      "answer": "Pear",
+      "wrong": [
+       "Potato",
+       "Carrot",
+       "Onion"
+      ]
+     },
+     {
+      "id": "17X7lDrxDItQ",
+      "prompt": "Which vegetable makes your eyes water when you cut it?",
+      "answer": "Onion",
+      "wrong": [
+       "Cucumber",
+       "Lettuce",
+       "Carrot"
+      ]
+     },
+     {
+      "id": "1lwnmZ-a6CR4",
+      "prompt": "How many portions of fruit and vegetables should you eat every day?",
+      "answer": "5",
+      "wrong": [
+       "1",
+       "15",
+       "30"
+      ]
+     },
+     {
+      "id": "ebhZo1R5cm-N",
+      "prompt": "When is it better to stay at home in bed?",
+      "answer": "When you have a fever",
+      "wrong": [
+       "When it rains",
+       "When you are hungry",
+       "On Mondays"
+      ]
+     },
+     {
+      "id": "jkmj7RNx7Lvt",
+      "prompt": "What is jam made from?",
+      "answer": "Fruit and sugar",
+      "wrong": [
+       "Milk and salt",
+       "Flour and eggs",
+       "Potatoes"
+      ]
+     },
+     {
+      "id": "mQtPLPTCrzeP",
+      "prompt": "What is pasta like spaghetti made from?",
+      "answer": "Wheat",
+      "wrong": [
+       "Potatoes",
+       "Apples",
+       "Milk"
+      ]
+     },
+     {
+      "id": "wsg9yAgCVdX8",
+      "prompt": "What is flour made from?",
+      "answer": "Grain",
+      "wrong": [
+       "Milk",
+       "Salt",
+       "Eggs"
+      ]
+     },
+     {
+      "id": "xIocbF2H6kC8",
+      "prompt": "Why do you need enough sleep every night?",
+      "answer": "So your body can rest and recover",
+      "wrong": [
+       "So your hair grows longer",
+       "So you get hungry",
+       "So it gets dark"
+      ]
+     },
+     {
+      "id": "XA3iwy4_zq1d",
+      "prompt": "What is there a lot of in cola and iced tea?",
+      "answer": "Sugar",
+      "wrong": [
+       "Salt",
+       "Pepper",
+       "Flour"
+      ]
+     },
+     {
+      "id": "_JaQeyQrIjxp",
+      "prompt": "What do you need so that reading does not strain your eyes?",
+      "answer": "Enough light",
+      "wrong": [
+       "Sunglasses",
+       "Loud music",
+       "A hat"
+      ]
+     },
+     {
+      "id": "OuzVst95dMTN",
+      "prompt": "Why do we wash fruit before eating it?",
+      "answer": "To get rid of the dirt",
+      "wrong": [
+       "To make it sweeter",
+       "To make it bigger",
+       "To make it more colourful"
+      ]
+     },
+     {
+      "id": "edYO8kPNqOOM",
+      "prompt": "Why is exercise healthy?",
+      "answer": "It makes muscles and heart strong",
+      "wrong": [
+       "It makes your eyes tired",
+       "It makes your hair longer",
+       "It makes your teeth white"
+      ]
+     },
+     {
+      "id": "eITErZlNNtNP",
+      "prompt": "What is the white frozen layer on the grass on cold mornings called?",
+      "answer": "Frost",
+      "wrong": [
+       "Dew",
+       "Hail",
+       "Fog"
+      ]
+     },
+     {
+      "id": "NByEYzxfWdAG",
+      "prompt": "Where does rain come from?",
+      "answer": "From the clouds",
+      "wrong": [
+       "From the sun",
+       "From the moon",
+       "From the mountains"
+      ]
+     },
+     {
+      "id": "hXeP5f61bGYw",
+      "prompt": "When does the sky often turn orange and red?",
+      "answer": "At sunset",
+      "wrong": [
+       "At midday",
+       "At midnight",
+       "In fog"
+      ]
+     },
+     {
+      "id": "yrUCucdgywWn",
+      "prompt": "Where are you safe in a thunderstorm?",
+      "answer": "Inside a house",
+      "wrong": [
+       "Under a lone tree",
+       "Swimming in the lake",
+       "On top of a hill"
+      ]
+     },
+     {
+      "id": "KvZOvp5CiMB_",
+      "prompt": "What do people like to fly in autumn when it is windy?",
+      "answer": "A kite",
+      "wrong": [
+       "A sledge",
+       "A spade",
+       "A skipping rope"
+      ]
+     },
+     {
+      "id": "hvPG0Lryj9ff",
+      "prompt": "What are the little water drops on the grass in the morning called?",
+      "answer": "Dew",
+      "wrong": [
+       "Hail",
+       "Fog",
+       "Snow"
+      ]
+     },
+     {
+      "id": "XD95_Q2hPgqr",
+      "prompt": "In which season are the days longest?",
+      "answer": "In summer",
+      "wrong": [
+       "In winter",
+       "In autumn",
+       "In spring"
+      ]
+     },
+     {
+      "id": "Epkp8GFGj06S",
+      "prompt": "What do you see in the night sky?",
+      "answer": "The moon and stars",
+      "wrong": [
+       "A rainbow",
+       "The midday sun",
+       "Butterflies"
+      ]
+     },
+     {
+      "id": "peY67apLkX_k",
+      "prompt": "How can you often see that a thunderstorm is coming soon?",
+      "answer": "Dark, towering clouds",
+      "wrong": [
+       "A rainbow",
+       "Lots of stars",
+       "A clear blue sky"
+      ]
+     },
+     {
+      "id": "iu66e5hyJ1US",
+      "prompt": "What do you call a very strong wind?",
+      "answer": "A storm",
+      "wrong": [
+       "Fog",
+       "Dew",
+       "Frost"
+      ]
+     },
+     {
+      "id": "ScoaI1txwAkK",
+      "prompt": "What do we measure in degrees, for example 20 degrees?",
+      "answer": "The temperature",
+      "wrong": [
+       "The length",
+       "The weight",
+       "The time"
+      ]
+     },
+     {
+      "id": "Tx5yFvrpfXaW",
+      "prompt": "Which colour is not in a rainbow?",
+      "answer": "Black",
+      "wrong": [
+       "Red",
+       "Yellow",
+       "Green"
+      ]
+     },
+     {
+      "id": "FRyL-EpdGZa4",
+      "prompt": "What is a baby sheep called?",
+      "answer": "Lamb",
+      "wrong": [
+       "Foal",
+       "Calf",
+       "Puppy"
+      ]
+     },
+     {
+      "id": "2Zqju10LpTbV",
+      "prompt": "What is a baby pig called?",
+      "answer": "Piglet",
+      "wrong": [
+       "Lamb",
+       "Foal",
+       "Kid"
+      ]
+     },
+     {
+      "id": "r2GiQqlgJhiC",
+      "prompt": "Where are the cows on the farm in winter?",
+      "answer": "In the cowshed",
+      "wrong": [
+       "In a nest",
+       "In a burrow",
+       "In the pond"
+      ]
+     },
+     {
+      "id": "OkZuTbMRX_JI",
+      "prompt": "What is made from cream?",
+      "answer": "Butter",
+      "wrong": [
+       "Bread",
+       "Honey",
+       "Sugar"
+      ]
+     },
+     {
+      "id": "AkBsYXxcur9n",
+      "prompt": "Which machine pulls the plough in the field?",
+      "answer": "Tractor",
+      "wrong": [
+       "Digger",
+       "Crane",
+       "Tram"
+      ]
+     },
+     {
+      "id": "rhVkH9RfmwqC",
+      "prompt": "What is popcorn made from?",
+      "answer": "Maize",
+      "wrong": [
+       "Rice",
+       "Wheat",
+       "Peas"
+      ]
+     },
+     {
+      "id": "iPFDdQwSRwTi",
+      "prompt": "What is made from apples?",
+      "answer": "Apple juice",
+      "wrong": [
+       "Cheese",
+       "Yoghurt",
+       "Bread"
+      ]
+     },
+     {
+      "id": "6O46YJ6nfZHY",
+      "prompt": "What does the farmer make from the meadow grass in summer?",
+      "answer": "Hay",
+      "wrong": [
+       "Flour",
+       "Wool",
+       "Sugar"
+      ]
+     },
+     {
+      "id": "Bi5cCxREfk2X",
+      "prompt": "Where can you buy vegetables straight from the farmer?",
+      "answer": "In the farm shop",
+      "wrong": [
+       "At the chemist's",
+       "At the station kiosk",
+       "At the library"
+      ]
+     },
+     {
+      "id": "D3BCu_ixnF79",
+      "prompt": "What is a male chicken called?",
+      "answer": "Rooster",
+      "wrong": [
+       "Chick",
+       "Hen",
+       "Goose"
+      ]
+     },
+     {
+      "id": "xr1XBsVTC3Iv",
+      "prompt": "Where do many cows go in summer?",
+      "answer": "Up to the alpine pasture",
+      "wrong": [
+       "To the lake to swim",
+       "Into the city",
+       "To the zoo"
+      ]
+     },
+     {
+      "id": "sM4wOHF1l0r-",
+      "prompt": "What is a fondue?",
+      "answer": "Melted cheese",
+      "wrong": [
+       "A cake",
+       "A sausage",
+       "A salad"
+      ]
+     },
+     {
+      "id": "nratvcp7DsOd",
+      "prompt": "How do you cross the lake in Zurich?",
+      "answer": "By boat",
+      "wrong": [
+       "By tram",
+       "By bike",
+       "By train"
+      ]
+     },
+     {
+      "id": "mgxyN8qjGrvJ",
+      "prompt": "Who repairs a broken bike?",
+      "answer": "The bike mechanic",
+      "wrong": [
+       "The baker",
+       "The chimney sweep",
+       "The dentist"
+      ]
+     },
+     {
+      "id": "JOf6GXIf7bzj",
+      "prompt": "How do you put out waste paper on the street in Zurich?",
+      "answer": "Tied in a bundle with string",
+      "wrong": [
+       "Loose in the wind",
+       "In a plastic bag",
+       "Wet in a box"
+      ]
+     },
+     {
+      "id": "WSQIAsdYHJnK",
+      "prompt": "What do you do with clothes that are too small but still good?",
+      "answer": "Pass them on or give them to a clothes collection",
+      "wrong": [
+       "Throw them in the lake",
+       "Burn them",
+       "Put them on the compost"
+      ]
+     },
+     {
+      "id": "AvLwXBt68AlP",
+      "prompt": "Who cleans the chimney?",
+      "answer": "The chimney sweep",
+      "wrong": [
+       "The postman",
+       "The baker",
+       "The hairdresser"
+      ]
+     },
+     {
+      "id": "jptqYntvy1ne",
+      "prompt": "Who looks after the flowers and trees in the park?",
+      "answer": "The gardener",
+      "wrong": [
+       "The pilot",
+       "The doctor",
+       "The cook"
+      ]
+     },
+     {
+      "id": "mA_BZDAgIVhd",
+      "prompt": "Who drives a train?",
+      "answer": "The train driver",
+      "wrong": [
+       "The pilot",
+       "The ship's captain",
+       "The baker"
+      ]
+     },
+     {
+      "id": "fP3BEnccjpxW",
+      "prompt": "What are the people who live in Zurich called?",
+      "answer": "Zurichers",
+      "wrong": [
+       "Bernese",
+       "Baslers",
+       "Genevans"
+      ]
+     },
+     {
+      "id": "k5sRFRYw1BNS",
+      "prompt": "Why do we sort our waste?",
+      "answer": "So that it can be recycled",
+      "wrong": [
+       "So that it looks nicer",
+       "So that it gets heavier",
+       "So that the bin lorry does not come"
+      ]
+     },
+     {
+      "id": "ir9PZglGVGn9",
+      "prompt": "Where do empty aluminium cans go?",
+      "answer": "To the aluminium collection",
+      "wrong": [
+       "Into the compost",
+       "To the paper collection",
+       "Into the forest"
+      ]
+     },
+     {
+      "id": "fx88Q7wuch-P",
+      "prompt": "What does a police officer do on the road?",
+      "answer": "She directs the traffic",
+      "wrong": [
+       "She bakes bread",
+       "She cuts hair",
+       "She milks cows"
+      ]
+     },
+     {
+      "id": "cpc2JO9KgcxZ",
+      "prompt": "Where in Zurich can you see elephants and penguins?",
+      "answer": "At the zoo",
+      "wrong": [
+       "At the swimming pool",
+       "At the main station",
+       "At the library"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000,
+  "translations": {
+   "de": {
+    "title": "Mensch und Umwelt · 2. Klasse · Quiz 2",
+    "description": "60 Fragen für die 2. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.",
+    "levels": {
+     "mu-grade-2-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "srw75q_-DOIg": {
+      "prompt": "Welche Frucht hat in der Mitte einen harten Stein?",
+      "answer": "Kirsche",
+      "wrong": [
+       "Banane",
+       "Erdbeere",
+       "Himbeere"
+      ]
+     },
+     "qsRncZM00vb5": {
+      "prompt": "Was sät man in der Schule oft auf feuchte Watte, weil es schnell keimt?",
+      "answer": "Kresse",
+      "wrong": [
+       "Kartoffeln",
+       "Tulpenzwiebeln",
+       "Kastanien"
+      ]
+     },
+     "GzNKjNYy0IFS": {
+      "prompt": "Welche Farbe haben die Blätter im Sommer meistens?",
+      "answer": "grün",
+      "wrong": [
+       "blau",
+       "schwarz",
+       "weiss"
+      ]
+     },
+     "9mJEKX0j7zn5": {
+      "prompt": "Was sieht man im Frühling an den Zweigen, bevor die Blätter kommen?",
+      "answer": "Knospen",
+      "wrong": [
+       "Früchte",
+       "Tannzapfen",
+       "Nüsse"
+      ]
+     },
+     "ClTq6ugTBuXM": {
+      "prompt": "Was wächst am Apfelbaum aus einer Blüte?",
+      "answer": "ein Apfel",
+      "wrong": [
+       "ein Blatt",
+       "eine Wurzel",
+       "ein Ast"
+      ]
+     },
+     "1BI3lT9Yzp4d": {
+      "prompt": "Welche Pflanze hat viele Äste ab dem Boden und ist kleiner als ein Baum?",
+      "answer": "ein Strauch",
+      "wrong": [
+       "eine Tanne",
+       "Gras",
+       "Moos"
+      ]
+     },
+     "RDtn7Gyb5Dog": {
+      "prompt": "Welche gelbe Frühlingsblume sieht aus wie eine kleine Trompete?",
+      "answer": "Osterglocke",
+      "wrong": [
+       "Schneeglöckchen",
+       "Gänseblümchen",
+       "Kornblume"
+      ]
+     },
+     "Mfhxasf90E_k": {
+      "prompt": "Wie heissen die Teile einer Blume von unten nach oben?",
+      "answer": "Wurzel, Stängel, Blatt, Blüte",
+      "wrong": [
+       "Blüte, Wurzel, Blatt, Stängel",
+       "Blatt, Blüte, Wurzel, Stängel",
+       "Stängel, Blüte, Wurzel, Blatt"
+      ]
+     },
+     "uVxwl4JrQplZ": {
+      "prompt": "Was schützt einen Baumstamm wie eine Haut?",
+      "answer": "die Rinde",
+      "wrong": [
+       "die Blätter",
+       "die Wurzeln",
+       "die Blüten"
+      ]
+     },
+     "jtC1qWM-DNme": {
+      "prompt": "Welche rote Blume wächst oft am Rand von Getreidefeldern?",
+      "answer": "Mohn",
+      "wrong": [
+       "Schneeglöckchen",
+       "Gänseblümchen",
+       "Osterglocke"
+      ]
+     },
+     "8M4Fe7lHRZ9_": {
+      "prompt": "In welcher Jahreszeit blühen die Kirschbäume?",
+      "answer": "im Frühling",
+      "wrong": [
+       "im Sommer",
+       "im Herbst",
+       "im Winter"
+      ]
+     },
+     "o9pVCHJgb_hF": {
+      "prompt": "Wie viele Blätter hat ein Glücksklee?",
+      "answer": "4",
+      "wrong": [
+       "3",
+       "2",
+       "6"
+      ]
+     },
+     "Aw2aCL5fLVeM": {
+      "prompt": "Was ist eine Frucht?",
+      "answer": "Birne",
+      "wrong": [
+       "Kartoffel",
+       "Karotte",
+       "Zwiebel"
+      ]
+     },
+     "17X7lDrxDItQ": {
+      "prompt": "Welches Gemüse macht beim Schneiden die Augen nass?",
+      "answer": "Zwiebel",
+      "wrong": [
+       "Gurke",
+       "Salat",
+       "Rüebli"
+      ]
+     },
+     "1lwnmZ-a6CR4": {
+      "prompt": "Wie viele Portionen Früchte und Gemüse soll man jeden Tag essen?",
+      "answer": "5",
+      "wrong": [
+       "1",
+       "15",
+       "30"
+      ]
+     },
+     "ebhZo1R5cm-N": {
+      "prompt": "Wann bleibst du besser zu Hause im Bett?",
+      "answer": "wenn du Fieber hast",
+      "wrong": [
+       "wenn es regnet",
+       "wenn du Hunger hast",
+       "am Montag"
+      ]
+     },
+     "jkmj7RNx7Lvt": {
+      "prompt": "Woraus macht man Konfitüre?",
+      "answer": "aus Früchten und Zucker",
+      "wrong": [
+       "aus Milch und Salz",
+       "aus Mehl und Eiern",
+       "aus Kartoffeln"
+      ]
+     },
+     "mQtPLPTCrzeP": {
+      "prompt": "Woraus macht man Teigwaren wie Spaghetti?",
+      "answer": "aus Weizen",
+      "wrong": [
+       "aus Kartoffeln",
+       "aus Äpfeln",
+       "aus Milch"
+      ]
+     },
+     "wsg9yAgCVdX8": {
+      "prompt": "Woraus wird Mehl gemacht?",
+      "answer": "aus Getreide",
+      "wrong": [
+       "aus Milch",
+       "aus Salz",
+       "aus Eiern"
+      ]
+     },
+     "xIocbF2H6kC8": {
+      "prompt": "Warum brauchst du jede Nacht genug Schlaf?",
+      "answer": "damit sich der Körper erholt",
+      "wrong": [
+       "damit die Haare länger werden",
+       "damit du Hunger hast",
+       "damit es dunkel wird"
+      ]
+     },
+     "XA3iwy4_zq1d": {
+      "prompt": "Wovon hat es in Cola und Eistee sehr viel?",
+      "answer": "Zucker",
+      "wrong": [
+       "Salz",
+       "Pfeffer",
+       "Mehl"
+      ]
+     },
+     "_JaQeyQrIjxp": {
+      "prompt": "Was brauchst du, damit du beim Lesen die Augen nicht anstrengst?",
+      "answer": "genug Licht",
+      "wrong": [
+       "eine Sonnenbrille",
+       "laute Musik",
+       "einen Hut"
+      ]
+     },
+     "OuzVst95dMTN": {
+      "prompt": "Warum wäscht man Früchte vor dem Essen?",
+      "answer": "damit der Schmutz weggeht",
+      "wrong": [
+       "damit sie süsser werden",
+       "damit sie grösser werden",
+       "damit sie farbiger werden"
+      ]
+     },
+     "edYO8kPNqOOM": {
+      "prompt": "Warum ist Bewegung gesund?",
+      "answer": "Sie macht Muskeln und Herz stark",
+      "wrong": [
+       "Sie macht die Augen müde",
+       "Sie macht die Haare länger",
+       "Sie macht die Zähne weiss"
+      ]
+     },
+     "eITErZlNNtNP": {
+      "prompt": "Wie heisst die weisse, gefrorene Schicht, die an kalten Morgen auf dem Gras liegt?",
+      "answer": "Reif",
+      "wrong": [
+       "Tau",
+       "Hagel",
+       "Nebel"
+      ]
+     },
+     "NByEYzxfWdAG": {
+      "prompt": "Woher kommt der Regen?",
+      "answer": "aus den Wolken",
+      "wrong": [
+       "aus der Sonne",
+       "vom Mond",
+       "aus den Bergen"
+      ]
+     },
+     "hXeP5f61bGYw": {
+      "prompt": "Wann wird der Himmel oft orange und rot?",
+      "answer": "beim Sonnenuntergang",
+      "wrong": [
+       "am Mittag",
+       "um Mitternacht",
+       "bei Nebel"
+      ]
+     },
+     "yrUCucdgywWn": {
+      "prompt": "Wo bist du bei einem Gewitter sicher?",
+      "answer": "im Haus",
+      "wrong": [
+       "unter einem einzelnen Baum",
+       "beim Schwimmen im See",
+       "oben auf einem Hügel"
+      ]
+     },
+     "KvZOvp5CiMB_": {
+      "prompt": "Was lässt man im Herbst bei Wind gern steigen?",
+      "answer": "einen Drachen",
+      "wrong": [
+       "einen Schlitten",
+       "eine Schaufel",
+       "ein Springseil"
+      ]
+     },
+     "hvPG0Lryj9ff": {
+      "prompt": "Wie heissen die Wassertröpfchen, die am Morgen auf dem Gras liegen?",
+      "answer": "Tau",
+      "wrong": [
+       "Hagel",
+       "Nebel",
+       "Schnee"
+      ]
+     },
+     "XD95_Q2hPgqr": {
+      "prompt": "In welcher Jahreszeit sind die Tage am längsten?",
+      "answer": "im Sommer",
+      "wrong": [
+       "im Winter",
+       "im Herbst",
+       "im Frühling"
+      ]
+     },
+     "Epkp8GFGj06S": {
+      "prompt": "Was siehst du am Nachthimmel?",
+      "answer": "Mond und Sterne",
+      "wrong": [
+       "einen Regenbogen",
+       "die Mittagssonne",
+       "Schmetterlinge"
+      ]
+     },
+     "peY67apLkX_k": {
+      "prompt": "Woran siehst du oft, dass bald ein Gewitter kommt?",
+      "answer": "dunkle, hohe Wolken",
+      "wrong": [
+       "ein Regenbogen",
+       "viele Sterne",
+       "klarer blauer Himmel"
+      ]
+     },
+     "iu66e5hyJ1US": {
+      "prompt": "Wie nennt man einen sehr starken Wind?",
+      "answer": "Sturm",
+      "wrong": [
+       "Nebel",
+       "Tau",
+       "Reif"
+      ]
+     },
+     "ScoaI1txwAkK": {
+      "prompt": "Was misst man in Grad, zum Beispiel 20 Grad?",
+      "answer": "die Temperatur",
+      "wrong": [
+       "die Länge",
+       "das Gewicht",
+       "die Zeit"
+      ]
+     },
+     "Tx5yFvrpfXaW": {
+      "prompt": "Welche Farbe gibt es im Regenbogen nicht?",
+      "answer": "Schwarz",
+      "wrong": [
+       "Rot",
+       "Gelb",
+       "Grün"
+      ]
+     },
+     "FRyL-EpdGZa4": {
+      "prompt": "Wie heisst das Junge vom Schaf?",
+      "answer": "Lamm",
+      "wrong": [
+       "Fohlen",
+       "Kalb",
+       "Welpe"
+      ]
+     },
+     "2Zqju10LpTbV": {
+      "prompt": "Wie heisst das Junge vom Schwein?",
+      "answer": "Ferkel",
+      "wrong": [
+       "Lamm",
+       "Fohlen",
+       "Zicklein"
+      ]
+     },
+     "r2GiQqlgJhiC": {
+      "prompt": "Wo sind die Kühe im Winter auf dem Bauernhof?",
+      "answer": "im Stall",
+      "wrong": [
+       "im Nest",
+       "in einem Bau",
+       "im Teich"
+      ]
+     },
+     "OkZuTbMRX_JI": {
+      "prompt": "Was macht man aus Rahm?",
+      "answer": "Butter",
+      "wrong": [
+       "Brot",
+       "Honig",
+       "Zucker"
+      ]
+     },
+     "AkBsYXxcur9n": {
+      "prompt": "Welche Maschine zieht auf dem Feld den Pflug?",
+      "answer": "Traktor",
+      "wrong": [
+       "Bagger",
+       "Kran",
+       "Tram"
+      ]
+     },
+     "rhVkH9RfmwqC": {
+      "prompt": "Woraus macht man Popcorn?",
+      "answer": "aus Mais",
+      "wrong": [
+       "aus Reis",
+       "aus Weizen",
+       "aus Erbsen"
+      ]
+     },
+     "iPFDdQwSRwTi": {
+      "prompt": "Was macht man aus Äpfeln?",
+      "answer": "Süssmost",
+      "wrong": [
+       "Käse",
+       "Joghurt",
+       "Brot"
+      ]
+     },
+     "6O46YJ6nfZHY": {
+      "prompt": "Was macht der Bauer im Sommer aus dem Gras der Wiese?",
+      "answer": "Heu",
+      "wrong": [
+       "Mehl",
+       "Wolle",
+       "Zucker"
+      ]
+     },
+     "Bi5cCxREfk2X": {
+      "prompt": "Wo kauft man Gemüse direkt beim Bauern?",
+      "answer": "im Hofladen",
+      "wrong": [
+       "in der Apotheke",
+       "am Bahnhofkiosk",
+       "in der Bibliothek"
+      ]
+     },
+     "D3BCu_ixnF79": {
+      "prompt": "Wie heisst das männliche Huhn?",
+      "answer": "Hahn",
+      "wrong": [
+       "Küken",
+       "Henne",
+       "Gans"
+      ]
+     },
+     "xr1XBsVTC3Iv": {
+      "prompt": "Wohin gehen viele Kühe im Sommer?",
+      "answer": "auf die Alp",
+      "wrong": [
+       "an den See zum Baden",
+       "in die Stadt",
+       "in den Zoo"
+      ]
+     },
+     "sM4wOHF1l0r-": {
+      "prompt": "Was ist ein Fondue?",
+      "answer": "geschmolzener Käse",
+      "wrong": [
+       "ein Kuchen",
+       "eine Wurst",
+       "ein Salat"
+      ]
+     },
+     "nratvcp7DsOd": {
+      "prompt": "Womit fährt man in Zürich über den See?",
+      "answer": "mit dem Schiff",
+      "wrong": [
+       "mit dem Tram",
+       "mit dem Velo",
+       "mit dem Zug"
+      ]
+     },
+     "mgxyN8qjGrvJ": {
+      "prompt": "Wer repariert ein kaputtes Velo?",
+      "answer": "die Velomechanikerin",
+      "wrong": [
+       "die Bäckerin",
+       "der Kaminfeger",
+       "der Zahnarzt"
+      ]
+     },
+     "JOf6GXIf7bzj": {
+      "prompt": "Wie stellt man in Zürich Altpapier an die Strasse?",
+      "answer": "gebündelt mit einer Schnur",
+      "wrong": [
+       "lose im Wind",
+       "in einem Plastiksack",
+       "nass in einer Kiste"
+      ]
+     },
+     "WSQIAsdYHJnK": {
+      "prompt": "Was macht man mit Kleidern, die zu klein, aber noch gut sind?",
+      "answer": "weitergeben oder in die Kleidersammlung",
+      "wrong": [
+       "in den See werfen",
+       "verbrennen",
+       "auf den Kompost legen"
+      ]
+     },
+     "AvLwXBt68AlP": {
+      "prompt": "Wer macht den Kamin sauber?",
+      "answer": "der Kaminfeger",
+      "wrong": [
+       "der Pöstler",
+       "der Bäcker",
+       "der Coiffeur"
+      ]
+     },
+     "jptqYntvy1ne": {
+      "prompt": "Wer pflegt die Blumen und Bäume im Park?",
+      "answer": "die Gärtnerin",
+      "wrong": [
+       "die Pilotin",
+       "die Ärztin",
+       "die Köchin"
+      ]
+     },
+     "mA_BZDAgIVhd": {
+      "prompt": "Wer fährt einen Zug?",
+      "answer": "die Lokführerin",
+      "wrong": [
+       "die Pilotin",
+       "die Kapitänin",
+       "die Bäckerin"
+      ]
+     },
+     "fP3BEnccjpxW": {
+      "prompt": "Wie heissen die Leute, die in Zürich wohnen?",
+      "answer": "Zürcherinnen und Zürcher",
+      "wrong": [
+       "Berner",
+       "Basler",
+       "Genfer"
+      ]
+     },
+     "k5sRFRYw1BNS": {
+      "prompt": "Warum trennt man den Abfall?",
+      "answer": "damit man ihn wiederverwerten kann",
+      "wrong": [
+       "damit er schöner aussieht",
+       "damit er schwerer wird",
+       "damit die Kehrichtabfuhr nicht kommt"
+      ]
+     },
+     "ir9PZglGVGn9": {
+      "prompt": "Wohin gehören leere Aludosen?",
+      "answer": "in die Alusammlung",
+      "wrong": [
+       "in den Kompost",
+       "in die Papiersammlung",
+       "in den Wald"
+      ]
+     },
+     "fx88Q7wuch-P": {
+      "prompt": "Was macht eine Polizistin auf der Strasse?",
+      "answer": "Sie regelt den Verkehr",
+      "wrong": [
+       "Sie backt Brot",
+       "Sie schneidet Haare",
+       "Sie melkt Kühe"
+      ]
+     },
+     "cpc2JO9KgcxZ": {
+      "prompt": "Wo kann man in Zürich Elefanten und Pinguine anschauen?",
+      "answer": "im Zoo",
+      "wrong": [
+       "in der Badi",
+       "im Hauptbahnhof",
+       "in der Bibliothek"
+      ]
+     }
+    }
+   },
+   "fr": {
+    "title": "L'homme et l'environnement · 2e classe (4H) · Quiz 2",
+    "description": "60 questions pour la 2e classe (4H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring.",
+    "levels": {
+     "mu-grade-2-2-quiz": "Quiz 2"
+    },
+    "cards": {
+     "srw75q_-DOIg": {
+      "prompt": "Quel fruit a un noyau dur au milieu ?",
+      "answer": "La cerise",
+      "wrong": [
+       "La banane",
+       "La fraise",
+       "La framboise"
+      ]
+     },
+     "qsRncZM00vb5": {
+      "prompt": "Qu'est-ce qu'on sème souvent à l'école sur du coton humide, parce que ça germe vite ?",
+      "answer": "Le cresson",
+      "wrong": [
+       "Des pommes de terre",
+       "Des bulbes de tulipe",
+       "Des châtaignes"
+      ]
+     },
+     "GzNKjNYy0IFS": {
+      "prompt": "De quelle couleur sont les feuilles en été, la plupart du temps ?",
+      "answer": "Vertes",
+      "wrong": [
+       "Bleues",
+       "Noires",
+       "Blanches"
+      ]
+     },
+     "9mJEKX0j7zn5": {
+      "prompt": "Que voit-on sur les branches au printemps, avant les feuilles ?",
+      "answer": "Des bourgeons",
+      "wrong": [
+       "Des fruits",
+       "Des pommes de pin",
+       "Des noix"
+      ]
+     },
+     "ClTq6ugTBuXM": {
+      "prompt": "Qu'est-ce qui pousse d'une fleur du pommier ?",
+      "answer": "Une pomme",
+      "wrong": [
+       "Une feuille",
+       "Une racine",
+       "Une branche"
+      ]
+     },
+     "1BI3lT9Yzp4d": {
+      "prompt": "Quelle plante a beaucoup de branches dès le sol et est plus petite qu'un arbre ?",
+      "answer": "Un buisson",
+      "wrong": [
+       "Un sapin",
+       "L'herbe",
+       "La mousse"
+      ]
+     },
+     "RDtn7Gyb5Dog": {
+      "prompt": "Quelle fleur jaune du printemps ressemble à une petite trompette ?",
+      "answer": "La jonquille",
+      "wrong": [
+       "Le perce-neige",
+       "La pâquerette",
+       "Le bleuet"
+      ]
+     },
+     "Mfhxasf90E_k": {
+      "prompt": "Quelles sont les parties d'une fleur, de bas en haut ?",
+      "answer": "Racine, tige, feuille, fleur",
+      "wrong": [
+       "Fleur, racine, feuille, tige",
+       "Feuille, fleur, racine, tige",
+       "Tige, fleur, racine, feuille"
+      ]
+     },
+     "uVxwl4JrQplZ": {
+      "prompt": "Qu'est-ce qui protège le tronc d'un arbre comme une peau ?",
+      "answer": "L'écorce",
+      "wrong": [
+       "Les feuilles",
+       "Les racines",
+       "Les fleurs"
+      ]
+     },
+     "jtC1qWM-DNme": {
+      "prompt": "Quelle fleur rouge pousse souvent au bord des champs de blé ?",
+      "answer": "Le coquelicot",
+      "wrong": [
+       "Le perce-neige",
+       "La pâquerette",
+       "La jonquille"
+      ]
+     },
+     "8M4Fe7lHRZ9_": {
+      "prompt": "En quelle saison les cerisiers fleurissent-ils ?",
+      "answer": "Au printemps",
+      "wrong": [
+       "En été",
+       "En automne",
+       "En hiver"
+      ]
+     },
+     "o9pVCHJgb_hF": {
+      "prompt": "Combien de feuilles a un trèfle porte-bonheur ?",
+      "answer": "4",
+      "wrong": [
+       "3",
+       "2",
+       "6"
+      ]
+     },
+     "Aw2aCL5fLVeM": {
+      "prompt": "Lequel est un fruit ?",
+      "answer": "La poire",
+      "wrong": [
+       "La pomme de terre",
+       "La carotte",
+       "L'oignon"
+      ]
+     },
+     "17X7lDrxDItQ": {
+      "prompt": "Quel légume fait pleurer quand on le coupe ?",
+      "answer": "L'oignon",
+      "wrong": [
+       "Le concombre",
+       "La salade",
+       "La carotte"
+      ]
+     },
+     "1lwnmZ-a6CR4": {
+      "prompt": "Combien de portions de fruits et légumes faut-il manger chaque jour ?",
+      "answer": "5",
+      "wrong": [
+       "1",
+       "15",
+       "30"
+      ]
+     },
+     "ebhZo1R5cm-N": {
+      "prompt": "Quand vaut-il mieux rester à la maison au lit ?",
+      "answer": "Quand tu as de la fièvre",
+      "wrong": [
+       "Quand il pleut",
+       "Quand tu as faim",
+       "Le lundi"
+      ]
+     },
+     "jkmj7RNx7Lvt": {
+      "prompt": "Avec quoi fait-on de la confiture ?",
+      "answer": "Avec des fruits et du sucre",
+      "wrong": [
+       "Avec du lait et du sel",
+       "Avec de la farine et des œufs",
+       "Avec des pommes de terre"
+      ]
+     },
+     "mQtPLPTCrzeP": {
+      "prompt": "Avec quoi fait-on les pâtes comme les spaghettis ?",
+      "answer": "Avec du blé",
+      "wrong": [
+       "Avec des pommes de terre",
+       "Avec des pommes",
+       "Avec du lait"
+      ]
+     },
+     "wsg9yAgCVdX8": {
+      "prompt": "Avec quoi fait-on la farine ?",
+      "answer": "Avec des céréales",
+      "wrong": [
+       "Avec du lait",
+       "Avec du sel",
+       "Avec des œufs"
+      ]
+     },
+     "xIocbF2H6kC8": {
+      "prompt": "Pourquoi as-tu besoin d'assez de sommeil chaque nuit ?",
+      "answer": "Pour que le corps récupère",
+      "wrong": [
+       "Pour que les cheveux poussent",
+       "Pour avoir faim",
+       "Pour qu'il fasse nuit"
+      ]
+     },
+     "XA3iwy4_zq1d": {
+      "prompt": "Qu'est-ce qu'il y a en grande quantité dans le cola et le thé froid ?",
+      "answer": "Du sucre",
+      "wrong": [
+       "Du sel",
+       "Du poivre",
+       "De la farine"
+      ]
+     },
+     "_JaQeyQrIjxp": {
+      "prompt": "De quoi as-tu besoin pour ne pas fatiguer tes yeux en lisant ?",
+      "answer": "D'assez de lumière",
+      "wrong": [
+       "De lunettes de soleil",
+       "De musique forte",
+       "D'un chapeau"
+      ]
+     },
+     "OuzVst95dMTN": {
+      "prompt": "Pourquoi lave-t-on les fruits avant de les manger ?",
+      "answer": "Pour enlever la saleté",
+      "wrong": [
+       "Pour les rendre plus sucrés",
+       "Pour les rendre plus gros",
+       "Pour les rendre plus colorés"
+      ]
+     },
+     "edYO8kPNqOOM": {
+      "prompt": "Pourquoi bouger est-il bon pour la santé ?",
+      "answer": "Ça rend les muscles et le cœur forts",
+      "wrong": [
+       "Ça fatigue les yeux",
+       "Ça fait pousser les cheveux",
+       "Ça blanchit les dents"
+      ]
+     },
+     "eITErZlNNtNP": {
+      "prompt": "Comment s'appelle la couche blanche et gelée sur l'herbe les matins froids ?",
+      "answer": "Le givre",
+      "wrong": [
+       "La rosée",
+       "La grêle",
+       "Le brouillard"
+      ]
+     },
+     "NByEYzxfWdAG": {
+      "prompt": "D'où vient la pluie ?",
+      "answer": "Des nuages",
+      "wrong": [
+       "Du soleil",
+       "De la lune",
+       "Des montagnes"
+      ]
+     },
+     "hXeP5f61bGYw": {
+      "prompt": "Quand le ciel devient-il souvent orange et rouge ?",
+      "answer": "Au coucher du soleil",
+      "wrong": [
+       "À midi",
+       "À minuit",
+       "Par temps de brouillard"
+      ]
+     },
+     "yrUCucdgywWn": {
+      "prompt": "Où es-tu en sécurité pendant un orage ?",
+      "answer": "Dans une maison",
+      "wrong": [
+       "Sous un arbre isolé",
+       "En nageant dans le lac",
+       "Au sommet d'une colline"
+      ]
+     },
+     "KvZOvp5CiMB_": {
+      "prompt": "Que fait-on volontiers voler en automne quand il y a du vent ?",
+      "answer": "Un cerf-volant",
+      "wrong": [
+       "Une luge",
+       "Une pelle",
+       "Une corde à sauter"
+      ]
+     },
+     "hvPG0Lryj9ff": {
+      "prompt": "Comment s'appellent les gouttelettes d'eau sur l'herbe le matin ?",
+      "answer": "La rosée",
+      "wrong": [
+       "La grêle",
+       "Le brouillard",
+       "La neige"
+      ]
+     },
+     "XD95_Q2hPgqr": {
+      "prompt": "En quelle saison les jours sont-ils les plus longs ?",
+      "answer": "En été",
+      "wrong": [
+       "En hiver",
+       "En automne",
+       "Au printemps"
+      ]
+     },
+     "Epkp8GFGj06S": {
+      "prompt": "Que vois-tu dans le ciel la nuit ?",
+      "answer": "La lune et les étoiles",
+      "wrong": [
+       "Un arc-en-ciel",
+       "Le soleil de midi",
+       "Des papillons"
+      ]
+     },
+     "peY67apLkX_k": {
+      "prompt": "À quoi vois-tu souvent qu'un orage va bientôt arriver ?",
+      "answer": "De gros nuages sombres",
+      "wrong": [
+       "Un arc-en-ciel",
+       "Beaucoup d'étoiles",
+       "Un ciel bleu et clair"
+      ]
+     },
+     "iu66e5hyJ1US": {
+      "prompt": "Comment appelle-t-on un vent très fort ?",
+      "answer": "Une tempête",
+      "wrong": [
+       "Le brouillard",
+       "La rosée",
+       "Le givre"
+      ]
+     },
+     "ScoaI1txwAkK": {
+      "prompt": "Que mesure-t-on en degrés, par exemple 20 degrés ?",
+      "answer": "La température",
+      "wrong": [
+       "La longueur",
+       "Le poids",
+       "Le temps qui passe"
+      ]
+     },
+     "Tx5yFvrpfXaW": {
+      "prompt": "Quelle couleur n'est pas dans l'arc-en-ciel ?",
+      "answer": "Le noir",
+      "wrong": [
+       "Le rouge",
+       "Le jaune",
+       "Le vert"
+      ]
+     },
+     "FRyL-EpdGZa4": {
+      "prompt": "Comment s'appelle le petit du mouton ?",
+      "answer": "L'agneau",
+      "wrong": [
+       "Le poulain",
+       "Le veau",
+       "Le chiot"
+      ]
+     },
+     "2Zqju10LpTbV": {
+      "prompt": "Comment s'appelle le petit du cochon ?",
+      "answer": "Le porcelet",
+      "wrong": [
+       "L'agneau",
+       "Le poulain",
+       "Le chevreau"
+      ]
+     },
+     "r2GiQqlgJhiC": {
+      "prompt": "Où sont les vaches de la ferme en hiver ?",
+      "answer": "À l'étable",
+      "wrong": [
+       "Dans un nid",
+       "Dans un terrier",
+       "Dans l'étang"
+      ]
+     },
+     "OkZuTbMRX_JI": {
+      "prompt": "Que fait-on avec de la crème ?",
+      "answer": "Du beurre",
+      "wrong": [
+       "Du pain",
+       "Du miel",
+       "Du sucre"
+      ]
+     },
+     "AkBsYXxcur9n": {
+      "prompt": "Quelle machine tire la charrue dans le champ ?",
+      "answer": "Le tracteur",
+      "wrong": [
+       "La pelleteuse",
+       "La grue",
+       "Le tram"
+      ]
+     },
+     "rhVkH9RfmwqC": {
+      "prompt": "Avec quoi fait-on le pop-corn ?",
+      "answer": "Avec du maïs",
+      "wrong": [
+       "Avec du riz",
+       "Avec du blé",
+       "Avec des petits pois"
+      ]
+     },
+     "iPFDdQwSRwTi": {
+      "prompt": "Que fait-on avec des pommes ?",
+      "answer": "Du jus de pomme",
+      "wrong": [
+       "Du fromage",
+       "Du yaourt",
+       "Du pain"
+      ]
+     },
+     "6O46YJ6nfZHY": {
+      "prompt": "Que fait le paysan avec l'herbe du pré en été ?",
+      "answer": "Du foin",
+      "wrong": [
+       "De la farine",
+       "De la laine",
+       "Du sucre"
+      ]
+     },
+     "Bi5cCxREfk2X": {
+      "prompt": "Où achète-t-on des légumes directement chez le paysan ?",
+      "answer": "Au magasin de la ferme",
+      "wrong": [
+       "À la pharmacie",
+       "Au kiosque de la gare",
+       "À la bibliothèque"
+      ]
+     },
+     "D3BCu_ixnF79": {
+      "prompt": "Comment s'appelle le mâle de la poule ?",
+      "answer": "Le coq",
+      "wrong": [
+       "Le poussin",
+       "La poule",
+       "L'oie"
+      ]
+     },
+     "xr1XBsVTC3Iv": {
+      "prompt": "Où vont beaucoup de vaches en été ?",
+      "answer": "À l'alpage",
+      "wrong": [
+       "Au lac pour se baigner",
+       "En ville",
+       "Au zoo"
+      ]
+     },
+     "sM4wOHF1l0r-": {
+      "prompt": "Qu'est-ce qu'une fondue ?",
+      "answer": "Du fromage fondu",
+      "wrong": [
+       "Un gâteau",
+       "Une saucisse",
+       "Une salade"
+      ]
+     },
+     "nratvcp7DsOd": {
+      "prompt": "Comment traverse-t-on le lac à Zurich ?",
+      "answer": "En bateau",
+      "wrong": [
+       "En tram",
+       "À vélo",
+       "En train"
+      ]
+     },
+     "mgxyN8qjGrvJ": {
+      "prompt": "Qui répare un vélo cassé ?",
+      "answer": "La mécanicienne vélo",
+      "wrong": [
+       "La boulangère",
+       "Le ramoneur",
+       "Le dentiste"
+      ]
+     },
+     "JOf6GXIf7bzj": {
+      "prompt": "Comment sort-on le vieux papier dans la rue à Zurich ?",
+      "answer": "En paquet ficelé",
+      "wrong": [
+       "En vrac au vent",
+       "Dans un sac en plastique",
+       "Mouillé dans une caisse"
+      ]
+     },
+     "WSQIAsdYHJnK": {
+      "prompt": "Que fais-tu des habits trop petits mais encore bons ?",
+      "answer": "Les donner ou les mettre à la collecte d'habits",
+      "wrong": [
+       "Les jeter dans le lac",
+       "Les brûler",
+       "Les mettre au compost"
+      ]
+     },
+     "AvLwXBt68AlP": {
+      "prompt": "Qui nettoie la cheminée ?",
+      "answer": "Le ramoneur",
+      "wrong": [
+       "Le facteur",
+       "Le boulanger",
+       "Le coiffeur"
+      ]
+     },
+     "jptqYntvy1ne": {
+      "prompt": "Qui soigne les fleurs et les arbres du parc ?",
+      "answer": "La jardinière",
+      "wrong": [
+       "La pilote",
+       "La médecin",
+       "La cuisinière"
+      ]
+     },
+     "mA_BZDAgIVhd": {
+      "prompt": "Qui conduit un train ?",
+      "answer": "La mécanicienne de locomotive",
+      "wrong": [
+       "La pilote",
+       "La capitaine",
+       "La boulangère"
+      ]
+     },
+     "fP3BEnccjpxW": {
+      "prompt": "Comment s'appellent les gens qui habitent à Zurich ?",
+      "answer": "Les Zurichois",
+      "wrong": [
+       "Les Bernois",
+       "Les Bâlois",
+       "Les Genevois"
+      ]
+     },
+     "k5sRFRYw1BNS": {
+      "prompt": "Pourquoi trie-t-on les déchets ?",
+      "answer": "Pour pouvoir les recycler",
+      "wrong": [
+       "Pour qu'ils soient plus jolis",
+       "Pour qu'ils soient plus lourds",
+       "Pour que le camion des poubelles ne passe pas"
+      ]
+     },
+     "ir9PZglGVGn9": {
+      "prompt": "Où vont les canettes en aluminium vides ?",
+      "answer": "À la collecte de l'alu",
+      "wrong": [
+       "Au compost",
+       "Au ramassage du papier",
+       "Dans la forêt"
+      ]
+     },
+     "fx88Q7wuch-P": {
+      "prompt": "Que fait une policière dans la rue ?",
+      "answer": "Elle règle la circulation",
+      "wrong": [
+       "Elle fait du pain",
+       "Elle coupe les cheveux",
+       "Elle trait les vaches"
+      ]
+     },
+     "cpc2JO9KgcxZ": {
+      "prompt": "Où peut-on voir des éléphants et des manchots à Zurich ?",
+      "answer": "Au zoo",
+      "wrong": [
+       "À la piscine",
+       "À la gare centrale",
+       "À la bibliothèque"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1723 @@
+{
+ "app": "learn-by-boxing",
+ "kind": "deck",
+ "version": 1,
+ "deck": {
+  "id": "mu-grade-2-1",
+  "title": "People and the environment · Grade 2 · Quiz 1",
+  "description": "60 questions for grade 2 in the canton of Zurich (Lehrplan 21, NMG): one level, open from the start, made for sparring.",
+  "lang": "en",
+  "levels": [
+   {
+    "id": "mu-grade-2-1-quiz",
+    "title": "Quiz 1",
+    "choices": 4,
+    "review": false,
+    "cards": [
+     {
+      "id": "bc9Rg_FwVgAN",
+      "prompt": "Which beetle has red wings with black spots?",
+      "answer": "Ladybird",
+      "wrong": [
+       "Cockchafer",
+       "Stag beetle",
+       "Dung beetle"
+      ]
+     },
+     {
+      "id": "vpgpmt-9GZc1",
+      "prompt": "Which animal has a hard shell?",
+      "answer": "Tortoise",
+      "wrong": [
+       "Frog",
+       "Mouse",
+       "Duck"
+      ]
+     },
+     {
+      "id": "GZ094n8KOmno",
+      "prompt": "What does a cat use to climb a tree?",
+      "answer": "Its claws",
+      "wrong": [
+       "Its nose",
+       "Its whiskers",
+       "Its ears"
+      ]
+     },
+     {
+      "id": "yVCWtN2Jnje_",
+      "prompt": "Which animal is a fish?",
+      "answer": "Trout",
+      "wrong": [
+       "Frog",
+       "Duck",
+       "Beaver"
+      ]
+     },
+     {
+      "id": "xlKv_P3ZKvoO",
+      "prompt": "Which animal has feathers?",
+      "answer": "Duck",
+      "wrong": [
+       "Frog",
+       "Hare",
+       "Snail"
+      ]
+     },
+     {
+      "id": "eYlf3-KXWKTb",
+      "prompt": "Which animal has hooves?",
+      "answer": "Horse",
+      "wrong": [
+       "Cat",
+       "Dog",
+       "Hare"
+      ]
+     },
+     {
+      "id": "G-0S2Ke2HbOY",
+      "prompt": "Which animal lives both in water and on land?",
+      "answer": "Frog",
+      "wrong": [
+       "Trout",
+       "Mouse",
+       "Blackbird"
+      ]
+     },
+     {
+      "id": "Ealxty6h2lvy",
+      "prompt": "What do we call an animal that eats only plants?",
+      "answer": "Plant-eater",
+      "wrong": [
+       "Meat-eater",
+       "Eats-everything",
+       "Insect-eater"
+      ]
+     },
+     {
+      "id": "P7BbXWEEGQc-",
+      "prompt": "Which pet purrs when it is happy?",
+      "answer": "Cat",
+      "wrong": [
+       "Dog",
+       "Hamster",
+       "Goldfish"
+      ]
+     },
+     {
+      "id": "ogOOtPRv1KJA",
+      "prompt": "What does a hedgehog like to eat?",
+      "answer": "Beetles and snails",
+      "wrong": [
+       "Grass",
+       "Pine cones",
+       "Stones"
+      ]
+     },
+     {
+      "id": "sfnJav3GGArZ",
+      "prompt": "Which animal lives in a burrow under the ground?",
+      "answer": "Badger",
+      "wrong": [
+       "Blackbird",
+       "Squirrel",
+       "Roe deer"
+      ]
+     },
+     {
+      "id": "JYB_OjAyP-oc",
+      "prompt": "What does a caterpillar eat?",
+      "answer": "Leaves",
+      "wrong": [
+       "Meat",
+       "Stones",
+       "Sand"
+      ]
+     },
+     {
+      "id": "ozrtj1qDmZVW",
+      "prompt": "Where does air get into your body?",
+      "answer": "Through the nose and mouth",
+      "wrong": [
+       "Through the ears",
+       "Through the eyes",
+       "Through the belly button"
+      ]
+     },
+     {
+      "id": "ADdWHRflntyC",
+      "prompt": "What drips from your eyes when you cry?",
+      "answer": "Tears",
+      "wrong": [
+       "Sweat",
+       "Spit",
+       "Blood"
+      ]
+     },
+     {
+      "id": "Lm-W6vhh53oJ",
+      "prompt": "What do you get on your skin when you are cold?",
+      "answer": "Goosebumps",
+      "wrong": [
+       "Sunburn",
+       "Freckles",
+       "Mosquito bites"
+      ]
+     },
+     {
+      "id": "ccHEToviRYOK",
+      "prompt": "Which sense tells you, without looking, if something is soft or hard?",
+      "answer": "Touch",
+      "wrong": [
+       "Hearing",
+       "Smell",
+       "Taste"
+      ]
+     },
+     {
+      "id": "JIybIUPL5RUI",
+      "prompt": "What protects the eyes from dust and sweat?",
+      "answer": "Eyelashes and eyebrows",
+      "wrong": [
+       "Ears",
+       "Lips",
+       "Fingernails"
+      ]
+     },
+     {
+      "id": "OTrjaTB2QMFJ",
+      "prompt": "What grows when the milk teeth fall out?",
+      "answer": "The permanent teeth",
+      "wrong": [
+       "New milk teeth",
+       "A brace",
+       "Nothing at all"
+      ]
+     },
+     {
+      "id": "x7JVlehXkq4f",
+      "prompt": "When do you need a new toothbrush?",
+      "answer": "When the bristles are bent",
+      "wrong": [
+       "When it is wet",
+       "Every day",
+       "Never"
+      ]
+     },
+     {
+      "id": "LK6R92grJOEX",
+      "prompt": "What is bad for your teeth?",
+      "answer": "Lots of sweets",
+      "wrong": [
+       "Water",
+       "Carrots",
+       "Wholemeal bread"
+      ]
+     },
+     {
+      "id": "AWecLAbN1j9j",
+      "prompt": "How can you often tell that you are tired?",
+      "answer": "You yawn",
+      "wrong": [
+       "You sneeze",
+       "You have hiccups",
+       "You cough"
+      ]
+     },
+     {
+      "id": "ZVHfRjcyKmsn",
+      "prompt": "Where is your heart?",
+      "answer": "In your chest",
+      "wrong": [
+       "In your head",
+       "In your leg",
+       "In your arm"
+      ]
+     },
+     {
+      "id": "kbI_jh5pjE0H",
+      "prompt": "When does your heart beat faster?",
+      "answer": "When running",
+      "wrong": [
+       "When sleeping",
+       "When sitting",
+       "When lying down"
+      ]
+     },
+     {
+      "id": "oHTLDJcB5TOW",
+      "prompt": "What does your tummy often do when you are hungry?",
+      "answer": "It rumbles",
+      "wrong": [
+       "It itches",
+       "It whistles",
+       "It glows"
+      ]
+     },
+     {
+      "id": "4dAzN2fSWRfB",
+      "prompt": "Which time of day comes after the evening?",
+      "answer": "Night",
+      "wrong": [
+       "Morning",
+       "Noon",
+       "Afternoon"
+      ]
+     },
+     {
+      "id": "QmPpQeuXGg_A",
+      "prompt": "Which day comes two days after Monday?",
+      "answer": "Wednesday",
+      "wrong": [
+       "Tuesday",
+       "Thursday",
+       "Friday"
+      ]
+     },
+     {
+      "id": "7sy52TXQVZQ_",
+      "prompt": "How many days does a year usually have?",
+      "answer": "365",
+      "wrong": [
+       "100",
+       "52",
+       "1000"
+      ]
+     },
+     {
+      "id": "k0r1atvvtbRH",
+      "prompt": "Which month comes after June?",
+      "answer": "July",
+      "wrong": [
+       "May",
+       "August",
+       "September"
+      ]
+     },
+     {
+      "id": "-LS6Rs08YN7K",
+      "prompt": "About how many months does one season last?",
+      "answer": "3",
+      "wrong": [
+       "1",
+       "6",
+       "12"
+      ]
+     },
+     {
+      "id": "87B2WSTfn2eB",
+      "prompt": "In which season do you collect chestnuts in the forest?",
+      "answer": "In autumn",
+      "wrong": [
+       "In spring",
+       "In summer",
+       "In winter"
+      ]
+     },
+     {
+      "id": "9TUH5IvnK3ry",
+      "prompt": "How many days does January have?",
+      "answer": "31",
+      "wrong": [
+       "28",
+       "30",
+       "24"
+      ]
+     },
+     {
+      "id": "OHBzdzW0xPFj",
+      "prompt": "How many minutes are there in an hour?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "24",
+       "30"
+      ]
+     },
+     {
+      "id": "q-1jo3YpIPxN",
+      "prompt": "The short hand points to 3, the long hand to 12. What time is it?",
+      "answer": "3 o'clock",
+      "wrong": [
+       "12 o'clock",
+       "Half past 2",
+       "Quarter past 12"
+      ]
+     },
+     {
+      "id": "5vjDx6MJchBY",
+      "prompt": "The clock shows 7:30. How else do you say it?",
+      "answer": "Half past seven",
+      "wrong": [
+       "Half past six",
+       "Quarter past seven",
+       "Seven o'clock"
+      ]
+     },
+     {
+      "id": "hsbmlSmHJEZr",
+      "prompt": "Which order of the seasons is right?",
+      "answer": "Spring, summer, autumn, winter",
+      "wrong": [
+       "Spring, autumn, summer, winter",
+       "Summer, spring, winter, autumn",
+       "Winter, autumn, summer, spring"
+      ]
+     },
+     {
+      "id": "5pRCVswuMh2J",
+      "prompt": "When is the sun highest in the sky?",
+      "answer": "At midday",
+      "wrong": [
+       "In the morning",
+       "In the evening",
+       "At night"
+      ]
+     },
+     {
+      "id": "iyAihCuja8p2",
+      "prompt": "What is made of paper?",
+      "answer": "An exercise book",
+      "wrong": [
+       "A nail",
+       "A drinking glass",
+       "A fork"
+      ]
+     },
+     {
+      "id": "1Ro0XB1Krrax",
+      "prompt": "What sinks in water?",
+      "answer": "A key",
+      "wrong": [
+       "A cork",
+       "A table-tennis ball",
+       "A piece of wood"
+      ]
+     },
+     {
+      "id": "Y_YXTgmB9kbl",
+      "prompt": "Where does a magnet stick?",
+      "answer": "On the fridge door",
+      "wrong": [
+       "On a wooden door",
+       "On a windowpane",
+       "On a brick wall"
+      ]
+     },
+     {
+      "id": "8rD3AU6Bq5zL",
+      "prompt": "What is a bicycle tyre made of?",
+      "answer": "Rubber",
+      "wrong": [
+       "Glass",
+       "Wood",
+       "Paper"
+      ]
+     },
+     {
+      "id": "aOmyj2wyujRE",
+      "prompt": "What feels rough?",
+      "answer": "Sandpaper",
+      "wrong": [
+       "A window pane",
+       "A mirror",
+       "A silk scarf"
+      ]
+     },
+     {
+      "id": "ehGOS-8AkzH8",
+      "prompt": "What happens to a balloon if you blow far too much air into it?",
+      "answer": "It bursts",
+      "wrong": [
+       "It gets heavy",
+       "It turns into water",
+       "It shrinks"
+      ]
+     },
+     {
+      "id": "uLQDgeuQipvI",
+      "prompt": "What is left of a snowman after the warm sun has shone on it for a long time?",
+      "answer": "Water",
+      "wrong": [
+       "Sand",
+       "Milk",
+       "Sugar"
+      ]
+     },
+     {
+      "id": "VCX95yO3AeWh",
+      "prompt": "Where does wood come from?",
+      "answer": "From trees",
+      "wrong": [
+       "From stones",
+       "From sheep",
+       "From oil"
+      ]
+     },
+     {
+      "id": "7GJSrpba_pHK",
+      "prompt": "What is a PET bottle made of?",
+      "answer": "Plastic",
+      "wrong": [
+       "Glass",
+       "Wood",
+       "Paper"
+      ]
+     },
+     {
+      "id": "K8JbJucONyyi",
+      "prompt": "What soaks up water well?",
+      "answer": "A sponge",
+      "wrong": [
+       "A plastic bag",
+       "A glass",
+       "A stone"
+      ]
+     },
+     {
+      "id": "rQQaMy_QPfgc",
+      "prompt": "What goes rusty if it lies in the rain for a long time?",
+      "answer": "An iron nail",
+      "wrong": [
+       "A piece of wood",
+       "A plastic cup",
+       "A glass"
+      ]
+     },
+     {
+      "id": "bJGqQyc_J9-N",
+      "prompt": "What do you use to stick two sheets of paper together?",
+      "answer": "Glue",
+      "wrong": [
+       "Water",
+       "Sand",
+       "Salt"
+      ]
+     },
+     {
+      "id": "K_uKdT9XMCC1",
+      "prompt": "You are standing in a moving tram. What do you do?",
+      "answer": "Hold on tight",
+      "wrong": [
+       "Run around",
+       "Climb onto a seat",
+       "Open the door"
+      ]
+     },
+     {
+      "id": "XzFrW6Opf0LS",
+      "prompt": "Your ball rolls onto the road. What do you do?",
+      "answer": "Stop and look",
+      "wrong": [
+       "Run after it at once",
+       "Close your eyes",
+       "Jump after it"
+      ]
+     },
+     {
+      "id": "E7RDi0zHya8I",
+      "prompt": "What do people in Zurich say to greet someone?",
+      "answer": "Grüezi",
+      "wrong": [
+       "En Guete",
+       "Good night",
+       "Bless you"
+      ]
+     },
+     {
+      "id": "pM71ZGlqJMGT",
+      "prompt": "What do many families bake in December for Christmas?",
+      "answer": "Biscuits",
+      "wrong": [
+       "Pizza",
+       "Chips",
+       "Fondue"
+      ]
+     },
+     {
+      "id": "YsQKtKteOP_P",
+      "prompt": "Who goes along with Saint Nicholas?",
+      "answer": "Schmutzli, his helper",
+      "wrong": [
+       "The Easter bunny",
+       "The tooth fairy",
+       "The postman"
+      ]
+     },
+     {
+      "id": "yX-LxYyNPUna",
+      "prompt": "What do people throw into the air at carnival?",
+      "answer": "Confetti",
+      "wrong": [
+       "Snowballs",
+       "Easter eggs",
+       "Chestnuts"
+      ]
+     },
+     {
+      "id": "yGEtcBCRJQQP",
+      "prompt": "What do many children open every day in December until Christmas?",
+      "answer": "A little door of the Advent calendar",
+      "wrong": [
+       "An Easter nest",
+       "A pocket knife",
+       "An umbrella"
+      ]
+     },
+     {
+      "id": "mU12XgWMjibf",
+      "prompt": "What colour are fire engines usually?",
+      "answer": "Red",
+      "wrong": [
+       "Green",
+       "Blue",
+       "Yellow"
+      ]
+     },
+     {
+      "id": "DwgCScOYuq3Z",
+      "prompt": "What does a baker make?",
+      "answer": "Bread",
+      "wrong": [
+       "Cheese",
+       "Shoes",
+       "Furniture"
+      ]
+     },
+     {
+      "id": "PuNe3e8VHV2K",
+      "prompt": "Who is your mother's sister?",
+      "answer": "Your aunt",
+      "wrong": [
+       "Your cousin",
+       "Your grandmother",
+       "Your niece"
+      ]
+     },
+     {
+      "id": "YVzw4R4DVi9W",
+      "prompt": "Who collects the rubbish bags in front of the house?",
+      "answer": "The bin collectors",
+      "wrong": [
+       "The fire brigade",
+       "The post office",
+       "The police"
+      ]
+     },
+     {
+      "id": "4liRbC5f0i6Z",
+      "prompt": "Where do you buy a ticket for the tram?",
+      "answer": "At the ticket machine",
+      "wrong": [
+       "At the hairdresser's",
+       "At the library",
+       "In the letterbox"
+      ]
+     }
+    ]
+   }
+  ],
+  "created": 1796515200000,
+  "updated": 1796515200000,
+  "translations": {
+   "de": {
+    "title": "Mensch und Umwelt · 2. Klasse · Quiz 1",
+    "description": "60 Fragen für die 2. Klasse im Kanton Zürich (Lehrplan 21, NMG): eine Stufe, von Anfang an offen, gemacht fürs Sparring.",
+    "levels": {
+     "mu-grade-2-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "bc9Rg_FwVgAN": {
+      "prompt": "Welcher Käfer hat rote Flügel mit schwarzen Punkten?",
+      "answer": "Marienkäfer",
+      "wrong": [
+       "Maikäfer",
+       "Hirschkäfer",
+       "Mistkäfer"
+      ]
+     },
+     "vpgpmt-9GZc1": {
+      "prompt": "Welches Tier hat einen harten Panzer?",
+      "answer": "Schildkröte",
+      "wrong": [
+       "Frosch",
+       "Maus",
+       "Ente"
+      ]
+     },
+     "GZ094n8KOmno": {
+      "prompt": "Womit klettert eine Katze auf einen Baum?",
+      "answer": "mit ihren Krallen",
+      "wrong": [
+       "mit ihrer Nase",
+       "mit ihren Schnurrhaaren",
+       "mit ihren Ohren"
+      ]
+     },
+     "yVCWtN2Jnje_": {
+      "prompt": "Welches Tier ist ein Fisch?",
+      "answer": "Forelle",
+      "wrong": [
+       "Frosch",
+       "Ente",
+       "Biber"
+      ]
+     },
+     "xlKv_P3ZKvoO": {
+      "prompt": "Welches Tier hat Federn?",
+      "answer": "Ente",
+      "wrong": [
+       "Frosch",
+       "Hase",
+       "Schnecke"
+      ]
+     },
+     "eYlf3-KXWKTb": {
+      "prompt": "Welches Tier hat Hufe?",
+      "answer": "Pferd",
+      "wrong": [
+       "Katze",
+       "Hund",
+       "Hase"
+      ]
+     },
+     "G-0S2Ke2HbOY": {
+      "prompt": "Welches Tier lebt im Wasser und an Land?",
+      "answer": "Frosch",
+      "wrong": [
+       "Forelle",
+       "Maus",
+       "Amsel"
+      ]
+     },
+     "Ealxty6h2lvy": {
+      "prompt": "Wie nennt man ein Tier, das nur Pflanzen frisst?",
+      "answer": "Pflanzenfresser",
+      "wrong": [
+       "Fleischfresser",
+       "Allesfresser",
+       "Insektenfresser"
+      ]
+     },
+     "P7BbXWEEGQc-": {
+      "prompt": "Welches Haustier schnurrt, wenn es zufrieden ist?",
+      "answer": "Katze",
+      "wrong": [
+       "Hund",
+       "Hamster",
+       "Goldfisch"
+      ]
+     },
+     "ogOOtPRv1KJA": {
+      "prompt": "Was frisst der Igel gern?",
+      "answer": "Käfer und Schnecken",
+      "wrong": [
+       "Gras",
+       "Tannzapfen",
+       "Steine"
+      ]
+     },
+     "sfnJav3GGArZ": {
+      "prompt": "Welches Tier wohnt in einem Bau unter der Erde?",
+      "answer": "Dachs",
+      "wrong": [
+       "Amsel",
+       "Eichhörnchen",
+       "Reh"
+      ]
+     },
+     "JYB_OjAyP-oc": {
+      "prompt": "Was frisst eine Raupe?",
+      "answer": "Blätter",
+      "wrong": [
+       "Fleisch",
+       "Steine",
+       "Sand"
+      ]
+     },
+     "ozrtj1qDmZVW": {
+      "prompt": "Wo kommt die Luft in deinen Körper hinein?",
+      "answer": "durch Nase und Mund",
+      "wrong": [
+       "durch die Ohren",
+       "durch die Augen",
+       "durch den Bauchnabel"
+      ]
+     },
+     "ADdWHRflntyC": {
+      "prompt": "Was tropft aus den Augen, wenn du weinst?",
+      "answer": "Tränen",
+      "wrong": [
+       "Schweiss",
+       "Speichel",
+       "Blut"
+      ]
+     },
+     "Lm-W6vhh53oJ": {
+      "prompt": "Was bekommst du auf der Haut, wenn du frierst?",
+      "answer": "Hühnerhaut",
+      "wrong": [
+       "Sonnenbrand",
+       "Sommersprossen",
+       "Mückenstiche"
+      ]
+     },
+     "ccHEToviRYOK": {
+      "prompt": "Mit welchem Sinn merkst du ohne Schauen, ob etwas weich oder hart ist?",
+      "answer": "Tasten",
+      "wrong": [
+       "Hören",
+       "Riechen",
+       "Schmecken"
+      ]
+     },
+     "JIybIUPL5RUI": {
+      "prompt": "Was schützt die Augen vor Staub und Schweiss?",
+      "answer": "Wimpern und Augenbrauen",
+      "wrong": [
+       "Ohren",
+       "Lippen",
+       "Fingernägel"
+      ]
+     },
+     "OTrjaTB2QMFJ": {
+      "prompt": "Was wächst, wenn die Milchzähne ausfallen?",
+      "answer": "die bleibenden Zähne",
+      "wrong": [
+       "neue Milchzähne",
+       "eine Zahnspange",
+       "gar nichts"
+      ]
+     },
+     "x7JVlehXkq4f": {
+      "prompt": "Wann brauchst du eine neue Zahnbürste?",
+      "answer": "wenn die Borsten krumm sind",
+      "wrong": [
+       "wenn sie nass ist",
+       "jeden Tag",
+       "nie"
+      ]
+     },
+     "LK6R92grJOEX": {
+      "prompt": "Was ist schlecht für die Zähne?",
+      "answer": "viele Süssigkeiten",
+      "wrong": [
+       "Wasser",
+       "Rüebli",
+       "Vollkornbrot"
+      ]
+     },
+     "AWecLAbN1j9j": {
+      "prompt": "Woran merkst du oft, dass du müde bist?",
+      "answer": "Du gähnst",
+      "wrong": [
+       "Du niest",
+       "Du hast Schluckauf",
+       "Du hustest"
+      ]
+     },
+     "ZVHfRjcyKmsn": {
+      "prompt": "Wo ist dein Herz?",
+      "answer": "in der Brust",
+      "wrong": [
+       "im Kopf",
+       "im Bein",
+       "im Arm"
+      ]
+     },
+     "kbI_jh5pjE0H": {
+      "prompt": "Wobei schlägt dein Herz schneller?",
+      "answer": "beim Rennen",
+      "wrong": [
+       "beim Schlafen",
+       "beim Sitzen",
+       "beim Liegen"
+      ]
+     },
+     "oHTLDJcB5TOW": {
+      "prompt": "Was macht oft dein Bauch, wenn du Hunger hast?",
+      "answer": "Er knurrt",
+      "wrong": [
+       "Er juckt",
+       "Er pfeift",
+       "Er leuchtet"
+      ]
+     },
+     "4dAzN2fSWRfB": {
+      "prompt": "Welche Tageszeit kommt nach dem Abend?",
+      "answer": "die Nacht",
+      "wrong": [
+       "der Morgen",
+       "der Mittag",
+       "der Nachmittag"
+      ]
+     },
+     "QmPpQeuXGg_A": {
+      "prompt": "Welcher Tag kommt zwei Tage nach dem Montag?",
+      "answer": "Mittwoch",
+      "wrong": [
+       "Dienstag",
+       "Donnerstag",
+       "Freitag"
+      ]
+     },
+     "7sy52TXQVZQ_": {
+      "prompt": "Wie viele Tage hat ein Jahr meistens?",
+      "answer": "365",
+      "wrong": [
+       "100",
+       "52",
+       "1000"
+      ]
+     },
+     "k0r1atvvtbRH": {
+      "prompt": "Welcher Monat kommt nach dem Juni?",
+      "answer": "Juli",
+      "wrong": [
+       "Mai",
+       "August",
+       "September"
+      ]
+     },
+     "-LS6Rs08YN7K": {
+      "prompt": "Wie viele Monate dauert eine Jahreszeit ungefähr?",
+      "answer": "3",
+      "wrong": [
+       "1",
+       "6",
+       "12"
+      ]
+     },
+     "87B2WSTfn2eB": {
+      "prompt": "In welcher Jahreszeit sammelt man im Wald Kastanien?",
+      "answer": "im Herbst",
+      "wrong": [
+       "im Frühling",
+       "im Sommer",
+       "im Winter"
+      ]
+     },
+     "9TUH5IvnK3ry": {
+      "prompt": "Wie viele Tage hat der Januar?",
+      "answer": "31",
+      "wrong": [
+       "28",
+       "30",
+       "24"
+      ]
+     },
+     "OHBzdzW0xPFj": {
+      "prompt": "Wie viele Minuten hat eine Stunde?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "24",
+       "30"
+      ]
+     },
+     "q-1jo3YpIPxN": {
+      "prompt": "Der kleine Zeiger zeigt auf die 3, der grosse auf die 12. Wie spät ist es?",
+      "answer": "3 Uhr",
+      "wrong": [
+       "12 Uhr",
+       "halb 3",
+       "Viertel nach 12"
+      ]
+     },
+     "5vjDx6MJchBY": {
+      "prompt": "Die Uhr zeigt 7.30 Uhr. Wie sagt man dazu auch?",
+      "answer": "halb acht",
+      "wrong": [
+       "halb sieben",
+       "Viertel nach sieben",
+       "sieben Uhr"
+      ]
+     },
+     "hsbmlSmHJEZr": {
+      "prompt": "Welche Reihenfolge der Jahreszeiten stimmt?",
+      "answer": "Frühling, Sommer, Herbst, Winter",
+      "wrong": [
+       "Frühling, Herbst, Sommer, Winter",
+       "Sommer, Frühling, Winter, Herbst",
+       "Winter, Herbst, Sommer, Frühling"
+      ]
+     },
+     "5pRCVswuMh2J": {
+      "prompt": "Wann steht die Sonne am höchsten am Himmel?",
+      "answer": "am Mittag",
+      "wrong": [
+       "am Morgen",
+       "am Abend",
+       "in der Nacht"
+      ]
+     },
+     "iyAihCuja8p2": {
+      "prompt": "Was ist aus Papier?",
+      "answer": "ein Heft",
+      "wrong": [
+       "ein Nagel",
+       "ein Trinkglas",
+       "eine Gabel"
+      ]
+     },
+     "1Ro0XB1Krrax": {
+      "prompt": "Was geht im Wasser unter?",
+      "answer": "ein Schlüssel",
+      "wrong": [
+       "ein Korken",
+       "ein Tischtennisball",
+       "ein Holzstück"
+      ]
+     },
+     "Y_YXTgmB9kbl": {
+      "prompt": "Wo bleibt ein Magnet hängen?",
+      "answer": "an der Kühlschranktür",
+      "wrong": [
+       "an einer Holztür",
+       "an einer Fensterscheibe",
+       "an einer Backsteinmauer"
+      ]
+     },
+     "8rD3AU6Bq5zL": {
+      "prompt": "Woraus ist ein Velopneu?",
+      "answer": "aus Gummi",
+      "wrong": [
+       "aus Glas",
+       "aus Holz",
+       "aus Papier"
+      ]
+     },
+     "aOmyj2wyujRE": {
+      "prompt": "Was fühlt sich rau an?",
+      "answer": "Schleifpapier",
+      "wrong": [
+       "eine Glasscheibe",
+       "ein Spiegel",
+       "ein Seidentuch"
+      ]
+     },
+     "ehGOS-8AkzH8": {
+      "prompt": "Was passiert mit einem Ballon, wenn man viel zu viel Luft hineinbläst?",
+      "answer": "Er platzt",
+      "wrong": [
+       "Er wird schwer",
+       "Er wird zu Wasser",
+       "Er schrumpft"
+      ]
+     },
+     "uLQDgeuQipvI": {
+      "prompt": "Was bleibt von einem Schneemann, wenn lange die warme Sonne scheint?",
+      "answer": "Wasser",
+      "wrong": [
+       "Sand",
+       "Milch",
+       "Zucker"
+      ]
+     },
+     "VCX95yO3AeWh": {
+      "prompt": "Woher kommt das Holz?",
+      "answer": "von Bäumen",
+      "wrong": [
+       "von Steinen",
+       "von Schafen",
+       "aus Erdöl"
+      ]
+     },
+     "7GJSrpba_pHK": {
+      "prompt": "Woraus ist eine PET-Flasche?",
+      "answer": "aus Plastik",
+      "wrong": [
+       "aus Glas",
+       "aus Holz",
+       "aus Papier"
+      ]
+     },
+     "K8JbJucONyyi": {
+      "prompt": "Was saugt Wasser gut auf?",
+      "answer": "ein Schwamm",
+      "wrong": [
+       "ein Plastiksack",
+       "ein Glas",
+       "ein Stein"
+      ]
+     },
+     "rQQaMy_QPfgc": {
+      "prompt": "Was rostet, wenn es lange im Regen liegt?",
+      "answer": "ein Eisennagel",
+      "wrong": [
+       "ein Holzstück",
+       "ein Plastikbecher",
+       "ein Glas"
+      ]
+     },
+     "bJGqQyc_J9-N": {
+      "prompt": "Womit klebst du zwei Blätter Papier zusammen?",
+      "answer": "mit Leim",
+      "wrong": [
+       "mit Wasser",
+       "mit Sand",
+       "mit Salz"
+      ]
+     },
+     "K_uKdT9XMCC1": {
+      "prompt": "Du stehst im fahrenden Tram. Was machst du?",
+      "answer": "dich gut festhalten",
+      "wrong": [
+       "herumrennen",
+       "auf einen Sitz klettern",
+       "die Tür öffnen"
+      ]
+     },
+     "XzFrW6Opf0LS": {
+      "prompt": "Dein Ball rollt auf die Strasse. Was machst du?",
+      "answer": "stehen bleiben und schauen",
+      "wrong": [
+       "sofort nachrennen",
+       "die Augen schliessen",
+       "hinterherspringen"
+      ]
+     },
+     "E7RDi0zHya8I": {
+      "prompt": "Was sagt man in Zürich zur Begrüssung?",
+      "answer": "Grüezi",
+      "wrong": [
+       "En Guete",
+       "Gute Nacht",
+       "Gesundheit"
+      ]
+     },
+     "pM71ZGlqJMGT": {
+      "prompt": "Was backen viele Familien im Dezember für Weihnachten?",
+      "answer": "Guetzli",
+      "wrong": [
+       "Pizza",
+       "Pommes frites",
+       "Fondue"
+      ]
+     },
+     "YsQKtKteOP_P": {
+      "prompt": "Wer begleitet den Samichlaus?",
+      "answer": "der Schmutzli",
+      "wrong": [
+       "der Osterhase",
+       "die Zahnfee",
+       "der Pöstler"
+      ]
+     },
+     "yX-LxYyNPUna": {
+      "prompt": "Was wirft man an der Fasnacht in die Luft?",
+      "answer": "Konfetti",
+      "wrong": [
+       "Schneebälle",
+       "Ostereier",
+       "Kastanien"
+      ]
+     },
+     "yGEtcBCRJQQP": {
+      "prompt": "Was öffnen viele Kinder im Dezember jeden Tag bis Weihnachten?",
+      "answer": "ein Türchen im Adventskalender",
+      "wrong": [
+       "ein Osternest",
+       "ein Sackmesser",
+       "einen Regenschirm"
+      ]
+     },
+     "mU12XgWMjibf": {
+      "prompt": "Welche Farbe haben die Autos der Feuerwehr meistens?",
+      "answer": "Rot",
+      "wrong": [
+       "Grün",
+       "Blau",
+       "Gelb"
+      ]
+     },
+     "DwgCScOYuq3Z": {
+      "prompt": "Was macht ein Bäcker?",
+      "answer": "Brot",
+      "wrong": [
+       "Käse",
+       "Schuhe",
+       "Möbel"
+      ]
+     },
+     "PuNe3e8VHV2K": {
+      "prompt": "Wer ist die Schwester deiner Mutter?",
+      "answer": "deine Tante",
+      "wrong": [
+       "deine Cousine",
+       "deine Grossmutter",
+       "deine Nichte"
+      ]
+     },
+     "YVzw4R4DVi9W": {
+      "prompt": "Wer holt die Abfallsäcke vor dem Haus ab?",
+      "answer": "die Kehrichtabfuhr",
+      "wrong": [
+       "die Feuerwehr",
+       "die Post",
+       "die Polizei"
+      ]
+     },
+     "4liRbC5f0i6Z": {
+      "prompt": "Wo kaufst du ein Billett für das Tram?",
+      "answer": "am Billettautomaten",
+      "wrong": [
+       "beim Coiffeur",
+       "in der Bibliothek",
+       "im Briefkasten"
+      ]
+     }
+    }
+   },
+   "fr": {
+    "title": "L'homme et l'environnement · 2e classe (4H) · Quiz 1",
+    "description": "60 questions pour la 2e classe (4H) du canton de Zurich (Lehrplan 21, NMG) : un seul niveau, ouvert dès le début, fait pour le sparring.",
+    "levels": {
+     "mu-grade-2-1-quiz": "Quiz 1"
+    },
+    "cards": {
+     "bc9Rg_FwVgAN": {
+      "prompt": "Quel insecte a des ailes rouges avec des points noirs ?",
+      "answer": "La coccinelle",
+      "wrong": [
+       "Le hanneton",
+       "Le lucane cerf-volant",
+       "Le bousier"
+      ]
+     },
+     "vpgpmt-9GZc1": {
+      "prompt": "Quel animal a une carapace dure ?",
+      "answer": "La tortue",
+      "wrong": [
+       "La grenouille",
+       "La souris",
+       "Le canard"
+      ]
+     },
+     "GZ094n8KOmno": {
+      "prompt": "Avec quoi un chat grimpe-t-il à un arbre ?",
+      "answer": "Avec ses griffes",
+      "wrong": [
+       "Avec son nez",
+       "Avec ses moustaches",
+       "Avec ses oreilles"
+      ]
+     },
+     "yVCWtN2Jnje_": {
+      "prompt": "Quel animal est un poisson ?",
+      "answer": "La truite",
+      "wrong": [
+       "La grenouille",
+       "Le canard",
+       "Le castor"
+      ]
+     },
+     "xlKv_P3ZKvoO": {
+      "prompt": "Quel animal a des plumes ?",
+      "answer": "Le canard",
+      "wrong": [
+       "La grenouille",
+       "Le lièvre",
+       "L'escargot"
+      ]
+     },
+     "eYlf3-KXWKTb": {
+      "prompt": "Quel animal a des sabots ?",
+      "answer": "Le cheval",
+      "wrong": [
+       "Le chat",
+       "Le chien",
+       "Le lièvre"
+      ]
+     },
+     "G-0S2Ke2HbOY": {
+      "prompt": "Quel animal vit dans l'eau et sur terre ?",
+      "answer": "La grenouille",
+      "wrong": [
+       "La truite",
+       "La souris",
+       "Le merle"
+      ]
+     },
+     "Ealxty6h2lvy": {
+      "prompt": "Comment appelle-t-on un animal qui mange seulement des plantes ?",
+      "answer": "Un herbivore",
+      "wrong": [
+       "Un carnivore",
+       "Un omnivore",
+       "Un insectivore"
+      ]
+     },
+     "P7BbXWEEGQc-": {
+      "prompt": "Quel animal de compagnie ronronne quand il est content ?",
+      "answer": "Le chat",
+      "wrong": [
+       "Le chien",
+       "Le hamster",
+       "Le poisson rouge"
+      ]
+     },
+     "ogOOtPRv1KJA": {
+      "prompt": "Que mange volontiers le hérisson ?",
+      "answer": "Des scarabées et des limaces",
+      "wrong": [
+       "De l'herbe",
+       "Des pommes de pin",
+       "Des cailloux"
+      ]
+     },
+     "sfnJav3GGArZ": {
+      "prompt": "Quel animal vit dans un terrier sous la terre ?",
+      "answer": "Le blaireau",
+      "wrong": [
+       "Le merle",
+       "L'écureuil",
+       "Le chevreuil"
+      ]
+     },
+     "JYB_OjAyP-oc": {
+      "prompt": "Que mange une chenille ?",
+      "answer": "Des feuilles",
+      "wrong": [
+       "De la viande",
+       "Des cailloux",
+       "Du sable"
+      ]
+     },
+     "ozrtj1qDmZVW": {
+      "prompt": "Par où l'air entre-t-il dans ton corps ?",
+      "answer": "Par le nez et la bouche",
+      "wrong": [
+       "Par les oreilles",
+       "Par les yeux",
+       "Par le nombril"
+      ]
+     },
+     "ADdWHRflntyC": {
+      "prompt": "Qu'est-ce qui coule des yeux quand tu pleures ?",
+      "answer": "Des larmes",
+      "wrong": [
+       "De la sueur",
+       "De la salive",
+       "Du sang"
+      ]
+     },
+     "Lm-W6vhh53oJ": {
+      "prompt": "Qu'est-ce que tu as sur la peau quand tu as froid ?",
+      "answer": "La chair de poule",
+      "wrong": [
+       "Un coup de soleil",
+       "Des taches de rousseur",
+       "Des piqûres de moustique"
+      ]
+     },
+     "ccHEToviRYOK": {
+      "prompt": "Quel sens te dit, sans regarder, si une chose est molle ou dure ?",
+      "answer": "Le toucher",
+      "wrong": [
+       "L'ouïe",
+       "L'odorat",
+       "Le goût"
+      ]
+     },
+     "JIybIUPL5RUI": {
+      "prompt": "Qu'est-ce qui protège les yeux de la poussière et de la sueur ?",
+      "answer": "Les cils et les sourcils",
+      "wrong": [
+       "Les oreilles",
+       "Les lèvres",
+       "Les ongles"
+      ]
+     },
+     "OTrjaTB2QMFJ": {
+      "prompt": "Que pousse-t-il quand les dents de lait tombent ?",
+      "answer": "Les dents définitives",
+      "wrong": [
+       "De nouvelles dents de lait",
+       "Un appareil dentaire",
+       "Rien du tout"
+      ]
+     },
+     "x7JVlehXkq4f": {
+      "prompt": "Quand as-tu besoin d'une nouvelle brosse à dents ?",
+      "answer": "Quand les poils sont tordus",
+      "wrong": [
+       "Quand elle est mouillée",
+       "Chaque jour",
+       "Jamais"
+      ]
+     },
+     "LK6R92grJOEX": {
+      "prompt": "Qu'est-ce qui est mauvais pour les dents ?",
+      "answer": "Beaucoup de bonbons",
+      "wrong": [
+       "L'eau",
+       "Les carottes",
+       "Le pain complet"
+      ]
+     },
+     "AWecLAbN1j9j": {
+      "prompt": "À quoi remarques-tu souvent que tu es fatigué ?",
+      "answer": "Tu bâilles",
+      "wrong": [
+       "Tu éternues",
+       "Tu as le hoquet",
+       "Tu tousses"
+      ]
+     },
+     "ZVHfRjcyKmsn": {
+      "prompt": "Où est ton cœur ?",
+      "answer": "Dans la poitrine",
+      "wrong": [
+       "Dans la tête",
+       "Dans la jambe",
+       "Dans le bras"
+      ]
+     },
+     "kbI_jh5pjE0H": {
+      "prompt": "Quand ton cœur bat-il plus vite ?",
+      "answer": "Quand tu cours",
+      "wrong": [
+       "Quand tu dors",
+       "Quand tu es assis",
+       "Quand tu es couché"
+      ]
+     },
+     "oHTLDJcB5TOW": {
+      "prompt": "Que fait souvent ton ventre quand tu as faim ?",
+      "answer": "Il gargouille",
+      "wrong": [
+       "Il gratte",
+       "Il siffle",
+       "Il brille"
+      ]
+     },
+     "4dAzN2fSWRfB": {
+      "prompt": "Quel moment de la journée vient après le soir ?",
+      "answer": "La nuit",
+      "wrong": [
+       "Le matin",
+       "Midi",
+       "L'après-midi"
+      ]
+     },
+     "QmPpQeuXGg_A": {
+      "prompt": "Quel jour vient deux jours après lundi ?",
+      "answer": "Mercredi",
+      "wrong": [
+       "Mardi",
+       "Jeudi",
+       "Vendredi"
+      ]
+     },
+     "7sy52TXQVZQ_": {
+      "prompt": "Combien de jours a une année en général ?",
+      "answer": "365",
+      "wrong": [
+       "100",
+       "52",
+       "1000"
+      ]
+     },
+     "k0r1atvvtbRH": {
+      "prompt": "Quel mois vient après juin ?",
+      "answer": "Juillet",
+      "wrong": [
+       "Mai",
+       "Août",
+       "Septembre"
+      ]
+     },
+     "-LS6Rs08YN7K": {
+      "prompt": "Combien de mois dure environ une saison ?",
+      "answer": "3",
+      "wrong": [
+       "1",
+       "6",
+       "12"
+      ]
+     },
+     "87B2WSTfn2eB": {
+      "prompt": "En quelle saison ramasse-t-on des châtaignes dans la forêt ?",
+      "answer": "En automne",
+      "wrong": [
+       "Au printemps",
+       "En été",
+       "En hiver"
+      ]
+     },
+     "9TUH5IvnK3ry": {
+      "prompt": "Combien de jours compte le mois de janvier ?",
+      "answer": "31",
+      "wrong": [
+       "28",
+       "30",
+       "24"
+      ]
+     },
+     "OHBzdzW0xPFj": {
+      "prompt": "Combien de minutes y a-t-il dans une heure ?",
+      "answer": "60",
+      "wrong": [
+       "100",
+       "24",
+       "30"
+      ]
+     },
+     "q-1jo3YpIPxN": {
+      "prompt": "La petite aiguille montre le 3, la grande le 12. Quelle heure est-il ?",
+      "answer": "3 heures",
+      "wrong": [
+       "12 heures",
+       "2 heures et demie",
+       "12 heures et quart"
+      ]
+     },
+     "5vjDx6MJchBY": {
+      "prompt": "L'horloge indique 7 h 30. Comment le dit-on aussi ?",
+      "answer": "Sept heures et demie",
+      "wrong": [
+       "Six heures et demie",
+       "Sept heures et quart",
+       "Sept heures"
+      ]
+     },
+     "hsbmlSmHJEZr": {
+      "prompt": "Quel ordre des saisons est juste ?",
+      "answer": "Printemps, été, automne, hiver",
+      "wrong": [
+       "Printemps, automne, été, hiver",
+       "Été, printemps, hiver, automne",
+       "Hiver, automne, été, printemps"
+      ]
+     },
+     "5pRCVswuMh2J": {
+      "prompt": "Quand le soleil est-il le plus haut dans le ciel ?",
+      "answer": "À midi",
+      "wrong": [
+       "Le matin",
+       "Le soir",
+       "La nuit"
+      ]
+     },
+     "iyAihCuja8p2": {
+      "prompt": "Qu'est-ce qui est en papier ?",
+      "answer": "Un cahier",
+      "wrong": [
+       "Un clou",
+       "Un verre",
+       "Une fourchette"
+      ]
+     },
+     "1Ro0XB1Krrax": {
+      "prompt": "Qu'est-ce qui coule dans l'eau ?",
+      "answer": "Une clé",
+      "wrong": [
+       "Un bouchon",
+       "Une balle de ping-pong",
+       "Un morceau de bois"
+      ]
+     },
+     "Y_YXTgmB9kbl": {
+      "prompt": "Où un aimant reste-t-il collé ?",
+      "answer": "Sur la porte du frigo",
+      "wrong": [
+       "Sur une porte en bois",
+       "Sur une vitre",
+       "Sur un mur en briques"
+      ]
+     },
+     "8rD3AU6Bq5zL": {
+      "prompt": "En quoi est fait un pneu de vélo ?",
+      "answer": "En caoutchouc",
+      "wrong": [
+       "En verre",
+       "En bois",
+       "En papier"
+      ]
+     },
+     "aOmyj2wyujRE": {
+      "prompt": "Qu'est-ce qui est rugueux au toucher ?",
+      "answer": "Le papier de verre",
+      "wrong": [
+       "Une vitre",
+       "Un miroir",
+       "Un foulard en soie"
+      ]
+     },
+     "ehGOS-8AkzH8": {
+      "prompt": "Que se passe-t-il si on souffle beaucoup trop d'air dans un ballon ?",
+      "answer": "Il éclate",
+      "wrong": [
+       "Il devient lourd",
+       "Il se transforme en eau",
+       "Il rétrécit"
+      ]
+     },
+     "uLQDgeuQipvI": {
+      "prompt": "Que reste-t-il d'un bonhomme de neige après une longue journée de soleil chaud ?",
+      "answer": "De l'eau",
+      "wrong": [
+       "Du sable",
+       "Du lait",
+       "Du sucre"
+      ]
+     },
+     "VCX95yO3AeWh": {
+      "prompt": "D'où vient le bois ?",
+      "answer": "Des arbres",
+      "wrong": [
+       "Des pierres",
+       "Des moutons",
+       "Du pétrole"
+      ]
+     },
+     "7GJSrpba_pHK": {
+      "prompt": "En quoi est une bouteille en PET ?",
+      "answer": "En plastique",
+      "wrong": [
+       "En verre",
+       "En bois",
+       "En papier"
+      ]
+     },
+     "K8JbJucONyyi": {
+      "prompt": "Qu'est-ce qui absorbe bien l'eau ?",
+      "answer": "Une éponge",
+      "wrong": [
+       "Un sac en plastique",
+       "Un verre",
+       "Une pierre"
+      ]
+     },
+     "rQQaMy_QPfgc": {
+      "prompt": "Qu'est-ce qui rouille s'il reste longtemps sous la pluie ?",
+      "answer": "Un clou en fer",
+      "wrong": [
+       "Un morceau de bois",
+       "Un gobelet en plastique",
+       "Un verre"
+      ]
+     },
+     "bJGqQyc_J9-N": {
+      "prompt": "Avec quoi colles-tu deux feuilles de papier ensemble ?",
+      "answer": "Avec de la colle",
+      "wrong": [
+       "Avec de l'eau",
+       "Avec du sable",
+       "Avec du sel"
+      ]
+     },
+     "K_uKdT9XMCC1": {
+      "prompt": "Tu es debout dans un tram qui roule. Que fais-tu ?",
+      "answer": "Je me tiens bien",
+      "wrong": [
+       "Je cours partout",
+       "Je grimpe sur un siège",
+       "J'ouvre la porte"
+      ]
+     },
+     "XzFrW6Opf0LS": {
+      "prompt": "Ton ballon roule sur la route. Que fais-tu ?",
+      "answer": "Je m'arrête et je regarde",
+      "wrong": [
+       "Je cours tout de suite après",
+       "Je ferme les yeux",
+       "Je saute derrière"
+      ]
+     },
+     "E7RDi0zHya8I": {
+      "prompt": "Que dit-on à Zurich pour saluer quelqu'un ?",
+      "answer": "Grüezi",
+      "wrong": [
+       "En Guete",
+       "Bonne nuit",
+       "Santé"
+      ]
+     },
+     "pM71ZGlqJMGT": {
+      "prompt": "Que cuisent beaucoup de familles en décembre pour Noël ?",
+      "answer": "Des biscuits de Noël",
+      "wrong": [
+       "Une pizza",
+       "Des frites",
+       "Une fondue"
+      ]
+     },
+     "YsQKtKteOP_P": {
+      "prompt": "Qui accompagne le Saint-Nicolas ?",
+      "answer": "Le Père Fouettard",
+      "wrong": [
+       "Le lapin de Pâques",
+       "La petite souris",
+       "Le facteur"
+      ]
+     },
+     "yX-LxYyNPUna": {
+      "prompt": "Que lance-t-on en l'air au carnaval ?",
+      "answer": "Des confettis",
+      "wrong": [
+       "Des boules de neige",
+       "Des œufs de Pâques",
+       "Des châtaignes"
+      ]
+     },
+     "yGEtcBCRJQQP": {
+      "prompt": "Qu'est-ce que beaucoup d'enfants ouvrent chaque jour en décembre jusqu'à Noël ?",
+      "answer": "Une fenêtre du calendrier de l'Avent",
+      "wrong": [
+       "Un nid de Pâques",
+       "Un couteau de poche",
+       "Un parapluie"
+      ]
+     },
+     "mU12XgWMjibf": {
+      "prompt": "De quelle couleur sont en général les véhicules des pompiers ?",
+      "answer": "Rouge",
+      "wrong": [
+       "Vert",
+       "Bleu",
+       "Jaune"
+      ]
+     },
+     "DwgCScOYuq3Z": {
+      "prompt": "Que fabrique le boulanger ?",
+      "answer": "Du pain",
+      "wrong": [
+       "Du fromage",
+       "Des chaussures",
+       "Des meubles"
+      ]
+     },
+     "PuNe3e8VHV2K": {
+      "prompt": "Qui est la sœur de ta mère ?",
+      "answer": "Ta tante",
+      "wrong": [
+       "Ta cousine",
+       "Ta grand-mère",
+       "Ta nièce"
+      ]
+     },
+     "YVzw4R4DVi9W": {
+      "prompt": "Qui ramasse les sacs poubelle devant la maison ?",
+      "answer": "Les éboueurs",
+      "wrong": [
+       "Les pompiers",
+       "La poste",
+       "La police"
+      ]
+     },
+     "4liRbC5f0i6Z": {
+      "prompt": "Où achètes-tu un billet pour le tram ?",
+      "answer": "Au distributeur de billets",
+      "wrong": [
+       "Chez le coiffeur",
+       "À la bibliothèque",
+       "Dans la boîte aux lettres"
+      ]
+     }
+    }
+   }
+  }
+ }
+}
