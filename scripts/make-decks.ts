@@ -13,6 +13,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { levelsOf, lookalikeReadings, soundalikeReadings, type Script } from "./kana-source/data.ts";
 import { pickMisreadings } from "./kana-source/words.ts";
+import { QUIZ_EXTRA_SECONDS } from "../src/quiz/timing.ts";
 import { LANGUAGES, readMuDecks, type Language, type MuDeck } from "./mu-source/read.ts";
 
 interface Card {
@@ -35,6 +36,8 @@ interface Deck {
   title: string;
   description: string;
   lang: string;
+  /** Seconds to read a card, on top of the time to answer (none if left out). */
+  extraSeconds?: number;
   levels: Level[];
   /** By language: the title, the description, the titles of the levels and the texts of the cards, by their ids. */
   translations?: Record<string, { title: string; description: string; levels: Record<string, string>; cards: Record<string, Omit<Card, "id">> }>;
@@ -435,7 +438,7 @@ function muDeck(source: MuDeck): Deck {
     cards: source.questions.map((q, i) => ({ id: ids[i], ...cardTexts("en", q) })),
   };
   const translations = Object.fromEntries(LANGUAGES.filter((language) => language !== "en").map((language) => [language, translation(language)]));
-  return { ...deck(id, texts.en.title, texts.en.description, "en", [level]), translations };
+  return { ...deck(id, texts.en.title, texts.en.description, "en", [level]), extraSeconds: QUIZ_EXTRA_SECONDS, translations };
 }
 
 // ---------------------------------------------------------------- writing

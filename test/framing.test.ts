@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { strFromU8, unzipSync } from "fflate";
 import { describe, expect, it } from "vitest";
-import { FramingTracker, framingOf } from "../src/vision/framing";
+import { FramingTracker, STAND_HOLD, STAND_PATIENCE, StandingBy, framingOf, type Framing } from "../src/vision/framing";
 import { root } from "./helpers";
 
 const W = 640;
@@ -89,5 +89,34 @@ describe("framing", () => {
       .filter((pose): pose is number[] => pose !== null);
     const ok = poses.filter((pose) => framingOf(pose, W, H) === "ok").length;
     expect(ok / poses.length).toBeGreaterThan(0.98);
+  });
+});
+
+describe("standing by before a fight which starts by itself", () => {
+  /** When it starts, with the framings of the players at each time (in steps of 0.1 s); null: not within a minute. */
+  const start = (framings: (t: number) => Framing[]): number | null => {
+    const standing = new StandingBy();
+    for (let i = 0; i < 600; i++) {
+      if (standing.update(i / 10, framings(i / 10))) {
+        return i / 10;
+      }
+    }
+    return null;
+  };
+
+  it("starts once the player has stood well for a moment", () => {
+    expect(start(() => ["ok"])).toBeCloseTo(STAND_HOLD);
+    expect(start((t) => [t < 4 ? "farther" : "ok"])).toBeCloseTo(4 + STAND_HOLD);
+    expect(start((t) => [t < 1 ? "ok" : t < 3 ? "none" : "ok"])).toBeCloseTo(3 + STAND_HOLD);
+  });
+
+  it("waits for both of two players", () => {
+    expect(start((t) => ["ok", t < 5 ? "none" : "ok"])).toBeCloseTo(5 + STAND_HOLD);
+    expect(start(() => ["ok", "none"])).toBeNull();
+  });
+
+  it("starts after a while with a player who cannot stand well, but never without one", () => {
+    expect(start(() => ["farther"])).toBeCloseTo(STAND_PATIENCE);
+    expect(start(() => ["none"])).toBeNull();
   });
 });

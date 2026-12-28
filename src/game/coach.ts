@@ -10,7 +10,7 @@ import { escapeHtml } from "../content/sanitize";
 import { t, th } from "../i18n";
 import { PUNCHES, punchLabel, type Punch } from "../quiz/punches";
 import { now, type Move } from "../vision/client";
-import type { Framing } from "../vision/framing";
+import { STAND_HOLD, type Framing } from "../vision/framing";
 import type { Arena } from "./arena";
 import type { Sound } from "./audio";
 import { HIT_REACTION } from "./fight";
@@ -19,8 +19,6 @@ type Step = { kind: "stand" } | { kind: "learn"; punch: Punch } | { kind: "mix";
 
 /** How many times the camera has to recognize a punch while learning it. */
 const TIMES = 2;
-/** How long the player stands well before the punches start, in seconds. */
-const STAND_HOLD = 1.5;
 /** Without a recognized punch for this long, the tip to really throw it shows. */
 const STUCK_AFTER = 9;
 /** Without a recognized punch for this long, on to the next step (a kid far from the keys cannot skip). */

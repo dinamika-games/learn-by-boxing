@@ -36,11 +36,22 @@ button {
   cursor: pointer;
 }
 
+/* NOTE: Korean breaks its lines between the words, not within them; the Japanese in a card stays as it is. */
+:lang(ko) {
+  word-break: keep-all;
+}
+
+:lang(ja),
+:lang(zh) {
+  word-break: normal;
+}
+
 /* ---------------------------------------------------------------- the screens */
 
-/* NOTE: Large, to read and to point at from two meters: everything in the screens is in em of this. */
+/* NOTE: Large, to read and to point at from two meters: everything in the screens is in em of this. On a tablet held
+   upright, by its width: by its height alone, the buttons would run out of the panels. */
 #screen {
-  font-size: clamp(18px, 3.2vh, 40px);
+  font-size: clamp(18px, min(3.2vh, 3.4vw), 40px);
   position: fixed;
   inset: 0;
   display: none;
@@ -96,7 +107,7 @@ button {
 .panel-screen > button,
 .new-session button,
 .pause button {
-  min-width: 16em;
+  min-width: min(16em, 100%);
   padding: 0.9em 1.6em;
   border-radius: 0.6em;
   border: 2px solid rgba(255, 255, 255, 0.25);
@@ -147,16 +158,19 @@ button.primary:hover {
   margin: 0 0 1em;
   color: var(--gold);
   text-transform: uppercase;
+  overflow-wrap: anywhere;
 }
 
 .new-session {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.6em;
   margin-bottom: 1em;
 }
 
 .new-session input {
-  flex: 1;
+  flex: 1 1 9em;
+  min-width: 0;
   font-size: 1.1em;
   padding: 0.8em 1em;
   border-radius: 0.6em;
@@ -269,6 +283,7 @@ button.primary:hover {
 .level {
   position: relative;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 0.25em;
   padding: 0.9em 0.8em 0.7em;
   border-radius: 0.8em;
@@ -299,7 +314,7 @@ button.primary:hover {
 .level .number {
   position: absolute;
   top: 0.4em;
-  right: 0.6em;
+  inset-inline-end: 0.6em;
   font-family: var(--display);
   font-size: 1.6em;
   opacity: 0.35;
@@ -312,10 +327,13 @@ button.primary:hover {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  /* NOTE: Room for the number in the corner. */
+  padding-inline-end: 2.4em;
 }
 
 .level .title {
   font-weight: 700;
+  overflow-wrap: break-word;
 }
 
 .level .vs {
@@ -323,7 +341,8 @@ button.primary:hover {
   opacity: 0.75;
 }
 
-.level .stars {
+.level .stars,
+.deck .stars {
   color: var(--gold);
   font-size: 1.1em;
   letter-spacing: 0.1em;
@@ -407,18 +426,15 @@ body.backdrop.camera-behind .levels-screen {
   }
 
   .levels-screen .levels {
-    grid-template-columns: repeat(3, minmax(0, 1fr)) 26vw repeat(3, minmax(0, 1fr));
+    /* NOTE: Two on each side: three are too narrow for the words of the titles. */
+    grid-template-columns: repeat(2, minmax(0, 1fr)) 26vw repeat(2, minmax(0, 1fr));
     font-size: 0.72em;
-  }
-
-  .levels-screen .level .sample {
-    padding-right: 1.2em;
   }
 
   .levels-screen .levels::before {
     content: "";
-    grid-column: 4;
-    grid-row: 1 / span 4;
+    grid-column: 3;
+    grid-row: 1 / span 5;
   }
 }
 
@@ -845,42 +861,70 @@ body.backdrop.camera-behind .levels-screen {
 .option .answer {
   font-family: var(--content);
   font-weight: 700;
-  font-size: clamp(2.2rem, 7.5vh, 4.5rem);
-  line-height: 1.05;
-  overflow-wrap: break-word;
+  /* NOTE: The size goes by the length of the answers; where a word or the whole does not fit so, fitAnswers() in
+     fight.ts shrinks it further. */
+  --size: clamp(2.2rem, 7.5vh, 4.5rem);
+  font-size: calc(var(--size) * var(--fit, 1));
+  line-height: 1.1;
+  /* NOTE: Room within the box, which cuts what sticks out, for the letters which go under the line. */
+  padding-block: 0.12em;
   max-height: 22vh;
   overflow: hidden;
 }
 
+/* NOTE: Not even the smallest size fits the longest word: rather break it than cut it. */
+.options.tight .option .answer,
+.flash-answer.tight .answer {
+  overflow-wrap: anywhere;
+}
+
+/* NOTE: Answers of words: under the glove rather than beside it, over the whole width of the button (on a phone held
+   sideways there is no height for that). */
+@media (min-height: 501px) {
+  .options.wordy .option .glove {
+    grid-row: 1;
+    width: clamp(2rem, 4.5vh, 3rem);
+  }
+
+  .options.wordy .option .picks {
+    grid-row: 1 / 2;
+  }
+
+  .options.wordy .option .answer {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+}
+
 .options.c6 .option .answer {
-  font-size: clamp(1.8rem, 5.5vh, 3.4rem);
+  --size: clamp(1.8rem, 5.5vh, 3.4rem);
   max-height: 15vh;
 }
 
 .option .answer.medium {
-  font-size: clamp(1.5rem, 4.6vh, 2.8rem);
+  --size: clamp(1.5rem, 4.6vh, 2.8rem);
 }
 
 .option .answer.long {
-  font-size: clamp(1.1rem, 3.2vh, 2rem);
+  --size: clamp(1.1rem, 3.2vh, 2rem);
   line-height: 1.15;
 }
 
 .option .answer.very-long {
-  font-size: clamp(0.9rem, 2.4vh, 1.4rem);
+  --size: clamp(0.9rem, 2.4vh, 1.4rem);
 }
 
 /* NOTE: The same steps, smaller, in a level of 6 answers (its own rule above would win over the steps otherwise). */
 .options.c6 .option .answer.medium {
-  font-size: clamp(1.3rem, 4vh, 2.4rem);
+  --size: clamp(1.3rem, 4vh, 2.4rem);
 }
 
 .options.c6 .option .answer.long {
-  font-size: clamp(1rem, 2.8vh, 1.7rem);
+  --size: clamp(1rem, 2.8vh, 1.7rem);
 }
 
 .options.c6 .option .answer.very-long {
-  font-size: clamp(0.85rem, 2.1vh, 1.25rem);
+  --size: clamp(0.85rem, 2.1vh, 1.25rem);
 }
 
 .option .answer img {
@@ -1045,6 +1089,13 @@ body.backdrop.camera-behind .levels-screen {
   background-clip: text;
 }
 
+/* NOTE: The names of the winners (or "you both") are longer: smaller, so that they fit. */
+#hud.duel .banner.win,
+#hud.duel .banner.lose {
+  font-size: clamp(2.4rem, 8vw, 6rem);
+  text-align: center;
+}
+
 .banner.win {
   background: linear-gradient(180deg, #ffffff, #ffd23f 50%, #b8860b);
   -webkit-background-clip: text;
@@ -1088,17 +1139,22 @@ body.backdrop.camera-behind .levels-screen {
   flex-direction: column;
   align-items: center;
   gap: 0.4rem;
+  width: max-content;
+  max-width: calc(100vw - 8rem);
   text-align: center;
 }
 
 .flash-counts {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 0.5rem;
   font-family: var(--display);
   font-size: clamp(0.8rem, 1.8vh, 1.1rem);
 }
 
 .flash-counts span {
+  line-height: 1.5;
   padding: 0.15rem 0.7rem;
   border-radius: 1rem;
   background: rgba(8, 10, 24, 0.75);
@@ -1166,7 +1222,8 @@ body.backdrop.camera-behind .levels-screen {
 .flash-answer .answer {
   font-family: var(--content);
   font-weight: 800;
-  font-size: clamp(1.6rem, 7vh, 4.5rem);
+  --size: clamp(1.6rem, 7vh, 4.5rem);
+  font-size: calc(var(--size) * var(--fit, 1));
   line-height: 1.15;
   padding: 0.15em 0.5em;
   border-radius: 0.3em;
@@ -1177,7 +1234,6 @@ body.backdrop.camera-behind .levels-screen {
   max-height: 24vh;
   overflow: hidden;
   contain: paint;
-  overflow-wrap: anywhere;
 }
 
 .flash-answer .answer img {
@@ -1406,6 +1462,13 @@ body.backdrop.camera-behind .levels-screen {
   grid-template-columns: repeat(3, 1fr);
 }
 
+/* NOTE: The two together against the computer: three symbols, in one row. */
+.players-screen .mode[data-mode="first"] .icon {
+  font-size: 2.2rem;
+  line-height: 3.2rem;
+  white-space: nowrap;
+}
+
 .players-screen .mode.on {
   border-color: var(--gold);
 }
@@ -1508,24 +1571,63 @@ body.backdrop.camera-behind .levels-screen {
   border-color: var(--p2);
 }
 
+/* NOTE: As high with the tags as without them, so that the two bars are level. */
+#hud.duel .fighter .name {
+  min-height: 1.5em;
+}
+
+/* NOTE: Two players together: both names over the one bar; who decided the question stands out. */
+.fighter.together .name {
+  display: flex;
+  gap: 0.8em;
+}
+
+.member {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  unicode-bidi: plaintext;
+  transition: opacity 0.15s;
+}
+
+.together:has(.decided) .member:not(.decided) {
+  opacity: 0.4;
+}
+
+.member.decided {
+  color: var(--gold);
+}
+
+/* NOTE: In the place of the glove, off the answer and the name of the punch. */
+.option:has(.pick) .glove {
+  visibility: hidden;
+}
+
 .option .picks {
   position: absolute;
-  bottom: 0.35rem;
-  right: 0.6rem;
+  inset: 0;
+  /* NOTE: Both lines said: with the last one left out, it would reach to the edge of the button. */
+  grid-column: 1 / 2;
+  grid-row: 1 / 3;
   display: flex;
-  gap: 0.25rem;
+  align-items: center;
+  justify-content: center;
 }
 
 .option[class*="_right"] .picks {
-  right: auto;
-  left: 0.6rem;
+  grid-column: 2 / 3;
+}
+
+.pick + .pick {
+  margin-left: -0.2rem;
 }
 
 .pick {
   display: grid;
   place-items: center;
-  width: 1.8rem;
-  height: 1.8rem;
+  width: 1.5rem;
+  height: 1.5rem;
   border-radius: 50%;
   border: 2px solid #fff;
   font-family: var(--display);
@@ -1636,7 +1738,7 @@ body.hurt::after {
 }
 
 .pause {
-  font-size: clamp(18px, 3.2vh, 40px);
+  font-size: clamp(18px, min(3.2vh, 3.4vw), 40px);
   position: absolute;
   inset: 0;
   display: none;
@@ -1651,6 +1753,8 @@ body.hurt::after {
 
 .pause .panel {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 96vw;
   gap: 0.8em;
   padding: 2em;
   border-radius: 1em;
@@ -1722,17 +1826,17 @@ button.hand-hover {
 
 /* ---------------------------------------------------------------- the camera panel */
 
+/* NOTE: In a fight, the flashcards and "How to box", a miniature: main.ts gives it its place and its size, off the
+   answers and the boxers (see inset.ts), and it does not show before. It lies under the HUD, so that a hint or a
+   banner stays readable over it. */
 #camera-panel {
   position: fixed;
-  left: 2vw;
-  top: 10vh;
-  width: clamp(9rem, 17vw, 16rem);
   border-radius: 0.6rem;
   border: 2px solid rgba(125, 249, 255, 0.6);
   background: rgba(0, 0, 0, 0.5);
   box-shadow: 0 0 20px rgba(0, 229, 255, 0.25);
   display: none;
-  z-index: 11;
+  z-index: 4;
   pointer-events: none;
 }
 
@@ -1740,12 +1844,14 @@ button.hand-hover {
   display: block;
 }
 
+#camera-panel:not(.full):not(.placed) {
+  visibility: hidden;
+}
+
 /* NOTE: In the dialogues: over the whole screen, see-through, behind the dialogue. */
 #camera-panel.full {
   left: 0;
   top: 0;
-  right: auto;
-  bottom: auto;
   width: 100vw;
   height: 100vh;
   border: none;
@@ -1753,7 +1859,6 @@ button.hand-hover {
   background: transparent;
   box-shadow: none;
   opacity: 0.5;
-  z-index: 4;
 }
 
 /* NOTE: With the camera behind them, the dialogues let it through. */
@@ -1806,9 +1911,46 @@ body.camera-behind .pause {
     font-size: min(11vh, calc(85vw / (var(--chars, 2) + 0.7)), 8rem);
   }
 
-  #camera-panel {
-    top: auto;
-    bottom: 30vh;
+  .levels-head h2 {
+    font-size: 1.5em;
+  }
+
+  /* NOTE: How to play: one under the other, the symbol beside its text; three columns would be too narrow to read. */
+  .players-screen .modes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .players-screen .mode {
+    display: grid;
+    grid-template-columns: 8.5rem minmax(0, 1fr);
+    column-gap: 1rem;
+    text-align: start;
+  }
+
+  .players-screen .mode .icon {
+    grid-row: 1 / span 2;
+    text-align: center;
+  }
+
+  /* NOTE: The three grades side by side, each with its glove on top: beside it, their words do not fit. */
+  .flash-grades {
+    width: 100%;
+    max-width: 60rem;
+  }
+
+  .grade {
+    flex: 1 1 0;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    align-content: start;
+    justify-items: center;
+    row-gap: 0.2rem;
+    text-align: center;
+  }
+
+  .grade .glove {
+    grid-row: auto;
   }
 }
 
@@ -1850,6 +1992,54 @@ body.camera-behind .pause {
 
 .deck b {
   font-size: 1.2em;
+}
+
+/* NOTE: A deck with a single level: its fight starts from here, so its flashcards are here too, under it. */
+.deck-only {
+  display: flex;
+  flex-direction: column;
+}
+
+.deck-only .deck {
+  flex: 1;
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+}
+
+.deck-flashcards {
+  padding: 0.5em 1em;
+  border: 2px solid rgba(255, 255, 255, 0.18);
+  border-top: none;
+  border-radius: 0 0 0.8em 0.8em;
+  background: rgba(10, 12, 30, 0.9);
+  color: #fff;
+  text-align: start;
+}
+
+.deck-flashcards:hover:not(:disabled) {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.deck-flashcards:disabled {
+  opacity: 0.5;
+}
+
+.decks-screen .levels-head {
+  margin-bottom: 0.8em;
+}
+
+.levels-head .coach-open {
+  padding: 0.6em 1em;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.6em;
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+  font-weight: 700;
+}
+
+.levels-head .coach-open:hover {
+  border-color: var(--gold);
 }
 
 .deck small {
@@ -2322,7 +2512,7 @@ a.contact {
   font-size: clamp(2rem, 6vh, 3.6rem);
   color: var(--gold);
   letter-spacing: 0.03em;
-  line-height: 1.05;
+  line-height: 1.25;
 }
 
 .coach-title small {
@@ -2651,7 +2841,23 @@ a.contact {
   cursor: grabbing;
 }
 
+/* NOTE: Two players who share the boxer: the name of each, by their tag. */
+.player-names label {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5em;
+}
+
+.player-names label.p1 .boxer-name {
+  border-color: var(--p1);
+}
+
+.player-names label.p2 .boxer-name {
+  border-color: var(--p2);
+}
+
 .boxer-panel .boxer-name,
+.boxer-panel .player-names,
 .boxer-panel .figures,
 .boxer-panel .colors {
   grid-column: 2;
@@ -2659,13 +2865,14 @@ a.contact {
 
 .figures {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.5em;
   margin: 0 0 0.8em;
 }
 
 .boxer-choice {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   gap: 0.4em;
@@ -3232,15 +3439,7 @@ a.contact {
     margin-left: 0;
   }
 
-  /* NOTE: In the fight, the flashcards and "How to box", the camera stays in sight, a miniature: main.ts moves it
-     where it is biggest without covering the card, the answers or the buttons, and covers the least of the boxers.
-     The places here (below for upright and sideways) hold only until then, or where it fits nowhere. In the
-     dialogues it still covers the screen. */
   #camera-panel:not(.full) {
-    top: auto;
-    bottom: auto;
-    left: calc(env(safe-area-inset-left) + 0.6rem);
-    width: 5.5rem;
     border-width: 1px;
     border-radius: 0.4rem;
   }
@@ -3250,6 +3449,8 @@ a.contact {
     top: calc(env(safe-area-inset-top) + 0.5rem);
     left: 3.6rem;
     right: 3.6rem;
+    width: auto;
+    max-width: none;
     transform: none;
     gap: 0.3rem;
   }
@@ -3438,20 +3639,20 @@ a.contact {
   }
 
   .option .answer {
-    font-size: clamp(1.5rem, 8vw, 2.4rem);
+    --size: clamp(1.5rem, 8vw, 2.4rem);
     max-height: 14vh;
   }
 
   .option .answer.medium {
-    font-size: clamp(1.2rem, 6vw, 1.8rem);
+    --size: clamp(1.2rem, 6vw, 1.8rem);
   }
 
   .option .answer.long {
-    font-size: 1rem;
+    --size: 1rem;
   }
 
   .option .answer.very-long {
-    font-size: 0.8rem;
+    --size: 0.8rem;
   }
 
   .options.c6 .option {
@@ -3459,20 +3660,20 @@ a.contact {
   }
 
   .options.c6 .option .answer {
-    font-size: clamp(1.3rem, 7vw, 2rem);
+    --size: clamp(1.3rem, 7vw, 2rem);
     max-height: 10vh;
   }
 
   .options.c6 .option .answer.medium {
-    font-size: clamp(1.05rem, 5vw, 1.5rem);
+    --size: clamp(1.05rem, 5vw, 1.5rem);
   }
 
   .options.c6 .option .answer.long {
-    font-size: 0.9rem;
+    --size: 0.9rem;
   }
 
   .options.c6 .option .answer.very-long {
-    font-size: 0.75rem;
+    --size: 0.75rem;
   }
 
   .option .answer img {
@@ -3485,17 +3686,6 @@ a.contact {
 
   .hint {
     top: 40vh;
-  }
-
-  /* NOTE: Upright, the miniature of the camera is on the left of the band between the card and the answers, where
-     only the ropes of the ring are. */
-  #camera-panel:not(.full) {
-    top: 46vh;
-  }
-
-  #hud.flash-mode ~ #camera-panel:not(.full) {
-    top: calc(env(safe-area-inset-top) + 4.6rem);
-    width: 5rem;
   }
 
   .banner.combo,
@@ -3537,7 +3727,7 @@ a.contact {
   }
 
   .flash-answer .answer {
-    font-size: clamp(1.4rem, 8vw, 2.6rem);
+    --size: clamp(1.4rem, 8vw, 2.6rem);
     max-width: 100%;
     max-height: 20vh;
   }
@@ -3688,20 +3878,20 @@ a.contact {
   }
 
   .option .answer {
-    font-size: clamp(1.3rem, 9vh, 2.2rem);
+    --size: clamp(1.3rem, 9vh, 2.2rem);
     max-height: 18vh;
   }
 
   .option .answer.medium {
-    font-size: clamp(1.1rem, 6.5vh, 1.6rem);
+    --size: clamp(1.1rem, 6.5vh, 1.6rem);
   }
 
   .option .answer.long {
-    font-size: 0.95rem;
+    --size: 0.95rem;
   }
 
   .option .answer.very-long {
-    font-size: 0.78rem;
+    --size: 0.78rem;
   }
 
   .options.c6 .option .glove {
@@ -3709,20 +3899,20 @@ a.contact {
   }
 
   .options.c6 .option .answer {
-    font-size: clamp(1.1rem, 7vh, 1.7rem);
+    --size: clamp(1.1rem, 7vh, 1.7rem);
     max-height: 13vh;
   }
 
   .options.c6 .option .answer.medium {
-    font-size: clamp(0.95rem, 5vh, 1.3rem);
+    --size: clamp(0.95rem, 5vh, 1.3rem);
   }
 
   .options.c6 .option .answer.long {
-    font-size: 0.85rem;
+    --size: 0.85rem;
   }
 
   .options.c6 .option .answer.very-long {
-    font-size: 0.72rem;
+    --size: 0.72rem;
   }
 
   .option .answer img {
@@ -3736,19 +3926,6 @@ a.contact {
   .hint {
     top: auto;
     bottom: 1rem;
-  }
-
-  /* NOTE: Sideways, the answers fill the top: the miniature of the camera goes to the bottom left, beside the ring;
-     in the flashcards, whose grades are at the bottom, to the top left. */
-  #camera-panel:not(.full) {
-    bottom: calc(env(safe-area-inset-bottom) + 0.6rem);
-    width: 6rem;
-  }
-
-  #hud.flash-mode ~ #camera-panel:not(.full) {
-    top: calc(env(safe-area-inset-top) + 0.5rem);
-    bottom: auto;
-    width: 4.6rem;
   }
 
   .banner.good,
@@ -3779,7 +3956,7 @@ a.contact {
   }
 
   .flash-answer .answer {
-    font-size: clamp(1.2rem, 9vh, 2.2rem);
+    --size: clamp(1.2rem, 9vh, 2.2rem);
     max-width: 80vw;
     max-height: 18vh;
   }

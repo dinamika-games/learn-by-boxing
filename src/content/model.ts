@@ -46,6 +46,8 @@ export interface Deck {
    * the screen readers.
    */
   lang: string;
+  /** Seconds to read a card, on top of the time to answer which adapts to the player (see quiz/timing.ts); 0 for most decks. */
+  extraSeconds: number;
   levels: Level[];
   /** The texts in other languages, by language (BCP 47, e.g., "de"); what a translation leaves out stays as written. */
   translations: Record<string, DeckTexts>;
@@ -85,7 +87,7 @@ export function newLevel(title = t("model.new_level"), choices: Choices = 4): Le
 
 export function newDeck(title = t("model.new_deck")): Deck {
   const now = Date.now();
-  return { id: newId(), title, description: "", lang: "", levels: [newLevel(t("model.level_title", { n: 1 }))], translations: {}, created: now, updated: now };
+  return { id: newId(), title, description: "", lang: "", extraSeconds: 0, levels: [newLevel(t("model.level_title", { n: 1 }))], translations: {}, created: now, updated: now };
 }
 
 /** A deep copy with fresh ids (duplicating a deck, or importing one which is already there). */
@@ -191,6 +193,31 @@ export function poolCards(deck: Deck, levelIndex: number): { card: Card; own: bo
   return pool;
 }
 
+/** Whether a deck has just one level: there is nothing to choose then, so the fight starts right from the decks. */
+export function hasOneLevel(deck: Deck): boolean {
+  return deck.levels.length === 1;
+}
+
+/** Whether a fight of a level has a card to ask, and enough different answers for all its punches. */
+export function wellFilled(deck: Deck, levelIndex: number): boolean {
+  return deck.levels[levelIndex].cards.some(usable) && tooFewAnswers(deck, levelIndex) === null;
+}
+
+/** The first card of a level with too few different answers for all the punches, and how many wrong ones it has; null if all have enough. */
+function tooFewAnswers(deck: Deck, levelIndex: number): { card: Card; count: number } | null {
+  const level = deck.levels[levelIndex];
+  const pool = new Set(poolCards(deck, levelIndex).map((p) => answerKey(p.card.answer)));
+  for (const card of level.cards.filter(usable)) {
+    const available = new Set([...pool, ...card.wrong.map(answerKey)]);
+    available.delete(answerKey(card.answer));
+    available.delete("");
+    if (available.size < level.choices - 1) {
+      return { card, count: available.size };
+    }
+  }
+  return null;
+}
+
 /** What is wrong with a level, so that the editor can say it (empty: fine). */
 export function levelProblems(deck: Deck, levelIndex: number, plainText: (html: string) => string): string[] {
   const level = deck.levels[levelIndex];
@@ -203,18 +230,11 @@ export function levelProblems(deck: Deck, levelIndex: number, plainText: (html: 
     problems.push(t("model.problem.no_cards"));
     return problems;
   }
-  const pool = new Set(poolCards(deck, levelIndex).map((p) => answerKey(p.card.answer)));
-  for (const card of level.cards.filter(usable)) {
-    const right = answerKey(card.answer);
-    const available = new Set([...pool, ...card.wrong.map(answerKey)]);
-    available.delete(right);
-    available.delete("");
-    if (available.size < level.choices - 1) {
-      problems.push(
-        tn("model.problem.too_few_answers", available.size, { choices: level.choices, prompt: plainText(card.prompt).slice(0, 40), needed: level.choices - 1 }),
-      );
-      break;
-    }
+  const few = tooFewAnswers(deck, levelIndex);
+  if (few !== null) {
+    problems.push(
+      tn("model.problem.too_few_answers", few.count, { choices: level.choices, prompt: plainText(few.card.prompt).slice(0, 40), needed: level.choices - 1 }),
+    );
   }
   return problems;
 }

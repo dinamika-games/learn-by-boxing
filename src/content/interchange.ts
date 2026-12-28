@@ -10,12 +10,12 @@ import type { BoxerColors, Session, SessionBoxer } from "../storage";
 import { PLAYER_LOOKS } from "../game/characters";
 import type { CardStat } from "../quiz/quiz";
 import type { ReviewDay, ReviewState } from "../quiz/review";
-import { initialTiming, type InputMode, type Timing } from "../quiz/timing";
+import { QUIZ_EXTRA_SECONDS, initialTiming, type InputMode, type Timing } from "../quiz/timing";
 import { t, tn } from "../i18n";
 import { CHOICES, newId, type Card, type CardTexts, type Choices, type Deck, type DeckTexts, type Level } from "./model";
 import { escapeHtml, sanitize, sanitizeToFragment } from "./sanitize";
 
-const LIMITS = { title: 200, description: 4000, levels: 500, cards: 2000, wrong: 20, name: 40, sessions: 1000, translations: 50 };
+const LIMITS = { title: 200, description: 4000, levels: 500, cards: 2000, wrong: 20, name: 40, sessions: 1000, translations: 50, extraSeconds: 60 };
 
 type Raw = Record<string, unknown>;
 
@@ -66,6 +66,12 @@ export function readLevel(value: unknown, index = 0): Level {
   };
 }
 
+/** The extra seconds of a deck which does not say them. */
+function defaultExtraSeconds(deckId: string): number {
+  // NOTE: The quizzes for the school stored or exported before there were extra seconds get them too.
+  return /^mu-grade-\d-\d$/.test(deckId) ? QUIZ_EXTRA_SECONDS : 0;
+}
+
 /** Read a deck: a bare one, or one wrapped as an export ({ kind: "deck", deck }). */
 export function readDeck(value: unknown): Deck {
   let raw = object(value);
@@ -78,11 +84,13 @@ export function readDeck(value: unknown): Deck {
   const now = Date.now();
   const levels = raw.levels.slice(0, LIMITS.levels).map(readLevel);
   const own = lang(raw.lang);
+  const deckId = id(raw.id);
   return {
-    id: id(raw.id),
+    id: deckId,
     title: text(raw.title, LIMITS.title).trim() || t("deckfile.untitled"),
     description: text(raw.description, LIMITS.description),
     lang: own,
+    extraSeconds: finite(raw.extraSeconds, defaultExtraSeconds(deckId), 0, LIMITS.extraSeconds),
     levels,
     translations: readTranslations(raw.translations, levels, own),
     created: finite(raw.created, now, 0),
@@ -337,7 +345,7 @@ ${levelsHtml(deck, texts)}
   </style>
 </head>
 <body>
-<article data-learn-by-boxing="deck" data-deck-id="${escapeHtml(deck.id)}">
+<article data-learn-by-boxing="deck" data-deck-id="${escapeHtml(deck.id)}" data-extra-seconds="${deck.extraSeconds}">
   <h1>${escapeHtml(deck.title)}</h1>
   <p class="description">${escapeHtml(deck.description)}</p>
 ${levelsHtml(deck, null)}
@@ -361,7 +369,8 @@ function inner(element: Element): string {
  * its description; every table is a level, titled by the heading before it,
  * one card a row (the prompt, the answer, then any wrong answers); the rows of
  * header cells only are skipped. The number of choices and the review come
- * from data-choices and data-review of the table or of its section.
+ * from data-choices and data-review of the table or of its section, the extra
+ * seconds to read a card from data-extra-seconds of the deck's article.
  */
 export function deckFromHtml(page: string): Deck {
   const doc = new DOMParser().parseFromString(page, "text/html");
@@ -375,6 +384,7 @@ export function deckFromHtml(page: string): Deck {
     throw new Error(t("deckfile.no_tables"));
   }
   const article = doc.querySelector("[data-learn-by-boxing=deck]");
+  const extraSeconds = article?.getAttribute("data-extra-seconds") ?? null;
   const h1 = Array.from(doc.querySelectorAll("h1")).find(outside);
   const description = Array.from(doc.querySelectorAll(".description, h1 ~ p")).find(outside);
   const headings = Array.from(doc.querySelectorAll("h2, h3"));
@@ -442,6 +452,7 @@ export function deckFromHtml(page: string): Deck {
     title: h1?.textContent?.trim() ?? doc.title,
     description: description?.textContent?.trim() ?? "",
     lang: doc.documentElement.getAttribute("lang") ?? "",
+    extraSeconds: extraSeconds === null ? undefined : Number(extraSeconds),
     levels,
     translations,
   });

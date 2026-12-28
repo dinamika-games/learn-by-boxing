@@ -3,7 +3,7 @@
 // in time lands on the opponent, a wrong one or none and the opponent lands
 // one on you. The time to answer adapts to you (see quiz/timing.ts).
 
-import { poolCards, type Deck, type Level } from "../content/model";
+import { hasOneLevel, poolCards, type Deck, type Level } from "../content/model";
 import { escapeHtml, plainText, renderInto } from "../content/sanitize";
 import { t, th } from "../i18n";
 import { PUNCHES, keyLabelOf, keyMap, punchLabel, punchesOf, rowsOf, type Punch } from "../quiz/punches";
@@ -35,6 +35,16 @@ export const HIT_REACTION: Record<Punch, "hit_hook_left" | "hit_hook_right" | "h
   straight_left: "hit_straight",
   straight_right: "hit_straight",
 };
+
+/** What a punch of the computer's boxer takes from the health of the player's. */
+export const COUNTER_DAMAGE = 0.2;
+
+/** The screen flashes red: the player's boxer took a punch. */
+export function flashHurt(): void {
+  document.body.classList.remove("hurt");
+  void document.body.offsetWidth;
+  document.body.classList.add("hurt");
+}
 
 /** The two touch gloves before the fight, in greeting, with a soft tap as they meet. */
 export function greet(arena: Arena, sound: Sound): void {
@@ -104,7 +114,7 @@ export class Fight {
     this.arena.setCamera("intro");
     this.hud.classList.add("visible");
     this.updateBars();
-    this.announce(t("fight.level", { n: this.levelIndex + 1 }), "round", 1300);
+    this.announce(hasOneLevel(this.deck) ? t("fight.ready") : t("fight.level", { n: this.levelIndex + 1 }), "round", 1300);
     // NOTE: First the two touch gloves, in greeting (scripted: the player does nothing).
     this.later(250, () => greet(this.arena, this.sound));
     this.later(1700, () => {
@@ -206,7 +216,7 @@ export class Fight {
     this.question = this.quiz.next();
     this.phase = "question";
     this.shownAt = now();
-    this.deadline = this.shownAt + this.progress.timing[this.mode].limit;
+    this.deadline = this.shownAt + this.progress.timing[this.mode].limit + this.deck.extraSeconds;
     this.lastTick = -1;
     renderQuestion(this.hud, this.question);
     this.hud.querySelector(".options")!.classList.add("live");
@@ -243,6 +253,7 @@ export class Fight {
     });
 
     if (right) {
+      // NOTE: Without the extra seconds of the deck, else every punch of a quick player would be critical.
       this.landPunch(this.punches[slot!], seconds / timing.limit);
     } else {
       this.takePunch(slot === null ? t("fight.too_slow") : t("fight.miss"), q);
@@ -290,14 +301,12 @@ export class Fight {
     this.later(250, () => {
       this.sound.whoosh();
       this.arena.opponent.play(counter, () => {
-        this.playerHealth = Math.max(0, this.playerHealth - 0.2);
+        this.playerHealth = Math.max(0, this.playerHealth - COUNTER_DAMAGE);
         this.updateBars();
         this.arena.impact(this.arena.player.headWorld(), 0xff2244, 1.1);
         this.arena.player.hitFlash();
         this.sound.punch(true);
-        document.body.classList.remove("hurt");
-        void document.body.offsetWidth;
-        document.body.classList.add("hurt");
+        flashHurt();
         if (this.playerHealth <= 0.001) {
           this.finish(false);
           return;
@@ -369,7 +378,7 @@ export class Fight {
       <div class="hint"></div>
       <div class="banners"></div>
       <div class="options c${choices} ${this.mode}">
-        <div class="prompt-wrap"><div class="prompt"${this.deck.lang ? ` lang="${escapeHtml(this.deck.lang)}"` : ""}></div><div class="where">${escapeHtml(this.deck.title)} · ${th("fight.level", { n: this.levelIndex + 1 })}</div></div>
+        <div class="prompt-wrap"><div class="prompt"${this.deck.lang ? ` lang="${escapeHtml(this.deck.lang)}"` : ""}></div><div class="where">${escapeHtml(whereOf(this.deck, this.levelIndex))}</div></div>
         ${options}
       </div>
       <button class="pause-button" title="${th("fight.pause")}" aria-label="${th("fight.pause")}">❚❚</button>
@@ -390,6 +399,11 @@ export class Fight {
 }
 
 // ---------------------------------------------------------------- the parts of the HUD, shared with the duel
+
+/** What is played, under the question: the deck, and the level unless it is the only one. */
+export function whereOf(deck: Deck, levelIndex: number): string {
+  return hasOneLevel(deck) ? deck.title : `${deck.title} · ${t("fight.level", { n: levelIndex + 1 })}`;
+}
 
 /** The buttons of the answers, one per punch, where the punches go (see rowsOf); `keys` gives the hint of a slot's key. */
 export function optionsMarkup(choices: Level["choices"], keys: (slot: number) => string): string {
@@ -434,7 +448,53 @@ export function renderQuestion(hud: HTMLElement, question: Question): void {
     answer.classList.toggle("long", n > 14);
     answer.classList.toggle("very-long", n > 40);
   });
-  hud.querySelector(".options")!.classList.add("live");
+  const options = hud.querySelector<HTMLElement>(".options")!;
+  options.classList.toggle("wordy", n > 6);
+  options.classList.add("live");
+  fitAnswers(hud);
+}
+
+/** The largest scale of a text at which it fits, from 1 down to `least` in even steps; null if it fits at none. */
+export function fitScale(fits: (scale: number) => boolean, least = 0.5, step = 0.05): number | null {
+  for (let i = 0; 1 - i * step >= least - 1e-9; i++) {
+    const scale = Number((1 - i * step).toFixed(3));
+    if (fits(scale)) {
+      return scale;
+    }
+  }
+  return null;
+}
+
+/**
+ * Shrink the answers on the screen (of a fight, or of a flashcard) until none of them breaks a word or is cut off: how
+ * wide a word is depends on the language and the font. All of them alike, so that the size gives none of them away.
+ */
+export function fitAnswers(hud: HTMLElement): void {
+  const box = hud.querySelector<HTMLElement>(".options, .flash-answer");
+  if (box === null) {
+    return;
+  }
+  const answers = [...box.querySelectorAll<HTMLElement>(".answer")];
+  const text = document.createRange();
+  const fits = (answer: HTMLElement) => {
+    if (answer.offsetWidth === 0) {
+      return true;
+    }
+    text.selectNodeContents(answer);
+    const style = getComputedStyle(answer);
+    const room = answer.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+    // NOTE: Of the text itself: by scrollWidth, what sticks out at the start (from right to left) would not count. Laid
+    // out, not as it is drawn: the button may be scaled just now.
+    const scale = answer.getBoundingClientRect().width / answer.offsetWidth;
+    return text.getBoundingClientRect().width <= room * scale + 1 && answer.scrollHeight <= answer.clientHeight + 1;
+  };
+  box.classList.remove("tight");
+  const scale = fitScale((s) => {
+    box.style.setProperty("--fit", String(s));
+    return answers.every(fits);
+  });
+  // NOTE: At the smallest size then, with the longest words broken.
+  box.classList.toggle("tight", scale === null);
 }
 
 /** A banner across the middle of the screen, for a while. */

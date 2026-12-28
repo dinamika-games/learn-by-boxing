@@ -14,7 +14,7 @@ import type { DeckProgress, Session } from "../storage";
 import { now, type Move } from "../vision/client";
 import type { Arena } from "./arena";
 import type { Sound } from "./audio";
-import { HIT_REACTION } from "./fight";
+import { HIT_REACTION, fitAnswers } from "./fight";
 
 type Phase = "intro" | "ask" | "shown" | "graded" | "paused" | "empty" | "done";
 
@@ -229,6 +229,7 @@ export class Flashcards {
     renderInto(this.hud.querySelector(".flash-answer .answer")!, this.card!.answer);
     this.phase = "shown";
     this.shownAt = now();
+    fitAnswers(this.hud);
     flash.classList.add("shown");
     this.sound.whoosh();
     this.arena.player.play(punch, () => {
