@@ -2,8 +2,8 @@
 // decks, and the sessions (so that several players can share a computer, each
 // session with its own progress). A session has its own name and two boxers:
 // the first boxes alone and opens the levels of a deck one after another (a
-// level opens when they win the one before it); the two box each other in the
-// levels opened so far.
+// level opens when they win the one before it); two players box each other, or
+// together for the first boxer, in the levels opened so far.
 
 import type { Deck } from "./content/model";
 import type { Body } from "./game/boxerModel";
@@ -40,11 +40,14 @@ export interface SessionBoxer {
   name: string;
   body: Body;
   colors: BoxerColors;
-  /** The fights of two players this boxer won. */
+  /** The fights this boxer won against the other of the session (sparring). */
   wins: number;
 }
 
-/** How a session is played: one player against the boxers of the levels, or the two boxers against each other. */
+/**
+ * How a session is played: one player against the boxers of the levels; the two boxers against each other ("sparring");
+ * or two players together, for the first boxer, against the boxers of the levels ("first": the first punch decides).
+ */
 export type PlayMode = "single" | "sparring" | "first";
 
 export interface Session {
@@ -58,7 +61,7 @@ export interface Session {
   input: InputMode;
   /** The first boxer (who also boxes alone) and the second (who joins for two players). */
   boxers: [SessionBoxer, SessionBoxer];
-  /** Whether the second boxer was picked yet (on the first fight of two players). */
+  /** Whether the second boxer was picked yet (on the first sparring). */
   paired: boolean;
   /** How the session was played last. */
   mode: PlayMode;
@@ -272,6 +275,18 @@ export class Storage {
 /** The progress of a session in a deck (created on first use): of its first boxer, or of the second. */
 export function progressOf(session: Session, deckId: string, boxer = 0): DeckProgress {
   return ((boxer === 0 ? session.progress : session.progress2)[deckId] ??= newProgress());
+}
+
+/**
+ * How many levels of a deck are open: at least the first, and at most all. The level after a won one is open too, even
+ * if the deck got it only after the win (e.g., a deck of a single level which the editor gave a second one).
+ */
+export function openedLevels(progress: DeckProgress, deck: Deck): number {
+  let won = 0;
+  while (won < deck.levels.length && (progress.stars[deck.levels[won].id] ?? 0) > 0) {
+    won++;
+  }
+  return Math.min(Math.max(1, progress.opened, won + 1), Math.max(1, deck.levels.length));
 }
 
 /** Record a won level: its stars, and open the next one. */

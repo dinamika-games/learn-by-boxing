@@ -17,33 +17,39 @@ A card shows up — a word, a letter, a sum, a picture — with 2, 4 or 6 answer
 | 6 | the hooks, the uppercuts, and the left and right jab |
 
 Throw the right punch in time, and your boxer lands it on the opponent; pick wrong or too late, and you take one on the chin, and see the right answer.
-Beat the opponent to win the level and open the next one. Before a fight, the two touch gloves in greeting; at the end of a fight, the referee steps between the two and raises the hand of the winner.
+Beat the opponent to win the level and open the next one. A deck with a single level, such as the quizzes for the school, starts its fight as soon as you pick it. Before a fight, the two touch gloves in greeting; at the end of a fight, the referee steps between the two and raises the hand of the winner.
 
 * **How to box:** before the first fight with the camera, the game teaches the punches: where to stand, then each of the six punches in turn (your boxer shows it, you throw it until the camera has recognized it twice; a wrong punch says what it was and how to tell the two apart), then all six mixed.
-  It opens by itself once for every player, and again with "How to box" on the screen of the levels; every step can be skipped (Enter, the button, or the pause with Escape), and after 30 s without a recognized punch it moves on by itself.
+  It opens by itself once for every player, and again with "How to box" on the screens of the decks and of the levels; every step can be skipped (Enter, the button, or the pause with Escape), and after 30 s without a recognized punch it moves on by itself.
 * **Motion controls:** stand 2.5–3 m in front of the webcam, with your whole body in the picture, and really throw the punches.
   The camera tells you to **step closer**, **step back** or **move to the middle** (`src/vision/framing.ts`): the classifier measures everything in units of the torso, which was 0.25–0.6 of the height of the picture in the recordings it was trained on, with the head and the hips in the picture.
+  In a fight, the picture of the camera stays in sight as a miniature, to see whether you stand right: as big as the screen has room for, and never over the question or its answers; it covers a part of the boxers only where there is no other room (`src/inset.ts`).
   RTMO finds you, RTMPose-t follows you on every frame, and a trained move classifier (XGBoost) recognizes the hooks, the uppercuts and the jabs.
   The networks run on the graphics card where the browser offers WebGPU, else on the CPU.
   WebGPU is off by default in Chrome on Linux: enable `chrome://flags/#enable-unsafe-webgpu` and `chrome://flags/#enable-vulkan`.
 * In the menus, you point with a raised hand instead: the glove cursor sticks to the nearest button; hold it there for a second to press it.
   Without a camera, use the keys (Q/E for the hooks, A/D for the uppercuts, and in a level of 6 answers A/D for the jabs and Z/C for the uppercuts; or 1–6), or tap the answers.
 * **On a phone**, the screens have a layout of their own, upright or sideways: the menus fill the screen, the levels are a list, and in a fight the card is at the top and the answers are at the bottom, where your thumbs are. Without a keyboard, the ❚❚ button in the corner pauses.
+* **A deck with a single level** has no level to choose: picking the deck starts its fight, for one player and for two, and the fight ends back at the decks.
+  With the camera, the game first waits until everyone has stepped back to where they box (`StandingBy` in `src/vision/framing.ts`): it starts by itself once all stand well for a moment, or after 10 s in the picture, or with "Start".
+  What the screens of the levels offer is on the screen of the decks: the camera or the keys (the session remembers the choice) and "How to box" on top, and the opponent, the best stars and the flashcards on the deck itself.
+  A deck without cards, or with too few different answers, says so instead of starting.
 * **The time to answer adapts to you**, per deck: it shrinks as you answer quickly and grows when the clock beats you.
+  A deck with long questions can give extra seconds to read, always on top of that time (the quizzes for the school give 6).
 * **The cards you miss come back more often**, and a level can mix in the cards of the levels before it.
-* **Two players** box each other: boxer 1 of the session on the left, boxer 2 on the right, side by side in front of the camera.
+* **Two players** box each other, or together against the computer, side by side in front of the camera: player 1 on the left, player 2 on the right.
   The camera picture is split down the middle, and each player boxes in their own half (`playerRegion` in `src/vision/pose.ts`): the vision finds and follows one player in each half, each with a move classifier of their own, and loses a player who strays far into the half of the other.
   An opened session asks how to play it:
   * **one player**, against the opponents of the levels (as above);
-  * **two players: sparring**: both answer every card; once both did (or the time is up), every right answer lands a punch on the other, the quicker first. Which answer a player picked shows only then, so that the other can not copy it;
-  * **two players: first decides**: the first punch counts: right, and it lands on the other; wrong, and the other lands one on you.
+  * **two players: sparring**: boxer 1 against boxer 2. Both answer every card; once both did (or the time is up), every right answer lands a punch on the other, the quicker first. Which answer a player picked shows only then, so that the other can not copy it;
+  * **two players: together**: the two share one boxer, boxer 1 of the session, against the opponents of the levels. The first of the two who punches decides the answer for both: right, and their boxer lands it on the opponent; wrong (or too late), and the opponent lands one on their boxer. The game shows who decided, and at the end how many each got right and wrong.
 
   The two play the levels the session opened; the levels open only in the fights of one player.
-  Every boxer keeps their own stats of the cards and timing; the time to answer is the longer of the two, and the cards either has trouble with come more often.
+  Every player keeps their own stats of the cards and timing; the time to answer is the longer of the two, and the cards either has trouble with come more often.
   Without a camera, player 1 uses Q/E and A/D (and Z/C), player 2 U/O and J/L (and M/.) or the number pad.
 * **Sessions:** every session has its own name and its own progress, so a class can share one computer.
-  A session has two boxers, each with their own name, the male or the female figure, and the colors of the hair, the shorts, the gloves and the shoes: a new session picks the first; before two players box, both are picked side by side, each turning in their panel (drag to turn by hand; 🎨 by a boxer changes one later).
-  Boxer 1 boxes alone and opens the levels; then the two can spar in them.
+  A session has two boxers, each with their own name, the male or the female figure, and the colors of the hair, the shorts, the gloves and the shoes: a new session picks the first; before two players spar, both are picked side by side, each turning in their panel (drag to turn by hand; 🎨 by a boxer changes one later); before they play together, just the boxer they share, with the names of both players.
+  Boxer 1 boxes alone and opens the levels; then the two can spar or play together in them.
   A fight starts only once the figures of the boxers are loaded and, with the camera, the pose models run ("Loading…" until then).
 
 ## Languages
@@ -88,10 +94,13 @@ Only the basic features are covered, and a package which uses any other is **ref
 **The editor** (mouse and keyboard; "Edit the decks" on the title screen) makes and changes the decks:
 
 * the decks, their levels (2, 4 or 6 answers; whether they mix in the levels before them) and their cards, each with a live preview;
+* the extra time to answer of a deck, in seconds, for cards which take longer to read: always on top of the time which adapts to the player;
 * the prompts and the answers are HTML: plain text, formatting (`<b>`, `<sub>`, `<ruby>`, …), tables, and images by URL, as an inline data URL (`data:image/svg+xml;base64,…` keeps a drawing tiny), or from a file (shrunk and kept in the deck);
 * "Add many cards…" takes lines of `prompt; answer; wrong; wrong…`, or rows pasted from a spreadsheet;
 * **translations**: "Texts in" above the form picks the deck as written or one of its translations (or adds one, by its language code, e.g. `de`); then the fields hold the texts of the translation and show those as written as their placeholders, and what a translation leaves empty shows as written in the game. The language of the deck ("Language of the prompts") must be set first;
-* every deck **exports and imports as JSON or as HTML**: the HTML is a page of its own with a table per level (one card a row: the prompt, the answer, then the wrong answers), which opens in any browser, prints, and imports back; a page with tables written in any other editor imports too (`<h1>` for the title, `<h2>` before each table for the level, `data-choices="6"` on a table for 6 answers). The translations follow the deck on the page, each an `<article data-learn-by-boxing="translation" lang="de">` with the same tables, row for row.
+* every deck **exports and imports as JSON or as HTML**: the HTML is a page of its own with a table per level (one card a row: the prompt, the answer, then the wrong answers), which opens in any browser, prints, and imports back; a page with tables written in any other editor imports too (`<h1>` for the title, `<h2>` before each table for the level, `data-choices="6"` on a table for 6 answers).
+  The extra seconds to read a card are `extraSeconds` in the JSON and `data-extra-seconds` on the `<article data-learn-by-boxing="deck">` in the HTML (0 to 60).
+  The translations follow the deck on the page, each an `<article data-learn-by-boxing="translation" lang="de">` with the same tables, row for row.
 
 ### Safety of the content
 

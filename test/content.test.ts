@@ -3,12 +3,12 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { deckFromFile, deckFromHtml, deckFromJson, deckToHtml, deckToJson, readDeck, readSession } from "../src/content/interchange";
-import { deckLanguages, levelProblems, localized, newCard, newDeck, poolCards, shownLanguage, withFreshIds, type Deck } from "../src/content/model";
+import { deckLanguages, hasOneLevel, levelProblems, localized, newCard, newDeck, newLevel, poolCards, shownLanguage, wellFilled, withFreshIds, type Deck } from "../src/content/model";
 import { plainText } from "../src/content/sanitize";
 import { keyMap, punchesOf, rowsOf } from "../src/quiz/punches";
 import { Quiz, makeQuestion, recordAnswer } from "../src/quiz/quiz";
-import { adaptTiming, initialTiming } from "../src/quiz/timing";
-import { STORAGE_KEY, Storage, progressOf, recordWin, type KeyValue } from "../src/storage";
+import { QUIZ_EXTRA_SECONDS, adaptTiming, initialTiming } from "../src/quiz/timing";
+import { STORAGE_KEY, Storage, newProgress, openedLevels, progressOf, recordWin, type KeyValue } from "../src/storage";
 
 function memory(): KeyValue & { data: Map<string, string> } {
   const data = new Map<string, string>();
@@ -122,6 +122,49 @@ describe("quiz", () => {
     expect(levelProblems(deck, 0, plainText)[0]).toMatch(/Too few different answers for 6 choices/);
     deck.levels[0].cards.push({ ...newCard(), prompt: "Spain" });
     expect(levelProblems(deck, 0, plainText)[0]).toMatch(/1 card\(s\) lack/);
+  });
+});
+
+describe("a deck with a single level", () => {
+  const card = (prompt: string, answer: string, wrong: string[] = []) => ({ ...newCard(), prompt, answer, wrong });
+  const filled = () => {
+    const deck = newDeck("Quiz");
+    deck.levels[0].choices = 2;
+    deck.levels[0].cards = [card("1 + 1", "2"), card("1 + 2", "3")];
+    return deck;
+  };
+
+  it("is one with exactly one level", () => {
+    const deck = filled();
+    expect(hasOneLevel(deck)).toBe(true);
+    deck.levels.push(newLevel());
+    expect(hasOneLevel(deck)).toBe(false);
+    expect(hasOneLevel({ ...deck, levels: [] })).toBe(false);
+  });
+
+  it("starts by itself only with enough cards and answers", () => {
+    const deck = filled();
+    expect(wellFilled(deck, 0)).toBe(true);
+    // NOTE: A card half written is left out of the fight, and does not stop it.
+    deck.levels[0].cards.push(card("1 + 3", ""));
+    expect(wellFilled(deck, 0)).toBe(true);
+    deck.levels[0].choices = 4;
+    expect(wellFilled(deck, 0)).toBe(false);
+    deck.levels[0].cards = [];
+    expect(wellFilled(deck, 0)).toBe(false);
+  });
+
+  it("opens its second level if it was won before it got one, and closes none it still has", () => {
+    const deck = filled();
+    const progress = newProgress();
+    expect(openedLevels(progress, deck)).toBe(1);
+    expect(recordWin(progress, 0, deck.levels[0].id, 2, 1)).toBe(false);
+    expect(openedLevels(progress, deck)).toBe(1);
+    deck.levels.push(newLevel(), newLevel());
+    expect(openedLevels(progress, deck)).toBe(2);
+    expect(openedLevels({ ...progress, opened: 3 }, deck)).toBe(3);
+    deck.levels.length = 1;
+    expect(openedLevels({ ...progress, opened: 3 }, deck)).toBe(1);
   });
 });
 
@@ -268,6 +311,32 @@ describe("interchange", () => {
     ]);
   });
 
+  it("keeps the extra seconds of a deck through JSON, HTML, a copy and another language", () => {
+    for (const extraSeconds of [0, 2.5, 6]) {
+      // NOTE: Also of a quiz for the school: 0 as written is no missing field.
+      for (const id of ["capitals", "mu-grade-4-1"]) {
+        const deck = { ...translatedDeck(), id, extraSeconds };
+        expect(deckFromJson(deckToJson(deck)).extraSeconds).toBe(extraSeconds);
+        expect(deckFromHtml(deckToHtml(deck)).extraSeconds).toBe(extraSeconds);
+        expect(withFreshIds(deck).extraSeconds).toBe(extraSeconds);
+        expect(localized(deck, "de").extraSeconds).toBe(extraSeconds);
+      }
+    }
+  });
+
+  it("bounds the extra seconds, and gives them to the quizzes from before them", () => {
+    const read = (id: string, extraSeconds?: unknown) => readDeck({ id, title: "T", levels: [], extraSeconds }).extraSeconds;
+    expect(read("d")).toBe(0);
+    expect(read("d", "6")).toBe(0);
+    expect(read("d", -3)).toBe(0);
+    expect(read("d", 1e9)).toBe(60);
+    expect(read("mu-grade-4-1")).toBe(QUIZ_EXTRA_SECONDS);
+    expect(read("mu-grade-4-1", NaN)).toBe(QUIZ_EXTRA_SECONDS);
+    const page = (id: string) => deckToHtml({ ...sampleDeck(), id }).replace(/ data-extra-seconds="[^"]*"/, "");
+    expect(deckFromHtml(page("mu-grade-4-1")).extraSeconds).toBe(QUIZ_EXTRA_SECONDS);
+    expect(deckFromHtml(page("capitals")).extraSeconds).toBe(0);
+  });
+
   it("rejects what is no deck, and repairs what is damaged", () => {
     expect(() => deckFromFile("hello")).toThrow();
     expect(() => deckFromJson('{"title": "x"}')).toThrow(/no levels/);
@@ -295,28 +364,32 @@ describe("interchange", () => {
     expect(copy.levels[0].cards[0].wrong).not.toBe(deck.levels[0].cards[0].wrong);
   });
 
-  it("reads every deck of the library, and every level can be played", () => {
-    const index = JSON.parse(readFileSync(join(LIBRARY, "index.json"), "utf8")) as { file: string; id: string }[];
+  const index = JSON.parse(readFileSync(join(LIBRARY, "index.json"), "utf8")) as { file: string; id: string }[];
+
+  it("has the decks of the library", () => {
     expect(index.length).toBeGreaterThanOrEqual(4);
-    for (const entry of index) {
-      const written = deckFromFile(readFileSync(join(LIBRARY, entry.file), "utf8"));
-      expect(written.id).toBe(entry.id);
-      // NOTE: Every language of a deck is played in full: a translation leaves no card out.
-      for (const code of deckLanguages(written).length > 0 ? deckLanguages(written) : [""]) {
-        const deck = localized(written, code);
-        for (const texts of Object.values(written.translations)) {
-          expect(Object.keys(texts.cards).sort()).toEqual(written.levels.flatMap((l) => l.cards.map((c) => c.id)).sort());
-        }
-        deck.levels.forEach((level, i) => {
-          expect(levelProblems(deck, i, plainText), `${deck.title}: ${level.title}`).toEqual([]);
-          const quiz = new Quiz(poolCards(deck, i), {}, level.choices);
-          for (let n = 0; n < 30; n++) {
-            const q = quiz.next();
-            expect(q.options.every((o) => o !== null), `${deck.title}: ${level.title}`).toBe(true);
-            expect(new Set(q.options).size).toBe(level.choices);
-          }
-        });
+  });
+
+  // NOTE: A test per deck, so that the decks can be tested in parallel (with -t).
+  it.each(index)("reads the deck $id of the library, and every level can be played", (entry) => {
+    const written = deckFromFile(readFileSync(join(LIBRARY, entry.file), "utf8"));
+    expect(written.id).toBe(entry.id);
+    expect(written.extraSeconds).toBe(entry.id.startsWith("mu-grade-") ? QUIZ_EXTRA_SECONDS : 0);
+    // NOTE: Every language of a deck is played in full: a translation leaves no card out.
+    for (const code of deckLanguages(written).length > 0 ? deckLanguages(written) : [""]) {
+      const deck = localized(written, code);
+      for (const texts of Object.values(written.translations)) {
+        expect(Object.keys(texts.cards).sort()).toEqual(written.levels.flatMap((l) => l.cards.map((c) => c.id)).sort());
       }
+      deck.levels.forEach((level, i) => {
+        expect(levelProblems(deck, i, plainText), `${deck.title}: ${level.title}`).toEqual([]);
+        const quiz = new Quiz(poolCards(deck, i), {}, level.choices);
+        for (let n = 0; n < 30; n++) {
+          const q = quiz.next();
+          expect(q.options.every((o) => o !== null), `${deck.title}: ${level.title}`).toBe(true);
+          expect(new Set(q.options).size).toBe(level.choices);
+        }
+      });
     }
   });
 });
@@ -387,6 +460,21 @@ describe("storage", () => {
 
     again.deleteDeck(deck.id);
     expect(again.lastSession()?.progress[deck.id]).toBeUndefined();
+  });
+
+  it("gives a quiz stored before the extra seconds its time, and keeps the progress", () => {
+    const backend = memory();
+    const timing = { camera: { reaction: 1, limit: 2.2 }, keys: { reaction: 0.5, limit: 1.2 } };
+    const { extraSeconds: _, ...old } = { ...sampleDeck(), id: "mu-grade-4-1" };
+    const session = { id: "s", name: "Ana", progress: { [old.id]: { opened: 1, stars: { quiz: 2 }, timing } } };
+    backend.setItem(STORAGE_KEY, JSON.stringify({ app: "learn-by-boxing", decks: [old, { ...old, id: "other" }], sessions: [session] }));
+    const storage = new Storage(backend);
+    expect(storage.deck(old.id)!.extraSeconds).toBe(QUIZ_EXTRA_SECONDS);
+    expect(storage.deck("other")!.extraSeconds).toBe(0);
+    expect(storage.session("s")!.progress[old.id]).toMatchObject({ stars: { quiz: 2 }, timing });
+    // NOTE: As the editor does after a change.
+    storage.putDeck(storage.deck(old.id)!);
+    expect(new Storage(backend).deck(old.id)!.extraSeconds).toBe(QUIZ_EXTRA_SECONDS);
   });
 
   it("sanitizes what it loads, as anything could have written to the storage", () => {

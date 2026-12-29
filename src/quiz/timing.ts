@@ -4,14 +4,31 @@
 // sees a punch only once it is thrown, a few tenths of a second late. Every
 // deck keeps its own timing, since a deck of single letters is read faster
 // than one of sentences.
+//
+// A deck may give extra seconds to read its cards (`extraSeconds`), always on
+// top of the time which adapts. They are no part of the timing, so that the
+// limits below, the saved timings and the quick (critical) punches stay as
+// they are without them.
 
 export type InputMode = "camera" | "keys";
 
 export interface Timing {
   /** The smoothed time of the right answers, in seconds. */
   reaction: number;
-  /** The time to answer now, in seconds. */
+  /** The time to answer now, in seconds, without the extra seconds of the deck. */
   limit: number;
+}
+
+/** The extra seconds of the quizzes for the school ("Mensch und Umwelt"), whose questions are long to read. */
+export const QUIZ_EXTRA_SECONDS = 6;
+
+/** The most extra seconds of a deck. */
+export const MAX_EXTRA_SECONDS = 60;
+
+/** The extra seconds typed into a field, within the bounds; none for an empty or a broken one. */
+export function typedExtraSeconds(typed: string): number {
+  const seconds = Number(typed);
+  return Number.isFinite(seconds) ? Math.min(MAX_EXTRA_SECONDS, Math.max(0, seconds)) : 0;
 }
 
 const BOUNDS: Record<InputMode, { min: number; max: number; start: number; slack: number }> = {

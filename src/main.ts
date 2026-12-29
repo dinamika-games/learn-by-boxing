@@ -3,7 +3,7 @@
 // arena. The editor of the decks is in editor/editor.ts.
 
 import "./style.css";
-import { localized, poolCards, type Deck } from "./content/model";
+import { hasOneLevel, levelProblems, localized, poolCards, wellFilled, type Deck } from "./content/model";
 import { escapeHtml, plainText } from "./content/sanitize";
 import { contactLink } from "./contact";
 import { Editor } from "./editor/editor";
@@ -13,20 +13,20 @@ import { installMissing, loadLibrary, type LibraryEntry } from "./library";
 import { PUNCHES, keyHelp, punchLabel, punchesOf, touchScreen, type Punch } from "./quiz/punches";
 import { LANGUAGES, formatNumber, initLanguage, language, languageName, setLanguage, t, th, tn } from "./i18n";
 import { Coach } from "./game/coach";
-import { FramingTracker } from "./vision/framing";
+import { FramingTracker, StandingBy } from "./vision/framing";
 import { Arena } from "./game/arena";
 import { Sound } from "./game/audio";
 import { OPPONENTS, PALETTES, PLAYER_LOOKS, opponentOf, playerLooks } from "./game/characters";
-import { Fight, type FightResult } from "./game/fight";
+import { Fight, fitAnswers, type FightResult } from "./game/fight";
 import { Duel, type DuelResult } from "./game/duel";
 import { Flashcards } from "./game/flashcards";
 import { loadBoxerModels } from "./game/boxerModel";
 import { reviewCards, reviewCounts } from "./quiz/review";
 import { playerRegion } from "./vision/pose";
-import { Storage, progressOf, recordWin, type BoxerColors, type DeckProgress, type PlayMode, type Session, type SessionBoxer } from "./storage";
+import { Storage, openedLevels, progressOf, recordWin, type BoxerColors, type DeckProgress, type PlayMode, type Session, type SessionBoxer } from "./storage";
 import { VisionClient, now, type Move } from "./vision/client";
 import { HandPointer, StickyTargets, type Point, type Reach } from "./vision/pointer";
-import { placeInset, type Place, type Rect } from "./inset";
+import { InsetPlacer, type Rect } from "./inset";
 
 initLanguage();
 
@@ -41,7 +41,7 @@ const editor = new Editor(document.getElementById("editor")!, storage, () => tit
 storage.onSaveError = (message) => alert(message);
 
 let session: Session | null = null;
-/** How many play, and how: one player against the boxers of the levels, or two against each other (see game/duel.ts). */
+/** How many play, and how: one player against the boxers of the levels, or two, against each other or together (see game/duel.ts). */
 let playMode: PlayMode = "single";
 /** What is played: a fight (multiple choice), a duel of two players, the flashcards, or "How to box". */
 let fight: Fight | Duel | Flashcards | Coach | null = null;
@@ -84,6 +84,8 @@ function updateFraming(): void {
 
 window.addEventListener("pointerdown", () => sound.unlock());
 window.addEventListener("keydown", () => sound.unlock());
+// NOTE: The screen was resized or turned: the answers have other room.
+window.addEventListener("resize", () => fitAnswers(document.getElementById("hud")!));
 
 /** The countdown to the next level on the result screen, if any. */
 let autoNext = 0;
@@ -213,7 +215,8 @@ function looksOf(s: Session, boxer: number): ReturnType<typeof playerLooks> {
 
 /**
  * A session opened: how to play it. The first boxer alone, against the boxers of the levels (which opens the
- * levels), or the two boxers of the session against each other in the levels opened so far, in two ways.
+ * levels), or two players in the levels opened so far: the two boxers against each other, or the two together for the
+ * first boxer against the boxers of the levels.
  */
 function playersScreen(): void {
   const s = session!;
@@ -236,7 +239,7 @@ function playersScreen(): void {
   show(`
     <div class="panel-screen mode-screen players-screen">
       <h2>${escapeHtml(s.name)}</h2>
-      <div class="modes">${choice("single", "🥊", "one")}${choice("sparring", "🤜", "sparring")}${choice("first", "⚡", "first")}</div>
+      <div class="modes">${choice("single", "🥊", "one")}${choice("sparring", "🤜", "sparring")}${choice("first", "👥🥊🤖", "first")}</div>
       <p class="small">${th("players.camera_note")}</p>
       <div class="boxer-edits"><span class="small">${th("players.boxers")}</span>${boxer(0)}${boxer(1)}</div>
       <div class="menu row"><button class="back">${th("title.sessions")}</button></div>
@@ -247,11 +250,21 @@ function playersScreen(): void {
     storage.touch(s);
     if (s.mode === "single") {
       const deck = storage.deck(s.deckId);
-      deck !== null ? modeScreen(shown(deck)) : decksScreen();
+      // NOTE: Of a deck with a single level, there is nothing to choose: back to the decks, at that one.
+      deck === null ? decksScreen() : hasOneLevel(deck) ? decksScreen(deck.id) : modeScreen(shown(deck));
+    } else if (s.mode === "first") {
+      // NOTE: Together the two have one boxer, the first of the session: just that one to pick, and the names of both.
+      boxersScreen(s, [0], {
+        title: t("players.first"),
+        button: "start",
+        shared: true,
+        done: () => duelDecksScreen(),
+        back: () => playersScreen(),
+      });
     } else {
-      // NOTE: Before two box, both boxers side by side: who is who, and how they look (picked as they were last).
+      // NOTE: Before two box each other, both boxers side by side: who is who, and how they look (picked as they were last).
       boxersScreen(s, [0, 1], {
-        title: t(s.mode === "sparring" ? "players.sparring" : "players.first"),
+        title: t("players.sparring"),
         button: "start",
         done: () => duelDecksScreen(),
         back: () => playersScreen(),
@@ -269,13 +282,14 @@ function shown(deck: Deck): Deck {
   return localized(deck, language());
 }
 
-/** The names of the two boxers, for the heads of the screens. */
+/** The names of the two players, for the heads of the screens: against each other, or together. */
 function pairNames(): string {
   const [a, b] = session!.boxers;
-  return t("pair.names", { left: a.name, right: b.name });
+  return t(playMode === "first" ? "pair.together" : "pair.names", { left: a.name, right: b.name });
 }
 
-function duelDecksScreen(): void {
+/** The decks for two players; `last`: the deck they come back from, to scroll to. */
+function duelDecksScreen(last?: string): void {
   vision.stop();
   arena.setCamera("menu");
   const cards = storage.decks
@@ -284,24 +298,33 @@ function duelDecksScreen(): void {
       (deck) => `
       <button class="deck" data-id="${escapeHtml(deck.id)}">
         <b>${escapeHtml(deck.title)}</b>
-        <span>${escapeHtml(tn("decks.levels", deck.levels.length))}</span>
+        <span>${escapeHtml(hasOneLevel(deck) ? onlyLevelText(deck) : tn("decks.levels", deck.levels.length))}</span>
         <small>${escapeHtml(deck.description.slice(0, 140))}</small>
       </button>`,
     )
     .join("");
   show(`
     <div class="panel-screen wide decks-screen">
-      <h2>${escapeHtml(pairNames())}</h2>
+      <div class="levels-head">
+        <h2>${escapeHtml(pairNames())}</h2>
+        ${inputTabs()}
+      </div>
+      ${session!.input === "keys" ? `<p class="how">${th("pair.keys")}</p>` : ""}
       <div class="decks">${cards || `<p class="small">${th("decks.none")}</p>`}</div>
       <div class="menu row"><button class="back">${th("common.back")}</button></div>
     </div>`, true);
-  on(".deck", "click", (el) => duelLevelsScreen(shown(storage.deck(el.dataset.id!)!)));
+  onInput(() => duelDecksScreen());
+  on(".deck", "click", (el) => {
+    const deck = shown(storage.deck(el.dataset.id!)!);
+    hasOneLevel(deck) ? playOnlyLevel(deck, () => startDuel(deck, 0)) : duelLevelsScreen(deck);
+  });
   on(".back", "click", () => playersScreen());
+  scrollToDeck(last);
 }
 
 /** How far the session got in a deck: the levels opened in the fights of one player. */
 function pairOpened(deck: Deck): number {
-  return Math.min(Math.max(1, progressOf(session!, deck.id).opened), Math.max(1, deck.levels.length));
+  return openedLevels(progressOf(session!, deck.id), deck);
 }
 
 function duelLevelsScreen(deck: Deck): void {
@@ -325,7 +348,7 @@ function duelLevelsScreen(deck: Deck): void {
         <span class="number">${i + 1}</span>
         <span class="sample"${deck.lang ? ` lang="${escapeHtml(deck.lang)}"` : ""}>${open ? escapeHtml(sample) || "—" : "🔒"}</span>
         <span class="title">${escapeHtml(level.title)}</span>
-        <span class="vs">${th("pair.choices", { choices: level.choices })}</span>
+        <span class="vs">${playMode === "first" ? th("levels.versus", { name: opponentOf(i, deck.levels.length).looks.name, choices: level.choices }) : th("pair.choices", { choices: level.choices })}</span>
         <span class="stars">${!playable ? th("common.no_cards") : open ? "" : th("levels.win_to_open", { n: i })}</span>
       </button>`;
     })
@@ -334,23 +357,13 @@ function duelLevelsScreen(deck: Deck): void {
     <div class="panel-screen wide levels-screen">
       <div class="levels-head">
         <h2>${escapeHtml(pairNames())} · ${escapeHtml(deck.title)}</h2>
-        <div class="tabs input">
-          <button class="tab ${a.input === "camera" ? "active" : ""}" data-input="camera">📷 ${th("levels.camera")}</button>
-          <button class="tab ${a.input === "keys" ? "active" : ""}" data-input="keys">⌨ ${th("levels.keys")}</button>
-        </div>
+        ${inputTabs()}
       </div>
       <p class="how">${a.input === "camera" ? `<span class="vision-status">${escapeHtml(visionText())}</span>` : th("pair.keys")}</p>
       <div class="levels">${cards}</div>
       <div class="menu row"><button class="back">${th("common.back")}</button></div>
     </div>`, true);
-  on(".tab[data-input]", "click", (el) => {
-    a.input = el.dataset.input as Session["input"];
-    storage.touch(a);
-    if (a.input === "keys") {
-      vision.stop();
-    }
-    duelLevelsScreen(deck);
-  });
+  onInput(() => duelLevelsScreen(deck));
   on(".level.open", "click", (el) => startDuel(deck, Number(el.dataset.index)));
   on(".back", "click", () => duelDecksScreen());
 }
@@ -358,15 +371,17 @@ function duelLevelsScreen(deck: Deck): void {
 function startDuel(deck: Deck, index: number): void {
   const s = session!;
   if (poolCards(deck, index).length === 0 || playMode === "single") {
-    duelLevelsScreen(deck);
+    levelsOrDecks(deck);
     return;
   }
-  if (!ready(s.input === "camera", () => startDuel(deck, index), () => duelLevelsScreen(deck))) {
+  if (!ready(s.input === "camera", () => startDuel(deck, index), () => levelsOrDecks(deck))) {
     return;
   }
   hide();
   arena.setPlayer(looksOf(s, 0));
-  arena.setOpponent(looksOf(s, 1));
+  // NOTE: Together, the two box the opponent of the level.
+  const opponent = playMode === "first" ? opponentOf(index, deck.levels.length) : null;
+  arena.setOpponent(opponent?.looks ?? looksOf(s, 1));
   vision.setPlayers(2);
   vision.setMoves(punchesOf(deck.levels[index].choices));
   vision.reset();
@@ -386,22 +401,22 @@ function startDuel(deck: Deck, index: number): void {
     ],
     deck,
     index,
-    playMode,
+    opponent,
     s.input,
     () => storage.touch(s),
-    (result) => leave(() => endDuel(deck, index, result)),
-    () => leave(() => duelLevelsScreen(deck)),
+    (result) => leave(() => (opponent === null ? endDuel(deck, index, result) : endTogether(deck, index, result))),
+    () => leave(() => levelsOrDecks(deck)),
   );
   fight.start();
 }
 
+/** The end of a sparring: who of the two won. */
 function endDuel(deck: Deck, index: number, result: DuelResult): void {
   const s = session!;
   const players = s.boxers;
   s.totals.fights++;
   players[result.winner].wins++;
   storage.touch(s);
-  const hasNext = index + 1 < Math.min(pairOpened(deck), deck.levels.length) && poolCards(deck, index + 1).length > 0;
   const lines = result.players
     .map(
       (p, i) =>
@@ -412,18 +427,54 @@ function endDuel(deck: Deck, index: number, result: DuelResult): void {
     <div class="panel-screen result won duel-result">
       <h2>${th("duel.wins", { name: players[result.winner].name })}</h2>
       ${lines}
-      <div class="menu">
-        <button class="primary again">${th("result.rematch")}</button>
-        ${hasNext ? `<button class="next">${th("result.next")}</button>` : ""}
-        <button class="levels-button">${th("result.levels")}</button>
-      </div>
+      ${duelMenu(deck, index, "result.rematch")}
     </div>`);
+  onDuelMenu(deck, index);
+}
+
+/** The end of a fight of the two together against the computer: what they did together, and what each decided. */
+function endTogether(deck: Deck, index: number, result: DuelResult): void {
+  const s = session!;
+  const won = result.winner === 0;
+  s.totals.fights++;
+  s.totals.wins += won ? 1 : 0;
+  storage.touch(s);
+  const all = result.together;
+  const lines = result.players
+    .map(
+      (p, i) =>
+        `<p class="duel-line p${i + 1}"><span class="tag">${i + 1}</span> <b>${escapeHtml(s.boxers[i].name)}</b> <small>${th("result.decided", { hits: p.hits, misses: p.misses })}</small></p>`,
+    )
+    .join("");
+  show(`
+    <div class="panel-screen result ${won ? "won" : "lost"} duel-result">
+      <h2>${th(won ? "duel.together_win" : "duel.together_lose")}</h2>
+      <p>${th("result.stats", { hits: all.hits, misses: all.misses, combo: all.bestCombo })}</p>
+      ${lines}
+      ${won ? "" : `<p>${th("result.together_lost")}</p>`}
+      ${duelMenu(deck, index, won ? "result.again" : "result.rematch")}
+    </div>`);
+  onDuelMenu(deck, index);
+}
+
+/** The buttons after a fight of two players; the next level only if it is open already. */
+function duelMenu(deck: Deck, index: number, again: string): string {
+  const hasNext = index + 1 < pairOpened(deck) && poolCards(deck, index + 1).length > 0;
+  return `
+      <div class="menu">
+        <button class="primary again">${th(again)}</button>
+        ${hasNext ? `<button class="next">${th("result.next")}</button>` : ""}
+        <button class="levels-button">${th(hasOneLevel(deck) ? "common.decks" : "result.levels")}</button>
+      </div>`;
+}
+
+function onDuelMenu(deck: Deck, index: number): void {
   on(".again", "click", () => startDuel(deck, index));
   on(".next", "click", () => startDuel(deck, index + 1));
   on(".levels-button", "click", () => {
     arena.player.resetPose();
     arena.opponent.resetPose();
-    duelLevelsScreen(deck);
+    levelsOrDecks(deck);
   });
 }
 
@@ -492,11 +543,12 @@ function sessionsScreen(): void {
  * The boxers of the session, to pick: each in a panel of their own (the first on the left, the second on the right),
  * with their name, the male or the female figure, and the colors of the hair, the shorts, the gloves and the shoes.
  * The two boxers stand in the ring between the panels (above them, on a narrow screen) and show every pick at once.
+ * With `shared`, two players share the one boxer to pick: the panel asks for the names of both.
  */
 function boxersScreen(
   s: Session,
   which: number[],
-  then: { title: string; button: "start" | "save"; done: () => void; back: () => void },
+  then: { title: string; button: "start" | "save"; shared?: boolean; done: () => void; back: () => void },
 ): void {
   const shown = [arena.player.looks, arena.opponent.looks];
   const picks = s.boxers.map((b) => ({ body: b.body, colors: { ...b.colors } }));
@@ -517,11 +569,14 @@ function boxersScreen(
           </div>`,
     )
     .join("");
+  const name = (i: number, placeholder: string) =>
+    `<input class="boxer-name" data-boxer="${i}" maxlength="24" value="${escapeHtml(s.boxers[i].name)}" placeholder="${placeholder}" autocomplete="off" />`;
+  const names = [0, 1].map((i) => `<label class="p${i + 1}"><span class="tag">${i + 1}</span>${name(i, th("boxer.player", { n: i + 1 }))}</label>`).join("");
   const panel = (i: number) => `
         <section class="boxer-panel p${i + 1}" data-boxer="${i}">
-          <h3><span class="tag">${i + 1}</span> ${th(i === 0 ? "boxer.left" : "boxer.right")}</h3>
+          <h3>${then.shared ? th("boxer.shared") : `<span class="tag">${i + 1}</span> ${th(i === 0 ? "boxer.left" : "boxer.right")}`}</h3>
           <div class="boxer-figure" data-boxer="${i}" title="${th("boxer.turn")}"></div>
-          <input class="boxer-name" maxlength="24" value="${escapeHtml(s.boxers[i].name)}" placeholder="${th("boxer.name_placeholder")}" autocomplete="off" />
+          ${then.shared ? `<div class="player-names">${names}</div>` : name(i, th("boxer.name_placeholder"))}
           <div class="figures">${choice("male", "🧔")}${choice("female", "👩")}</div>
           <div class="colors">${rows}</div>
         </section>`;
@@ -553,7 +608,7 @@ function boxersScreen(
     figure?.addEventListener("pointercancel", () => (x = null));
   }
   const panelOf = (el: HTMLElement) => el.closest<HTMLElement>(".boxer-panel")!;
-  const nameOf = (i: number) => screen.querySelector<HTMLInputElement>(`.boxer-panel[data-boxer="${i}"] .boxer-name`)!.value.trim() || s.boxers[i].name;
+  const nameOf = (i: number) => screen.querySelector<HTMLInputElement>(`.boxer-name[data-boxer="${i}"]`)!.value.trim() || s.boxers[i].name;
   const update = (i: number) => {
     const root = screen.querySelector<HTMLElement>(`.boxer-panel[data-boxer="${i}"]`)!;
     const pick = picks[i];
@@ -596,6 +651,9 @@ function boxersScreen(
       boxer.body = picks[i].body;
       boxer.colors = picks[i].colors;
     }
+    if (then.shared) {
+      s.boxers[1].name = nameOf(1);
+    }
     if (which.includes(1)) {
       s.paired = true;
     }
@@ -618,7 +676,8 @@ function openSession(s: Session): void {
 
 // ---------------------------------------------------------------- the decks
 
-function decksScreen(): void {
+/** The decks for one player; `last`: the deck they come back from, to scroll to. */
+function decksScreen(last?: string): void {
   const s = session!;
   vision.stop();
   arena.setCamera("menu");
@@ -627,6 +686,21 @@ function decksScreen(): void {
     .map((deck) => {
       const progress = s.progress[deck.id];
       const won = progress === undefined ? 0 : deck.levels.filter((l) => (progress.stars[l.id] ?? 0) > 0).length;
+      if (hasOneLevel(deck)) {
+        // NOTE: The fight starts right from here, so what the screens of the other decks offer is here too: the opponent,
+        // the stars and the flashcards.
+        const best = poolCards(deck, 0).length > 0 ? `<span class="stars">${stars(progress?.stars[deck.levels[0].id] ?? 0)}</span>` : "";
+        return `
+      <div class="deck-only">
+        <button class="deck" data-id="${escapeHtml(deck.id)}">
+          <b>${escapeHtml(deck.title)}</b>
+          <span>${escapeHtml(onlyLevelText(deck))}</span>
+          ${best}
+          <small>${escapeHtml(deck.description.slice(0, 140))}</small>
+        </button>
+        <button class="deck-flashcards" data-id="${escapeHtml(deck.id)}" ${reviewCards(deck).length > 0 ? "" : "disabled"}>🃏 ${th("mode.flashcards")}</button>
+      </div>`;
+      }
       return `
       <button class="deck" data-id="${escapeHtml(deck.id)}">
         <b>${escapeHtml(deck.title)}</b>
@@ -637,7 +711,12 @@ function decksScreen(): void {
     .join("");
   show(`
     <div class="panel-screen wide decks-screen">
-      <h2>${th("decks.title", { name: s.name })}</h2>
+      <div class="levels-head">
+        <h2>${th("decks.title", { name: s.name })}</h2>
+        ${inputTabs()}
+        <button class="coach-open">🥊 ${th("coach.open")}</button>
+      </div>
+      ${s.input === "keys" ? `<p class="how">${escapeHtml(keysText(t("levels.keys_mixed")))}</p>` : ""}
       <div class="decks">${cards || `<p class="small">${th("decks.none")}</p>`}</div>
       <div class="menu row">
         <button class="library">${th("decks.library")}</button>
@@ -646,16 +725,141 @@ function decksScreen(): void {
         <button class="back">${th("common.back")}</button>
       </div>
     </div>`, true);
-  on(".deck", "click", (el) => {
+  onInput(() => decksScreen());
+  const open = (el: HTMLElement) => {
     const deck = shown(storage.deck(el.dataset.id!)!);
     s.deckId = deck.id;
     storage.touch(s);
-    modeScreen(deck);
+    return deck;
+  };
+  on(".deck", "click", (el) => {
+    const deck = open(el);
+    hasOneLevel(deck) ? playOnlyLevel(deck, () => startFight(deck, 0)) : modeScreen(deck);
   });
+  on(".deck-flashcards", "click", (el) => flashcardsScreen(open(el)));
+  on(".coach-open", "click", () => startCoach(() => decksScreen(), () => decksScreen()));
   on(".library", "click", () => libraryScreen(() => decksScreen()));
   on(".anki", "click", () => void ankiScreen());
   on(".edit", "click", () => openEditor());
   on(".back", "click", () => playersScreen());
+  scrollToDeck(last);
+}
+
+/** Back among the decks, at the one the players come from: the next quiz of a class is right beside it. */
+function scrollToDeck(id: string | undefined): void {
+  [...screen.querySelectorAll<HTMLElement>(".deck")].find((el) => id !== undefined && el.dataset.id === id)?.scrollIntoView({ block: "center" });
+}
+
+// ---------------------------------------------------------------- a deck with a single level
+
+// NOTE: With a single level, there is nothing to choose after the deck: the fight starts right from the decks and goes
+// back to them, without the screens of the mode and of the levels.
+
+/** What a deck with a single level offers, on its card: the opponent (if any) and the number of answers. */
+function onlyLevelText(deck: Deck): string {
+  if (poolCards(deck, 0).length === 0) {
+    return t("common.no_cards");
+  }
+  const { choices } = deck.levels[0];
+  return playMode === "sparring" ? t("pair.choices", { choices }) : t("levels.versus", { name: opponentOf(0, 1).looks.name, choices });
+}
+
+/** Where the players choose what to play next, after a fight of the deck: its levels, or the decks if it has just one. */
+function levelsOrDecks(deck: Deck): void {
+  if (playMode === "single") {
+    hasOneLevel(deck) ? decksScreen(deck.id) : levelsScreen(deck);
+  } else {
+    hasOneLevel(deck) ? duelDecksScreen(deck.id) : duelLevelsScreen(deck);
+  }
+}
+
+/** The deck was picked: on to the fight of its only level, by itself; it stops only for what keeps the players from boxing. */
+function playOnlyLevel(deck: Deck, start: () => void): void {
+  if (wellFilled(deck, 0)) {
+    awaitPlayers(deck, start);
+    return;
+  }
+  const empty = poolCards(deck, 0).length === 0;
+  const problems = empty ? [t("common.no_cards")] : levelProblems(deck, 0, plainText);
+  show(`
+    <div class="panel-screen deck-problems">
+      <h2>${escapeHtml(deck.title)}</h2>
+      ${problems.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
+      <div class="menu row">
+        ${empty ? "" : `<button class="primary start">${th("title.start")}</button>`}
+        <button class="edit">${th("title.edit")}</button>
+        <button class="back">${th("common.back")}</button>
+      </div>
+    </div>`, true);
+  on(".start", "click", () => awaitPlayers(deck, start));
+  on(".edit", "click", () => openEditor());
+  on(".back", "click", () => levelsOrDecks(deck));
+}
+
+/** With the camera: start it, then wait until the players stepped back from the computer. With the keys: start at once. */
+function awaitPlayers(deck: Deck, start: () => void): void {
+  const s = session!;
+  if (s.input === "keys") {
+    start();
+    return;
+  }
+  vision.setPlayers(playMode === "single" ? 1 : 2);
+  // NOTE: This tries a camera which failed before again, too.
+  void vision.start();
+  standScreen(deck, start);
+}
+
+function standScreen(deck: Deck, start: () => void): void {
+  const s = session!;
+  const back = () => levelsOrDecks(deck);
+  if (!ready(true, () => standScreen(deck, start), back)) {
+    return;
+  }
+  if (vision.state === "failed") {
+    show(`
+      <div class="panel-screen">
+        <h2>📷 ${th("camera.label.no_camera")}</h2>
+        <p><span class="vision-status">${escapeHtml(visionText())}</span></p>
+        <div class="menu row">
+          <button class="primary keys">⌨ ${th("levels.keys")}</button>
+          <button class="back">${th("common.back")}</button>
+        </div>
+      </div>`);
+    on(".keys", "click", () => {
+      s.input = "keys";
+      storage.touch(s);
+      vision.stop();
+      start();
+    });
+    on(".back", "click", back);
+    return;
+  }
+  if (playMode === "single" && !s.coached) {
+    // NOTE: "How to box" comes first and says where to stand itself.
+    start();
+    return;
+  }
+  show(`
+    <div class="panel-screen stand-screen">
+      <h2>${th("coach.stand.title")}</h2>
+      <p>${th("coach.stand.text")}</p>
+      ${playMode === "single" ? "" : `<p>${th("players.camera_note")}</p>`}
+      <p><span class="vision-status">${escapeHtml(visionText())}</span></p>
+      <div class="menu row">
+        <button class="primary start">${th("title.start")}</button>
+        <button class="back">${th("common.back")}</button>
+      </div>
+    </div>`);
+  on(".start", "click", () => start());
+  on(".back", "click", back);
+  const standing = new StandingBy();
+  // NOTE: show() and hide() stop it, should the player go elsewhere.
+  autoNext = window.setInterval(() => {
+    if (standing.update(now(), framings.slice(0, vision.players).map((f) => f.framing))) {
+      clearInterval(autoNext);
+      start();
+    }
+  }, 100);
 }
 
 // ---------------------------------------------------------------- the import from Anki
@@ -771,7 +975,7 @@ function levelsScreen(deck: Deck): void {
   const s = session!;
   arena.setCamera("menu");
   const progress = progressOf(s, deck.id);
-  progress.opened = Math.min(Math.max(1, progress.opened), Math.max(1, deck.levels.length));
+  progress.opened = openedLevels(progress, deck);
   vision.setPlayers(1);
   if (s.input === "camera") {
     void vision.start();
@@ -808,7 +1012,7 @@ function levelsScreen(deck: Deck): void {
     </div>`, true);
   onInput(() => levelsScreen(deck));
   on(".level.open", "click", (el) => startFight(deck, Number(el.dataset.index)));
-  on(".coach-open", "click", () => startCoach(deck));
+  on(".coach-open", "click", () => startCoach(() => levelsScreen(deck), () => levelsScreen(deck)));
   on(".back", "click", () => modeScreen(deck));
 }
 
@@ -820,16 +1024,28 @@ function playHead(deck: Deck): string {
   return `
       <div class="levels-head">
         <h2>${escapeHtml(s.name)} · ${escapeHtml(deck.title)}</h2>
-        <div class="tabs input">
-          <button class="tab ${s.input === "camera" ? "active" : ""}" data-input="camera">📷 ${th("levels.camera")}</button>
-          <button class="tab ${s.input === "keys" ? "active" : ""}" data-input="keys">⌨ ${th("levels.keys")}</button>
-        </div>
+        ${inputTabs()}
       </div>
       <p class="how">${
         s.input === "camera"
           ? `<span class="vision-status">${escapeHtml(visionText())}</span>`
-          : escapeHtml(touchScreen() ? t("levels.how_touch") : t("levels.how_keys", { keys }))
+          : escapeHtml(keysText(keys))
       }</p>`;
+}
+
+/** The help of one player without the camera: on the keys, or on a touch screen, to tap. */
+function keysText(keys: string): string {
+  return touchScreen() ? t("levels.how_touch") : t("levels.how_keys", { keys });
+}
+
+/** How they play: with the camera or the keys (see onInput). */
+function inputTabs(): string {
+  const { input } = session!;
+  return `
+        <div class="tabs input">
+          <button class="tab ${input === "camera" ? "active" : ""}" data-input="camera">📷 ${th("levels.camera")}</button>
+          <button class="tab ${input === "keys" ? "active" : ""}" data-input="keys">⌨ ${th("levels.keys")}</button>
+        </div>`;
 }
 
 function onInput(again: () => void): void {
@@ -898,8 +1114,8 @@ function flashcardsScreen(deck: Deck): void {
     </div>`, true);
   onInput(() => flashcardsScreen(deck));
   on(".flashcards-start", "click", () => startFlashcards(deck));
-  on(".coach-open", "click", () => startCoach(deck, () => flashcardsScreen(deck)));
-  on(".back", "click", () => modeScreen(deck));
+  on(".coach-open", "click", () => startCoach(() => flashcardsScreen(deck), () => levelsOrDecks(deck)));
+  on(".back", "click", () => (hasOneLevel(deck) ? decksScreen(deck.id) : modeScreen(deck)));
 }
 
 function flashcardsPanel(deck: Deck, progress: DeckProgress): string {
@@ -949,16 +1165,17 @@ function startFlashcards(deck: Deck): void {
 
 // ---------------------------------------------------------------- how to box
 
-function startCoach(deck: Deck, then: () => void = () => levelsScreen(deck)): void {
+/** "How to box", with the first opponent; `then` after it, `back` if the player leaves it. */
+function startCoach(then: () => void, back: () => void): void {
   const s = session!;
-  if (!ready(s.input === "camera", () => startCoach(deck, then), () => levelsScreen(deck))) {
+  if (!ready(s.input === "camera", () => startCoach(then, back), back)) {
     return;
   }
   arena.setPlayer(looksOf(s, 0));
   s.coached = true;
   storage.touch(s);
   hide();
-  arena.setOpponent(opponentOf(0, deck.levels.length).looks);
+  arena.setOpponent(OPPONENTS[0].looks);
   vision.setPlayers(1);
   if (s.input === "camera") {
     void vision.start();
@@ -979,7 +1196,7 @@ function startCoach(deck: Deck, then: () => void = () => levelsScreen(deck)): vo
     camera: s.input === "camera",
     framing: () => framing.framing,
     onDone: () => leave(then),
-    onLeave: () => leave(() => levelsScreen(deck)),
+    onLeave: () => leave(back),
   });
   fight.start();
 }
@@ -991,15 +1208,15 @@ function startFight(deck: Deck, index: number): void {
   arena.setPlayer(looksOf(s, 0));
   const opponent = opponentOf(index, deck.levels.length);
   if (poolCards(deck, index).length === 0) {
-    levelsScreen(deck);
+    levelsOrDecks(deck);
     return;
   }
   // NOTE: The first fight with the camera starts with "How to box".
   if (s.input === "camera" && !s.coached) {
-    startCoach(deck, () => startFight(deck, index));
+    startCoach(() => startFight(deck, index), () => levelsOrDecks(deck));
     return;
   }
-  if (!ready(s.input === "camera", () => startFight(deck, index), () => levelsScreen(deck))) {
+  if (!ready(s.input === "camera", () => startFight(deck, index), () => levelsOrDecks(deck))) {
     return;
   }
   hide();
@@ -1028,7 +1245,7 @@ function leaveFight(deck: Deck): void {
   fight = null;
   arena.player.resetPose();
   arena.opponent.resetPose();
-  levelsScreen(deck);
+  levelsOrDecks(deck);
 }
 
 function endFight(deck: Deck, index: number, result: FightResult): void {
@@ -1054,7 +1271,7 @@ function endFight(deck: Deck, index: number, result: FightResult): void {
       <div class="menu">
         ${hasNext ? `<button class="primary next">${th("result.next")} <span class="countdown">(${AUTO_NEXT_SECONDS})</span></button>` : ""}
         <button class="${hasNext ? "" : "primary"} again">${result.won ? th("result.again") : th("result.rematch")}</button>
-        <button class="levels-button">${th("result.levels")}</button>
+        <button class="levels-button">${th(hasOneLevel(deck) ? "common.decks" : "result.levels")}</button>
       </div>
     </div>`);
   on(".next", "click", () => startFight(deck, index + 1));
@@ -1076,7 +1293,7 @@ function endFight(deck: Deck, index: number, result: FightResult): void {
   on(".levels-button", "click", () => {
     arena.player.resetPose();
     arena.opponent.resetPose();
-    levelsScreen(deck);
+    levelsOrDecks(deck);
   });
 }
 
@@ -1139,53 +1356,74 @@ const READ_OR_TAPPED = [
   ".flash-top", ".flash-status", ".flash .prompt", ".flash-answer .answer", ".flash-grades", ".flash-next", ".flash-done",
   ".coach-card", ".coach-skip", ".coach-tip",
 ].join(", ");
-let panelPlace: Place | null = null;
+const placer = new InsetPlacer();
+/** What the place was made for: the fight and the screen. */
+let placedFor: { fight: unknown; width: number; height: number; players: number } | null = null;
 let panelPlacedAt = 0;
 
 /**
- * On a phone, the miniature of the camera goes where it is biggest without covering what the player reads or taps,
- * and covers the least of the boxers (see inset.ts); a few times a second, as the card, the answers and the boxers
- * move. Elsewhere, and when the camera covers the screen, style.css places it.
+ * In a fight, the flashcards and "How to box", the miniature of the camera goes where it covers neither what the
+ * player reads or taps nor, if there is room, the boxers (see inset.ts). It looks again a few times a second, as the
+ * card and the answers change with the question, but moves only if it would be in the way. In the dialogs the camera
+ * covers the screen (see style.css).
  */
 function placePanel(big: boolean): void {
-  if (big || !PHONE.matches || !panel.classList.contains("visible")) {
-    if (panelPlace !== null) {
-      panelPlace = null;
-      for (const property of ["left", "top", "right", "bottom", "width"]) {
-        panel.style.removeProperty(property);
-      }
+  if (big || !panel.classList.contains("visible")) {
+    // NOTE: The placer keeps the place, so that the miniature comes back to it after a pause.
+    for (const property of ["left", "top", "width"]) {
+      panel.style.removeProperty(property);
     }
+    panel.classList.remove("placed");
+    panelPlacedAt = 0;
     return;
   }
+  const width = window.innerWidth;
+  const height = window.innerHeight;
+  const players = vision.players;
+  const anew = placedFor === null || placedFor.fight !== fight || placedFor.width !== width || placedFor.height !== height || placedFor.players !== players;
   const at = performance.now();
-  if (at - panelPlacedAt < 250) {
+  if (!anew && at - panelPlacedAt < 100) {
     return;
   }
   panelPlacedAt = at;
+  if (anew) {
+    placedFor = { fight, width, height, players };
+    placer.reset();
+  }
   const obstacles: Rect[] = [];
   document.querySelectorAll<HTMLElement>(`#hud :is(${READ_OR_TAPPED})`).forEach((el) => {
     const r = el.getBoundingClientRect();
     if (r.width > 0 && r.height > 0) {
-      obstacles.push({ left: r.left, top: r.top, right: r.right, bottom: r.bottom });
+      // NOTE: As it is laid out, not as it pops up or shakes just now (that goes about its middle); an answer with
+      // room to grow, as it does when it is the right one.
+      const grown = el.classList.contains("option") ? 1.06 : 1;
+      const x = (r.left + r.right) / 2;
+      const y = (r.top + r.bottom) / 2;
+      const w = (el.offsetWidth * grown) / 2;
+      const h = (el.offsetHeight * grown) / 2;
+      obstacles.push({ left: x - w, top: y - h, right: x + w, bottom: y + h });
     }
   });
-  const width = window.innerWidth;
-  const height = window.innerHeight;
   const rem = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+  // NOTE: Two players share the picture, each in a half of it: it is bigger for them.
+  const two = players > 1;
+  const biggest = Math.min((PHONE.matches ? 14 : two ? 20 : 16) * rem, 0.46 * width, (0.46 * height) / 0.75);
+  const useful = Math.min((PHONE.matches ? (two ? 8 : 6) : two ? 12 : 9) * rem, biggest);
   const widths: number[] = [];
-  for (let w = Math.min(14 * rem, 0.46 * width, 0.46 * height / 0.75); w >= 5 * rem; w -= rem / 2) {
-    widths.push(Math.round(w));
+  for (let w = biggest; w > useful; w -= rem / 2) {
+    widths.push(w);
   }
-  const place = placeInset(
-    { width, height, obstacles, figures: arena.figuresOnScreen(), widths, aspect: 240 / 320, margin: 8 },
-    panelPlace,
-  );
-  if (place !== null && place !== panelPlace) {
-    panelPlace = place;
+  widths.push(useful);
+  for (let w = useful - rem / 2; w >= 5 * rem; w -= rem / 2) {
+    widths.push(w);
+  }
+  const figures = arena.figuresInFight(fight instanceof Coach ? "coach" : "fight");
+  const place = placer.place({ width, height, obstacles, figures, widths, useful, aspect: 240 / 320, margin: 8 });
+  // NOTE: Without any room, it does not show: it never covers an answer.
+  panel.classList.toggle("placed", place !== null);
+  if (place !== null) {
     panel.style.left = `${place.x}px`;
     panel.style.top = `${place.y}px`;
-    panel.style.right = "auto";
-    panel.style.bottom = "auto";
     panel.style.width = `${place.w}px`;
   }
 }
@@ -1379,7 +1617,9 @@ function clickTargets(): HTMLElement[] {
 
 function updatePointing(dt: number): void {
   pointer.aspect = window.innerWidth / Math.max(1, window.innerHeight);
-  const dialog = fight === null ? screen.classList.contains("visible") : fight.paused;
+  // NOTE: Where the players step back before a fight, the camera follows their poses, to see whether they stand well; a
+  // hand still raised presses nothing there.
+  const dialog = fight === null ? screen.classList.contains("visible") && screen.querySelector(".stand-screen") === null : fight.paused;
   vision.setPointing(vision.state !== "off" && dialog);
   const message = vision.latest;
   if (!vision.pointing) {
@@ -1477,7 +1717,7 @@ async function boot(): Promise<void> {
     console.warn("Could not load the library.", error);
   }
   if (screen.querySelector(".decks-screen") !== null) {
-    decksScreen();
+    playMode === "single" ? decksScreen() : duelDecksScreen();
   }
   // NOTE: For the screenshots of the development: ?demo=fight starts a fight at once (&deck=<index>&level=<index>);
   // ?demo=flashcards the flashcards (&deck=<index>).
@@ -1505,7 +1745,8 @@ async function boot(): Promise<void> {
     const s = storage.lastSession() ?? storage.createSession("Demo");
     s.input = params.get("input") === "camera" ? "camera" : "keys";
     session = s;
-    startCoach(shown(storage.decks[0]));
+    const deck = shown(storage.decks[0]);
+    startCoach(() => levelsScreen(deck), () => levelsScreen(deck));
   } else if (demo === "deck" && storage.decks.length > 0) {
     // NOTE: ?demo=deck the choice of the levels or the flashcards (&deck=<index>); &screen=levels or &screen=flashcards opens one.
     const s = storage.lastSession() ?? storage.createSession("Demo");

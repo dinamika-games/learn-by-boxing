@@ -38,6 +38,8 @@ export class VisionClient {
   /** The copy of the camera track which the worker reads. */
   private streamed: MediaStreamTrack | null = null;
   private wanted = false;
+  /** Counts the starts and the stops, so that a start notices that it was stopped while the browser asked for the camera. */
+  private attempt = 0;
   private pointingOn = false;
   private allowed: string[] | null = null;
   private playerCount: 1 | 2 = 1;
@@ -55,13 +57,22 @@ export class VisionClient {
       return;
     }
     this.setState("starting", "camera.asking");
+    const attempt = ++this.attempt;
     try {
-      this.stream = await navigator.mediaDevices.getUserMedia({
+      const stream = await navigator.mediaDevices.getUserMedia({
         video: { width: { ideal: 640 }, height: { ideal: 480 }, facingMode: "user", frameRate: { ideal: 30 } },
         audio: false,
       });
-      this.video.srcObject = this.stream;
+      if (attempt !== this.attempt) {
+        stream.getTracks().forEach((t) => t.stop());
+        return;
+      }
+      this.stream = stream;
+      this.video.srcObject = stream;
       await this.video.play();
+      if (attempt !== this.attempt) {
+        return;
+      }
       this.worker = new Worker(new URL("./worker.ts", import.meta.url), { type: "module" });
       this.worker.onmessage = (event: MessageEvent<FromWorker>) => this.receive(event.data);
       this.worker.onerror = (event) => this.setState("failed", "camera.vision_failed", { error: event.message });
@@ -82,12 +93,16 @@ export class VisionClient {
         this.loop();
       }
     } catch (error) {
+      if (attempt !== this.attempt) {
+        return;
+      }
       this.stop();
       this.setState("failed", error instanceof Error ? "camera.none_error" : "camera.none", error instanceof Error ? { error: error.message } : {});
     }
   }
 
   stop(): void {
+    this.attempt++;
     cancelAnimationFrame(this.pump);
     this.worker?.terminate();
     this.worker = null;

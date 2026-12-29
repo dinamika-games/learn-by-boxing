@@ -12,6 +12,7 @@ import { deckFromFile, deckToHtml, deckToJson } from "../content/interchange";
 import { CHOICES, inLanguage, levelProblems, newCard, newDeck, newLevel, newTranslation, withFreshIds, type CardTexts, type Choices, type Deck, type DeckTexts } from "../content/model";
 import { escapeHtml, plainText, renderInto, safeImageUrl, sanitize, sanitizeChecked } from "../content/sanitize";
 import { language, t, th, tn } from "../i18n";
+import { MAX_EXTRA_SECONDS, typedExtraSeconds } from "../quiz/timing";
 import type { Storage } from "../storage";
 import { download, pickFile, pickImage } from "./files";
 
@@ -258,7 +259,9 @@ export class Editor {
           this.editing !== null
             ? ""
             : `<label class="short">${th("editor.deck.lang")} <small>${th("editor.optional")}</small> <input type="text" data-deck="lang" maxlength="35" placeholder="${th("editor.deck.lang.placeholder")}" /></label>
-        <p class="ed-note">${th("editor.deck.lang.note_html")}</p>`
+        <p class="ed-note">${th("editor.deck.lang.note_html")}</p>
+        <label class="short">${th("editor.deck.extra_seconds")} <input type="number" data-deck="extraSeconds" min="0" max="${MAX_EXTRA_SECONDS}" step="any" inputmode="decimal" /></label>
+        <p class="ed-note">${th("editor.deck.extra_seconds.note", { max: MAX_EXTRA_SECONDS })}</p>`
         }
         <div class="ed-buttons">
           <button data-action="export-json">${th("editor.deck.export_json")}</button>
@@ -325,6 +328,7 @@ export class Editor {
       set('[data-deck="title"]', deck.title, texts?.title);
       set('[data-deck="description"]', deck.description, texts?.description);
       set('[data-deck="lang"]', deck.lang);
+      set('[data-deck="extraSeconds"]', String(deck.extraSeconds));
       return;
     }
     const level = deck.levels[v.level];
@@ -424,7 +428,9 @@ export class Editor {
     }
     const texts = this.texts;
     const or = (translated: string, own: string) => (translated.trim() === "" ? own : translated);
-    if (target.dataset.deck !== undefined) {
+    if (target.dataset.deck === "extraSeconds") {
+      deck.extraSeconds = typedExtraSeconds(target.value);
+    } else if (target.dataset.deck !== undefined) {
       const key = target.dataset.deck as "title" | "description" | "lang";
       if (texts !== null && key !== "lang") {
         texts[key] = target.value;
@@ -471,6 +477,11 @@ export class Editor {
         this.editing = target.value === "" ? null : target.value;
       }
       this.render();
+      return;
+    }
+    if (deck !== null && target.dataset.deck === "extraSeconds") {
+      // NOTE: Once typed, the field shows what is kept: within the bounds, and 0 if it was left empty.
+      target.value = String(deck.extraSeconds);
       return;
     }
     if (deck === null || v.kind !== "level") {

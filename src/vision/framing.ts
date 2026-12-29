@@ -74,6 +74,24 @@ export function framingOf(keypoints: ArrayLike<number>, width: number, height: n
   return "ok";
 }
 
+/** How long the players stand well before a fight which starts by itself, in seconds. */
+export const STAND_HOLD = 1.5;
+/** After this long in the picture, though not well (a small room, say), it starts all the same, in seconds. */
+export const STAND_PATIENCE = 10;
+
+/** Before a fight which starts by itself: whether all the players stepped back from the computer to where they box. */
+export class StandingBy {
+  private okSince: number | null = null;
+  private seenSince: number | null = null;
+
+  /** Take the framing of every player at the time `t`; give whether to start. */
+  update(t: number, framings: readonly Framing[]): boolean {
+    this.okSince = framings.every((f) => f === "ok") ? (this.okSince ?? t) : null;
+    this.seenSince = framings.every((f) => f !== "none") ? (this.seenSince ?? t) : null;
+    return (this.okSince !== null && t - this.okSince >= STAND_HOLD) || (this.seenSince !== null && t - this.seenSince >= STAND_PATIENCE);
+  }
+}
+
 /**
  * The framing over time: it changes only after the new verdict held for a while, so that the hint does not flicker
  * at a limit, and a player who was off must come well inside it.

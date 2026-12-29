@@ -12,6 +12,14 @@ const RING = 6.2;
 const PLATFORM = 0.9;
 /** How far apart the two stand when a blow lands: the moves of the boxers reach that far. */
 const STRIKING_GAP = 1.1;
+/** How far the two drift from the middle of the ring (across it, and to the front and back), circle each other (radians) and step out. */
+const DRIFT_X = 0.4;
+const DRIFT_Z = 0.5;
+const CIRCLING = 0.45;
+const STEP_OUT = 0.4;
+/** A boxer with their guard up: about how far they reach around where they stand, and how high. */
+const FIGURE_RADIUS = 0.4;
+const FIGURE_HEIGHT = 1.9;
 /** How far from the referee each boxer stands at the end of a fight. */
 const CEREMONY_GAP = 0.62;
 const CEREMONY_Z = -0.9;
@@ -390,33 +398,59 @@ export class Arena {
     c.referee.update(dt);
   }
   /**
-   * Where the two boxers are on the screen, in CSS pixels: the box around both, from the feet to over the head and a
-   * step around them (so that it holds while they move a little).
+   * Where the two boxers are on the screen during a fight (or "How to box"), in CSS pixels: the box around all the
+   * places they step to, with their blows. It depends only on the size of the screen, not on the moment, so that what
+   * is laid out around it stays where it is while they and the camera move.
    */
-  figuresOnScreen(): { left: number; top: number; right: number; bottom: number } {
+  figuresInFight(mode: "fight" | "coach"): { left: number; top: number; right: number; bottom: number } {
     const w = window.innerWidth;
     const h = window.innerHeight;
-    let left = Infinity;
-    let top = Infinity;
-    let right = -Infinity;
-    let bottom = -Infinity;
+    const camera = this.camera.clone();
+    const box = { left: Infinity, top: Infinity, right: -Infinity, bottom: -Infinity };
     const corner = new THREE.Vector3();
-    for (const boxer of [this.player, this.opponent]) {
-      boxer.root.updateMatrixWorld();
-      for (const x of [-0.55, 0.55]) {
-        for (const y of [0, 2.0]) {
-          for (const z of [-0.55, 0.55]) {
-            corner.set(x, y, z);
-            boxer.root.localToWorld(corner).project(this.camera);
-            left = Math.min(left, ((corner.x + 1) / 2) * w);
-            right = Math.max(right, ((corner.x + 1) / 2) * w);
-            top = Math.min(top, ((1 - corner.y) / 2) * h);
-            bottom = Math.max(bottom, ((1 - corner.y) / 2) * h);
+    const moving = mode === "fight" ? 1 : 0;
+    // NOTE: The ends of what updateFootwork() does with them: across the ring, to the front and back, and round each other.
+    for (const x of [-DRIFT_X * moving, DRIFT_X * moving]) {
+      for (const z of [-DRIFT_Z * moving, DRIFT_Z * moving]) {
+        const middle = new THREE.Vector3(x, PLATFORM, z);
+        this.viewOf(mode, middle, 0, 0, camera.position, corner);
+        camera.lookAt(corner);
+        camera.updateMatrixWorld();
+        for (const angle of [-CIRCLING * moving, 0, CIRCLING * moving]) {
+          for (const side of [-1, 1]) {
+            const reach = (side * (STRIKING_GAP + moving * STEP_OUT)) / 2;
+            for (const dx of [-FIGURE_RADIUS, FIGURE_RADIUS]) {
+              for (const y of [0, FIGURE_HEIGHT]) {
+                corner.set(x + Math.cos(angle) * reach + dx, PLATFORM + y, z + Math.sin(angle) * reach).project(camera);
+                box.left = Math.min(box.left, ((corner.x + 1) / 2) * w);
+                box.right = Math.max(box.right, ((corner.x + 1) / 2) * w);
+                box.top = Math.min(box.top, ((1 - corner.y) / 2) * h);
+                box.bottom = Math.max(box.bottom, ((1 - corner.y) / 2) * h);
+              }
+            }
           }
         }
       }
     }
-    return { left, top, right, bottom };
+    return box;
+  }
+
+  /** Where the camera stands (into `eye`) and looks (into `look`) in a fight and in "How to box", around the middle of the two. */
+  private viewOf(mode: "fight" | "coach", middle: THREE.Vector3, breathe: number, zoom: number, eye: THREE.Vector3, look: THREE.Vector3): void {
+    const portrait = this.camera.aspect < 1;
+    if (mode === "fight") {
+      // NOTE: The broadcast angle: from the side, a little in front of the player,
+      // with the boxers low in the picture, under the prompt and its answers.
+      const distance = (portrait ? 6.2 : 5.2) - zoom * 0.5;
+      // NOTE: It follows the two as they move about, a little behind, as a camera operator would.
+      eye.set(-0.7 + breathe + middle.x * 0.8, PLATFORM + 1.8 - zoom * 0.1, distance + middle.z * 0.6);
+      look.set(0.05 + middle.x * 0.8, PLATFORM + 1.42, middle.z * 0.6);
+    } else {
+      // NOTE: Over the shoulder of the player's boxer, from behind and a little to its left: its left hand is the
+      // player's left, as in a mirror, and the hooks, the uppercuts and the jabs each show their path.
+      eye.set(-3.4 + breathe, PLATFORM + 2.2, portrait ? 2.8 : 2.1);
+      look.set(-0.15, PLATFORM + 1.75, 0);
+    }
   }
 
   setCamera(mode: "fight" | "intro" | "menu" | "coach"): void {
@@ -598,9 +632,9 @@ export class Arena {
     // NOTE: Two sines of unrelated periods each: smooth, and it never quite repeats.
     const wave = (f1: number, f2: number, phase: number) => Math.sin(t * f1 + phase) * 0.6 + Math.sin(t * f2 + phase * 1.7) * 0.4;
     const k = this.footwork;
-    const angle = k * 0.45 * wave(0.55, 0.9, 0.4);
-    this.middle.set(k * 0.4 * wave(0.48, 0.8, 1.3), PLATFORM, k * 0.5 * wave(0.55, 0.88, 2.6));
-    const gap = STRIKING_GAP + k * (1 - this.engaged) * 0.4 * (0.5 + 0.5 * wave(1.1, 1.73, 4.1));
+    const angle = k * CIRCLING * wave(0.55, 0.9, 0.4);
+    this.middle.set(k * DRIFT_X * wave(0.48, 0.8, 1.3), PLATFORM, k * DRIFT_Z * wave(0.55, 0.88, 2.6));
+    const gap = STRIKING_GAP + k * (1 - this.engaged) * STEP_OUT * (0.5 + 0.5 * wave(1.1, 1.73, 4.1));
     const dx = Math.cos(angle);
     const dz = Math.sin(angle);
 
@@ -644,24 +678,12 @@ export class Arena {
         look.set(0.05 * e, PLATFORM + 1.25 + 0.17 * e, 0);
         break;
       }
-      case "fight": {
-        // NOTE: The broadcast angle: from the side, a little in front of the player,
-        // with the boxers low in the picture, under the prompt and its answers.
-        const breathe = Math.sin(this.time * 0.4) * 0.15;
-        const distance = (portrait ? 6.2 : 5.2) - this.zoom * 0.5;
-        // NOTE: It follows the two as they move about, a little behind, as a camera operator would.
-        eye.set(-0.7 + breathe + this.middle.x * 0.8, PLATFORM + 1.8 - this.zoom * 0.1, distance + this.middle.z * 0.6);
-        look.set(0.05 + this.middle.x * 0.8, PLATFORM + 1.42, this.middle.z * 0.6);
+      case "fight":
+        this.viewOf("fight", this.middle, Math.sin(this.time * 0.4) * 0.15, this.zoom, eye, look);
         break;
-      }
-      case "coach": {
-        // NOTE: Over the shoulder of the player's boxer, from behind and a little to its left: its left hand is the
-        // player's left, as in a mirror, and the hooks, the uppercuts and the jabs each show their path.
-        const breathe = Math.sin(this.time * 0.3) * 0.1;
-        eye.set(-3.4 + breathe, PLATFORM + 2.2, portrait ? 2.8 : 2.1);
-        look.set(-0.15, PLATFORM + 1.75, 0);
+      case "coach":
+        this.viewOf("coach", this.middle, Math.sin(this.time * 0.3) * 0.1, this.zoom, eye, look);
         break;
-      }
       case "ceremony": {
         // NOTE: From the front, the three in the middle, the raised hand within the picture.
         // NOTE: In the ring; on a narrow screen it needs more room, from outside and above the ropes.

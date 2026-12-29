@@ -8,6 +8,7 @@
   "deckfile.page.settings._note": "In a deck exported as a page: how many answers the level offers (2, 4 or 6), and whether it also asks the cards of the levels before it.",
   "deckfile.page.wrong._note": "The headers of the columns of a deck exported as a page.",
   "editor.card.markup_note._note": "The tags here are shown as text, as examples of what may be typed: keep the tags as they are, translate only the word \"bold\" and the sentences.",
+  "editor.deck.extra_seconds.note._note": "{max} is the most seconds allowed (60). The time to answer gets shorter or longer with how fast the player answers; these seconds always come on top.",
   "editor.deck.lang.note_html._note": "Keep the codes ja, zh and ko as they are.",
   "editor.deck.lang.placeholder._note": "\"ja\" is a language code (Japanese): keep it as it is.",
   "editor.deck.replace.confirm._note": "OK and Cancel are the buttons of the browser's dialog: use the words the browsers use in your language.",
@@ -22,5 +23,12 @@
   "vision.could_not_load._note": "{url} is the address of a model file, {status} the HTTP status code (404, say).",
   "vision.error._note": "An error from the browser or the vision runtime, usually in English: keep just {message}, or put a short sentence around it.",
   "editor.lang.add.prompt._note": "de, fr and en are language codes: keep them as they are.",
-  "editor.lang.own._note": "{lang} is the name of a language (e.g. \"English\"), in the language of the game: the deck's own texts, as its author wrote them."
+  "editor.lang.own._note": "{lang} is the name of a language (e.g. \"English\"), in the language of the game: the deck's own texts, as its author wrote them.",
+  "players.first._note": "The mode where the two players play together for one boxer, against the computer's (in \"sparring\", the two box each other). The texts for the two address both of them (a plural \"you\").",
+  "duel.first._note": "Announced as a fight of the two players together starts: whoever of the two punches first decides the answer for both.",
+  "duel.together_win._note": "The two players won together against the computer; duel.together_lose: they lost together. Keep them short: they are announced in huge letters.",
+  "pair.together._note": "The names of two players who play together (pair.names: against each other).",
+  "result.decided._note": "After the name of a player who played together with another: how many of the answers this player decided were right and wrong.",
+  "boxer.shared._note": "The heading over the one boxer whom two players share, where they pick its figure and its colors.",
+  "fight.ready._note": "Announced in huge letters as a fight starts, a second before \"fight.fight\" (\"FIGHT!\"), where a deck of several levels announces \"LEVEL {n}\". Keep it short, and the same for a girl, a boy or two players if your language can."
 }
