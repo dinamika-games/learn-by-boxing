@@ -172,6 +172,8 @@
     "editor.deck.description": "描述",
     "editor.deck.export_html": "导出为 HTML",
     "editor.deck.export_json": "导出为 JSON",
+    "editor.deck.extra_seconds": "额外答题时间（秒）",
+    "editor.deck.extra_seconds.note": "始终加在随每位玩家调整的答题时间上，适合需要更长时间阅读的卡片。范围 0 到 {max}。",
     "editor.deck.heading": "牌组",
     "editor.deck.import_failed": "无法导入 {name}：{error}",
     "editor.deck.lang": "问题的语言",

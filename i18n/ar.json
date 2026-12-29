@@ -191,6 +191,8 @@
     "editor.deck.description": "الوصف",
     "editor.deck.export_html": "صدّر بصيغة HTML",
     "editor.deck.export_json": "صدّر بصيغة JSON",
+    "editor.deck.extra_seconds": "وقت إضافي للإجابة، بالثواني",
+    "editor.deck.extra_seconds.note": "يُضاف دائمًا إلى وقت الإجابة الذي يتكيّف مع كل لاعب: للبطاقات التي تحتاج إلى وقت أطول للقراءة. من 0 إلى {max}.",
     "editor.deck.heading": "الرزمة",
     "editor.deck.import_failed": "تعذّر استيراد {name}: {error}",
     "editor.deck.lang": "لغة الأسئلة",

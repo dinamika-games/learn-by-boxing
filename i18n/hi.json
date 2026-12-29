@@ -179,6 +179,8 @@
     "editor.deck.description": "विवरण",
     "editor.deck.export_html": "HTML में एक्सपोर्ट करें",
     "editor.deck.export_json": "JSON में एक्सपोर्ट करें",
+    "editor.deck.extra_seconds": "जवाब देने के लिए अतिरिक्त समय, सेकंड में",
+    "editor.deck.extra_seconds.note": "यह जवाब देने के समय में हमेशा जुड़ता है, जो हर खिलाड़ी के हिसाब से ढलता है: उन कार्डों के लिए जिन्हें पढ़ने में ज़्यादा समय लगता है। 0 से {max} तक।",
     "editor.deck.heading": "डेक",
     "editor.deck.import_failed": "{name} को इंपोर्ट नहीं किया जा सका: {error}",
     "editor.deck.lang": "सवालों की भाषा",

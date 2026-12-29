@@ -179,6 +179,8 @@
     "editor.deck.description": "Description",
     "editor.deck.export_html": "Export as HTML",
     "editor.deck.export_json": "Export as JSON",
+    "editor.deck.extra_seconds": "Extra time to answer, in seconds",
+    "editor.deck.extra_seconds.note": "Always added to the time to answer, which adapts to each player: for cards which take longer to read. From 0 to {max}.",
     "editor.deck.heading": "Deck",
     "editor.deck.import_failed": "Could not import {name}: {error}",
     "editor.deck.lang": "Language of the prompts",

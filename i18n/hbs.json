@@ -170,6 +170,8 @@
     "editor.deck.description": "Opis",
     "editor.deck.export_html": "Izvezi kao HTML",
     "editor.deck.export_json": "Izvezi kao JSON",
+    "editor.deck.extra_seconds": "Dodatno vrijeme za odgovor, u sekundama",
+    "editor.deck.extra_seconds.note": "Uvijek se dodaje vremenu za odgovor, koje se prilagođava svakom igraču: za kartice koje se duže čitaju. Od 0 do {max}.",
     "editor.deck.heading": "Špil",
     "editor.deck.import_failed": "Nije moguće uvesti {name}: {error}",
     "editor.deck.lang": "Jezik pitanja",

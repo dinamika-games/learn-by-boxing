@@ -170,6 +170,8 @@
     "editor.deck.description": "Descripción",
     "editor.deck.export_html": "Exportar como HTML",
     "editor.deck.export_json": "Exportar como JSON",
+    "editor.deck.extra_seconds": "Tiempo extra para responder, en segundos",
+    "editor.deck.extra_seconds.note": "Se suma siempre al tiempo para responder, que se adapta a cada jugador: para tarjetas que se tarda más en leer. De 0 a {max}.",
     "editor.deck.heading": "Mazo",
     "editor.deck.import_failed": "No se pudo importar {name}: {error}",
     "editor.deck.lang": "Idioma de las preguntas",

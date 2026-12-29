@@ -172,6 +172,8 @@
     "editor.deck.description": "설명",
     "editor.deck.export_html": "HTML로 내보내기",
     "editor.deck.export_json": "JSON으로 내보내기",
+    "editor.deck.extra_seconds": "추가 답변 시간(초)",
+    "editor.deck.extra_seconds.note": "플레이어에 맞춰 조절되는 답변 시간에 항상 더해집니다. 읽는 데 오래 걸리는 카드에 쓰세요. 0~{max}.",
     "editor.deck.heading": "덱",
     "editor.deck.import_failed": "{name} 파일을 가져오지 못했어요: {error}",
     "editor.deck.lang": "문제의 언어",

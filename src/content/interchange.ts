@@ -10,12 +10,12 @@ import type { BoxerColors, Session, SessionBoxer } from "../storage";
 import { PLAYER_LOOKS } from "../game/characters";
 import type { CardStat } from "../quiz/quiz";
 import type { ReviewDay, ReviewState } from "../quiz/review";
-import { QUIZ_EXTRA_SECONDS, initialTiming, type InputMode, type Timing } from "../quiz/timing";
+import { MAX_EXTRA_SECONDS, QUIZ_EXTRA_SECONDS, initialTiming, type InputMode, type Timing } from "../quiz/timing";
 import { t, tn } from "../i18n";
 import { CHOICES, newId, type Card, type CardTexts, type Choices, type Deck, type DeckTexts, type Level } from "./model";
 import { escapeHtml, sanitize, sanitizeToFragment } from "./sanitize";
 
-const LIMITS = { title: 200, description: 4000, levels: 500, cards: 2000, wrong: 20, name: 40, sessions: 1000, translations: 50, extraSeconds: 60 };
+const LIMITS = { title: 200, description: 4000, levels: 500, cards: 2000, wrong: 20, name: 40, sessions: 1000, translations: 50, extraSeconds: MAX_EXTRA_SECONDS };
 
 type Raw = Record<string, unknown>;
 

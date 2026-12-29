@@ -193,6 +193,8 @@
     "editor.deck.description": "Описание",
     "editor.deck.export_html": "Экспорт в HTML",
     "editor.deck.export_json": "Экспорт в JSON",
+    "editor.deck.extra_seconds": "Дополнительное время на ответ, в секундах",
+    "editor.deck.extra_seconds.note": "Всегда прибавляется ко времени на ответ, которое подстраивается под каждого игрока: для карточек, которые дольше читать. От 0 до {max}.",
     "editor.deck.heading": "Колода",
     "editor.deck.import_failed": "Не удалось импортировать {name}: {error}",
     "editor.deck.lang": "Язык вопросов",

@@ -170,6 +170,8 @@
     "editor.deck.description": "Descrição",
     "editor.deck.export_html": "Exportar como HTML",
     "editor.deck.export_json": "Exportar como JSON",
+    "editor.deck.extra_seconds": "Tempo extra para responder, em segundos",
+    "editor.deck.extra_seconds.note": "Soma-se sempre ao tempo para responder, que se adapta a cada jogador: para cartões que demoram mais a ler. De 0 a {max}.",
     "editor.deck.heading": "Baralho",
     "editor.deck.import_failed": "Não foi possível importar {name}: {error}",
     "editor.deck.lang": "Idioma das perguntas",

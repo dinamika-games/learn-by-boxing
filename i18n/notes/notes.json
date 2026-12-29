@@ -8,6 +8,7 @@
   "deckfile.page.settings._note": "In a deck exported as a page: how many answers the level offers (2, 4 or 6), and whether it also asks the cards of the levels before it.",
   "deckfile.page.wrong._note": "The headers of the columns of a deck exported as a page.",
   "editor.card.markup_note._note": "The tags here are shown as text, as examples of what may be typed: keep the tags as they are, translate only the word \"bold\" and the sentences.",
+  "editor.deck.extra_seconds.note._note": "{max} is the most seconds allowed (60). The time to answer gets shorter or longer with how fast the player answers; these seconds always come on top.",
   "editor.deck.lang.note_html._note": "Keep the codes ja, zh and ko as they are.",
   "editor.deck.lang.placeholder._note": "\"ja\" is a language code (Japanese): keep it as it is.",
   "editor.deck.replace.confirm._note": "OK and Cancel are the buttons of the browser's dialog: use the words the browsers use in your language.",

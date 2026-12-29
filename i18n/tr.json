@@ -179,6 +179,8 @@
     "editor.deck.description": "Açıklama",
     "editor.deck.export_html": "HTML olarak dışa aktar",
     "editor.deck.export_json": "JSON olarak dışa aktar",
+    "editor.deck.extra_seconds": "Cevap için ek süre (saniye)",
+    "editor.deck.extra_seconds.note": "Her oyuncuya uyum sağlayan cevap süresine her zaman eklenir: okunması daha uzun süren kartlar için. 0 ile {max} arasında.",
     "editor.deck.heading": "Deste",
     "editor.deck.import_failed": "{name} içe aktarılamadı: {error}",
     "editor.deck.lang": "Soruların dili",

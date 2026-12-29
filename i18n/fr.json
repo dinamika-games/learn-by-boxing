@@ -170,6 +170,8 @@
     "editor.deck.description": "Description",
     "editor.deck.export_html": "Exporter en HTML",
     "editor.deck.export_json": "Exporter en JSON",
+    "editor.deck.extra_seconds": "Temps supplémentaire pour répondre, en secondes",
+    "editor.deck.extra_seconds.note": "Toujours ajouté au temps de réponse, qui s'adapte à chaque joueur : pour les cartes plus longues à lire. De 0 à {max}.",
     "editor.deck.heading": "Paquet",
     "editor.deck.import_failed": "Impossible d’importer {name} : {error}",
     "editor.deck.lang": "Langue des questions",

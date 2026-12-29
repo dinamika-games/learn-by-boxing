@@ -22,6 +22,15 @@ export interface Timing {
 /** The extra seconds of the quizzes for the school ("Mensch und Umwelt"), whose questions are long to read. */
 export const QUIZ_EXTRA_SECONDS = 6;
 
+/** The most extra seconds of a deck. */
+export const MAX_EXTRA_SECONDS = 60;
+
+/** The extra seconds typed into a field, within the bounds; none for an empty or a broken one. */
+export function typedExtraSeconds(typed: string): number {
+  const seconds = Number(typed);
+  return Number.isFinite(seconds) ? Math.min(MAX_EXTRA_SECONDS, Math.max(0, seconds)) : 0;
+}
+
 const BOUNDS: Record<InputMode, { min: number; max: number; start: number; slack: number }> = {
   camera: { min: 2.2, max: 20, start: 8, slack: 0.8 },
   keys: { min: 1.2, max: 18, start: 7, slack: 0.4 },

@@ -179,6 +179,8 @@
     "editor.deck.description": "Përshkrimi",
     "editor.deck.export_html": "Eksporto si HTML",
     "editor.deck.export_json": "Eksporto si JSON",
+    "editor.deck.extra_seconds": "Kohë shtesë për t'u përgjigjur, në sekonda",
+    "editor.deck.extra_seconds.note": "I shtohet gjithmonë kohës për t'u përgjigjur, e cila i përshtatet çdo lojtari: për kartat që duan më shumë kohë për t'u lexuar. Nga 0 deri në {max}.",
     "editor.deck.heading": "Destja",
     "editor.deck.import_failed": "{name} nuk u importua: {error}",
     "editor.deck.lang": "Gjuha e pyetjeve",

@@ -172,6 +172,8 @@
     "editor.deck.description": "説明",
     "editor.deck.export_html": "HTMLでエクスポート",
     "editor.deck.export_json": "JSONでエクスポート",
+    "editor.deck.extra_seconds": "答える時間の追加（秒）",
+    "editor.deck.extra_seconds.note": "プレイヤーに合わせて変わる答える時間に、いつも足されます。読むのに時間がかかるカード向けです。0～{max}。",
     "editor.deck.heading": "デッキ",
     "editor.deck.import_failed": "{name}をインポートできませんでした：{error}",
     "editor.deck.lang": "問題の言語",
